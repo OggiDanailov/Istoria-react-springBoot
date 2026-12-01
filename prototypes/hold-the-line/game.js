@@ -303,14 +303,17 @@ const LEVELS = [
     waves: [w(26, ['german']), w(42, ['cheruscan', 'german', 'stonethrower']), w(58, ['german', 'german', 'warrior']), w(74, ['cheruscan', 'cheruscan', 'stonethrower']), w(90, ['ambusher', 'ambusher'], 'Warriors from the woods!', 'woods'), w(100, rep(8, 'fireline'), 'A line of burning barricades rolls down the whole field!', 'line'), w(106, rep(8, 'stonethrower'), null, 'line'),
       w(112, ['cheruscan', 'german', 'german', 'shield', 'stonethrower']), w(126, ['german', 'german', 'cheruscan', 'warrior', 'stonethrower', 'stonethrower']), w(140, ['chief', ...rep(3, 'cheruscan'), ...rep(3, 'german'), 'stonethrower', 'stonethrower'], 'The Cherusci charge!'),
       w(132, ['cheruscan', 'cheruscan', 'cheruscan'], 'The Cherusci charge down from the wooded hills into your rear!', 'below'), w(160, ['cheruscan', 'cheruscan', 'german', 'german', 'stonethrower']), w(184, ['cheruscan', 'cheruscan', 'cheruscan', 'german'], 'The Cherusci strike your rear again!', 'below'), w(170, rep(8, 'fireline'), 'Another line of fire!', 'line'), w(176, rep(8, 'stonethrower'), null, 'line'), w(178, rep(3, 'ambusher'), null, 'woods'), w(192, ['arminius', ...rep(3, 'cheruscan'), ...rep(3, 'german'), 'stonethrower', 'stonethrower'], 'Arminius leads the final attack!')] },
-  { id: 'boudica', name: 'Boudica’s Revolt', year: 'AD 60/61', enemy: 'Boudica and the Britons', theme: 'pass', start: 575, cols: 8, rows: 11, closed: [0, 7],
-    twist: 'The governor chose a narrow pass with woods on both sides: the outer lanes are forest, so the huge British army can only come at you down the middle. Watch for the war chariots.',
-    units: ['cart', 'sagittarius', 'velites', 'legionary', 'cohort', 'volley', 'triarius', 'centurion', 'scorpio'], newUnit: 'volley',
-    blurb: 'Boudica, queen of the Iceni, has burned three Roman towns. Fewer than 10,000 Romans wait for her huge army in a narrow pass.',
+  { id: 'boudica', name: 'Boudica’s Revolt', year: 'AD 60/61', enemy: 'Boudica and the Britons', theme: 'pass', start: 575, cols: 8, rows: 11, closed: [0, 7], more: 1.15, lengthen: 0,
+    scroll: 0.3, shore: 'both', scrollStop: 190, haltText: 'Suetonius halts in a narrow gorge, with woods behind him. Here he will make his stand!',
+    twist: 'First the march: Suetonius’s army moves along the road through hostile country, between forest and rocky gorges, and Britons burst out of the woods on both sides. Then the army halts in a narrow gorge, and Boudica’s whole host charges down the middle. Watch for the war chariots.',
+    units: ['cart', 'sagittarius', 'legionary', 'cohort', 'legio', 'volley', 'scorpio'], newUnit: 'volley',
+    blurb: 'Boudica, queen of the Iceni, has burned three Roman towns. The governor Suetonius marches fewer than 10,000 men through hostile country to find a place to face her huge army.',
     after: 'The Romans threw their pila, charged in wedges and crushed the Britons. Boudica died soon after. Later centuries made her a national heroine.',
-    waves: [w(24, ['briton']), w(38, ['briton', 'briton']), w(52, ['chariot']), w(66, ['briton', 'briton', 'briton']), w(80, ['chariot', 'briton', 'briton']), w(96, ['briton', 'briton', 'warrior', 'briton']),
-      w(112, ['chariot', 'chariot', 'briton', 'briton']), w(128, ['chief', ...rep(6, 'briton'), 'chariot'], 'The British host charges!'), w(156, ['chariot', 'briton', 'briton', 'briton']), w(172, rep(5, 'briton')),
-      w(188, ['chief', ...rep(7, 'briton'), 'chariot', 'chariot'], 'Boudica’s final charge!')] },
+    waves: [w(29, ['briton']), w(43, ['briton', 'briton']), w(55, ['briton', 'briton'], 'Britons burst out of the woods beside the road!', 'woods'), w(70, ['chariot', 'briton']), w(86, ['briton', 'briton', 'briton']),
+      w(101, ['briton', 'briton', 'briton'], null, 'woods'), w(115, ['chariot', 'briton', 'briton', 'warrior']), w(132, ['briton', 'briton', 'briton', 'briton'], 'Another ambush from the woods!', 'woods'),
+      w(146, ['chariot', 'chariot', 'briton', 'briton']), w(166, ['briton', 'briton', 'briton'], null, 'woods'), w(178, ['chariot', 'briton', 'briton', 'briton']),
+      w(202, ['chief', ...rep(6, 'briton'), 'chariot', 'chariot'], 'The British host charges into the gorge!'), w(221, ['chariot', 'chariot', ...rep(4, 'briton')]),
+      w(238, ['chief', ...rep(8, 'briton'), 'chariot', 'chariot', 'chariot'], 'Boudica’s final charge!')] },
   { id: 'jerusalem', name: 'The Siege of Jerusalem', year: 'AD 70', enemy: 'the defenders of Jerusalem', theme: 'walls', start: 450, cols: 8, rows: 11, gates: [2, 5],
     twist: 'The defenders sally out of the city’s two gates, with archers on the walls behind them. Build your siege lines around the gates.',
     units: ['cart', 'sagittarius', 'legionary', 'cohort', 'testudo', 'triarius', 'centurion', 'scorpio', 'onager'], newUnit: 'onager',
@@ -1229,19 +1232,21 @@ function drawShip(c, kind, T, foe = false, f = null) {
 // slide down the screen as if the fleet were sailing forward, while the ships keep their places. The distance travelled
 // is game time × speed, so it stops when the game is paused.
 function drawScroll() {
-  const c = ctx, top = ry(0), bot = ry(ROWS), off = G.t * LEVEL.scroll * cell, land = LEVEL.shore ? lx(COLS - 1) - cell / 2 : W, from = LEVEL.shore === 'both' ? lx(0) + cell / 2 : 0
-  c.fillStyle = '#4f87ab'; c.fillRect(0, 0, W, H)
+  const c = ctx, top = ry(0), bot = ry(ROWS), off = (G.march ?? G.t * LEVEL.scroll) * cell, sea = !!LEVEL.sea, land = LEVEL.shore ? lx(COLS - 1) - cell / 2 : W, from = LEVEL.shore === 'both' ? lx(0) + cell / 2 : 0
+  c.fillStyle = sea ? '#4f87ab' : '#6f8440'; c.fillRect(0, 0, W, H)
+  const lawn = sea ? LAWN.sea : LAWN[LEVEL.theme] ?? LAWN.pass
   // the squares of the field, sliding down (the checker repeats every two rows)
   c.save(); c.beginPath(); c.rect(from, top, land - from, bot - top); c.clip()
   const shift = off % (2 * cell)
-  for (let r = -2; r <= ROWS; r++) for (let col = 0; col < COLS; col++) { c.fillStyle = LAWN.sea[((r % 2) + 2 + col) % 2]; c.fillRect(col * cell, top + r * cell + shift, cell, cell) }
+  for (let r = -2; r <= ROWS; r++) for (let col = 0; col < COLS; col++) { c.fillStyle = lawn[((r % 2) + 2 + col) % 2]; c.fillRect(col * cell, top + r * cell + shift, cell, cell) }
   c.restore()
-  // waves everywhere on the water
-  c.save(); c.beginPath(); c.rect(from, 0, land - from, H); c.clip(); c.strokeStyle = 'rgba(230, 240, 250, .3)'; c.lineWidth = 1.2
+  // waves everywhere on the water (on land: tufts of grass going by)
+  c.save(); c.beginPath(); c.rect(from, 0, land - from, H); c.clip(); c.strokeStyle = sea ? 'rgba(230, 240, 250, .3)' : 'rgba(60, 80, 30, .45)'; c.lineWidth = 1.2
   for (let i = 0; i < 170; i++) { const x = ((i * 0.7548) % 1) * land, y = (((i * 0.5698) % 1) * (H + 20) + off) % (H + 20) - 10; c.beginPath(); c.moveTo(x - 5, y); c.quadraticCurveTo(x, y - 3, x + 5, y); c.stroke() }
   c.restore()
-  if (LEVEL.shore) drawShore(land, off)
-  if (LEVEL.shore === 'both') { c.save(); c.translate(W, 0); c.scale(-1, 1); drawShore(W - from, off, 7); c.restore() }   // the other coast, mirrored, with its own villages and cliffs
+  const side = sea ? drawShore : drawSide
+  if (LEVEL.shore) side(land, off)
+  if (LEVEL.shore === 'both') { c.save(); c.translate(W, 0); c.scale(-1, 1); side(W - from, off, 7); c.restore() }   // the other coast, mirrored, with its own villages and cliffs
   if (LEVEL.reefs) drawReefs()
   if (LEVEL.aim) drawAim()
   if (LEVEL.stages) {   // the stage and the flagship's hits, where the battle's name is
@@ -1330,6 +1335,25 @@ function drawReefs() {
       const rx = x0 + ((i * 0.618 + r.seed) % 1) * (x1 - x0), ry0 = top + ((i * 0.382 + r.seed * 2) % 1) * h, rr0 = cell * (0.16 + ((i * 0.27) % 1) * 0.14)
       c.fillStyle = '#6f6556'; c.beginPath(); c.moveTo(rx - rr0, ry0 + rr0 * 0.5); c.lineTo(rx - rr0 * 0.4, ry0 - rr0); c.lineTo(rx + rr0 * 0.5, ry0 - rr0 * 0.7); c.lineTo(rx + rr0, ry0 + rr0 * 0.5); c.closePath(); c.fill()
       c.fillStyle = '#8f8574'; c.beginPath(); c.moveTo(rx - rr0 * 0.4, ry0 - rr0); c.lineTo(rx + rr0 * 0.5, ry0 - rr0 * 0.7); c.lineTo(rx + rr0 * 0.1, ry0); c.closePath(); c.fill()
+    }
+  }
+}
+function drawSide(x0, off, seed = 0) {   // beside the road: forest, or the rock walls of a gorge, changing as the army marches on; where it halts, a narrow gorge
+  const c = ctx, seg = cell * 2.2, first = Math.floor(-off / seg) - 1, h = (n, m) => { const v = Math.sin((n + seed * 31) * 127.1 + m * 311.7) * 43758.5453; return v - Math.floor(v) }
+  const end = LEVEL.scrollStop != null ? LEVEL.scroll * (LEVEL.scrollStop + 1) * cell : null   // how far the army will have marched when it halts
+  const kindOf = n => end != null && n * seg + end > -seg * 3 && n * seg + end < H + seg * 2 ? 'gorge' : h(Math.floor(n / 3), 5) < 0.5 ? 'gorge' : 'woods'   // stretches of three
+  for (let n = first; n < first + Math.ceil(H / seg) + 3; n++) {
+    const y = n * seg + off; if (y < -seg || y > H + seg) continue
+    const kind = kindOf(n), y0 = y - seg / 2, edge = x0 + cell * 0.06 + h(n, 1) * cell * 0.08
+    if (kind === 'woods') {
+      c.fillStyle = '#3d5628'; c.fillRect(edge, y0, W - edge, seg + 1)
+      for (let j = 0; j < 9; j++) { const tx = edge + cell * 0.1 + h(n, j + 3) * (W - edge), ty = y0 + h(n, j + 20) * seg, r = cell * (0.16 + h(n, j + 40) * 0.12); c.fillStyle = 'rgba(0, 0, 0, .2)'; c.beginPath(); c.arc(tx + r * 0.2, ty + r * 0.25, r, 0, TAU); c.fill(); c.fillStyle = ['#2f4a22', '#46632e', '#3a5a28'][j % 3]; c.beginPath(); c.arc(tx, ty, r, 0, TAU); c.fill(); c.fillStyle = 'rgba(140, 180, 90, .25)'; c.beginPath(); c.arc(tx - r * 0.3, ty - r * 0.3, r * 0.4, 0, TAU); c.fill() }
+    } else {
+      c.fillStyle = '#857b69'; c.fillRect(edge, y0, W - edge, seg + 1)
+      c.fillStyle = '#5c5446'; c.beginPath(); c.moveTo(edge, y0); for (let j = 0; j <= 6; j++) c.lineTo(edge + cell * (0.08 + h(n, j + 60) * 0.12), y0 + seg * j / 6); c.lineTo(edge, y0 + seg); c.fill()   // the foot of the rock wall, in shadow
+      for (let j = 0; j < 6; j++) { const rx = edge + cell * 0.3 + h(n, j + 70) * (W - edge - cell * 0.3), ry_ = y0 + h(n, j + 80) * seg; c.fillStyle = j % 2 ? '#a0957f' : '#958a74'; c.beginPath(); c.ellipse(rx, ry_, cell * (0.12 + h(n, j + 90) * 0.12), cell * (0.08 + h(n, j + 95) * 0.08), h(n, j) * 3, 0, TAU); c.fill() }
+      c.strokeStyle = 'rgba(50, 44, 36, .5)'; c.lineWidth = 1.2; for (let j = 0; j < 3; j++) { const cx = edge + cell * (0.3 + h(n, j + 100) * 0.6), cy = y0 + h(n, j + 110) * seg; c.beginPath(); c.moveTo(cx, cy); c.lineTo(cx + cell * 0.1, cy + cell * 0.15); c.lineTo(cx + cell * 0.05, cy + cell * 0.3); c.stroke() }
+      if (h(n, 120) < 0.4) { c.fillStyle = '#4f6a32'; c.beginPath(); c.arc(edge + cell * 0.6, y0 + seg * 0.5, cell * 0.12, 0, TAU); c.fill() }   // a bush clinging to the rock
     }
   }
 }
@@ -1462,7 +1486,7 @@ const LAWN = { allia: ['#a3ad60', '#99a358'], pass: ['#7d9448', '#748b42'], adri
 function paintField() {
   const c = bctx, theme = LEVEL.theme
   c.setTransform(dpr, 0, 0, dpr, 0, 0)
-  if (LEVEL.scroll) { c.fillStyle = '#4f87ab'; c.fillRect(0, 0, W, H); return }   // a moving battle: the squares, waves and shore are drawn each frame (drawScroll)
+  if (LEVEL.scroll) { c.fillStyle = LEVEL.sea ? '#4f87ab' : '#6f8440'; c.fillRect(0, 0, W, H); return }   // a moving battle: the squares, waves and shore are drawn each frame (drawScroll)
   let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647
   // the approach, different for each battle
   const top = ry(0)
@@ -1710,7 +1734,7 @@ function newGame(i = levelIndex, score = quizScore) {
     G.cw.cycle = {}
     LEVEL.cityWall.gates.forEach((l, i) => { const open = i % 2 === 0 ? Math.random() < 0.7 : Math.random() < 0.3; G.cw.cycle[l] = { open, doors: open ? 1 : 0, next: 4 + Math.random() * LEVEL.cityWall.gateCycle } })
   }
-  G.admiral = null
+  G.admiral = null; G.march = 0; G.halted = false
   G.posts = null
   if (LEVEL.rampart) {   // the posts on the earthen wall: in different lanes every battle, manned one after another as the battle goes on
     const R_ = LEVEL.rampart, lanes = []
@@ -2045,6 +2069,11 @@ function collect(d) {
 
 function update(dt) {
   G.t += dt
+  if (LEVEL.scroll) {   // the army marches on: the ground slides down; a battle that ends in a stand slows to a halt
+    const v = LEVEL.scrollStop == null ? LEVEL.scroll : LEVEL.scroll * Math.max(0, Math.min(1, (LEVEL.scrollStop + 2 - G.t) / 2))
+    G.march = (G.march ?? 0) + v * dt
+    if (LEVEL.scrollStop != null && G.t >= LEVEL.scrollStop && !G.halted) { G.halted = true; announce(LEVEL.haltText ?? 'The army halts.', true, 4000) }
+  }
   // spawns, wave announcements, new enemies
   while (G.queue.length && G.queue[0].t <= G.t) {
     const e = G.queue.shift()
