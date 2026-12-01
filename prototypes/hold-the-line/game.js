@@ -83,6 +83,7 @@ const FOES = {
   thracian:   { name: 'Thracian', hp: 180, speed: 0.38, dps: 40, intro: 'Thracian light troops: fast and fierce.' },
   pikeman:    { name: 'Macedonian phalangite', hp: 260, shield: 380, speed: 0.16, dps: 45, reach: 0.9, frontShield: true, phalanx: true, intro: 'The phalanx! Its long pikes strike a square ahead, and its shields stop missiles from the front. Hit it from the side, or let it cross rough ground.' },
   bowman:     { name: 'Carthaginian archer', hp: 180, speed: 0.22, dps: 30, bow: { range: 3.2, reload: 2.2, dmg: 25 }, intro: 'Carthaginian archers! They stop out of reach and shoot your front soldier. A siege shed protects your line.' },
+  jengine:    { name: 'Captured Roman catapult', hp: 700, speed: 0, dps: 0, engine: { every: [10, 14], dmg: 25, reach: 3, grow: 90 }, intro: 'The defenders turn catapults they captured from the Romans against you. As the siege goes on they throw harder and faster.' },
   engine:     { name: 'Carthaginian catapult', hp: 700, speed: 0, dps: 0, engine: { every: [10, 14], dmg: 25, reach: 3 }, intro: 'Catapults inside the city throw stones over the wall at your soldiers. Break in to reach them, or answer with your own stone-thrower.' },
   wagon:      { name: 'Burning wagon', hp: 260, speed: 0.45, dps: 0, wagon: 650, intro: 'The Teutones set a wagon on fire and roll it at your line, with warriors charging behind it! Missiles can’t stop it, and it crushes every soldier in its path: only stakes break it.' },
   militia:    { name: 'Carthaginian citizen', hp: 170, speed: 0.24, dps: 35, intro: 'Carthage’s citizens defend their streets and homes.' },
@@ -316,12 +317,12 @@ const LEVELS = [
       w(146, ['chariot', 'chariot', 'briton', 'briton']), w(166, ['briton', 'briton', 'briton'], null, 'woods'), w(178, ['chariot', 'briton', 'briton', 'briton']),
       w(202, ['chief', ...rep(6, 'briton'), 'chariot', 'chariot'], 'The British host charges into the gorge!'), w(221, ['chariot', 'chariot', ...rep(4, 'briton')]),
       w(238, ['chief', ...rep(14, 'briton'), 'warrior', 'warrior', ...rep(4, 'chariot')], 'Boudica’s final charge!'), w(246, ['chief', ...rep(8, 'briton'), 'chariot', 'chariot'])] },
-  { id: 'jerusalem', name: 'The Siege of Jerusalem', year: 'AD 70', enemy: 'the defenders of Jerusalem', theme: 'jerusalem', start: 800, cols: 8, rows: 13, rechargeAll: 1.5, more: 1.35, lengthen: 0.6,
+  { id: 'jerusalem', name: 'The Siege of Jerusalem', year: 'AD 70', enemy: 'the defenders of Jerusalem', theme: 'jerusalem', start: 600, cols: 8, rows: 13, rechargeAll: 1.5, more: 1.35, lengthen: 0.6,
     cityWall: { row: 5, gates: [1, 3, 4, 6], gateCycle: 18, storm: 4, refill: 18, temple: true, pool: ['zealot', 'zealot', 'zealot', 'zealot', 'shield', 'archer'],
       statues: [[4, 'The Temple', 4]],
       garrison: [['shield', 1, 4.1], ['shield', 3, 4.1], ['shield', 4, 4.1], ['shield', 6, 4.1], ['zealot', 2, 3.2], ['zealot', 5, 3.2], ['zealot', 7, 2.8], ['zealot', 0, 2.8], ['shield', 1, 2.0], ['shield', 4, 2.0], ['shield', 6, 2.0], ['zealot', 3, 1.4], ['zealot', 5, 1.4], ['shield', 3, 0.6], ['shield', 5, 0.6]],
-      engines: [[0, 1.9], [3, 2.0], [7, 1.9]] },
-    twist: 'Take the city! The whole army is here: every card, supply carts too, is ready again almost at once. Jerusalem’s wall splits the field in two. Its four gates open and shut on their own timers, and the Zealots pour out of every open one; catapults the defenders captured from the Romans lob stones at your soldiers. Your vanguard goes in through an open gate and fights its way up to the Temple at the top. The Temple is much harder to take than a statue: four vanguards must reach it and set it alight. Then Jerusalem falls.',
+      engines: [[0, 1.9], [3, 2.0], [7, 1.9]], engineType: 'jengine' },
+    twist: 'Take the city! The whole army is here: every card, supply carts too, is ready again almost at once. Jerusalem’s wall splits the field in two. Its four gates open and shut on their own timers, and the Zealots pour out of every open one; catapults the defenders captured from the Romans lob stones at your soldiers, harder and faster as the siege goes on. Your vanguard goes in through an open gate and fights its way up to the Temple at the top. The Temple is much harder to take than a statue: four vanguards must reach it and set it alight. Then Jerusalem falls.',
     units: ['cart', 'sagittarius', 'legionary', 'cohort', 'legio', 'triarius', 'onager', 'vanguard'], newUnit: 'onager',
     blurb: 'AD 70. Titus besieges Jerusalem with four legions. Inside, the rebel factions have stopped fighting each other to fight Rome.',
     after: 'The Romans broke the walls one by one. The Temple burned and the city was destroyed. Titus’s triumph showed the Temple’s lampstand, carved on his arch in Rome.',
@@ -976,7 +977,7 @@ function drawFireWall(c, f, T) {   // a wall of logs lashed together and set ali
   }
   for (const x of [-15, 12]) { const fl = Math.sin(T * 12 + x) * 2; c.fillStyle = 'rgba(232, 128, 44, .85)'; c.beginPath(); c.moveTo(x - 4, -14); c.quadraticCurveTo(x, -26 - fl, x + 4, -14); c.fill() }
 }
-function drawTemple(c, x, yb, fires, gone, now, name) {   // Herod's Temple on its platform: white stone, gold on the front; fires catch as vanguards reach it, then it burns
+function drawTemple(c, x, yb, fires, gone, now, name, need = 4) {   // Herod's Temple on its platform: white stone, gold on the front; fires catch as vanguards reach it, then it burns
   const w = cell * 1.5, h = cell * 0.95
   c.fillStyle = '#b8a888'; c.fillRect(x - w / 2, yb - cell * 0.16, w, cell * 0.16)   // the great platform
   c.fillStyle = gone ? '#3a332c' : '#efe8d8'; c.fillRect(x - w * 0.36, yb - cell * 0.16 - h * 0.62, w * 0.72, h * 0.62)   // the sanctuary
@@ -992,6 +993,9 @@ function drawTemple(c, x, yb, fires, gone, now, name) {   // Herod's Temple on i
     c.fillStyle = 'rgba(255, 196, 60, .95)'; c.beginPath(); c.moveTo(fx - cell * 0.035, base); c.quadraticCurveTo(fx, base - fh * 0.8, fx + cell * 0.035, base); c.fill()
     const ph = (now * 0.4 + f / n) % 1; c.fillStyle = `rgba(70, 64, 58, ${0.4 * (1 - ph)})`; c.beginPath(); c.arc(fx + ph * 10, base - fh - ph * cell, 5 + ph * 9, 0, TAU); c.fill()
   }
+  const segW = cell * 0.26, gap = cell * 0.05, bw = need * segW + (need - 1) * gap, by = yb - cell * 0.16 - h - cell * 0.24   // its strength: one block per vanguard it can still take
+  c.fillStyle = 'rgba(27, 23, 21, .8)'; rr(c, x - bw / 2 - 3, by - 3, bw + 6, cell * 0.12 + 6, 4); c.fill()
+  for (let i = 0; i < need; i++) { c.fillStyle = i < need - Math.min(need, fires) ? '#e0b84a' : '#d9481a'; rr(c, x - bw / 2 + i * (segW + gap), by, segW, cell * 0.12, 2); c.fill() }
   const nm = LANG === 'bg' ? (HTL_BG[name] ?? name) : name
   c.font = `900 ${Math.round(8 * k + 5)}px Nunito, system-ui, sans-serif`; c.textAlign = 'center'
   const tw = c.measureText(nm).width + 8; c.fillStyle = 'rgba(27, 23, 21, .85)'; rr(c, x - tw / 2, yb + 1, tw, 10 * k + 5, 4); c.fill()
@@ -2120,6 +2124,7 @@ function collect(d) {
 
 function update(dt) {
   G.t += dt
+  if (LEVEL.cityWall?.temple && !G.tips.templeIntro && G.t > 4) { G.tips.templeIntro = true; announce('The Temple takes 4 vanguards: one alone won’t burn it. Keep sending them through the gates!', true, 4500) }   // say it plainly, right at the start
   if (LEVEL.scroll) {   // the army marches on: the ground slides down; a battle that ends in a stand slows to a halt
     const v = LEVEL.scrollStop == null ? LEVEL.scroll : LEVEL.scroll * Math.max(0, Math.min(1, (LEVEL.scrollStop + 2 - G.t) / 2))
     G.march = (G.march ?? 0) + v * dt
@@ -2468,9 +2473,11 @@ function update(dt) {
     if (FOES[f.type].engine) {   // a catapult inside the city: it stays put and lobs a stone over the wall at a lane near its own
       const E = FOES[f.type].engine
       if ((f.cd -= dt) <= 0) {
-        f.cd = E.every[0] + Math.random() * (E.every[1] - E.every[0])
+        const up = E.grow ? 1 + G.t / E.grow : 1   // (some grow stronger as the siege goes on)
+        f.cd = (E.every[0] + Math.random() * (E.every[1] - E.every[0])) / Math.sqrt(up)
+        if (E.grow && up > 2 && !G.tips.engineGrow) { G.tips.engineGrow = true; announce('The defenders’ catapults throw heavier stones, and faster!', true, 3200) }
         const targets = G.units.filter(u => !u.travel && Math.abs(u.lane - f.lane) <= E.reach)
-        if (targets.length) { const u = targets[Math.floor(Math.random() * targets.length)]; G.lobs.push({ x0: lx(f.lane), y0: ry(f.y) - 30 * k, lane: u.lane, row: u.row, t: 0, dur: 1.6, dmg: E.dmg }); f.anim = 0.4; sfx.throw() }
+        if (targets.length) { const u = targets[Math.floor(Math.random() * targets.length)]; G.lobs.push({ x0: lx(f.lane), y0: ry(f.y) - 30 * k, lane: u.lane, row: u.row, t: 0, dur: 1.6, dmg: Math.round(E.dmg * up) }); f.anim = 0.4; sfx.throw() }
       }
       continue
     }
@@ -2691,7 +2698,7 @@ function drawCityWall() {   // a section of stone per lane: cracks as it weakens
     const now = performance.now() / 1000, burned = G.cw.burned ?? new Set()
     for (const [l, name] of C.statues ?? []) {   // a god of Carthage on a plinth; once a vanguard reaches it, a blackened statue in flames
       const x = lx(l), yb = ry(0.95), gone = burned.has(l), s2 = cell / 72
-      if (C.temple) { drawTemple(c, x, yb, G.cw.fires?.[l] ?? 0, gone, now, name); continue }
+      if (C.temple) { drawTemple(c, x, yb, G.cw.fires?.[l] ?? 0, gone, now, name, C.statues.find(([sl]) => sl === l)?.[2] ?? 1); continue }
       c.fillStyle = '#8a7a5a'; c.fillRect(x - cell * 0.38, yb - cell * 0.2, cell * 0.76, cell * 0.2); c.fillStyle = '#a8977a'; c.fillRect(x - cell * 0.32, yb - cell * 0.26, cell * 0.64, cell * 0.08)   // the plinth
       const trim = gone ? '#1b1715' : '#f0c24a', top = yb - cell * 0.26, Y = h => yb - cell * h
       c.lineWidth = 2; c.strokeStyle = trim
@@ -3359,7 +3366,7 @@ function beginBattle() {
   G.phase = 'play'; G.selected = null; last = performance.now()
   if (G.cw && !G.cw.engines) {   // the catapults and the garrison are in the city from the start
     G.cw.engines = true
-    for (const [l, y] of LEVEL.cityWall.engines ?? []) { const f = spawn('engine', l, y); f.dx = 0; f.cd = 6 + Math.random() * 6; G.total++ }
+    for (const [l, y] of LEVEL.cityWall.engines ?? []) { const f = spawn(LEVEL.cityWall.engineType ?? 'engine', l, y); f.dx = 0; f.cd = 6 + Math.random() * 6; G.total++ }
     for (const [type, l, y] of LEVEL.cityWall.garrison ?? []) { const f = spawn(type, l, y); f.dx = 0; f.guard = true; G.total++ }
     updateCount()
   }
