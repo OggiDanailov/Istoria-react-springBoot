@@ -315,7 +315,7 @@ const LEVELS = [
       w(101, ['briton', 'briton', 'briton'], null, 'woods'), w(115, ['chariot', 'briton', 'briton', 'warrior']), w(132, ['briton', 'briton', 'briton', 'briton'], 'Another ambush from the woods!', 'woods'),
       w(146, ['chariot', 'chariot', 'briton', 'briton']), w(166, ['briton', 'briton', 'briton'], null, 'woods'), w(178, ['chariot', 'briton', 'briton', 'briton']),
       w(202, ['chief', ...rep(6, 'briton'), 'chariot', 'chariot'], 'The British host charges into the gorge!'), w(221, ['chariot', 'chariot', ...rep(4, 'briton')]),
-      w(238, ['chief', ...rep(8, 'briton'), 'chariot', 'chariot', 'chariot'], 'Boudica’s final charge!')] },
+      w(238, ['chief', ...rep(14, 'briton'), 'warrior', 'warrior', ...rep(4, 'chariot')], 'Boudica’s final charge!'), w(246, ['chief', ...rep(8, 'briton'), 'chariot', 'chariot'])] },
   { id: 'jerusalem', name: 'The Siege of Jerusalem', year: 'AD 70', enemy: 'the defenders of Jerusalem', theme: 'walls', start: 450, cols: 8, rows: 11, gates: [2, 5],
     twist: 'The defenders sally out of the city’s two gates, with archers on the walls behind them. Build your siege lines around the gates.',
     units: ['cart', 'sagittarius', 'legionary', 'cohort', 'testudo', 'triarius', 'centurion', 'scorpio', 'onager'], newUnit: 'onager',
@@ -2465,6 +2465,13 @@ function update(dt) {
       continue
     }
     if (f.slide) { f.slide.t += dt / (f.slide.dur ?? 0.45); if (f.slide.t >= 1) f.slide = null }
+    if (FOES[f.type].boulder && !f.slide && f.y > 0.8 && f.y < ROWS - 1 && Math.random() < dt * 0.45 && ((f.veers ??= Math.random() < 0.6) || false)) {   // it strikes a stone and bounces into the next lane
+      const to = [f.lane - 1, f.lane + 1].filter(l => l >= 0 && l < COLS && !LEVEL.closed?.includes(l)); if (to.length) {
+        f.slide = { from: f.lane, t: 0, dur: 0.6 }; f.lane = to[Math.floor(Math.random() * to.length)]; f.crushed?.clear()
+        for (let i = 0; i < 8; i++) G.fx.push({ kind: 'dust', x: lx(f.slide.from), y: ry(f.y), vx: (Math.random() - 0.5) * 60, vy: -Math.random() * 30, t: 0.5 })
+        if (!G.tips.bounce) { G.tips.bounce = true; announce('The boulder bounces off a rock into the next lane!') }
+      }
+    }
     if (LEVEL.weave && FOES[f.type].ship && !f.slide && !f.eating && !f.fleeing && !(f.pinned > 0) && f.y > 0.4 && f.y < ROWS / 2 && Math.random() < dt * 0.14) {   // at sea a ship weaves into a neighbouring lane, but only in the upper half: from midfield it holds its lane, and a hooked ship can't
       const to = f.lane + (Math.random() < 0.5 ? -1 : 1)
       if (to >= 0 && to < COLS && !LEVEL.closed?.includes(to) && !G.units.some(u => u.lane === to && Math.abs(u.row + 0.5 - f.y) < 1.2)) { f.slide = { from: f.lane, t: 0 }; f.lane = to }   // only into free water
