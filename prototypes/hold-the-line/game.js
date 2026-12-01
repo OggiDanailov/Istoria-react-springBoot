@@ -295,14 +295,14 @@ const LEVELS = [
       w(104, ['ambusher', 'ambusher', 'ambusher'], 'Another ambush from the trees!', 'woods'), w(118, ['german', 'german', 'shield', 'warrior']),
       w(134, ['chief', 'firewall', ...rep(4, 'german'), 'shield', 'shield', 'warrior'], 'Arminius’s warriors charge!'), w(156, rep(4, 'ambusher'), 'They pour out of the forest!', 'woods'), w(170, ['firewall', 'german', 'german', 'shield', 'warrior', 'german']),
       w(188, ['chief', 'firewall', 'firewall', ...rep(5, 'german'), ...rep(2, 'shield'), 'warrior', 'warrior'], 'The final attack!'), w(194, rep(4, 'ambusher'), null, 'woods')] },
-  { id: 'idistaviso', name: 'Germanicus in Germany', year: 'AD 16', enemy: 'Arminius and the Cherusci', theme: 'forest', start: 450, cols: 8, rows: 11, more: 1.15,
-    twist: 'Germanicus has come to avenge Varus. All through the battle Germanic stone-throwers lob stones over your front line at the soldiers furthest back. Twice the Germans send a line of burning barricades across the whole field: only a strong line holds it. New: the legion, twelve legionaries on six squares, placed with one card. In the last wave Arminius himself attacks.',
+  { id: 'idistaviso', name: 'Germanicus in Germany', year: 'AD 16', enemy: 'Arminius and the Cherusci', theme: 'forest', start: 450, cols: 8, rows: 11, more: 1.15, rear: true,
+    twist: 'Germanicus has come to avenge Varus. All through the battle Germanic stone-throwers lob stones over your front line at the soldiers furthest back. Twice the Germans send a line of burning barricades across the whole field: only a strong line holds it. New: the legion, twelve legionaries on six squares, placed with one card. Twice the Cherusci charge out of the wooded hills into your rear: your soldiers turn to shoot at them, and those who get through come round at you again from the front. In the last wave Arminius himself attacks.',
     units: ['cart', 'sagittarius', 'legionary', 'cohort', 'legio', 'triarius', 'scorpio'], newUnit: 'legio',
     blurb: 'AD 16. Germanicus, Tiberius’s heir, leads eight legions across the Rhine against Arminius, on a plain by the river Weser.',
     after: 'Germanicus won, and recovered two of the three eagles lost with Varus. But Tiberius called him home, and Rome never conquered Germany.',
     waves: [w(26, ['german']), w(42, ['cheruscan', 'german', 'stonethrower']), w(58, ['german', 'german', 'warrior']), w(74, ['cheruscan', 'cheruscan', 'stonethrower']), w(90, ['ambusher', 'ambusher'], 'Warriors from the woods!', 'woods'), w(100, rep(8, 'fireline'), 'A line of burning barricades rolls down the whole field!', 'line'), w(106, rep(8, 'stonethrower'), null, 'line'),
       w(112, ['cheruscan', 'german', 'german', 'shield', 'stonethrower']), w(126, ['german', 'german', 'cheruscan', 'warrior', 'stonethrower', 'stonethrower']), w(140, ['chief', ...rep(3, 'cheruscan'), ...rep(3, 'german'), 'stonethrower', 'stonethrower'], 'The Cherusci charge!'),
-      w(160, ['cheruscan', 'cheruscan', 'german', 'german', 'stonethrower']), w(170, rep(8, 'fireline'), 'Another line of fire!', 'line'), w(176, rep(8, 'stonethrower'), null, 'line'), w(178, rep(3, 'ambusher'), null, 'woods'), w(192, ['arminius', ...rep(3, 'cheruscan'), ...rep(3, 'german'), 'stonethrower', 'stonethrower'], 'Arminius leads the final attack!')] },
+      w(132, ['cheruscan', 'cheruscan', 'cheruscan'], 'The Cherusci charge down from the wooded hills into your rear!', 'below'), w(160, ['cheruscan', 'cheruscan', 'german', 'german', 'stonethrower']), w(184, ['cheruscan', 'cheruscan', 'cheruscan', 'german'], 'The Cherusci strike your rear again!', 'below'), w(170, rep(8, 'fireline'), 'Another line of fire!', 'line'), w(176, rep(8, 'stonethrower'), null, 'line'), w(178, rep(3, 'ambusher'), null, 'woods'), w(192, ['arminius', ...rep(3, 'cheruscan'), ...rep(3, 'german'), 'stonethrower', 'stonethrower'], 'Arminius leads the final attack!')] },
   { id: 'boudica', name: 'Boudica’s Revolt', year: 'AD 60/61', enemy: 'Boudica and the Britons', theme: 'pass', start: 575, cols: 8, rows: 11, closed: [0, 7],
     twist: 'The governor chose a narrow pass with woods on both sides: the outer lanes are forest, so the huge British army can only come at you down the middle. Watch for the war chariots.',
     units: ['cart', 'sagittarius', 'velites', 'legionary', 'cohort', 'volley', 'triarius', 'centurion', 'scorpio'], newUnit: 'volley',
@@ -2205,7 +2205,7 @@ function update(dt) {
       const lanes = U.spread ? [u.lane - 1, u.lane, u.lane + 1].filter(l => l >= 0 && l < COLS) : [u.lane]
       const downward = LEVEL.midGate != null && u.row > LEVEL.midGate   // below the middle gate: he faces down
       const above = f => !downward && f.y < u.row + 1.05 && f.y > Math.max(-0.55, u.row + 0.5 - U.range)
-      const below = f => (LEVEL.twoFronts || downward || U.both) && f.y > u.row + 0.6 && f.y < Math.min(ROWS + 0.7, u.row + 0.5 + U.range + 0.6)
+      const below = f => (LEVEL.twoFronts || LEVEL.rear || downward || U.both) && f.y > u.row + 0.6 && f.y < Math.min(ROWS + 0.7, u.row + 0.5 + U.range + 0.6)
       const sheltered = f => G.cw && !U.lob && u.row > LEVEL.cityWall.row && f.y < LEVEL.cityWall.row + 0.9 && wallUp(f.lane)   // behind solid wall, out of reach
       const inReach = G.foes.filter(f => lanes.includes(f.lane) && f.hp > 0 && (above(f) || below(f)) && !sheltered(f))
       const atWall = G.cw && lanes.some(l => wallUp(l) && (!LEVEL.cityWall.gates || isGate(l))) && u.row + 0.5 - U.range < LEVEL.cityWall.row + 1   // the city wall is in reach
@@ -2510,7 +2510,8 @@ function update(dt) {
       else if (e.state !== 'charge') return lose()
       continue
     }
-    if (LEVEL.admiral && f.dir < 0 && f.y <= -0.3) { f.hp = 0; continue }   // Actium: back at the top after its one pass from behind, it sails off
+    if (LEVEL.admiral && f.dir < 0 && f.y <= -0.3) { f.hp = 0; continue }
+    if (LEVEL.rear && f.dir < 0 && f.y <= -0.3) { f.dir = 1; f.eating = null; f.y = -0.3; continue }   // through your whole line from behind: he turns and comes at you again from the front   // Actium: back at the top after its one pass from behind, it sails off
     if (f.dir < 0 && f.y <= -0.3) {   // through the far line: the equites on that side charge
       const e = G.equitesTop[f.lane]
       if (e.state === 'ready') { e.state = 'charge'; G.charges++; G.shake = Math.max(G.shake, 6); lastStand().sound(); announce(lastStand().charge) }
