@@ -316,12 +316,12 @@ const LEVELS = [
       w(146, ['chariot', 'chariot', 'briton', 'briton']), w(166, ['briton', 'briton', 'briton'], null, 'woods'), w(178, ['chariot', 'briton', 'briton', 'briton']),
       w(202, ['chief', ...rep(6, 'briton'), 'chariot', 'chariot'], 'The British host charges into the gorge!'), w(221, ['chariot', 'chariot', ...rep(4, 'briton')]),
       w(238, ['chief', ...rep(14, 'briton'), 'warrior', 'warrior', ...rep(4, 'chariot')], 'Boudica’s final charge!'), w(246, ['chief', ...rep(8, 'briton'), 'chariot', 'chariot'])] },
-  { id: 'jerusalem', name: 'The Siege of Jerusalem', year: 'AD 70', enemy: 'the defenders of Jerusalem', theme: 'jerusalem', start: 650, cols: 8, rows: 13, sky: [3, 4], more: 1.35, lengthen: 0.6,
+  { id: 'jerusalem', name: 'The Siege of Jerusalem', year: 'AD 70', enemy: 'the defenders of Jerusalem', theme: 'jerusalem', start: 800, cols: 8, rows: 13, sky: [2, 3], autoGrain: true, rechargeAll: 1.5, more: 1.35, lengthen: 0.6,
     cityWall: { row: 5, gates: [1, 3, 4, 6], gateCycle: 18, storm: 4, refill: 18, temple: true, pool: ['zealot', 'zealot', 'zealot', 'zealot', 'shield', 'archer'],
       statues: [[4, 'The Temple', 4]],
       garrison: [['shield', 1, 4.1], ['shield', 3, 4.1], ['shield', 4, 4.1], ['shield', 6, 4.1], ['zealot', 2, 3.2], ['zealot', 5, 3.2], ['zealot', 7, 2.8], ['zealot', 0, 2.8], ['shield', 1, 2.0], ['shield', 4, 2.0], ['shield', 6, 2.0], ['zealot', 3, 1.4], ['zealot', 5, 1.4], ['shield', 3, 0.6], ['shield', 5, 0.6]],
       engines: [[0, 1.9], [3, 2.0], [7, 1.9]] },
-    twist: 'Take the city! Jerusalem’s wall splits the field in two. Its four gates open and shut on their own timers, and the Zealots pour out of every open one; catapults the defenders captured from the Romans lob stones at your soldiers. Your vanguard goes in through an open gate and fights its way up to the Temple at the top. The Temple is much harder to take than a statue: four vanguards must reach it and set it alight. Then Jerusalem falls.',
+    twist: 'Take the city! The whole army is here: grain comes in all the time and is yours as soon as it lands, and every card is ready again almost at once. Jerusalem’s wall splits the field in two. Its four gates open and shut on their own timers, and the Zealots pour out of every open one; catapults the defenders captured from the Romans lob stones at your soldiers. Your vanguard goes in through an open gate and fights its way up to the Temple at the top. The Temple is much harder to take than a statue: four vanguards must reach it and set it alight. Then Jerusalem falls.',
     units: ['cart', 'sagittarius', 'legionary', 'cohort', 'legio', 'triarius', 'onager', 'vanguard'], newUnit: 'onager',
     blurb: 'AD 70. Titus besieges Jerusalem with four legions. Inside, the rebel factions have stopped fighting each other to fight Rome.',
     after: 'The Romans broke the walls one by one. The Temple burned and the city was destroyed. Titus’s triumph showed the Temple’s lampstand, carved on his arch in Rome.',
@@ -1762,7 +1762,7 @@ function newGame(i = levelIndex, score = quizScore) {
     units: [], foes: [], shots: [], foeShots: [], runners: [], drops: [], fx: [], corpses: [],
     equites: equitesAt(army.equites), lives: army.lives ?? 0,
     equitesTop: LEVEL.twoFronts ? equitesAt(army.equites).map(e => ({ ...e, y: TOP_EQ })) : [],   // on two fronts: as many at the top as at the bottom, in the same lanes
-    cool: Object.fromEntries(LEVEL.units.map(t => [t, LEVEL.recharge?.[t] != null ? 0 : { triarius: 15, caltrops: 20, shed: 10, pigs: 10 }[t] ?? 0])),   // a battle's own recharges start ready
+    cool: Object.fromEntries(LEVEL.units.map(t => [t, LEVEL.recharge?.[t] != null || LEVEL.rechargeAll != null ? 0 : { triarius: 15, caltrops: 20, shed: 10, pigs: 10 }[t] ?? 0])),   // a battle's own recharges start ready
     queue: buildQueue(score), total: 0, spawned: 0, killed: 0, lost: 0, nextSky: 4, shake: 0,
     introduced: new Set(), selected: null, dismiss: false, hover: null, lastLane: -1, tips: {},
     hasMedicus: army.medicus, medicus: army.medicus ? MEDICUS.heals : 0, medicusWait: 0, heal: false,
@@ -1911,7 +1911,7 @@ function place(type, lane, row) {
     G.vets[type]--
   } else {
     if (G.rations < U.cost || G.cool[type] > 0) { sfx.deny(); return false }
-    G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? U.recharge
+    G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge
   }
   G.units.push({ type, lane, row, hp: U.hp, max: U.hp, cd: U.grain ? 5 : 0.4, anim: 0, hurt: 0, armed: false, arm: U.armTime ?? 0, aiming: false, fighting: false })
   for (let i = 0; i < 6; i++) G.fx.push({ kind: 'dust', x: lx(lane) + (Math.random() - 0.5) * cell * 0.6, y: ry(row + 0.82), vx: (Math.random() - 0.5) * 30, vy: -Math.random() * 20, t: 0.5 })
@@ -1931,7 +1931,7 @@ function placeCohort(type, lane, row) {
   if (c == null) { sfx.deny(); announce(type === 'legio' ? 'A legion needs six free squares: three side by side, two deep.' : type === 'legion' ? 'A Legion needs three free squares side by side.' : 'A cohort needs three free squares side by side.'); return false }
   const lanes = [c - 1, c, c + 1]
   if (G.phase === 'deploy') { if (!(G.vets[type] > 0)) { sfx.deny(); return false } G.vets[type]-- }
-  else { if (G.rations < U.cost || G.cool[type] > 0) { sfx.deny(); return false } G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? U.recharge }
+  else { if (G.rations < U.cost || G.cool[type] > 0) { sfx.deny(); return false } G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge }
   const G2 = UNITS[U.group], band = ++G.ids   // the three move together from now on
   for (const r of rows) for (const l of lanes) {
     G.units.push({ band, type: U.group, lane: l, row: r, hp: U.hp, max: U.hp, cd: 0.4, anim: 0, hurt: 0, armed: false, arm: 0, aiming: false, fighting: false, cohort: l === c && r === rows[0] ? 'standard' : true })
@@ -2170,8 +2170,8 @@ function update(dt) {
   }
   // grain falling from the sky
   if (!LEVEL.noSky) G.nextSky -= dt
-  if (G.nextSky <= 0) { const sky = LEVEL.sky ?? SCORE.sky, lo = LEVEL.cityWall ? LEVEL.cityWall.row + 1.3 : 0.6; G.nextSky = sky[0] + Math.random() * (sky[1] - sky[0]); G.drops.push({ x: cell * (0.45 + Math.random() * (COLS - 0.9)), y: -12, ty: ry(lo + Math.random() * (ROWS - 1.2 - lo)), v: 25, life: 10, falling: true }) }
-  for (const d of G.drops) { if (d.falling) { d.y += 70 * k * dt; if (d.y >= d.ty) { d.y = d.ty; d.falling = false } } else d.life -= dt }
+  if (G.nextSky <= 0) { const sky = LEVEL.sky ?? SCORE.sky, lo = LEVEL.cityWall ? LEVEL.cityWall.row + 1.3 : 0.6; G.nextSky = sky[0] + Math.random() * (sky[1] - sky[0]); if (LEVEL.autoGrain) { G.rations += 25; updateCount(true); G.fx.push({ kind: 'text', text: '+25', x: cell * (0.6 + Math.random() * (COLS - 1.2)), y: ry(ROWS - 0.6), t: 0.8 }) } else G.drops.push({ x: cell * (0.45 + Math.random() * (COLS - 0.9)), y: -12, ty: ry(lo + Math.random() * (ROWS - 1.2 - lo)), v: 25, life: 10, falling: true }) }
+  for (const d of G.drops) { if (d.falling) { d.y += 70 * k * dt; if (d.y >= d.ty) { d.y = d.ty; d.falling = false; if (LEVEL.autoGrain) collect(d) } } else d.life -= dt }   // (in some battles the grain is yours as soon as it lands)
   G.drops = G.drops.filter(d => !d.gone && (d.falling || d.life > 0))
   for (const t in G.cool) G.cool[t] = Math.max(0, G.cool[t] - dt)
   // your units
