@@ -28,7 +28,7 @@ const UNITS = {
   legionary:  { name: 'Legionary', short: 'Legionary', cost: 125, recharge: 8, hp: 450, reload: 3, dmg: 50, range: 2.7, melee: 40, breaks: true, about: 'Marius’s legionary. His pilum bends when it strikes, so an enemy shield it hits is useless.' },
   sagittarius:{ name: 'Auxiliary archer', short: 'Archer', cost: 125, recharge: 7.5, hp: 300, reload: 1.3, dmg: 26, range: 99, kind: 'arrow', about: 'Archers from the eastern provinces fought beside the legions as auxiliaries. Faster and stronger than a slinger.' },
   volley:     { name: 'Pilum volley', short: 'Volley', cost: 75, recharge: 14, hp: 200, blast: { delay: 1, dmg: 170 }, about: 'At Boudica’s last battle the legions threw their pila in two volleys before charging. One use: a second after it is placed, every enemy in the nine squares around it is hit hard.' },
-  onager:     { name: 'Onager', short: 'Onager', cost: 175, recharge: 15, hp: 300, reload: 4, dmg: 90, range: 99, kind: 'boulder', splash: 0.6, about: 'A stone-throwing catapult named after the wild ass, for its kick. Its stone also hurts enemies in the lanes beside the one it hits.' },
+  onager:     { name: 'Onager', short: 'Onager', cost: 175, recharge: 15, hp: 300, reload: 4, dmg: 90, range: 99, kind: 'boulder', splash: 0.6, lob: true, about: 'A stone-throwing catapult named after the wild ass, for its kick. Its stone also hurts enemies in the lanes beside the one it hits.' },
   lorica:     { name: 'Armoured legionary', short: 'Armoured', cost: 150, recharge: 9, hp: 650, reload: 3, dmg: 50, range: 2.7, melee: 40, breaks: true, armour: true, about: 'Against the Dacian falx, Trajan’s legionaries wore a guard on the sword arm and crossbars on the helmet. The falx does him no extra harm.' },
   clubman:    { name: 'Club-man', short: 'Club-man', cost: 100, recharge: 10, hp: 550, melee: 30, antiCav: 3, about: 'At Emesa, Aurelian’s club-men from Palestine beat Zenobia’s armoured horsemen with clubs and maces. Triple damage to anyone on horseback.' },
   labarum:    { name: 'The labarum', short: 'Labarum', cost: 125, recharge: 20, hp: 500, laneAura: 1.25, about: 'Constantine’s standard, marked with the Chi-Rho, the first letters of Christ’s name in Greek. Every soldier in its lane fights 25% harder.' },
@@ -316,14 +316,18 @@ const LEVELS = [
       w(146, ['chariot', 'chariot', 'briton', 'briton']), w(166, ['briton', 'briton', 'briton'], null, 'woods'), w(178, ['chariot', 'briton', 'briton', 'briton']),
       w(202, ['chief', ...rep(6, 'briton'), 'chariot', 'chariot'], 'The British host charges into the gorge!'), w(221, ['chariot', 'chariot', ...rep(4, 'briton')]),
       w(238, ['chief', ...rep(14, 'briton'), 'warrior', 'warrior', ...rep(4, 'chariot')], 'Boudica’s final charge!'), w(246, ['chief', ...rep(8, 'briton'), 'chariot', 'chariot'])] },
-  { id: 'jerusalem', name: 'The Siege of Jerusalem', year: 'AD 70', enemy: 'the defenders of Jerusalem', theme: 'walls', start: 450, cols: 8, rows: 11, gates: [2, 5],
-    twist: 'The defenders sally out of the city’s two gates, with archers on the walls behind them. Build your siege lines around the gates.',
-    units: ['cart', 'sagittarius', 'legionary', 'cohort', 'testudo', 'triarius', 'centurion', 'scorpio', 'onager'], newUnit: 'onager',
+  { id: 'jerusalem', name: 'The Siege of Jerusalem', year: 'AD 70', enemy: 'the defenders of Jerusalem', theme: 'jerusalem', start: 500, cols: 8, rows: 11, more: 1.35, lengthen: 0.6,
+    cityWall: { row: 5, gates: [1, 3, 4, 6], gateCycle: 18, storm: 4, refill: 18, temple: true, pool: ['zealot', 'zealot', 'zealot', 'zealot', 'shield', 'archer'],
+      statues: [[4, 'The Temple', 4]],
+      garrison: [['shield', 1, 4.1], ['shield', 3, 4.1], ['shield', 4, 4.1], ['shield', 6, 4.1], ['zealot', 2, 3.2], ['zealot', 5, 3.2], ['zealot', 7, 2.8], ['zealot', 0, 2.8], ['shield', 1, 2.0], ['shield', 4, 2.0], ['shield', 6, 2.0], ['zealot', 3, 1.4], ['zealot', 5, 1.4], ['shield', 3, 0.6], ['shield', 5, 0.6]],
+      engines: [[0, 1.9], [3, 2.0], [7, 1.9]] },
+    twist: 'Take the city! Jerusalem’s wall splits the field in two. Its four gates open and shut on their own timers, and the Zealots pour out of every open one; catapults the defenders captured from the Romans lob stones at your soldiers. Your vanguard goes in through an open gate and fights its way up to the Temple at the top. The Temple is much harder to take than a statue: four vanguards must reach it and set it alight. Then Jerusalem falls.',
+    units: ['cart', 'sagittarius', 'legionary', 'cohort', 'testudo', 'onager', 'vanguard'], newUnit: 'onager',
     blurb: 'AD 70. Titus besieges Jerusalem with four legions. Inside, the rebel factions have stopped fighting each other to fight Rome.',
     after: 'The Romans broke the walls one by one. The Temple burned and the city was destroyed. Titus’s triumph showed the Temple’s lampstand, carved on his arch in Rome.',
-    waves: [w(26, ['zealot']), w(42, ['archer', 'zealot']), w(56, ['zealot', 'zealot', 'shield']), w(72, ['archer', 'archer', 'zealot']), w(88, ['shield', 'zealot', 'zealot']), w(104, ['zealot', 'zealot', 'archer', 'shield']),
-      w(120, ['archer', 'zealot', 'zealot', 'zealot']), w(136, ['chief', ...rep(5, 'zealot'), 'shield', 'archer', 'archer'], 'The defenders sally out in force!'), w(164, ['zealot', 'zealot', 'archer', 'shield']),
-      w(180, ['zealot', 'zealot', 'zealot', 'archer']), w(196, ['chief', ...rep(6, 'zealot'), ...rep(2, 'shield'), 'archer', 'archer'], 'The last great sally!')] },
+    waves: [w(26, ['zealot']), w(40, ['zealot', 'zealot']), w(56, ['zealot', 'archer']), w(70, ['zealot', 'zealot', 'shield']), w(86, ['shield', 'zealot', 'zealot', 'archer']), w(102, ['archer', 'archer', 'zealot', 'zealot']),
+      w(116, ['zealot', 'zealot', 'zealot', 'shield']), w(132, ['chief', ...rep(4, 'zealot'), 'shield', 'shield', 'archer', 'archer'], 'The defenders sally out in force!'), w(162, ['zealot', 'zealot', 'zealot', 'archer']),
+      w(178, ['shield', 'shield', 'archer', 'zealot', 'zealot']), w(196, ['chief', ...rep(6, 'zealot'), ...rep(2, 'shield'), 'archer', 'archer'], 'The last defence of the Temple!')] },
   { id: 'dacia', name: 'The Dacian Wars', year: 'AD 101–106', enemy: 'Decebalus and the Dacians', theme: 'dacia', start: 450, cols: 8, rows: 11, ditch: 2, river: true,
     twist: 'The Dacians must cross the Danube (it slows them; you can’t build in it). Their falx, a two-handed curved blade, does double damage to soldiers without extra armour.',
     units: ['cart', 'sagittarius', 'legionary', 'lorica', 'cohort', 'triarius', 'centurion', 'scorpio', 'onager'], newUnit: 'lorica',
@@ -972,6 +976,27 @@ function drawFireWall(c, f, T) {   // a wall of logs lashed together and set ali
   }
   for (const x of [-15, 12]) { const fl = Math.sin(T * 12 + x) * 2; c.fillStyle = 'rgba(232, 128, 44, .85)'; c.beginPath(); c.moveTo(x - 4, -14); c.quadraticCurveTo(x, -26 - fl, x + 4, -14); c.fill() }
 }
+function drawTemple(c, x, yb, fires, gone, now, name) {   // Herod's Temple on its platform: white stone, gold on the front; fires catch as vanguards reach it, then it burns
+  const w = cell * 1.5, h = cell * 0.95
+  c.fillStyle = '#b8a888'; c.fillRect(x - w / 2, yb - cell * 0.16, w, cell * 0.16)   // the great platform
+  c.fillStyle = gone ? '#3a332c' : '#efe8d8'; c.fillRect(x - w * 0.36, yb - cell * 0.16 - h * 0.62, w * 0.72, h * 0.62)   // the sanctuary
+  c.fillStyle = gone ? '#2e2822' : '#f5efe2'; c.fillRect(x - w * 0.2, yb - cell * 0.16 - h, w * 0.4, h)   // the tall porch at the front
+  c.fillStyle = gone ? '#1b1715' : '#e0b84a'; c.fillRect(x - w * 0.2, yb - cell * 0.16 - h, w * 0.4, cell * 0.06); c.fillRect(x - w * 0.36, yb - cell * 0.16 - h * 0.62, w * 0.72, cell * 0.04)   // gold along the tops
+  if (!gone) { c.fillStyle = '#e0b84a'; for (let i = 0; i < 7; i++) c.fillRect(x - w * 0.19 + i * w * 0.062, yb - cell * 0.16 - h - cell * 0.06, 1.5, cell * 0.06) }   // the gilded spikes on the roof
+  c.fillStyle = gone ? '#120f0d' : '#5a4630'; c.fillRect(x - w * 0.07, yb - cell * 0.16 - h * 0.6, w * 0.14, h * 0.6)   // the great doorway
+  if (!gone) { c.fillStyle = '#e0b84a'; c.fillRect(x - w * 0.09, yb - cell * 0.16 - h * 0.66, w * 0.18, cell * 0.03) }   // the golden vine over the door
+  const n = gone ? 6 : fires
+  for (let f = 0; f < n; f++) {   // the fires: one for each vanguard who got there, everywhere once it burns
+    const fx = x + (f - (n - 1) / 2) * w * 0.15, base = yb - cell * 0.16 - (gone ? 0 : h * 0.3), fh = cell * (gone ? 0.9 : 0.45) * (0.85 + 0.2 * Math.sin(now * 9 + f * 2))
+    c.fillStyle = 'rgba(214, 72, 22, .9)'; c.beginPath(); c.moveTo(fx - cell * 0.07, base); c.quadraticCurveTo(fx, base - fh * 1.3, fx + cell * 0.07, base); c.fill()
+    c.fillStyle = 'rgba(255, 196, 60, .95)'; c.beginPath(); c.moveTo(fx - cell * 0.035, base); c.quadraticCurveTo(fx, base - fh * 0.8, fx + cell * 0.035, base); c.fill()
+    const ph = (now * 0.4 + f / n) % 1; c.fillStyle = `rgba(70, 64, 58, ${0.4 * (1 - ph)})`; c.beginPath(); c.arc(fx + ph * 10, base - fh - ph * cell, 5 + ph * 9, 0, TAU); c.fill()
+  }
+  const nm = LANG === 'bg' ? (HTL_BG[name] ?? name) : name
+  c.font = `900 ${Math.round(8 * k + 5)}px Nunito, system-ui, sans-serif`; c.textAlign = 'center'
+  const tw = c.measureText(nm).width + 8; c.fillStyle = 'rgba(27, 23, 21, .85)'; rr(c, x - tw / 2, yb + 1, tw, 10 * k + 5, 4); c.fill()
+  c.fillStyle = gone ? '#9a8a7a' : '#f0c24a'; c.fillText(nm, x, yb + 8 * k + 4)
+}
 function drawBoulder(c, f) {   // a great rock rolling down the road, turning as it comes, cracking as it is hit
   const R = 30, a = f.y * 2.6, hurt = 1 - f.hp / f.max
   c.fillStyle = 'rgba(0, 0, 0, .25)'; c.beginPath(); c.ellipse(4, 2, R * 1.05, R * 0.32, 0, 0, TAU); c.fill()
@@ -1497,7 +1522,7 @@ function layout() {
   paintField()
 }
 const LAWN = { allia: ['#a3ad60', '#99a358'], pass: ['#7d9448', '#748b42'], adrianople: ['#b4a86a', '#aa9e61'], catalaunian: ['#a4ab5e', '#9aa157'], milvian: ['#94a856', '#8b9e4e'], dacia: ['#8a9d4f', '#819449'], forest: ['#6f8a45', '#67813f'], gods: ['#e6e0d0', '#dcd5c3'], lake: ['#94a856', '#8b9e4e'], hills: ['#93a252', '#89984b'], walls: ['#98a95a', '#8fa052'], mountains: ['#8a9d4f', '#819449'], river: ['#97aa58', '#8ea050'],
-  sea: ['#4f87ab', '#4a81a4'], hill: ['#8fa24f', '#86994a'], rome: ['#99a95a', '#90a052'], silarius: ['#97aa58', '#8ea050'], desert: ['#d4bf8a', '#cbb57f'], pharsalus: ['#a4ab5e', '#9aa157'], siege: ['#a3a75a', '#999d52'], alesia: ['#93a352', '#8a9a4b'], plain: ['#aea961', '#a39e59'], zama: ['#b6a766', '#ab9c5d'], olympus: ['#8fa354', '#86994d'], carthage: ['#c4b48e', '#b9a982'] }
+  sea: ['#4f87ab', '#4a81a4'], hill: ['#8fa24f', '#86994a'], rome: ['#99a95a', '#90a052'], silarius: ['#97aa58', '#8ea050'], desert: ['#d4bf8a', '#cbb57f'], pharsalus: ['#a4ab5e', '#9aa157'], siege: ['#a3a75a', '#999d52'], alesia: ['#93a352', '#8a9a4b'], plain: ['#aea961', '#a39e59'], zama: ['#b6a766', '#ab9c5d'], olympus: ['#8fa354', '#86994d'], carthage: ['#c4b48e', '#b9a982'], jerusalem: ['#c4b48e', '#b9a982'] }
 function paintField() {
   const c = bctx, theme = LEVEL.theme
   c.setTransform(dpr, 0, 0, dpr, 0, 0)
@@ -1597,6 +1622,10 @@ function paintField() {
     c.fillStyle = '#7d8796'; c.beginPath(); c.moveTo(-cell * 0.5, top); c.lineTo(W * 0.35, -top * 0.2); c.lineTo(W * 0.82, top); c.fill()
     c.fillStyle = '#eef0f2'; c.beginPath(); c.moveTo(W * 0.35, -top * 0.2); c.lineTo(W * 0.28, top * 0.25); c.lineTo(W * 0.42, top * 0.25); c.fill()
     c.fillStyle = '#5d93b5'; c.fillRect(W * 0.82, 0, W * 0.18, top)
+  }
+  if (theme === 'jerusalem') {   // the city of pale stone on its hills (the Temple itself stands inside the walls, at the top of the field)
+    c.fillStyle = '#cdbb94'; c.beginPath(); c.moveTo(0, top); c.quadraticCurveTo(W * 0.3, -top * 0.3, W * 0.55, top * 0.4); c.quadraticCurveTo(W * 0.8, -top * 0.2, W, top); c.fill()
+    c.fillStyle = '#eee3c8'; for (let i = 0; i < 12; i++) c.fillRect(W * (0.03 + i * 0.08), top * (0.3 + ((i * 7) % 4) * 0.12), cell * 0.28, top * 0.4)
   }
   if (theme === 'carthage') {   // the city rising to the Byrsa, its citadel
     c.fillStyle = '#c9b48a'; c.beginPath(); c.moveTo(W * 0.15, top); c.quadraticCurveTo(W * 0.5, -top * 0.6, W * 0.85, top); c.fill()
@@ -2200,11 +2229,15 @@ function update(dt) {
       const wr = LEVEL.cityWall.row, free = (l, r) => l >= 0 && l < COLS && !unitAt(l, r) && !G.foes.some(f => f.lane === l && f.hp > 0 && Math.abs(f.y - r - 0.3) < 0.8)
       const burned = G.cw.burned ??= new Set(), statues = (LEVEL.cityWall.statues ?? []).map(([l]) => l).filter(l => !burned.has(l))
       const target = statues.slice().sort((a, b) => Math.abs(a - u.lane) - Math.abs(b - u.lane))[0]
-      if (u.row === 0 && target === u.lane) {   // at a statue of Carthage's gods: he sets it on fire
-        removeUnit(u, false); burned.add(u.lane); G.cw.entered = burned.size
-        const name = LEVEL.cityWall.statues.find(([l]) => l === u.lane)[1], left = LEVEL.cityWall.storm - burned.size
+      if (u.row === 0 && target === u.lane) {   // at a statue of Carthage's gods (or Jerusalem's Temple, which takes several): he sets it on fire
+        removeUnit(u, false)
+        const st = LEVEL.cityWall.statues.find(([l]) => l === u.lane), name = st[1], need = st[2] ?? 1, fires = G.cw.fires ??= {}
+        fires[u.lane] = (fires[u.lane] ?? 0) + 1; if (fires[u.lane] >= need) burned.add(u.lane)
+        G.cw.entered = LEVEL.cityWall.statues.reduce((a, [l, , n]) => a + Math.min(fires[l] ?? 0, n ?? 1), 0)
+        const left = LEVEL.cityWall.storm - G.cw.entered
         G.fx.push({ kind: 'ring', x: lx(u.lane), y: ry(0.5), t: 0.5 }); G.shake = Math.max(G.shake, 6); sfx.crack(); sfx.horn()
-        announce(left > 0 ? `The statue of ${name} burns! ${left} to go.` : `The statue of ${name} burns! Carthage falls.`, true, 3600)
+        if (LEVEL.cityWall.temple) announce(left > 0 ? `Fire at the Temple! ${left === 1 ? 'One more vanguard' : left + ' more vanguards'} to set it ablaze.` : 'The Temple is ablaze! Jerusalem falls.', true, 3600)
+        else announce(left > 0 ? `The statue of ${name} burns! ${left} to go.` : `The statue of ${name} burns! Carthage falls.`, true, 3600)
         if (!left) { win(); return }
         continue
       }
@@ -2658,6 +2691,7 @@ function drawCityWall() {   // a section of stone per lane: cracks as it weakens
     const now = performance.now() / 1000, burned = G.cw.burned ?? new Set()
     for (const [l, name] of C.statues ?? []) {   // a god of Carthage on a plinth; once a vanguard reaches it, a blackened statue in flames
       const x = lx(l), yb = ry(0.95), gone = burned.has(l), s2 = cell / 72
+      if (C.temple) { drawTemple(c, x, yb, G.cw.fires?.[l] ?? 0, gone, now, name); continue }
       c.fillStyle = '#8a7a5a'; c.fillRect(x - cell * 0.38, yb - cell * 0.2, cell * 0.76, cell * 0.2); c.fillStyle = '#a8977a'; c.fillRect(x - cell * 0.32, yb - cell * 0.26, cell * 0.64, cell * 0.08)   // the plinth
       const trim = gone ? '#1b1715' : '#f0c24a', top = yb - cell * 0.26, Y = h => yb - cell * h
       c.lineWidth = 2; c.strokeStyle = trim
@@ -2696,7 +2730,7 @@ function drawCityWall() {   // a section of stone per lane: cracks as it weakens
       const tw = c.measureText(nm).width + 8; c.fillStyle = gone ? 'rgba(27, 23, 21, .6)' : 'rgba(27, 23, 21, .85)'; rr(c, x - tw / 2, yb + 1, tw, 10 * k + 5, 4); c.fill()
       c.fillStyle = gone ? '#9a8a7a' : '#f0c24a'; c.fillText(nm, x, yb + 8 * k + 4)
     }
-    const nb = G.cw.burned?.size ?? 0, label = $('level'), text = `🔥 ${nb}/${C.storm} ${LANG === 'bg' ? 'статуи' : 'statues'}`
+    const nb = G.cw.entered ?? G.cw.burned?.size ?? 0, label = $('level'), text = `🔥 ${nb}/${C.storm} ${C.temple ? (LANG === 'bg' ? 'огъня в Храма' : 'fires at the Temple') : LANG === 'bg' ? 'статуи' : 'statues'}`
     if (label.textContent !== text) label.textContent = text   // the goal, where the battle's name is: no extra line taking room from the field
   }
   for (let l = 0; l < COLS; l++) {
@@ -4341,6 +4375,7 @@ const HTL_RE = [
   [/^An enemy ship rams Octavian’s flagship! It can take (\d+) more hits\.$/, (m, n) => `Вражески кораб таранира флагмана на Октавиан! Може да понесе още ${n} удара.`],
   [/^A post on the earthen wall is silenced! \+(\d+) grain$/, (m, n) => `Пост на земния вал е заглушен! +${n} жито`],
   [/^Slingers shoot at anyone coming down their lane\. Cover all (\w+) lanes!$/, (m, n) => `Прашкарите стрелят по всеки, който слиза по тяхната линия. Покрийте всички ${({ three: 'три', four: 'четири', five: 'пет', six: 'шест', seven: 'седем', eight: 'осем', nine: 'девет' })[n] ?? n} линии!`],
+  [/^Fire at the Temple! (\d+) more vanguards to set it ablaze\.$/, (m, n) => `Огън в Храма! Още ${n} от авангарда, за да пламне.`],
   [/^You held the line at (.+)$/, (m, b) => `Удържахте линията: ${bgName(b.replace(/^the /, 'The '))}`],
   [/^(Antony|Cleopatra)’s flagship turns to flee! Sink it before it escapes!$/, (m, who) => `Флагманът на ${(who === 'Antony' ? 'Антоний' : 'Клеопатра')} бяга! Потопете го, преди да се измъкне!`],
   [/^(Antony|Cleopatra) has escaped, as in history!$/, (m, who) => `${(who === 'Antony' ? 'Антоний' : 'Клеопатра')} се измъкна – като в историята!`],
