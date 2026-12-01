@@ -307,9 +307,9 @@ const LEVELS = [
       w(104, ['ambusher', 'ambusher', 'ambusher'], 'Another ambush from the trees!', 'woods'), w(118, ['german', 'german', 'shield', 'warrior']),
       w(134, ['chief', 'firewall', ...rep(4, 'german'), 'shield', 'shield', 'warrior'], 'Arminius’s warriors charge!'), w(156, rep(4, 'ambusher'), 'They pour out of the forest!', 'woods'), w(170, ['firewall', 'german', 'german', 'shield', 'warrior', 'german']),
       w(188, ['chief', 'firewall', 'firewall', ...rep(5, 'german'), ...rep(2, 'shield'), 'warrior', 'warrior'], 'The final attack!'), w(194, rep(4, 'ambusher'), null, 'woods')] },
-  { id: 'idistaviso', name: 'Germanicus in Germany', year: 'AD 16', enemy: 'Arminius and the Cherusci', theme: 'forest', start: 575, cols: 8, rows: 11,
+  { id: 'idistaviso', name: 'Germanicus in Germany', year: 'AD 16', enemy: 'Arminius and the Cherusci', theme: 'forest', start: 450, cols: 8, rows: 11, more: 1.15,
     twist: 'Germanicus has come to avenge Varus. All through the battle Germanic stone-throwers lob stones over your front line at the soldiers furthest back. Twice the Germans send a line of burning barricades across the whole field: only a strong line holds it. New: the legion, twelve legionaries on six squares, placed with one card. In the last wave Arminius himself attacks.',
-    units: ['cart', 'sagittarius', 'legionary', 'legio', 'triarius', 'scorpio'], newUnit: 'legio',
+    units: ['cart', 'sagittarius', 'legionary', 'cohort', 'legio', 'triarius', 'scorpio'], newUnit: 'legio',
     blurb: 'AD 16. Germanicus, Tiberius’s heir, leads eight legions across the Rhine against Arminius, on a plain by the river Weser.',
     after: 'Germanicus won, and recovered two of the three eagles lost with Varus. But Tiberius called him home, and Rome never conquered Germany.',
     waves: [w(26, ['german']), w(42, ['cheruscan', 'german', 'stonethrower']), w(58, ['german', 'german', 'warrior']), w(74, ['cheruscan', 'cheruscan', 'stonethrower']), w(90, ['ambusher', 'ambusher'], 'Warriors from the woods!', 'woods'), w(100, rep(8, 'fireline'), 'A line of burning barricades rolls down the whole field!', 'line'), w(106, rep(8, 'stonethrower'), null, 'line'),
@@ -4262,7 +4262,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 30 Nov, 21:02</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 30 Nov, 21:12</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
