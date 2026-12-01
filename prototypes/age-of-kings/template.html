@@ -930,6 +930,7 @@ const CHRONICLE_EXTRAS = {
   'caesars-civil-war:battle-of-pharsalus': '<div class="pantheon allia" data-replay="pharsalus"></div>',
   'end-of-the-republic:battle-of-actium': '<div class="pantheon allia" data-replay="actium"></div>',
   'augustus:teutoburg-forest': '<div class="pantheon allia" data-replay="teutoburg"></div>',
+  'tiberius-and-caligula:germanicus': '<div class="pantheon allia" data-replay="germanicus"></div>',
   'first-punic-war:siege-of-akragas': '<div class="pantheon allia" data-replay="agrigentum"></div>',
   'first-punic-war:corvus-and-mylae': '<div class="pantheon allia" data-replay="mylae"></div>',
   'first-punic-war:battle-of-the-aegates': '<div class="pantheon allia" data-replay="aegates"></div>',
@@ -1236,7 +1237,33 @@ const REPLAYS = {
       [6.4, 'Between 15,000 and 20,000 Romans die. Varus kills himself.', 'Загиват между 15 000 и 20 000 римляни. Вар се самоубива.'],
       [7.4, 'Augustus is said to have banged his head against the walls, crying for his legions. Rome gives up conquest beyond the Rhine.', 'Разказват, че Август блъскал глава в стените и викал за легионите си. Рим се отказва от завоевания отвъд Рейн.'],
     ], end: 9.4,
+  },  // chapter 21 (Tiberius and Caligula): Germanicus in Germany
+  germanicus: {
+    title: ['Germanicus in Germany, step by step', 'Германик в Германия, стъпка по стъпка'],
+    key: [['rome', 'Romans', 'римляни'], ['german', 'Germanic warriors', 'германи']],
+    ground: [
+      { brook: [[0.22, -0.02], [0.26, 0.35], [0.19, 0.66], [0.23, 1.02]] }, { tag: [0.26, 0.04], t: ['the Rhine', 'Рейн'] },
+      { woods: [0.72, 0.16, 0.24, 0.1] }, { woods: [0.88, 0.88, 0.14, 0.1] },
+      { tag: [0.1, 0.2], t: ['mutiny!', 'бунт!'], from: 0.3, to: 1.5 },
+      { tag: [0.62, 0.17], t: ['Teutoburg: the dead are buried', 'Тевтобург: погребват мъртвите'], from: 3.2, to: 4.4 },
+      { tag: [0.55, 0.94], t: ['two of the three eagles recovered', 'два от трите орела са върнати'], from: 5.4, to: 6.4 },
+      { flash: [0.5, 0.86], at: 5.4 }, { flash: [0.6, 0.86], at: 5.7 },
+      { tag: [0.12, 0.88], t: ['triumph in Rome, AD 17', 'триумф в Рим, 17 г.'], from: 6.6 },
+    ],
+    groups: [
+      { side: 'rome', n: 30, keys: [[0, 'blob', 0.1, 0.5, 0.06, 0.2], [1.6, 'blob', 0.1, 0.5, 0.06, 0.2], [2.6, 'line', 0.36, 0.3, 0.36, 0.72, 0.02], [3.2, 'blob', 0.58, 0.3, 0.08, 0.06], [4.0, 'blob', 0.58, 0.3, 0.08, 0.06], [4.6, 'line', 0.55, 0.42, 0.55, 0.8, 0.02], [5.8, 'line', 0.6, 0.42, 0.6, 0.8, 0.02], [6.6, 'blob', 0.08, 0.55, 0.05, 0.14]], jitter: [0.3, 1.4] },
+      { side: 'rome', n: 1, r: 5, ring: true, keys: [[0, 'blob', 0.13, 0.5, 0, 0], [1.6, 'blob', 0.13, 0.5, 0, 0], [2.6, 'blob', 0.33, 0.52, 0, 0], [3.2, 'blob', 0.58, 0.3, 0, 0], [4.0, 'blob', 0.58, 0.3, 0, 0], [4.6, 'blob', 0.5, 0.62, 0, 0], [5.8, 'blob', 0.54, 0.62, 0, 0], [6.6, 'blob', 0.12, 0.55, 0, 0]] },
+      { side: 'german', n: 26, keys: [[0, 'blob', 0.86, 0.6, 0.07, 0.13], [4.0, 'blob', 0.86, 0.6, 0.07, 0.13], [4.6, 'line', 0.63, 0.42, 0.63, 0.8, 0.02], [5.6, 'line', 0.66, 0.42, 0.66, 0.8, 0.02], [6.2, 'blob', 0.92, 0.6, 0.05, 0.12]], fall: [4.8, 5.8, 0.45] },
+    ],
+    steps: [
+      [0, 'AD 14: Augustus dies, and the eight legions on the Rhine mutiny over unpaid bonuses. They want their general Germanicus (with the gold ring) as emperor. He refuses and pays them out of his own pocket.', '14 г.: Август умира и осемте легиона на Рейн се разбунтуват заради неизплатени награди. Искат пълководеца си Германик (със златния пръстен) за император. Той отказва и им плаща от собствения си джоб.'],
+      [1.6, 'He leads them across the Rhine into Germany, against Arminius, the man who destroyed Varus’s legions.', 'Той ги повежда отвъд Рейн в Германия срещу Арминий – човека, който унищожил легионите на Вар.'],
+      [3.2, 'Germanicus visits the Teutoburg battlefield and begins burying the soldiers’ remains.', 'Германик посещава бойното поле в Тевтобургската гора и започва да погребва останките на войниците.'],
+      [4.6, 'For three years he fights Arminius, and recovers two of the three lost eagles, the legions’ sacred standards.', 'Три години той воюва с Арминий и връща два от трите изгубени орела – свещените знамена на легионите.'],
+      [6.6, 'On 26 May AD 17 Germanicus celebrates a triumph in Rome. But Rome never conquers Germany.', 'На 26 май 17 г. Германик празнува триумф в Рим. Но Рим така и не завладява Германия.'],
+    ], end: 8.6,
   },
+
 
   // chapter 13: Aquae Sextiae
   aquae: {
