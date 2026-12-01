@@ -931,6 +931,8 @@ const CHRONICLE_EXTRAS = {
   'end-of-the-republic:battle-of-actium': '<div class="pantheon allia" data-replay="actium"></div>',
   'augustus:teutoburg-forest': '<div class="pantheon allia" data-replay="teutoburg"></div>',
   'tiberius-and-caligula:germanicus': '<div class="pantheon allia" data-replay="germanicus"></div>',
+  'claudius-and-nero:boudica-revolt': '<div class="pantheon allia" data-replay="boudica"></div>',
+  'four-emperors-and-flavians:siege-of-jerusalem': '<div class="pantheon allia" data-replay="jerusalem"></div>',
   'first-punic-war:siege-of-akragas': '<div class="pantheon allia" data-replay="agrigentum"></div>',
   'first-punic-war:corvus-and-mylae': '<div class="pantheon allia" data-replay="mylae"></div>',
   'first-punic-war:battle-of-the-aegates': '<div class="pantheon allia" data-replay="aegates"></div>',
@@ -947,7 +949,7 @@ const openChronicle = focusId => openSheet(CH.title, chronicleHtml(), focusId)
 // groups of dots with where they are at each moment (a line, or a cluster) and what befalls them (some fall, they
 // waver in panic, they drown with a splash), and five captions. Times are in "story seconds"; it plays SLOW times
 // slower so each caption can be read (the user found 8 seconds too fast). Positions are parts of the width and height.
-const RCOL = { german: '#8a5a2a', antony: '#2f6f8a', cleopatra: '#7a3b8a', pompey: '#7a3b5e', pomcav: '#b5728f', civilian: '#a89f8e', parthian: '#5b4a9a', cataphract: '#6f7884', camel: '#c9a46a', rebel: '#3f7d6a', teuton: '#3f6a8f', ambron: '#9a6a2a', deserter: '#8a8278', patrician: '#d9a520', linen: '#f4eedd', carthage: '#33509a', macedon: '#6b4a8a', rome: '#b8322a', gaul: '#2f5f9a', samnite: '#c27a1e', etruscan: '#8a7f75', epirus: '#6b4a8a', elephant: '#76716b' }
+const RCOL = { german: '#8a5a2a', briton: '#3f6fa8', zealot: '#8a6a3a', antony: '#2f6f8a', cleopatra: '#7a3b8a', pompey: '#7a3b5e', pomcav: '#b5728f', civilian: '#a89f8e', parthian: '#5b4a9a', cataphract: '#6f7884', camel: '#c9a46a', rebel: '#3f7d6a', teuton: '#3f6a8f', ambron: '#9a6a2a', deserter: '#8a8278', patrician: '#d9a520', linen: '#f4eedd', carthage: '#33509a', macedon: '#6b4a8a', rome: '#b8322a', gaul: '#2f5f9a', samnite: '#c27a1e', etruscan: '#8a7f75', epirus: '#6b4a8a', elephant: '#76716b' }
 const REPLAYS = {
   // chapter 4: the Allia (Livy), as the chronicle tells it
   allia: {
@@ -1262,7 +1264,62 @@ const REPLAYS = {
       [4.6, 'For three years he fights Arminius, and recovers two of the three lost eagles, the legions’ sacred standards.', 'Три години той воюва с Арминий и връща два от трите изгубени орела – свещените знамена на легионите.'],
       [6.6, 'On 26 May AD 17 Germanicus celebrates a triumph in Rome. But Rome never conquers Germany.', 'На 26 май 17 г. Германик празнува триумф в Рим. Но Рим така и не завладява Германия.'],
     ], end: 8.6,
+  },  // chapter 22 (Claudius and Nero): Boudica's revolt
+  boudica: {
+    title: ['Boudica’s revolt, step by step', 'Въстанието на Боудика, стъпка по стъпка'],
+    key: [['rome', 'Romans', 'римляни'], ['briton', 'Britons', 'британци'], ['civilian', 'colonists', 'колонисти']],
+    ground: [
+      { city: [0.82, 0.42, 0.06, 0.04], label: ['Camulodunum', 'Камулодунум'] }, { city: [0.56, 0.6, 0.06, 0.04], label: ['Londinium', 'Лондиниум'] }, { city: [0.36, 0.48, 0.06, 0.04], label: ['Verulamium', 'Веруламиум'] },
+      { tag: [0.08, 0.08], t: ['Anglesey', 'Ангълси'], to: 3.6 },
+      { tag: [0.82, 0.3], t: ['the temple of Claudius: two days', 'храмът на Клавдий: два дни'], from: 1.6, to: 2.8 },
+      { fire: [0.82, 0.42], from: 2.4 }, { fire: [0.56, 0.6], from: 4.2 }, { fire: [0.36, 0.48], from: 4.8 },
+      { tag: [0.46, 0.33], t: ['70,000–80,000 dead', '70 000–80 000 загинали'], from: 4.9, to: 5.8 },
+      { woods: [0.07, 0.84, 0.07, 0.14] }, { tag: [0.2, 0.64], t: ['narrow pass, woods behind', 'тесен проход, гора отзад'], from: 5.6, to: 7.4 },
+    ],
+    groups: [
+      { side: 'civilian', n: 7, keys: [[0, 'blob', 0.82, 0.42, 0.03, 0.02]], fall: [2.0, 2.8, 1] },
+      { side: 'rome', n: 6, keys: [[0, 'blob', 1.15, 0.72, 0.02, 0.03], [1.6, 'blob', 1.15, 0.72, 0.02, 0.03], [2.2, 'blob', 0.9, 0.56, 0.02, 0.03]], fall: [2.4, 2.9, 1] },
+      { side: 'rome', n: 22, keys: [[0, 'blob', -0.15, 0.2, 0.03, 0.04], [3.0, 'blob', 0.12, 0.22, 0.04, 0.05], [3.7, 'blob', 0.5, 0.64, 0.04, 0.04], [4.1, 'blob', 0.5, 0.64, 0.04, 0.04], [5.0, 'blob', 0.2, 0.8, 0.03, 0.08], [5.6, 'line', 0.19, 0.7, 0.19, 0.92, 0.02], [6.8, 'line', 0.19, 0.7, 0.19, 0.92, 0.02], [7.6, 'line', 0.33, 0.7, 0.33, 0.92, 0.02], [8.6, 'line', 0.44, 0.7, 0.44, 0.92, 0.02]] },
+      { side: 'briton', n: 50, keys: [[0, 'blob', 0.86, 0.12, 0.06, 0.05], [1.4, 'blob', 0.8, 0.32, 0.06, 0.05], [2.6, 'blob', 0.78, 0.34, 0.06, 0.05], [3.6, 'blob', 0.6, 0.52, 0.07, 0.06], [4.4, 'blob', 0.4, 0.4, 0.07, 0.06], [5.0, 'blob', 0.44, 0.44, 0.08, 0.07], [6.0, 'blob', 0.44, 0.8, 0.12, 0.11], [6.8, 'blob', 0.34, 0.81, 0.1, 0.1], [7.8, 'blob', 0.62, 0.8, 0.12, 0.1]], jitter: [6.6, 7.8], fall: [6.9, 8.0, 0.75] },
+      { side: 'briton', n: 1, r: 5, ring: true, keys: [[0, 'blob', 0.86, 0.12, 0, 0], [1.4, 'blob', 0.8, 0.32, 0, 0], [3.6, 'blob', 0.6, 0.52, 0, 0], [4.4, 'blob', 0.4, 0.4, 0, 0], [6.0, 'blob', 0.48, 0.8, 0, 0], [7.8, 'blob', 0.7, 0.8, 0, 0], [8.6, 'blob', 0.85, 0.78, 0, 0]], fall: [8.6, 8.9, 1] },
+    ],
+    steps: [
+      [0, 'AD 60 or 61: Rome seizes the kingdom of the Iceni. Their queen Boudica (with the gold ring) leads them and their neighbours in revolt.', '60 или 61 г.: Рим заграбва царството на ицените. Тяхната кралица Боудика (със златния пръстен) ги повежда заедно със съседите им на въстание.'],
+      [1.4, 'Their first target is Camulodunum, a colony of Roman veterans. Survivors hold out in the temple of Claudius for two days; the town is burned, and a Roman relief force is wiped out.', 'Първата им цел е Камулодунум, колония на римски ветерани. Оцелелите се държат в храма на Клавдий два дни; градът е изгорен, а една римска спасителна сила е избита.'],
+      [3.0, 'The governor hurries back from Anglesey, but he is too weak to save Londinium. He abandons it, and the rebels burn it, then Verulamium. Some 70,000 to 80,000 die.', 'Управителят бърза да се върне от Ангълси, но е твърде слаб, за да спаси Лондиниум. Изоставя го и бунтовниците го опожаряват, а после и Веруламиум. Загиват около 70 000–80 000 души.'],
+      [5.4, 'The governor gathers almost 10,000 men in a narrow pass with woods behind them. The huge British army comes at them.', 'Управителят събира близо 10 000 души в тесен проход с гора зад тях. Огромната британска армия настъпва срещу тях.'],
+      [6.8, 'The Romans hurl their javelins, charge in wedge formation and crush the Britons.', 'Римляните хвърлят копията си, атакуват в клин и смазват британците.'],
+      [8.6, 'Boudica dies soon after. The shock makes Nero consider abandoning Britain.', 'Боудика умира скоро след това. Ударът кара Нерон да обмисли изоставянето на Британия.'],
+    ], end: 10.2,
   },
+  // chapter 23 (the Four Emperors and the Flavians): the siege of Jerusalem
+  jerusalem: {
+    title: ['The siege of Jerusalem, step by step', 'Обсадата на Йерусалим, стъпка по стъпка'],
+    key: [['rome', 'Romans', 'римляни'], ['zealot', 'defenders', 'защитници'], ['civilian', 'townsfolk and pilgrims', 'жители и поклонници']],
+    ground: [
+      { city: [0.5, 0.42, 0.3, 0.26] }, { tag: [0.5, 0.12], t: ['Jerusalem', 'Йерусалим'] },
+      { city: [0.62, 0.3, 0.06, 0.045] }, { tag: [0.62, 0.22], t: ['the Temple', 'Храмът'] },
+      { flash: [0.5, 0.76], at: 2.0 }, { flash: [0.5, 0.62], at: 3.0 },
+      { tag: [0.5, 0.93], t: ['the walls broken one by one', 'стените пробити една по една'], from: 1.6, to: 3.6 },
+      { tag: [0.3, 0.36], t: ['famine', 'глад'], from: 4.0, to: 5.6 },
+      { fire: [0.62, 0.3], from: 6.0 }, { fire: [0.4, 0.46], from: 7.2 }, { fire: [0.52, 0.56], from: 7.4 }, { fire: [0.32, 0.56], from: 7.6 },
+      { tag: [0.5, 0.05], t: ['triumph in Rome, AD 71: the Temple’s lampstand', 'триумф в Рим, 71 г.: светилникът на Храма'], from: 8.2 },
+    ],
+    groups: [
+      { side: 'civilian', n: 16, keys: [[0, 'blob', 0.44, 0.42, 0.14, 0.13]], fall: [4.0, 5.6, 0.6] },
+      { side: 'zealot', n: 22, keys: [[0, 'blob', 0.52, 0.44, 0.16, 0.14], [1.6, 'line', 0.3, 0.72, 0.7, 0.72, 0.03], [2.4, 'line', 0.32, 0.58, 0.68, 0.58, 0.03], [3.4, 'blob', 0.56, 0.38, 0.12, 0.1], [5.6, 'blob', 0.6, 0.32, 0.06, 0.05]], fall: [2.0, 6.6, 0.85] },
+      { side: 'rome', n: 40, keys: [[0, 'line', 0.2, 1.15, 0.8, 1.15, 0.02], [1.4, 'line', 0.2, 0.88, 0.8, 0.88, 0.02], [2.0, 'line', 0.25, 0.78, 0.75, 0.78, 0.02], [3.0, 'line', 0.3, 0.64, 0.7, 0.64, 0.02], [3.8, 'arc', 0.5, 0.42, 0.36, 0.33, 0, 2, 0.02], [5.4, 'arc', 0.5, 0.42, 0.36, 0.33, 0, 2, 0.02], [6.0, 'blob', 0.55, 0.36, 0.12, 0.08], [7.2, 'blob', 0.5, 0.42, 0.15, 0.1], [8.2, 'blob', 0.5, 1.1, 0.12, 0.05]] },
+      { side: 'rome', n: 1, r: 5, ring: true, keys: [[0, 'blob', 0.5, 1.2, 0, 0], [1.4, 'blob', 0.5, 0.95, 0, 0], [3.0, 'blob', 0.5, 0.72, 0, 0], [3.8, 'blob', 0.5, 0.8, 0, 0], [6.0, 'blob', 0.55, 0.5, 0, 0], [8.2, 'blob', 0.5, 1.1, 0, 0]] },
+    ],
+    steps: [
+      [0, 'AD 70: Titus (with the gold ring) leads at least 48,200 soldiers against Jerusalem, crowded with refugees and Passover pilgrims. Inside, three rebel factions have fought each other and burned their own food stores.', '70 г.: Тит (със златния пръстен) води поне 48 200 войници срещу Йерусалим, препълнен с бежанци и поклонници за Пасха. Вътре три бунтовнически групи са воювали помежду си и са изгорили собствените си запаси от храна.'],
+      [1.6, 'The Romans break through the walls one by one.', 'Римляните пробиват стените една по една.'],
+      [3.6, 'They seal the city to starve it. Famine kills many.', 'Обграждат града, за да го уморят от глад. Гладът убива мнозина.'],
+      [5.6, 'In the summer the Second Temple, the centre of Jewish worship, burns.', 'През лятото Вторият храм, средището на еврейското богослужение, изгаря.'],
+      [7.2, 'The city is razed. In AD 71 Titus and Vespasian celebrate a triumph in Rome, displaying the Temple’s seven-branched lampstand.', 'Градът е сринат. През 71 г. Тит и Веспасиан празнуват триумф в Рим и показват седемсвещника от Храма.'],
+    ], end: 9.6,
+  },
+
 
 
   // chapter 13: Aquae Sextiae
