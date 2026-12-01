@@ -2064,7 +2064,7 @@ const bandOf = u => u.band ? G.units.filter(x => x.band === u.band) : [u]
 function bandTargets(u, lane, row) {
   const men = bandOf(u), dl = lane - u.lane, dr = row - u.row
   const to = men.map(m => [m, m.lane + dl, m.row + dr])
-  const free = (l, r) => { const there = unitAt(l, r); return (!there || men.includes(there)) && l >= 0 && l < COLS && r >= 0 && r < ROWS && r !== LEVEL.ditch && !LEVEL.closed?.includes(l) && !houseAt(l, r) }   // its own men's squares count as free
+  const free = (l, r) => { const there = unitAt(l, r); return (!there || men.includes(there)) && l >= 0 && l < COLS && r >= 0 && r < ROWS && r !== LEVEL.ditch && !LEVEL.closed?.includes(l) && !houseAt(l, r) && !(G.cw && r <= LEVEL.cityWall.row) && LEVEL.midGate !== r }   // its own men's squares count as free; never over a city wall
   const ok = (dl || dr) && men.every(m => !m.travel) && to.every(([, l, r]) => free(l, r))
   return ok ? to : null
 }
@@ -4372,7 +4372,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 1 Dec, 18:22</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 1 Dec, 18:34</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
