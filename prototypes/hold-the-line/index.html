@@ -343,7 +343,7 @@ const LEVELS = [
     waves: [w(26, ['zealot']), w(40, ['zealot', 'zealot']), w(56, ['zealot', 'archer']), w(70, ['zealot', 'zealot', 'shield']), w(86, ['shield', 'zealot', 'zealot', 'archer']), w(102, ['archer', 'archer', 'zealot', 'zealot']),
       w(116, ['zealot', 'zealot', 'zealot', 'shield']), w(132, ['chief', ...rep(4, 'zealot'), 'shield', 'shield', 'archer', 'archer'], 'The defenders sally out in force!'), w(162, ['zealot', 'zealot', 'zealot', 'archer']),
       w(178, ['shield', 'shield', 'archer', 'zealot', 'zealot']), w(196, ['chief', ...rep(6, 'zealot'), ...rep(2, 'shield'), 'archer', 'archer'], 'The last defence of the Temple!')] },
-  { id: 'dacia', name: 'The Dacian Wars', year: 'AD 101–106', enemy: 'Decebalus and the Dacians', theme: 'dacia', start: 450, cols: 8, rows: 11, ditch: 2, river: true, more: 1.2, lengthen: 0, thicketRows: [3, 7],
+  { id: 'dacia', name: 'The Dacian Wars', year: 'AD 101–106', enemy: 'Decebalus and the Dacians', theme: 'dacia', start: 450, cols: 8, rows: 11, ditch: 2, river: true, more: 1.2, lengthen: 0, thicketRows: [3, 7], straightRocks: true,
     twist: 'The mountains and forests of Dacia. The Dacians must cross the Danube (it slows them; you can’t build in it). Thickets grow on the slopes: you can’t place soldiers in them, Dacians burst out of them, and your shots lose half their strength going through. Boulders and burning tree trunks roll down at you, and Decebalus brings war machines that shoot five bolts at once: destroy them fast. The falx, a two-handed curved blade, does double damage to soldiers without extra armour.',
     units: ['cart', 'sagittarius', 'legionary', 'lorica', 'cohort', 'scorpio', 'onager'], newUnit: 'lorica',
     blurb: 'Trajan crosses the Danube to break Dacia, a rich kingdom in modern Romania, and its king Decebalus.',
@@ -2556,7 +2556,7 @@ function update(dt) {
       continue
     }
     if (f.slide) { f.slide.t += dt / (f.slide.dur ?? 0.45); if (f.slide.t >= 1) f.slide = null }
-    if (FOES[f.type].boulder && !f.slide && f.y > 0.8 && f.y < ROWS - 1 && Math.random() < dt * 0.45 && ((f.veers ??= Math.random() < 0.6) || false)) {   // it strikes a stone and bounces into the next lane
+    if (FOES[f.type].boulder && !LEVEL.straightRocks && !f.slide && f.y > 0.8 && f.y < ROWS - 1 && Math.random() < dt * 0.45 && ((f.veers ??= Math.random() < 0.6) || false)) {   // it strikes a stone and bounces into the next lane
       const to = [f.lane - 1, f.lane + 1].filter(l => l >= 0 && l < COLS && !LEVEL.closed?.includes(l)); if (to.length) {
         f.slide = { from: f.lane, t: 0, dur: 0.6 }; f.lane = to[Math.floor(Math.random() * to.length)]; f.crushed?.clear()
         for (let i = 0; i < 8; i++) G.fx.push({ kind: 'dust', x: lx(f.slide.from), y: ry(f.y), vx: (Math.random() - 0.5) * 60, vy: -Math.random() * 30, t: 0.5 })
@@ -4413,7 +4413,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 1 Dec, 20:51</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 1 Dec, 21:04</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
