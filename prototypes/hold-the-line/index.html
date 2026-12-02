@@ -344,7 +344,7 @@ const LEVELS = [
     waves: [w(26, ['zealot']), w(40, ['zealot', 'zealot']), w(56, ['zealot', 'archer']), w(70, ['zealot', 'zealot', 'shield']), w(86, ['shield', 'zealot', 'zealot', 'archer']), w(102, ['archer', 'archer', 'zealot', 'zealot']),
       w(116, ['zealot', 'zealot', 'zealot', 'shield']), w(132, ['chief', ...rep(4, 'zealot'), 'shield', 'shield', 'archer', 'archer'], 'The defenders sally out in force!'), w(162, ['zealot', 'zealot', 'zealot', 'archer']),
       w(178, ['shield', 'shield', 'archer', 'zealot', 'zealot']), w(196, ['chief', ...rep(6, 'zealot'), ...rep(2, 'shield'), 'archer', 'archer'], 'The last defence of the Temple!')] },
-  { id: 'dacia', name: 'The Dacian Wars', year: 'AD 101–106', enemy: 'Decebalus and the Dacians', theme: 'dacia', start: 450, cols: 8, rows: 11, ditch: 2, river: true, more: 1.2, lengthen: 0, thicketRows: [3, 7], straightRocks: true,
+  { id: 'dacia', name: 'The Dacian Wars', year: 'AD 101–106', enemy: 'Decebalus and the Dacians', theme: 'dacia', start: 450, cols: 8, rows: 11, ditch: 2, river: true, more: 1.2, lengthen: 0, thicketRows: [3, 7], straightRocks: true, recharge: { cart: 5.5 },
     twist: 'The mountains and forests of Dacia. The Dacians must cross the Danube (it slows them; you can’t build in it). Thickets grow on the slopes: you can’t place soldiers in them, Dacians burst out of them, and your shots lose half their strength going through. Boulders and burning tree trunks roll down at you, and Decebalus brings war machines that shoot five bolts at once: destroy them fast. The falx, a two-handed curved blade, does double damage to soldiers without extra armour.',
     units: ['cart', 'sagittarius', 'legionary', 'lorica', 'cohort', 'scorpio', 'onager', 'carroballista'], newUnit: ['lorica', 'carroballista'],
     blurb: 'Trajan crosses the Danube to break Dacia, a rich kingdom in modern Romania, and its king Decebalus.',
@@ -4424,7 +4424,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 1 Dec, 22:09</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 1 Dec, 23:40</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
