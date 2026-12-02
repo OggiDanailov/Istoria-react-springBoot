@@ -317,12 +317,12 @@ const LEVELS = [
       w(146, ['chariot', 'chariot', 'briton', 'briton']), w(166, ['briton', 'briton', 'briton'], null, 'woods'), w(178, ['chariot', 'briton', 'briton', 'briton']),
       w(202, ['chief', ...rep(6, 'briton'), 'chariot', 'chariot'], 'The British host charges into the gorge!'), w(221, ['chariot', 'chariot', ...rep(4, 'briton')]),
       w(238, ['chief', ...rep(14, 'briton'), 'warrior', 'warrior', ...rep(4, 'chariot')], 'Boudica’s final charge!'), w(246, ['chief', ...rep(8, 'briton'), 'chariot', 'chariot'])] },
-  { id: 'jerusalem', name: 'The Siege of Jerusalem', year: 'AD 70', enemy: 'the defenders of Jerusalem', theme: 'jerusalem', start: 600, cols: 8, rows: 13, rechargeAll: 1.5, more: 1.35, lengthen: 0.6,
+  { id: 'jerusalem', name: 'The Siege of Jerusalem', year: 'AD 70', enemy: 'the defenders of Jerusalem', theme: 'jerusalem', start: 600, cols: 8, rows: 13, rechargeAll: 1.5, siegeGrow: 90, more: 1.35, lengthen: 0.6,
     cityWall: { row: 5, gates: [1, 3, 4, 6], gateCycle: 18, storm: 4, refill: 18, temple: true, pool: ['zealot', 'zealot', 'zealot', 'zealot', 'shield', 'archer'],
       statues: [[4, 'The Temple', 4]],
       garrison: [['shield', 1, 4.1], ['shield', 3, 4.1], ['shield', 4, 4.1], ['shield', 6, 4.1], ['zealot', 2, 3.2], ['zealot', 5, 3.2], ['zealot', 7, 2.8], ['zealot', 0, 2.8], ['shield', 1, 2.0], ['shield', 4, 2.0], ['shield', 6, 2.0], ['zealot', 3, 1.4], ['zealot', 5, 1.4], ['shield', 3, 0.6], ['shield', 5, 0.6]],
       engines: [[0, 1.9], [3, 2.0], [7, 1.9]], engineType: 'jengine' },
-    twist: 'Take the city! The whole army is here: every card, supply carts too, is ready again almost at once. Jerusalem’s wall splits the field in two. Its four gates open and shut on their own timers, and the Zealots pour out of every open one; catapults the defenders captured from the Romans lob stones at your soldiers, harder and faster as the siege goes on. Your vanguard goes in through an open gate and fights its way up to the Temple at the top. The Temple is much harder to take than a statue: four vanguards must reach it and set it alight. Then Jerusalem falls.',
+    twist: 'Take the city! The whole army is here: every card, supply carts too, is ready again almost at once. Jerusalem’s wall splits the field in two. Its four gates open and shut on their own timers, and the Zealots pour out of every open one; catapults the defenders captured from the Romans lob stones at your soldiers, harder and faster as the siege goes on, and so do your onagers, which clear the way for your vanguard. Your vanguard goes in through an open gate and fights its way up to the Temple at the top. The Temple is much harder to take than a statue: four vanguards must reach it and set it alight. Then Jerusalem falls.',
     units: ['cart', 'sagittarius', 'legionary', 'cohort', 'legio', 'triarius', 'onager', 'vanguard'], newUnit: 'onager',
     blurb: 'AD 70. Titus besieges Jerusalem with four legions. Inside, the rebel factions have stopped fighting each other to fight Rome.',
     after: 'The Romans broke the walls one by one. The Temple burned and the city was destroyed. Titus’s triumph showed the Temple’s lampstand, carved on his arch in Rome.',
@@ -2305,7 +2305,7 @@ function update(dt) {
         // shoot at the closest threat, up the field or (on two fronts) down it; with nobody in reach, at the wall
         const target = inReach.sort((a, b) => Math.abs(a.y - u.row - 0.5) - Math.abs(b.y - u.row - 0.5))[0], down = !!target && below(target) && !above(target)
         u.cd = U.reload * (blessed ? AUGUR.reload : 1); u.anim = 0.35
-        for (const l of lanes) G.shots.push({ ty: target?.y, src: u.type, splash: U.splash, lob: U.lob, lane: l, from: u.lane, dir: down ? 1 : -1, y: u.row + (down ? 0.8 : 0.45), y0: u.row + (down ? 0.8 : 0.45), kind: U.kind ?? (U.pierce ? 'bolt' : u.type === 'slinger' ? 'stone' : 'pilum'), pierce: U.pierce === true ? 99 : U.pierce || 0, grapple: U.grapple, dmg: U.dmg * pow, breaks: U.breaks, speed: U.pierce ? 9 : u.type === 'slinger' ? 7 : 6, end: down ? u.row + 0.5 + U.range + 0.3 : u.row + 0.5 - U.range - 0.3, x0: (Math.random() - 0.5) * 0.1 })
+        for (const l of lanes) G.shots.push({ ty: target?.y, src: u.type, splash: U.splash, lob: U.lob, lane: l, from: u.lane, dir: down ? 1 : -1, y: u.row + (down ? 0.8 : 0.45), y0: u.row + (down ? 0.8 : 0.45), kind: U.kind ?? (U.pierce ? 'bolt' : u.type === 'slinger' ? 'stone' : 'pilum'), pierce: U.pierce === true ? 99 : U.pierce || 0, grapple: U.grapple, dmg: U.dmg * pow * (LEVEL.siegeGrow && U.lob ? 1 + G.t / LEVEL.siegeGrow : 1), breaks: U.breaks, speed: U.pierce ? 9 : u.type === 'slinger' ? 7 : 6, end: down ? u.row + 0.5 + U.range + 0.3 : u.row + 0.5 - U.range - 0.3, x0: (Math.random() - 0.5) * 0.1 })
         U.kind === 'arrow' ? sfx.bow() : u.type === 'slinger' ? sfx.sling() : sfx.throw()
       }
     }
@@ -2475,7 +2475,7 @@ function update(dt) {
       if ((f.cd -= dt) <= 0) {
         const up = E.grow ? 1 + G.t / E.grow : 1   // (some grow stronger as the siege goes on)
         f.cd = (E.every[0] + Math.random() * (E.every[1] - E.every[0])) / Math.sqrt(up)
-        if (E.grow && up > 2 && !G.tips.engineGrow) { G.tips.engineGrow = true; announce('The defenders’ catapults throw heavier stones, and faster!', true, 3200) }
+        if (E.grow && up > 2 && !G.tips.engineGrow) { G.tips.engineGrow = true; announce(LEVEL.siegeGrow ? 'Both sides’ catapults now throw heavier stones: theirs, and your onagers too!' : 'The defenders’ catapults throw heavier stones, and faster!', true, 3600) }
         const targets = G.units.filter(u => !u.travel && Math.abs(u.lane - f.lane) <= E.reach)
         if (targets.length) { const u = targets[Math.floor(Math.random() * targets.length)]; G.lobs.push({ x0: lx(f.lane), y0: ry(f.y) - 30 * k, lane: u.lane, row: u.row, t: 0, dur: 1.6, dmg: Math.round(E.dmg * up) }); f.anim = 0.4; sfx.throw() }
       }
