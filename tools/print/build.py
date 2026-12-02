@@ -70,7 +70,7 @@ def battles(src, out):
             g = c['game']
             if g:
                 built += 1
-                game = (f"<span class='small'>Field {e(g['field'])}" + (f" · new: <b>{e(g['newUnit'])}</b>" if g['newUnit'] else '') + f"</span><br>{e(g['twist'])}<br><span class='cards'>Cards: {e(', '.join(g['cards']))}</span>")
+                game = (f"<span class='small'>Field {e(g['field'])}" + (f" · new: <b>{e(g['newUnit'])}</b>" if g.get('newUnit') else '') + f"</span><br>{e(g['twist'])}<br><span class='cards'>Cards: {e(', '.join(g['cards']))}</span>")
             else: game = "<i>Not built yet.</i>"
         else: bt, game = "<i>No battle</i>", ''
         body += f"<tr><td class='n'>{c['n']}</td><td class='ch'>{e(c['title'])}<br><span class='small'>{e(c['period'])}</span></td><td class='bt'>{bt}</td><td>{game}</td></tr>"

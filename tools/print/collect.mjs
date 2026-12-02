@@ -26,7 +26,7 @@ const data = await page.evaluate(([MODE, lang]) => {
       const L = c.battle?.level && H.LEVELS.find(l => l.id === c.battle.level)
       return { n: i + 1, era: ERAS.find(e => e.id === c.era).name, eraPeriod: ERAS.find(e => e.id === c.era).period, title: c.title, period: c.period,
         battle: c.battle ? { name: c.battle.name, year: c.battle.year, enemy: c.battle.enemy } : null,
-        game: L ? { twist: L.twist ?? '', newUnit: L.newUnit ? U[L.newUnit]?.name : null, field: `${L.cols ?? 5} × ${L.rows ?? 7}`, cards: L.units.map(t => U[t]?.name ?? t) } : null }
+        game: L ? { twist: L.twist ?? '', newUnit: [L.newUnit ?? []].flat().map(t => U[t]?.name ?? t).join(', ') || null, field: `${L.cols ?? 5} × ${L.rows ?? 7}`, cards: L.units.map(t => U[t]?.name ?? t) } : null }
     })
   }
   const H = window.__hold, out = { levels: [], units: {}, foes: {} }
