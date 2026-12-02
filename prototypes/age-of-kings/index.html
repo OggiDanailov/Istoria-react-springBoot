@@ -4885,7 +4885,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 1 Dec, 22:10</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 1 Dec, 23:29</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5542,6 +5542,7 @@ const CHRONICLE_EXTRAS = {
   'tiberius-and-caligula:germanicus': '<div class="pantheon allia" data-replay="germanicus"></div>',
   'claudius-and-nero:boudica-revolt': '<div class="pantheon allia" data-replay="boudica"></div>',
   'four-emperors-and-flavians:siege-of-jerusalem': '<div class="pantheon allia" data-replay="jerusalem"></div>',
+  'five-good-emperors:dacian-wars': '<div class="pantheon allia" data-replay="dacia"></div>',
   'first-punic-war:siege-of-akragas': '<div class="pantheon allia" data-replay="agrigentum"></div>',
   'first-punic-war:corvus-and-mylae': '<div class="pantheon allia" data-replay="mylae"></div>',
   'first-punic-war:battle-of-the-aegates': '<div class="pantheon allia" data-replay="aegates"></div>',
@@ -5558,7 +5559,7 @@ const openChronicle = focusId => openSheet(CH.title, chronicleHtml(), focusId)
 // groups of dots with where they are at each moment (a line, or a cluster) and what befalls them (some fall, they
 // waver in panic, they drown with a splash), and five captions. Times are in "story seconds"; it plays SLOW times
 // slower so each caption can be read (the user found 8 seconds too fast). Positions are parts of the width and height.
-const RCOL = { german: '#8a5a2a', briton: '#3f6fa8', zealot: '#8a6a3a', antony: '#2f6f8a', cleopatra: '#7a3b8a', pompey: '#7a3b5e', pomcav: '#b5728f', civilian: '#a89f8e', parthian: '#5b4a9a', cataphract: '#6f7884', camel: '#c9a46a', rebel: '#3f7d6a', teuton: '#3f6a8f', ambron: '#9a6a2a', deserter: '#8a8278', patrician: '#d9a520', linen: '#f4eedd', carthage: '#33509a', macedon: '#6b4a8a', rome: '#b8322a', gaul: '#2f5f9a', samnite: '#c27a1e', etruscan: '#8a7f75', epirus: '#6b4a8a', elephant: '#76716b' }
+const RCOL = { dacian: '#7a6a8a', german: '#8a5a2a', briton: '#3f6fa8', zealot: '#8a6a3a', antony: '#2f6f8a', cleopatra: '#7a3b8a', pompey: '#7a3b5e', pomcav: '#b5728f', civilian: '#a89f8e', parthian: '#5b4a9a', cataphract: '#6f7884', camel: '#c9a46a', rebel: '#3f7d6a', teuton: '#3f6a8f', ambron: '#9a6a2a', deserter: '#8a8278', patrician: '#d9a520', linen: '#f4eedd', carthage: '#33509a', macedon: '#6b4a8a', rome: '#b8322a', gaul: '#2f5f9a', samnite: '#c27a1e', etruscan: '#8a7f75', epirus: '#6b4a8a', elephant: '#76716b' }
 const REPLAYS = {
   // chapter 4: the Allia (Livy), as the chronicle tells it
   allia: {
@@ -5927,7 +5928,39 @@ const REPLAYS = {
       [5.6, 'In the summer the Second Temple, the centre of Jewish worship, burns.', 'През лятото Вторият храм, средището на еврейското богослужение, изгаря.'],
       [7.2, 'The city is razed. In AD 71 Titus and Vespasian celebrate a triumph in Rome, displaying the Temple’s seven-branched lampstand.', 'Градът е сринат. През 71 г. Тит и Веспасиан празнуват триумф в Рим и показват седемсвещника от Храма.'],
     ], end: 9.6,
+  },  // chapter 24 (the Five Good Emperors): Trajan's Dacian Wars
+  dacia: {
+    title: ['The Dacian Wars, step by step', 'Дакийските войни, стъпка по стъпка'],
+    key: [['rome', 'Romans', 'римляни'], ['dacian', 'Dacians', 'даки']],
+    ground: [
+      { hill: [0.18, 0.2, 0.17, 0.15] }, { hill: [0.83, 0.2, 0.18, 0.15] }, { woods: [0.2, 0.42, 0.1, 0.06] }, { woods: [0.8, 0.44, 0.12, 0.06] },
+      { city: [0.5, 0.16, 0.07, 0.05] }, { tag: [0.5, 0.05], t: ['Sarmizegetusa', 'Сармизегетуза'] },
+      { brook: [[-0.02, 0.77], [0.35, 0.74], [0.65, 0.8], [1.02, 0.76]] }, { tag: [0.12, 0.83], t: ['the Danube', 'Дунав'] },
+      { tag: [0.27, 0.5], t: ['Tapae', 'Тапе'], from: 1.4, to: 3.0 },
+      { tag: [0.5, 0.36], t: ['Decebalus rearms', 'Децебал се въоръжава'], from: 3.2, to: 4.2 },
+      { barrier: [0.5, 0.7, 0.5, 0.86], from: 4.2 }, { tag: [0.66, 0.88], t: ['Apollodorus’s stone bridge', 'каменният мост на Аполодор'], from: 4.2, to: 5.6 },
+      { tag: [0.5, 0.29], t: ['water pipes cut', 'водопроводите прекъснати'], from: 5.6, to: 6.6 }, { fire: [0.5, 0.16], from: 6.3 },
+      { tag: [0.5, 0.95], t: ['Trajan’s Column, AD 113', 'Траяновата колона, 113 г.'], from: 8.2 },
+    ],
+    groups: [
+      { side: 'rome', n: 34, keys: [[0, 'line', 0.2, 0.95, 0.8, 0.95, 0.02], [1.0, 'line', 0.25, 0.62, 0.75, 0.62, 0.02], [1.6, 'blob', 0.4, 0.52, 0.1, 0.05], [2.8, 'blob', 0.4, 0.52, 0.1, 0.05], [3.4, 'line', 0.25, 0.92, 0.75, 0.92, 0.02], [4.4, 'line', 0.25, 0.92, 0.75, 0.92, 0.02], [5.0, 'blob', 0.5, 0.74, 0.02, 0.1], [5.6, 'arc', 0.5, 0.17, 0.16, 0.11, 0, 2, 0.02], [6.8, 'arc', 0.5, 0.17, 0.16, 0.11, 0, 2, 0.02], [7.4, 'blob', 0.5, 0.22, 0.12, 0.06]], jitter: [1.6, 2.8], fall: [1.8, 2.6, 0.2] },
+      { side: 'rome', n: 1, r: 5, ring: true, keys: [[0, 'blob', 0.5, 0.98, 0, 0], [1.0, 'blob', 0.5, 0.66, 0, 0], [1.6, 'blob', 0.44, 0.58, 0, 0], [3.4, 'blob', 0.5, 0.96, 0, 0], [4.4, 'blob', 0.5, 0.96, 0, 0], [5.0, 'blob', 0.5, 0.8, 0, 0], [5.6, 'blob', 0.5, 0.33, 0, 0]] },
+      { side: 'rome', n: 5, keys: [[0, 'blob', 0.1, 1.15, 0.02, 0.02], [6.4, 'blob', 0.62, 0.3, 0.02, 0.02], [7.2, 'blob', 0.84, 0.13, 0.03, 0.02]] },
+      { side: 'dacian', n: 18, keys: [[0, 'blob', 0.5, 0.26, 0.08, 0.04], [1.2, 'blob', 0.38, 0.44, 0.08, 0.05], [2.8, 'blob', 0.38, 0.44, 0.08, 0.05], [3.4, 'blob', 0.5, 0.25, 0.08, 0.04], [5.4, 'blob', 0.5, 0.25, 0.08, 0.04]], jitter: [1.6, 2.8], fall: [1.8, 2.6, 0.45] },
+      { side: 'dacian', n: 14, keys: [[0, 'blob', 0.5, 0.16, 0.05, 0.035]], fall: [6.2, 7.0, 0.8] },
+      { side: 'dacian', n: 1, r: 5, ring: true, keys: [[0, 'blob', 0.5, 0.14, 0, 0], [1.2, 'blob', 0.4, 0.4, 0, 0], [3.4, 'blob', 0.5, 0.14, 0, 0], [6.6, 'blob', 0.5, 0.14, 0, 0], [7.2, 'blob', 0.86, 0.1, 0, 0]], fall: [7.6, 7.9, 1] },
+    ],
+    steps: [
+      [0, 'AD 101: Trajan (with the gold ring) crosses the Danube into Dacia, a rich kingdom in modern Romania ruled by King Decebalus (also ringed).', '101 г.: Траян (със златния пръстен) прекосява Дунав и навлиза в Дакия – богато царство в днешна Румъния, управлявано от цар Децебал (също с пръстен).'],
+      [1.4, 'He wins a costly battle at Tapae, a pass into the Dacian heartland.', 'Той печели скъпо платена битка при Тапе – проход към сърцето на Дакия.'],
+      [3.0, 'In 102 Decebalus submits and the Romans pull back. But he soon rearms.', 'През 102 г. Децебал се подчинява и римляните се изтеглят. Но той скоро отново се въоръжава.'],
+      [4.2, 'In 105 Trajan returns, crossing a great stone bridge over the Danube designed by his architect Apollodorus.', 'През 105 г. Траян се връща, като прекосява Дунав по огромен каменен мост, проектиран от архитекта му Аполодор.'],
+      [5.6, 'In 106 the Romans cut the water pipes of the capital, Sarmizegetusa, and the city falls.', 'През 106 г. римляните прекъсват водопроводите на столицата Сармизегетуза и градът пада.'],
+      [7.0, 'Decebalus flees; cornered by Roman cavalry, he kills himself.', 'Децебал бяга; обкръжен от римската конница, той се самоубива.'],
+      [8.2, 'Dacia becomes a Roman province, its gold mines worked for Rome. Trajan’s Column in Rome tells the story of the wars.', 'Дакия става римска провинция, а златните ѝ мини работят за Рим. Траяновата колона в Рим разказва историята на войните.'],
+    ], end: 10.0,
   },
+
 
 
 
