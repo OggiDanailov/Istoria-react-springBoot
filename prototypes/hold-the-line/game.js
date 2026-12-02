@@ -20,6 +20,7 @@ const UNITS = {
   aries:    { name: 'Battering ram', short: 'Ram', cost: 150, recharge: 15, hp: 1000, arrowMul: 0.3, ram: 45, about: 'A heavy ram under a roof of hides. Put it right under the city wall: it pounds the wall in its lane.' },
   shed:     { name: 'Siege shed', short: 'Shed', cost: 75, recharge: 20, hp: 1200, arrowMul: 0.15, about: 'A wooden shed covered in hides, like the ones Livy says the Romans built at Veii. Arrows barely hurt it, so put it in front.' },
   rorarii:  { name: 'Rorarii', short: 'Rorarii', cost: 225, recharge: 7.5, hp: 300, reload: 1.6, dmg: 20, range: 99, spread: true, about: 'Light troops Livy names in the early legion. They throw javelins into three lanes at once.' },
+  carroballista: { name: 'Carroballista', short: 'Carroballista', cost: 350, recharge: 20, hp: 450, reload: 3.5, dmg: 140, range: 99, pierce: 3, fire: 3, heavy: 2, about: 'A bolt-thrower on a cart, as carved on Trajan’s Column. Its bolts are set alight: each flies through up to three enemies and sets them on fire, and it does double damage to war machines, boulders and burning trunks. Expensive, but the strongest shooter in the army.' },
   scorpio:  { name: 'Scorpion', short: 'Scorpion', cost: 200, recharge: 15, hp: 300, reload: 4, dmg: 110, range: 99, pierce: 3, about: 'A bolt-shooting machine, used in Roman sieges. Each bolt flies through up to three enemies in its lane.' },
   velites:  { name: 'Velites', short: 'Velites', cost: 50, recharge: 5, hp: 180, reload: 2.4, dmg: 26, range: 3.6, skirmish: true, about: 'Young light troops with javelins. When the enemy reaches them, they fall back one square, once.' },
   cornicen: { name: 'Trumpeter', short: 'Trumpeter', cost: 75, recharge: 20, hp: 250, horn: { range: 2.6, every: 10 }, about: 'At Zama the Romans blared trumpets and panicked Hannibal’s elephants. He blares at any elephant coming at his lane or the lanes beside it.' },
@@ -333,7 +334,7 @@ const LEVELS = [
       w(178, ['shield', 'shield', 'archer', 'zealot', 'zealot']), w(196, ['chief', ...rep(6, 'zealot'), ...rep(2, 'shield'), 'archer', 'archer'], 'The last defence of the Temple!')] },
   { id: 'dacia', name: 'The Dacian Wars', year: 'AD 101–106', enemy: 'Decebalus and the Dacians', theme: 'dacia', start: 450, cols: 8, rows: 11, ditch: 2, river: true, more: 1.2, lengthen: 0, thicketRows: [3, 7], straightRocks: true,
     twist: 'The mountains and forests of Dacia. The Dacians must cross the Danube (it slows them; you can’t build in it). Thickets grow on the slopes: you can’t place soldiers in them, Dacians burst out of them, and your shots lose half their strength going through. Boulders and burning tree trunks roll down at you, and Decebalus brings war machines that shoot five bolts at once: destroy them fast. The falx, a two-handed curved blade, does double damage to soldiers without extra armour.',
-    units: ['cart', 'sagittarius', 'legionary', 'lorica', 'cohort', 'scorpio', 'onager'], newUnit: 'lorica',
+    units: ['cart', 'sagittarius', 'legionary', 'lorica', 'cohort', 'scorpio', 'onager', 'carroballista'], newUnit: ['lorica', 'carroballista'],
     blurb: 'Trajan crosses the Danube to break Dacia, a rich kingdom in modern Romania, and its king Decebalus.',
     after: 'Decebalus killed himself rather than be captured, and Dacia became a province. Trajan’s Column in Rome still tells the story, in carvings spiralling round it.',
     waves: [w(26, ['dacian']), w(40, ['dacian', 'warrior']), w(52, ['boulder'], 'A boulder comes rolling down the mountainside!'), w(60, ['dacian', 'dacian']), w(72, ['firelog']), w(80, ['draco', 'dacian', 'dacian']),
@@ -825,6 +826,12 @@ const DRAW_UNIT = {
       line(c, x, y + 1, x + 1, y - 9, '#c9a86a', 2.2)
       c.strokeStyle = 'rgba(122, 140, 70, .9)'; c.lineWidth = 1.2; c.beginPath(); c.moveTo(x - 8, y); c.lineTo(x - 3, y - 2); c.moveTo(x + 8, y); c.lineTo(x + 3, y - 2); c.stroke()
     }
+  },
+  carroballista(c, u, T) {   // the bolt-thrower on its two-wheeled cart, with a brazier for lighting the bolts
+    c.fillStyle = '#6b4a2b'; c.fillRect(-24, -8, 48, 8)   // the cart bed
+    for (const x of [-18, 18]) { c.fillStyle = '#3f2a16'; c.beginPath(); c.arc(x, 0, 8, 0, TAU); c.fill(); c.fillStyle = '#8a6a44'; c.beginPath(); c.arc(x, 0, 3, 0, TAU); c.fill() }   // wheels
+    c.save(); c.translate(0, -8); c.scale(1.1, 1.1); DRAW_UNIT.scorpio(c, u, T); c.restore()
+    c.fillStyle = '#4a4a44'; c.fillRect(14, -20, 8, 8); const fl = Math.sin((T ?? 0) * 10) * 2; c.fillStyle = 'rgba(240, 120, 40, .9)'; c.beginPath(); c.moveTo(14, -20); c.quadraticCurveTo(18, -32 - fl, 22, -20); c.fill()   // the brazier
   },
   scorpio(c, u) {
     shadow(c, 20, 5)
@@ -2335,7 +2342,7 @@ function update(dt) {
         // shoot at the closest threat, up the field or (on two fronts) down it; with nobody in reach, at the wall
         const target = inReach.sort((a, b) => Math.abs(a.y - u.row - 0.5) - Math.abs(b.y - u.row - 0.5))[0], down = !!target && below(target) && !above(target)
         u.cd = U.reload * (blessed ? AUGUR.reload : 1); u.anim = 0.35
-        for (const l of lanes) G.shots.push({ ty: target?.y, src: u.type, splash: U.splash, lob: U.lob, lane: l, from: u.lane, dir: down ? 1 : -1, y: u.row + (down ? 0.8 : 0.45), y0: u.row + (down ? 0.8 : 0.45), kind: U.kind ?? (U.pierce ? 'bolt' : u.type === 'slinger' ? 'stone' : 'pilum'), pierce: U.pierce === true ? 99 : U.pierce || 0, grapple: U.grapple, dmg: U.dmg * pow, breaks: U.breaks, speed: U.pierce ? 9 : u.type === 'slinger' ? 7 : 6, end: down ? u.row + 0.5 + U.range + 0.3 : u.row + 0.5 - U.range - 0.3, x0: (Math.random() - 0.5) * 0.1 })
+        for (const l of lanes) G.shots.push({ ty: target?.y, src: u.type, splash: U.splash, lob: U.lob, lane: l, from: u.lane, dir: down ? 1 : -1, y: u.row + (down ? 0.8 : 0.45), y0: u.row + (down ? 0.8 : 0.45), kind: U.kind ?? (U.pierce ? 'bolt' : u.type === 'slinger' ? 'stone' : 'pilum'), fire: U.fire, heavy: U.heavy, pierce: U.pierce === true ? 99 : U.pierce || 0, grapple: U.grapple, dmg: U.dmg * pow, breaks: U.breaks, speed: U.pierce ? 9 : u.type === 'slinger' ? 7 : 6, end: down ? u.row + 0.5 + U.range + 0.3 : u.row + 0.5 - U.range - 0.3, x0: (Math.random() - 0.5) * 0.1 })
         U.kind === 'arrow' ? sfx.bow() : u.type === 'slinger' ? sfx.sling() : sfx.throw()
       }
     }
@@ -2360,7 +2367,8 @@ function update(dt) {
     }
     const hit = G.foes.filter(f => f.lane === s.lane && f.hp > 0 && !f.jump && !FOES[f.type].wagon && !s.hits?.has(f) && (!s.lob || s.ty == null || s.y <= s.ty + 0.6) && s.y <= f.y + 0.05 && s.y >= f.y - 0.85 && passes(s, f)).sort((a, b) => sd < 0 ? b.y - a.y : a.y - b.y)[0]
     if (hit) {
-      hurtFoe(hit, s.dmg * twinMul(hit, s.src) * matchMul(s.src, hit), s.kind, s.from != null && s.from !== s.lane)   // a javelin from the next lane hits the side
+      hurtFoe(hit, s.dmg * twinMul(hit, s.src) * matchMul(s.src, hit) * (s.heavy && (FOES[hit.type].fan || FOES[hit.type].boulder || FOES[hit.type].bolt || FOES[hit.type].engine) ? s.heavy : 1), s.kind, s.from != null && s.from !== s.lane)
+      if (s.fire && hit.hp > 0) hit.burning = Math.max(hit.burning ?? 0, s.fire)   // a flaming bolt sets him alight   // a javelin from the next lane hits the side
       if (s.breaks && hit.shield > 0) { hit.shield = 0; sfx.crack() }   // the pilum bends: the shield is useless
       if (s.splash) for (const f of G.foes) if (f !== hit && f.hp > 0 && Math.abs(f.lane - hit.lane) === 1 && Math.abs(f.y - hit.y) < 0.8) hurtFoe(f, s.dmg * s.splash, true)
       if (s.grapple) { hit.pinned = s.grapple; G.fx.push({ kind: 'ring', x: lx(s.lane), y: ry(hit.y), t: 0.4 }) }
@@ -2494,6 +2502,7 @@ function update(dt) {
   // the Latins
   for (const f of G.foes) {
     if (f.hp <= 0) continue
+    if (f.burning > 0) { f.burning -= dt; hurtFoe(f, 35 * dt, true); if (f.hp <= 0) continue }   // set alight by a flaming bolt
     f.flash = Math.max(0, f.flash - dt); f.phase += dt; f.anim = Math.max(0, f.anim - dt)
     if (FOES[f.type].fan) {   // Decebalus's war machine: stays put and looses five bolts at once, fanning out over its lane and two on each side
       const B = FOES[f.type].fan
@@ -2974,7 +2983,9 @@ function draw() {
   for (const f of G.foes) items.push([ry(f.y), () => {
     ctx.save(); ctx.translate(foeX(f), ry(f.y) - (f.slide?.leap ? Math.sin(Math.PI * Math.min(1, f.slide.t)) * cell * 0.5 : 0)); ctx.scale(k, k)   // leaping out of the woods
     if (f.flash > 0) ctx.globalAlpha = 0.65   // a hit makes him flicker (a canvas filter would be far too slow on phones)
-    drawFoe(ctx, f, T); ctx.restore()
+    drawFoe(ctx, f, T)
+    if (f.burning > 0) for (let i = 0; i < 3; i++) { const fh = 16 + 5 * Math.sin(T * 12 + i * 2); ctx.fillStyle = 'rgba(224, 110, 36, .85)'; ctx.beginPath(); ctx.moveTo((i - 1) * 8 - 5, -14); ctx.quadraticCurveTo((i - 1) * 8, -14 - fh * 1.6, (i - 1) * 8 + 5, -14); ctx.fill() }   // on fire
+    ctx.restore()
     if (f.hp < f.max || (f.shieldMax && f.shield < f.shieldMax)) hpBar(foeX(f), ry(f.y) - (FOES[f.type].elephant ? 140 : f.type === 'calf' ? 74 : f.type === 'phalangite' ? 80 : 74) * k, (f.hp + f.shield) / (f.max + f.shieldMax), f.shield > 0 ? '#b08a3e' : '#e2574c')
   }])
   for (const [lane, e] of G.equitesTop.entries()) if (e.state === 'ready' || e.state === 'charge') items.push([ry(e.y), () => { ctx.save(); if (equesDrag?.moved && equesDrag.top && equesDrag.from === lane) ctx.globalAlpha = 0.4; ctx.translate(lx(lane), ry(e.y)); ctx.scale(-k * 0.9, k * 0.9); FACING_US = true; drawEques(ctx, e, T); FACING_US = false; ctx.restore() }])   // facing down the field, toward the town's attackers
@@ -3022,7 +3033,7 @@ function draw() {
     else if (s.kind === 'hook') { line(ctx, x, y + 10 * k, x, y - 4 * k, '#4a3420', 2); ctx.strokeStyle = '#9aa3aa'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(x, y - 6 * k, 4 * k, Math.PI + 0.3, -0.3); ctx.stroke() }
     else if (s.kind === 'boulder') { ctx.fillStyle = '#7a7a70'; ctx.beginPath(); ctx.arc(x, y, 5 * k + 1.5, 0, TAU); ctx.fill() }
     else if (s.kind === 'ray') { ctx.globalAlpha = 0.9; ctx.drawImage(glow('255, 225, 120'), x - 7 * k, y - 7 * k, 14 * k, 14 * k); ctx.globalAlpha = 1; ctx.fillStyle = '#fff6d0'; ctx.beginPath(); ctx.arc(x, y, 2.4 * k + 0.8, 0, TAU); ctx.fill() }   // divine light
-    else if (s.kind === 'bolt') { line(ctx, x, y + 14 * k, x, y - 8 * k, '#4a3420', 3); line(ctx, x, y - 6 * k, x, y - 13 * k, '#cfd4d8', 2.6) }
+    else if (s.kind === 'bolt') { line(ctx, x, y + 14 * k, x, y - 8 * k, '#4a3420', 3); line(ctx, x, y - 6 * k, x, y - 13 * k, '#cfd4d8', 2.6); if (s.fire) { ctx.fillStyle = 'rgba(240, 130, 40, .9)'; ctx.beginPath(); ctx.arc(x, y - 12 * k, 4.5 * k, 0, TAU); ctx.fill(); ctx.fillStyle = 'rgba(255, 220, 110, .95)'; ctx.beginPath(); ctx.arc(x, y - 12 * k, 2.2 * k, 0, TAU); ctx.fill() } }   // a flaming bolt glows at its tip
     else if (s.dir > 0) { line(ctx, x, y - 12 * k, x, y + 4 * k, '#6b4a2b', 2); line(ctx, x, y + 2 * k, x, y + 9 * k, '#cfd4d8', 1.8) }   // a javelin thrown down the field
     else { line(ctx, x, y + 12 * k, x, y - 4 * k, '#6b4a2b', 2); line(ctx, x, y - 2 * k, x, y - 9 * k, '#cfd4d8', 1.8) }
     if (s.weak) { ctx.restore(); ctx.fillStyle = 'rgba(70, 110, 46, .85)'; for (let i = 1; i <= 2; i++) { ctx.beginPath(); ctx.ellipse(x + (i % 2 ? 3 : -3) * k, y + (s.dir > 0 ? -1 : 1) * 9 * k * i, 2.8 * k, 1.5 * k, i, 0, TAU); ctx.fill() } }   // leaves still caught on it
@@ -3346,7 +3357,7 @@ function showBriefing(i) {
   if (L.pantheon) { levelIndex = i; LEVEL = L; return openPantheon() }
   if (L.land) { levelIndex = i; LEVEL = L; return openLand() }
   const news = [
-    ...(L.newUnit ? [`<li><canvas class="ic" data-unit="${L.newUnit}" width="88" height="88"></canvas><span><b>New unit: ${UNITS[L.newUnit].name}.</b> ${UNITS[L.newUnit].about}</span></li>`] : []),
+    ...[L.newUnit ?? []].flat().map(t => `<li><canvas class="ic" data-unit="${t}" width="88" height="88"></canvas><span><b>New unit: ${UNITS[t].name}.</b> ${UNITS[t].about}</span></li>`),   // (a battle may bring two)
     ...(i > 0 ? newFoesOf(i).map(t => `<li><canvas class="ic" data-foe="${t}" width="88" height="88"></canvas><span><b>New enemy.</b> ${FOES[t].intro}</span></li>`) : []),
   ]
   const howto = i === 0 ? `<ul>
