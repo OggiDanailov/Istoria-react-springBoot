@@ -38,6 +38,7 @@ const UNITS = {
   legion:     { name: 'Legion', short: 'Legion', cost: 300, recharge: 30, hp: 650, group: 'maniple', about: 'A small legion: one card places three maniples side by side. Only maniples can stand up to the phalanx head-on.' },
   legio:      { name: 'Legion', short: 'Legion', cost: 500, recharge: 35, hp: 700, group: 'pair', deep: true, about: 'A legion drawn up for battle: one card places six squares, three side by side and two deep, with two legionaries on each, twelve men in all. Strong enough to stop a burning barricade.' },
   pair:       { name: 'Legionaries', short: 'Legionaries', cost: 0, recharge: 0, hp: 700, reload: 3, dmg: 60, range: 2.7, melee: 60, breaks: true, about: 'Two legionaries of a legion, side by side.' },
+  clubband:   { name: 'Club-men', short: 'Club-men', cost: 275, recharge: 18, hp: 550, group: 'clubman', about: 'Three of Aurelian’s club-men side by side, placed with one card and moving together: the answer to a wall of iron horsemen. Each does triple damage to anyone on horseback.' },
   cohort:     { name: 'Cohort', short: 'Cohort', cost: 325, recharge: 18, hp: 450, group: 'legionary', about: 'From Augustus on, the cohort of about 480 men was the legion’s fighting block. One card places three legionaries side by side.' },
   centurion:  { name: 'Centurion', short: 'Centurion', cost: 100, recharge: 15, hp: 600, melee: 30, aura: 1.3, about: 'An officer with a vine-wood stick. The soldiers in the eight squares around him fight 30% harder.' },
   testudo:    { name: 'Testudo', short: 'Testudo', cost: 75, recharge: 15, hp: 1200, melee: 15, arrowMul: 0.1, about: '“The tortoise”: soldiers lock their shields in front and over their heads. Arrows and stones barely hurt it.' },
@@ -346,7 +347,7 @@ const LEVELS = [
       w(214, ['warmachine']), w(222, ['cataphract', 'dacian', 'dacian', 'dacian'], null, 'woods'), w(232, ['firelog']), w(240, ['chief', 'draco', 'draco', ...rep(6, 'dacian'), 'cataphract'], 'Decebalus’s final attack!'), w(246, ['boulder'])] },
   { id: 'zenobia', name: 'Zenobia of Palmyra', year: 'AD 272', enemy: 'Zenobia’s army', theme: 'desert', start: 500, cols: 8, rows: 11, heat: 26, sand: 6,
     twist: 'Zenobia’s armoured horsemen are fearsome, but heavy: after a while in the Syrian heat they tire, and in patches of soft sand their horses bog down (and you can’t place soldiers there). Watch for the walls of iron horsemen riding knee to knee: arrows and swords barely dent them, so meet them with club-men. In the last charge Zenobia herself rides in on her camel; at half strength she flees, so catch her, or lose a star.',
-    units: ['cart', 'sagittarius', 'legionary', 'cohort', 'clubman', 'triarius', 'scorpio'], newUnit: 'clubman',
+    units: ['cart', 'sagittarius', 'legionary', 'clubman', 'clubband', 'triarius', 'scorpio'], newUnit: 'clubman',
     blurb: 'Zenobia, queen of Palmyra, rules half the Roman East. Near Emesa, in Syria, the emperor Aurelian meets her army.',
     after: 'Aurelian won at Immae and Emesa. Zenobia fled on a camel, was captured and was probably paraded in his triumph. By 274 the empire was whole again.',
     waves: [w(26, ['horsearcher']), w(42, ['clibanarius']), w(58, ['horsearcher', 'archer']), w(74, ['clibanarius', 'horsearcher']), w(90, ['archer', 'archer', 'shield']), w(106, ['iron3'], 'A wall of iron horsemen!'),
@@ -786,6 +787,9 @@ const DRAW_UNIT = {
   },
   legio(c, u, T) {   // the card: three legionaries of the legion, the middle one with the standard
     for (const [x, y, st] of [[13, -4, false], [-13, -4, false], [0, 3, true]]) { c.save(); c.translate(x, y); c.scale(0.62, 0.62); DRAW_UNIT.legionary(c, { ...u, cohort: st ? 'standard' : true }, T); c.restore() }
+  },
+  clubband(c, u, T) {   // the card: three club-men
+    for (const [x, y] of [[13, -4], [-13, -4], [0, 3]]) { c.save(); c.translate(x, y); c.scale(0.62, 0.62); DRAW_UNIT.clubman(c, u, T); c.restore() }
   },
   cohort(c, u, T) {   // the card: a legionary with the cohort's standard
     c.save(); c.translate(-9, 0); c.scale(0.8, 0.8); DRAW_UNIT.legionary(c, u, T); c.restore()
@@ -1994,7 +1998,7 @@ function placeCohort(type, lane, row) {
     if (c != null) { rows = rs; break }
   }
   if (!LEVEL.units.includes(type)) { sfx.deny(); return false }
-  if (c == null) { sfx.deny(); announce(type === 'legio' ? 'A legion needs six free squares: three side by side, two deep.' : type === 'legion' ? 'A Legion needs three free squares side by side.' : 'A cohort needs three free squares side by side.'); return false }
+  if (c == null) { sfx.deny(); announce(type === 'legio' ? 'A legion needs six free squares: three side by side, two deep.' : type === 'clubband' ? 'The club-men need three free squares side by side.' : type === 'legion' ? 'A Legion needs three free squares side by side.' : 'A cohort needs three free squares side by side.'); return false }
   const lanes = [c - 1, c, c + 1]
   if (G.phase === 'deploy') { if (!(G.vets[type] > 0)) { sfx.deny(); return false } G.vets[type]-- }
   else { if (G.rations < U.cost || G.cool[type] > 0) { sfx.deny(); return false } G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge }
@@ -4632,5 +4636,5 @@ function unmount() {
 }
 // the gods' drawings and texts, for the Pantheon in the Ave Caesar chronicle
 const gods = { list: PAN_GODS, female: k => !!DEITY_LOOK[k]?.female, draw: (c, k, T, o = {}) => drawDeity(c, k, T, !!o.greek, o) }
-return { mount, unmount, armyFor, LEVELS, gods, debug: { moveEques, moveUnit, get P() { return P }, panStart, panDrop, panUpdate, fallStart, fallUpdate, fallTo, fallDrop, fallMove, openPantheon, PAN_GODS, get G() { return G }, showBriefing, win, lose, paintIcons, foeTypes, place, collect, update, startLevel, beginBattle, armyFor, showMap, LEVELS, UNITS, FOES, progress } }
+return { mount, unmount, armyFor, LEVELS, gods, debug: { moveEques, moveUnit, moveBand, get P() { return P }, panStart, panDrop, panUpdate, fallStart, fallUpdate, fallTo, fallDrop, fallMove, openPantheon, PAN_GODS, get G() { return G }, showBriefing, win, lose, paintIcons, foeTypes, place, collect, update, startLevel, beginBattle, armyFor, showMap, LEVELS, UNITS, FOES, progress } }
 })()
