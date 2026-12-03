@@ -1726,9 +1726,12 @@ function paintField() {
   }
   for (const [l, r] of LEVEL.sandPatches ?? []) {   // soft sand: pale, rippled, a few tufts of dry grass
     const x0 = l * cell, y0 = ry(r)
-    c.fillStyle = '#e6d3a0'; c.beginPath(); c.ellipse(x0 + cell / 2, y0 + cell / 2, cell * 0.47, cell * 0.44, 0, 0, TAU); c.fill()
-    c.strokeStyle = 'rgba(160, 130, 80, .55)'; c.lineWidth = 1.3; for (let i = 0; i < 4; i++) { const yy = y0 + cell * (0.25 + i * 0.16); c.beginPath(); c.moveTo(x0 + cell * 0.15, yy); c.quadraticCurveTo(x0 + cell * 0.5, yy - cell * 0.06, x0 + cell * 0.85, yy); c.stroke() }
-    c.fillStyle = 'rgba(120, 90, 50, .25)'; c.beginPath(); c.ellipse(x0 + cell * 0.5, y0 + cell * 0.55, cell * 0.12, cell * 0.07, 0, 0, TAU); c.fill()   // a hollow where it gives way
+    const cx = x0 + cell / 2, cy = y0 + cell * 0.6
+    c.fillStyle = 'rgba(120, 90, 50, .18)'; c.beginPath(); c.ellipse(cx + cell * 0.05, cy + cell * 0.2, cell * 0.48, cell * 0.16, 0, 0, TAU); c.fill()   // its shadow
+    c.fillStyle = '#ecd9a6'; c.beginPath(); c.moveTo(cx - cell * 0.48, cy + cell * 0.2); c.quadraticCurveTo(cx - cell * 0.15, cy - cell * 0.5, cx + cell * 0.12, cy - cell * 0.42); c.quadraticCurveTo(cx + cell * 0.4, cy - cell * 0.2, cx + cell * 0.48, cy + cell * 0.2); c.closePath(); c.fill()   // the dune, its sunlit side
+    c.fillStyle = '#cfb27a'; c.beginPath(); c.moveTo(cx + cell * 0.12, cy - cell * 0.42); c.quadraticCurveTo(cx + cell * 0.4, cy - cell * 0.2, cx + cell * 0.48, cy + cell * 0.2); c.quadraticCurveTo(cx + cell * 0.2, cy, cx + cell * 0.12, cy - cell * 0.42); c.fill()   // the steep side in shade
+    c.strokeStyle = 'rgba(255, 245, 215, .8)'; c.lineWidth = 1.4; c.beginPath(); c.moveTo(cx - cell * 0.3, cy + cell * 0.05); c.quadraticCurveTo(cx - cell * 0.05, cy - cell * 0.38, cx + cell * 0.12, cy - cell * 0.42); c.stroke()   // the crest
+    c.strokeStyle = 'rgba(160, 130, 80, .45)'; c.lineWidth = 1; for (let i = 0; i < 3; i++) { const yy = cy + cell * (-0.05 + i * 0.09); c.beginPath(); c.moveTo(cx - cell * (0.36 - i * 0.04), yy + cell * 0.08); c.quadraticCurveTo(cx - cell * 0.12, yy - cell * 0.04, cx + cell * 0.05, yy + cell * 0.02); c.stroke() }   // ripples
   }
   for (const [l, r] of LEVEL.thickets ?? []) {   // a thicket: brambles and young trees, where warriors lie in wait
     const x0 = l * cell, y0 = ry(r)
@@ -2191,6 +2194,12 @@ function collect(d) {
 
 function update(dt) {
   G.t += dt
+  if (LEVEL.sandPatches) {   // the wind blows sand off the dunes, and now and then a sand storm sweeps the field (an effect only)
+    if ((G.nextGust = (G.nextGust ?? 4) - dt) <= 0) { G.nextGust = 4 + Math.random() * 5; const [l, r] = LEVEL.sandPatches[Math.floor(Math.random() * LEVEL.sandPatches.length)]; G.gust = { x: lx(l) + cell * 0.1, y: ry(r) + cell * 0.25, t: 1.4 } }
+    if (G.gust && (G.gust.t -= dt) > 0) for (let i = 0; i < 2; i++) G.fx.push({ kind: 'sand', x: G.gust.x + (Math.random() - 0.5) * cell * 0.3, y: G.gust.y + (Math.random() - 0.5) * cell * 0.2, vx: 70 + Math.random() * 60, vy: -10 - Math.random() * 25, t: 0.9 + Math.random() * 0.5 })
+    if ((G.nextStorm = (G.nextStorm ?? 35) - dt) <= 0) { G.nextStorm = 40 + Math.random() * 20; G.storm = 7; if (!G.tips.sandstorm) { G.tips.sandstorm = true; announce('A sand storm sweeps across the field!', false, 2800) } }
+    if (G.storm > 0) { G.storm -= dt; for (let i = 0; i < 12; i++) G.fx.push({ kind: 'sand', x: -10, y: Math.random() * H, vx: 260 + Math.random() * 160, vy: (Math.random() - 0.5) * 30, t: 2 + Math.random() }) }
+  }
   if (LEVEL.cityWall?.temple && !G.tips.templeIntro && G.t > 4) { G.tips.templeIntro = true; announce('The Temple takes 4 vanguards: one alone won’t burn it. Keep sending them through the gates!', true, 4500) }   // say it plainly, right at the start
   if (LEVEL.scroll) {   // the army marches on: the ground slides down; a battle that ends in a stand slows to a halt
     const v = LEVEL.scrollStop == null ? LEVEL.scroll : LEVEL.scroll * Math.max(0, Math.min(1, (LEVEL.scrollStop + 2 - G.t) / 2))
@@ -2761,7 +2770,7 @@ function update(dt) {
   G.foes = G.foes.filter(f => f.hp > 0)
   for (const c of G.corpses) c.t += dt
   G.corpses = G.corpses.filter(c => c.t < 3.5)
-  for (const p of G.fx) { p.t -= dt; if (p.vx != null) { p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 120 * dt } if (p.kind === 'text') p.y -= 30 * dt }
+  for (const p of G.fx) { p.t -= dt; if (p.vx != null) { p.x += p.vx * dt; p.y += p.vy * dt; p.vy += (p.kind === 'sand' ? 0 : 120) * dt } if (p.kind === 'text') p.y -= 30 * dt }   // (blown sand drifts on the wind)
   G.fx = G.fx.filter(p => p.t > 0)
   G.shake = Math.max(0, G.shake - dt * 12)
   if (G.cw && LEVEL.cityWall.refill && !G.queue.length && G.t >= (G.cw.nextRefill ??= G.t + LEVEL.cityWall.refill)) {   // more defenders, until the city falls
@@ -3087,9 +3096,11 @@ function draw() {
     ctx.fillStyle = '#e0a63a'; for (const [ox, oy, a] of [[0, -0.75, 0], [-0.35, -0.6, -0.5], [0.35, -0.6, 0.5]]) { ctx.beginPath(); ctx.ellipse(d.x + ox * r, d.y + oy * r, r * 0.16, r * 0.3, a, 0, TAU); ctx.fill() }
     line(ctx, d.x - r * 0.3, d.y - r * 0.4, d.x + r * 0.3, d.y - r * 0.4, '#8a6a44', 2)
   }
+  if (G.storm > 0) { ctx.fillStyle = `rgba(214, 184, 124, ${0.38 * Math.min(1, G.storm, 7 - G.storm)})`; ctx.fillRect(0, 0, W, H) }   // the sand storm hazes the field
   // effects
   for (const p of G.fx) {
     const a = Math.max(0, Math.min(1, p.t * 2.5))
+    if (p.kind === 'sand') { ctx.fillStyle = `rgba(222, 196, 140, ${Math.min(0.85, a)})`; ctx.fillRect(p.x, p.y, (p.vx > 200 ? 14 : 2.4) * k + 1, 1.6 * k + 0.6) }   // storm grains streak past
     if (p.kind === 'leaf') { ctx.fillStyle = `rgba(70, 110, 46, ${a})`; ctx.beginPath(); ctx.ellipse(p.x, p.y, 3.4 * k, 1.8 * k, p.x * 0.1, 0, TAU); ctx.fill() }
     if (p.kind === 'spark') { ctx.fillStyle = `rgba(250, 170, 60, ${a})`; ctx.beginPath(); ctx.arc(p.x, p.y, 2.2 * k, 0, TAU); ctx.fill() }
     if (p.kind === 'dust') { ctx.fillStyle = `rgba(205, 185, 140, ${a * 0.6})`; ctx.beginPath(); ctx.arc(p.x, p.y, Math.max(0.5, 3 * k + (0.7 - p.t) * 8), 0, TAU); ctx.fill() }
