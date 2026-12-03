@@ -818,7 +818,7 @@ const LEVELS = [
       w(138, ['firelog']), w(146, ['draco', 'dacian', 'cataphract', 'dacian']), w(156, ['warmachine']), w(162, ['dacian', 'dacian', 'dacian'], null, 'woods'),
       w(172, ['chief', 'draco', ...rep(5, 'dacian'), 'cataphract'], 'The dragon standards howl: a great attack!'), w(186, ['boulder']), w(196, ['firelog']), w(204, ['dacian', 'dacian', 'draco', 'dacian']),
       w(214, ['warmachine']), w(222, ['cataphract', 'dacian', 'dacian', 'dacian'], null, 'woods'), w(232, ['firelog']), w(240, ['chief', 'draco', 'draco', ...rep(6, 'dacian'), 'cataphract'], 'Decebalus’s final attack!'), w(246, ['boulder'])] },
-  { id: 'zenobia', name: 'Zenobia of Palmyra', year: 'AD 272', enemy: 'Zenobia’s army', theme: 'desert', start: 500, cols: 8, rows: 11, heat: 26, sand: 6,
+  { id: 'zenobia', name: 'Zenobia of Palmyra', year: 'AD 272', enemy: 'Zenobia’s army', theme: 'desert', start: 500, cols: 8, rows: 11, heat: 26, sand: 6, more: 1.1,
     twist: 'Zenobia’s armoured horsemen are fearsome, but heavy: after a while in the Syrian heat they tire, and in patches of soft sand their horses bog down (and you can’t place soldiers there). Watch for the walls of iron horsemen riding knee to knee: arrows and swords barely dent them, so meet them with club-men. In the last charge Zenobia herself rides in on her camel; at half strength she flees, so catch her, or lose a star.',
     units: ['cart', 'sagittarius', 'legionary', 'clubman', 'clubband', 'triarius', 'scorpio'], newUnit: 'clubman',
     blurb: 'Zenobia, queen of Palmyra, rules half the Roman East. Near Emesa, in Syria, the emperor Aurelian meets her army.',
@@ -2669,9 +2669,9 @@ function update(dt) {
   G.t += dt
   if (LEVEL.sandPatches) {   // the wind blows sand off the dunes, and now and then a sand storm sweeps the field (an effect only)
     if ((G.nextGust = (G.nextGust ?? 4) - dt) <= 0) { G.nextGust = 4 + Math.random() * 5; const [l, r] = LEVEL.sandPatches[Math.floor(Math.random() * LEVEL.sandPatches.length)]; G.gust = { x: lx(l) + cell * 0.1, y: ry(r) + cell * 0.25, t: 1.4 } }
-    if (G.gust && (G.gust.t -= dt) > 0) for (let i = 0; i < 2; i++) G.fx.push({ kind: 'sand', x: G.gust.x + (Math.random() - 0.5) * cell * 0.3, y: G.gust.y + (Math.random() - 0.5) * cell * 0.2, vx: 70 + Math.random() * 60, vy: -10 - Math.random() * 25, t: 0.9 + Math.random() * 0.5 })
-    if ((G.nextStorm = (G.nextStorm ?? 35) - dt) <= 0) { G.nextStorm = 40 + Math.random() * 20; G.storm = 7; if (!G.tips.sandstorm) { G.tips.sandstorm = true; announce('A sand storm sweeps across the field!', false, 2800) } }
-    if (G.storm > 0) { G.storm -= dt; for (let i = 0; i < 12; i++) G.fx.push({ kind: 'sand', x: -10, y: Math.random() * H, vx: 260 + Math.random() * 160, vy: (Math.random() - 0.5) * 30, t: 2 + Math.random() }) }
+    if (G.gust && (G.gust.t -= dt) > 0) for (let i = 0; i < 2; i++) G.fx.push({ kind: 'sand', x: G.gust.x + (Math.random() - 0.5) * cell * 0.3, y: G.gust.y + (Math.random() - 0.5) * cell * 0.2, vx: (G.wind ?? 1) * (70 + Math.random() * 60), vy: -10 - Math.random() * 25, t: 0.9 + Math.random() * 0.5 })
+    if ((G.nextStorm = (G.nextStorm ?? 35) - dt) <= 0) { G.nextStorm = 40 + Math.random() * 20; G.storm = 7; G.wind = -(G.wind ?? -1); if (!G.tips.sandstorm) { G.tips.sandstorm = true; announce('A sand storm sweeps across the field!', false, 2800) } }
+    if (G.storm > 0) { G.storm -= dt; for (let i = 0; i < 12; i++) G.fx.push({ kind: 'sand', x: G.wind > 0 ? -10 : W + 10, y: Math.random() * H, vx: G.wind * (260 + Math.random() * 160), vy: (Math.random() - 0.5) * 30, t: 2 + Math.random() }) }
   }
   if (LEVEL.cityWall?.temple && !G.tips.templeIntro && G.t > 4) { G.tips.templeIntro = true; announce('The Temple takes 4 vanguards: one alone won’t burn it. Keep sending them through the gates!', true, 4500) }   // say it plainly, right at the start
   if (LEVEL.scroll) {   // the army marches on: the ground slides down; a battle that ends in a stand slows to a halt
@@ -3573,7 +3573,7 @@ function draw() {
   // effects
   for (const p of G.fx) {
     const a = Math.max(0, Math.min(1, p.t * 2.5))
-    if (p.kind === 'sand') { ctx.fillStyle = `rgba(222, 196, 140, ${Math.min(0.85, a)})`; ctx.fillRect(p.x, p.y, (p.vx > 200 ? 14 : 2.4) * k + 1, 1.6 * k + 0.6) }   // storm grains streak past
+    if (p.kind === 'sand') { ctx.fillStyle = `rgba(222, 196, 140, ${Math.min(0.85, a)})`; ctx.fillRect(p.x, p.y, (Math.abs(p.vx) > 200 ? 14 : 2.4) * k + 1, 1.6 * k + 0.6) }   // storm grains streak past
     if (p.kind === 'leaf') { ctx.fillStyle = `rgba(70, 110, 46, ${a})`; ctx.beginPath(); ctx.ellipse(p.x, p.y, 3.4 * k, 1.8 * k, p.x * 0.1, 0, TAU); ctx.fill() }
     if (p.kind === 'spark') { ctx.fillStyle = `rgba(250, 170, 60, ${a})`; ctx.beginPath(); ctx.arc(p.x, p.y, 2.2 * k, 0, TAU); ctx.fill() }
     if (p.kind === 'dust') { ctx.fillStyle = `rgba(205, 185, 140, ${a * 0.6})`; ctx.beginPath(); ctx.arc(p.x, p.y, Math.max(0.5, 3 * k + (0.7 - p.t) * 8), 0, TAU); ctx.fill() }
@@ -4930,7 +4930,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 2 Dec, 21:42</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 2 Dec, 21:55</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
