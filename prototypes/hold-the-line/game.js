@@ -3262,7 +3262,7 @@ let drag = null, moveDrag = null, equesDrag = null
 // charge, so the player has time to finish them off.
 // (the armoured horsemen of Carrhae and Zenobia were on the list too, but they come in dozens: every one surviving a
 // charge made those battles unwinnable even at 80%, so the charge still cuts them down)
-const HEAVY = new Set(['elephant', 'charger', 'brennus', 'spartacus', 'arminius', 'attila', 'deceres', 'flagship'])
+const HEAVY = new Set(['elephant', 'charger', 'brennus', 'spartacus', 'arminius', 'attila', 'deceres', 'flagship', 'ironhorse'])
 function charged(f, e, back) {
   if (!HEAVY.has(f.type)) return hurtFoe(f, 9999)
   if (f.chargedBy === e) return
