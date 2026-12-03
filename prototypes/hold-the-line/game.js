@@ -355,10 +355,11 @@ const LEVELS = [
     waves: [w(26, ['horsearcher']), w(42, ['clibanarius']), w(58, ['horsearcher', 'archer']), w(74, ['clibanarius', 'horsearcher']), w(90, ['archer', 'archer', 'shield']), w(106, ['iron3'], 'A wall of iron horsemen!'),
       w(122, ['horsearcher', 'horsearcher', 'archer', 'shield']), w(138, ['chief', 'iron3', 'clibanarius', 'horsearcher', 'horsearcher', 'archer'], 'Zenobia’s armoured horse charges!'), w(166, ['clibanarius', 'horsearcher', 'archer', 'iron3']),
       w(182, ['shield', 'shield', 'clibanarius', 'horsearcher']), w(198, ['zenobia', 'iron3', 'iron3', ...rep(2, 'clibanarius'), ...rep(3, 'horsearcher'), 'archer'], 'Zenobia herself leads the final charge!')] },
-  { id: 'milvian-bridge', name: 'The Milvian Bridge', year: 'AD 312', enemy: 'Maxentius', theme: 'milvian', start: 425, cols: 8, rows: 11, more: 1.22, ditch: 1, river: true, closed: [0, 1, 6, 7], riverSides: true, chiRho: true,
-    twist: 'Maxentius has drawn up his army with the Tiber behind it, on narrow ground with the river on both sides. Romans fight Romans with the same arms: Maxentius’s men have green shields, yours bear the Chi-Rho. Anyone shoved off the edge drowns: Constantine’s horsemen push enemies into the river, and the Praetorians push your soldiers. Hold out: late in the battle his bridge of boats collapses.',
+  { id: 'milvian-bridge', name: 'The Milvian Bridge', year: 'AD 312', enemy: 'Maxentius', theme: 'milvian', start: 425, cols: 8, rows: 11, more: 1.22, ditch: 1, river: true, closed: [0, 1, 6, 7], riverSides: true, chiRho: true, noSky: true,
+    reinforce: { lead: 9, share: 0.3, stages: [[0, { sagittarius: 1 }], [0.3, { sagittarius: 2, legionary: 1, conhorse: 1 }], [0.62, { sagittarius: 1, conhorse: 1, legionary: 1, cohort: 1, legio: 1, labarum: 0.5 }]] },
+    twist: 'No grain here: Constantine’s army arrives in reinforcements before every wave, more when the attack is stronger, archers first, then foot and horsemen, and at the height of the battle cohorts and Legions; use each kind well. Maxentius has drawn up his army with the Tiber behind it, on narrow ground with the river on both sides. Romans fight Romans with the same arms: Maxentius’s men have green shields, yours bear the Chi-Rho. Anyone shoved off the edge drowns: Constantine’s horsemen push enemies into the river, and the Praetorians push your soldiers. Hold out: late in the battle his bridge of boats collapses.',
     events: [{ t: 168, text: 'Maxentius’s army is being pushed back toward the river!' }, { t: 184, drown: 2.2, text: 'The bridge of boats collapses! Maxentius and the men on it are swept away by the Tiber.' }],
-    units: ['cart', 'sagittarius', 'legionary', 'cohort', 'labarum', 'conhorse', 'scorpio'], newUnit: ['labarum', 'conhorse'],
+    units: ['sagittarius', 'legionary', 'conhorse', 'cohort', 'legio', 'labarum'], newUnit: ['labarum', 'conhorse'],
     blurb: 'October 312. Constantine marches on Rome against Maxentius. Before the battle, it was said, he saw a sign in the sky.',
     after: 'Maxentius drowned in the Tiber. Constantine entered Rome and soon gave the Christians freedom of worship. He was the first Christian emperor.',
     waves: [w(26, ['maxentian']), w(42, ['praetorian', 'maxentian']), w(58, ['maxentian', 'maxentian', 'slingarcher']), w(74, ['cavalry', 'praetorian']), w(90, ['maxentian', 'maxentian', 'praetorian']), w(106, ['cataphract', 'maxentian', 'slingarcher']),
@@ -1709,7 +1710,6 @@ function paintField() {
   }
   if (LEVEL.closed && LEVEL.riverSides) for (const l of LEVEL.closed) {   // the Tiber along both sides of the narrow ground
     c.fillStyle = '#4f87ab'; c.fillRect(l * cell, top, cell, ry(ROWS) - top)
-    c.strokeStyle = 'rgba(230, 240, 250, .35)'; c.lineWidth = 1.2; for (let y = top + cell * 0.2; y < ry(ROWS); y += cell * 0.35) { const x = l * cell + cell * (0.2 + ((y / cell * 7) % 1) * 0.5); c.beginPath(); c.moveTo(x - 6, y); c.quadraticCurveTo(x, y - 3, x + 6, y); c.stroke() }
   }
   if (LEVEL.closed && LEVEL.riverSides) for (const l of LEVEL.closed) for (const d of [-1, 1]) if (!LEVEL.closed.includes(l + d) && l + d >= 0 && l + d < COLS) { c.fillStyle = '#c9b98a'; c.fillRect(d > 0 ? (l + 1) * cell - 3 : l * cell, top, 3, ry(ROWS) - top) }   // the bank
   if (LEVEL.closed && !LEVEL.riverSides) for (const l of LEVEL.closed) {   // woods close these lanes
@@ -1864,6 +1864,7 @@ function newGame(i = levelIndex, score = quizScore) {
     LEVEL.cityWall.gates.forEach((l, i) => { const open = i % 2 === 0 ? Math.random() < 0.7 : Math.random() < 0.3; G.cw.cycle[l] = { open, doors: open ? 1 : 0, next: 4 + Math.random() * LEVEL.cityWall.gateCycle } })
   }
   G.admiral = null; G.march = 0; G.halted = false
+  if (LEVEL.reinforce) { G.vets = Object.fromEntries(LEVEL.units.map(t => [t, 0])); G.rations = 0; G.reinf = planReinforcements(score) }   // no grain: the army arrives with the waves
   G.posts = null
   if (LEVEL.rampart) {   // the posts on the earthen wall: in different lanes every battle, manned one after another as the battle goes on
     const R_ = LEVEL.rampart, lanes = []
@@ -1992,7 +1993,7 @@ function place(type, lane, row) {
   const U = UNITS[type]
   if (U.group) return placeCohort(type, lane, row)
   if (!LEVEL.units.includes(type) || !canPlace(type, lane, row)) return false
-  if (G.phase === 'deploy') {
+  if (G.phase === 'deploy' || LEVEL.reinforce) {   // veterans before the battle, or a battle fought with reinforcements instead of grain
     if (!(G.vets[type] > 0)) { sfx.deny(); return false }
     G.vets[type]--
   } else {
@@ -2016,7 +2017,7 @@ function placeCohort(type, lane, row) {
   if (!LEVEL.units.includes(type)) { sfx.deny(); return false }
   if (c == null) { sfx.deny(); announce(type === 'legio' ? 'A legion needs six free squares: three side by side, two deep.' : type === 'clubband' ? 'The club-men need three free squares side by side.' : type === 'legion' ? 'A Legion needs three free squares side by side.' : 'A cohort needs three free squares side by side.'); return false }
   const lanes = [c - 1, c, c + 1]
-  if (G.phase === 'deploy') { if (!(G.vets[type] > 0)) { sfx.deny(); return false } G.vets[type]-- }
+  if (G.phase === 'deploy' || LEVEL.reinforce) { if (!(G.vets[type] > 0)) { sfx.deny(); return false } G.vets[type]-- }
   else { if (G.rations < U.cost || G.cool[type] > 0) { sfx.deny(); return false } G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge }
   const G2 = UNITS[U.group], band = ++G.ids   // the three move together from now on
   for (const r of rows) for (const l of lanes) {
@@ -2207,6 +2208,7 @@ function collect(d) {
 
 function update(dt) {
   G.t += dt
+  if (G.reinf) while (G.reinf.length && G.t >= G.reinf[0].t) reinforce(G.reinf.shift())
   if (LEVEL.sandPatches) {   // the wind blows sand off the dunes, and now and then a sand storm sweeps the field (an effect only)
     if ((G.nextGust = (G.nextGust ?? 4) - dt) <= 0) { G.nextGust = 4 + Math.random() * 5; const [l, r] = LEVEL.sandPatches[Math.floor(Math.random() * LEVEL.sandPatches.length)]; G.gust = { x: lx(l) + cell * 0.1, y: ry(r) + cell * 0.25, t: 1.4 } }
     if (G.gust && (G.gust.t -= dt) > 0) for (let i = 0; i < 2; i++) G.fx.push({ kind: 'sand', x: G.gust.x + (Math.random() - 0.5) * cell * 0.3, y: G.gust.y + (Math.random() - 0.5) * cell * 0.2, vx: (G.wind ?? 1) * (70 + Math.random() * 60), vy: -10 - Math.random() * 25, t: 0.9 + Math.random() * 0.5 })
@@ -2967,6 +2969,12 @@ function draw() {
   if (G.shake > 0 && !reduceMotion) ctx.translate((Math.random() - 0.5) * G.shake, (Math.random() - 0.5) * G.shake)
   ctx.drawImage(bg, 0, 0, W, H)
   if (LEVEL.scroll) drawScroll()   // the field slides down: the fleet sails forward
+  if (LEVEL.riverSides) {   // the Tiber flows: waves drift down along the sides and across the top
+    const top = ry(0), bot = ry(ROWS), flow = (performance.now() / 1000) * cell * 0.6
+    ctx.strokeStyle = 'rgba(235, 245, 255, .45)'; ctx.lineWidth = 1.3
+    for (const l of LEVEL.closed ?? []) for (let i = 0; i < 14; i++) { const x = l * cell + cell * (0.15 + ((i * 0.618) % 1) * 0.7), y = top + ((i * 0.37 * (bot - top) + flow) % (bot - top)); ctx.beginPath(); ctx.moveTo(x - 6, y); ctx.quadraticCurveTo(x, y + 3, x + 6, y); ctx.stroke() }
+    if (LEVEL.ditch != null) { const y0 = ry(LEVEL.ditch); for (let i = 0; i < 18; i++) { const x = W - ((i * 0.53 * W + flow) % W), y = y0 + cell * (0.2 + ((i * 0.41) % 1) * 0.6); ctx.beginPath(); ctx.moveTo(x, y - 4); ctx.quadraticCurveTo(x - 3, y, x, y + 4); ctx.stroke() } }
+  }
   const T = G.t
   if (G.walls) drawWalls()
   // where the selected unit can go
@@ -3182,13 +3190,13 @@ function renderTray() {
   tray.innerHTML = ''
   const nCards = Math.max(5, (G?.phase === 'deploy' ? Object.keys(G.vets) : LEVEL.units).length)
   tray.classList.toggle('hints', !!LEVEL.twinHints && !(G?.t >= LEVEL.twinHints)); tray.style.setProperty('--n', nCards); tray.classList.toggle('many', nCards > 7); tray.classList.toggle('named', !!LEVEL.units.some(t => UNITS[t].deity)); tray.classList.toggle('bg', LANG === 'bg')
-  const deploying = G?.phase === 'deploy'
-  for (const type of deploying ? Object.keys(G.vets) : LEVEL.units) {
+  const deploying = G?.phase === 'deploy' || !!LEVEL.reinforce
+  for (const type of G?.phase === 'deploy' && !LEVEL.reinforce ? Object.keys(G.vets) : LEVEL.units) {
     const U = UNITS[type], b = document.createElement('button')
     b.className = 'card'; b.dataset.type = type
     b.setAttribute('aria-label', `${U.name}, costs ${U.cost} rations`)
     b.innerHTML = deploying
-      ? `<canvas width="92" height="92"></canvas><span class="name">${U.short}</span><span class="cost free" title="Free">×<span class="n">${G.vets[type]}</span></span><span class="cool"></span>`
+      ? `<canvas width="92" height="92"></canvas><span class="name">${U.short}</span><span class="cost free" title="Free">×<span class="n">${G.vets[type] ?? 0}</span></span><span class="cool"></span>`
       : `<canvas width="92" height="92"></canvas><span class="name">${U.short}</span>${LEVEL.twinHints && twinOf(type) ? `<span class="twin">${twinOf(type)}</span>` : ''}<span class="cost"><svg class="wheat" viewBox="0 0 20 20" aria-hidden="true"><use href="#wheat"/></svg>${U.cost}</span><span class="cool"></span>`
     const ic = b.querySelector('canvas').getContext('2d')
     ic.setTransform(2, 0, 0, 2, 0, 0); const sc = { cart: 0.62, caltrops: 1.15, shed: 0.62, pigs: 1 }[type] ?? 0.52
@@ -3213,10 +3221,10 @@ const setText = (el, t) => { t = String(t); if (el.textContent !== t) el.textCon
 function syncTray() {
   for (const b of tray.children) {
     const type = b.dataset.type, U = UNITS[type]
-    const key = G.phase === 'deploy' ? `d${G.vets[type]}${G.selected === type}` : `${G.rations < U.cost}${G.selected === type}${Math.ceil(G.cool[type] / U.recharge * 50)}`
+    const key = G.phase === 'deploy' || LEVEL.reinforce ? `d${G.vets[type]}${G.selected === type}` : `${G.rations < U.cost}${G.selected === type}${Math.ceil(G.cool[type] / U.recharge * 50)}`
     if (b._key === key) continue
     b._key = key
-    if (G.phase === 'deploy') { b.querySelector('.n').textContent = G.vets[type]; b.classList.toggle('poor', !G.vets[type]); b.classList.toggle('selected', G.selected === type); continue }
+    if (G.phase === 'deploy' || LEVEL.reinforce) { b.querySelector('.n').textContent = G.vets[type] ?? 0; b.classList.toggle('poor', !G.vets[type]); b.classList.toggle('selected', G.selected === type); continue }
     b.classList.toggle('poor', G.rations < U.cost)
     b.classList.toggle('selected', G.selected === type)
     b.querySelector('.cool').style.height = (Math.ceil(G.cool[type] / U.recharge * 50) * 2) + '%'
@@ -3232,7 +3240,7 @@ function syncTray() {
 }
 let shownCount = -1
 function updateCount(bump) {
-  const el = $('count')
+  const el = $('count'); $('rations').hidden = !!LEVEL.reinforce
   if (shownCount !== G.rations) { el.textContent = G.rations; shownCount = G.rations }
   if (bump) { const r = $('rations'); r.classList.remove('bump'); void r.offsetWidth; r.classList.add('bump') }
 }
@@ -3295,6 +3303,26 @@ function shoveUnit(u) {   // a Praetorian shoves your soldier one lane toward th
   if (unitAt(to, u.row) || u.band) return
   u.fromLane = u.lane; u.fromRow = u.row; u.lane = to; u.travel = 0.3; u.travelT = 0
   for (const f of G.foes) if (f.eating === u) f.eating = null
+}
+function planReinforcements(score) {   // the harder the coming wave, the more men; archers first, then foot and horse, and Legions at the height of it
+  const R = LEVEL.reinforce, byWave = new Map()
+  for (const e of G.queue) { const F = FOES[e.type], w = byWave.get(e.wave) ?? { t: e.t, power: 0 }; w.t = Math.min(w.t, e.t); w.power += (F.hp ?? 0) + (F.shield ?? 0); byWave.set(e.wave, w) }
+  const waves = [...byWave.values()].sort((a, b) => a.t - b.t), last = waves.at(-1)?.t || 1, mult = Math.max(0.75, Math.min(1.3, 0.85 + (score - 60) * 0.012))
+  return waves.map(w => ({ t: Math.max(1.5, w.t - R.lead), budget: w.power * R.share * mult, stage: R.stages.findLastIndex(([at]) => w.t / last >= at) }))
+}
+function reinforce(r) {
+  const mix = LEVEL.reinforce.stages[Math.max(0, r.stage)][1], got = {}
+  let left = r.budget
+  for (let tries = 0; tries < 40; tries++) {
+    const can = Object.entries(mix).filter(([t]) => UNITS[t].cost <= left + 30)
+    if (!can.length) break
+    let pick = Math.random() * can.reduce((a, [, w]) => a + w, 0), type = can[0][0]
+    for (const [t, w] of can) { if ((pick -= w) <= 0) { type = t; break } }
+    got[type] = (got[type] ?? 0) + 1; left -= UNITS[type].cost
+  }
+  if (!Object.keys(got).length) got[Object.keys(mix)[0]] = 1   // at least one man
+  for (const [t, n] of Object.entries(got)) G.vets[t] = (G.vets[t] ?? 0) + n
+  sfx.place(); announce('Reinforcements: ' + Object.entries(got).map(([t, n]) => `${UNITS[t].short} ×${n}`).join(', '), false, 3200)
 }
 function charged(f, e, back) {
   if (!HEAVY.has(f.type)) return hurtFoe(f, 9999)
@@ -3459,6 +3487,7 @@ function showBriefing(i) {
       }])) })
 }
 function armyLine(score, L) {
+  if (L.reinforce) return LANG === 'bg' ? 'В тази битка няма жито: подкрепленията пристигат преди всяка вълна – повече, когато атаката е по-силна. Поставяте ги безплатно.' : 'No grain in this battle: reinforcements arrive before every wave, more when the attack is stronger. You place them for free.'
   if (LANG === 'bg') {   // in Bulgarian: "1 прашкар", "2 триарии"
     const a = armyFor(score, L), BGV = { slinger: ['прашкар', 'прашкари'], triarius: ['триарий', 'триарии'], hastatus: ['хастат', 'хастати'], ceres: ['Церера', 'Церери'] }
     const vets = Object.entries(a.vets).map(([t, n]) => `${n} ${(BGV[t] ?? [bgName(UNITS[t].name), bgName(UNITS[t].name)])[n === 1 ? 0 : 1]}`)
@@ -4513,6 +4542,7 @@ const HTL_RE = [
   [/^A post on the earthen wall is silenced! \+(\d+) grain$/, (m, n) => `Пост на земния вал е заглушен! +${n} жито`],
   [/^Slingers shoot at anyone coming down their lane\. Cover all (\w+) lanes!$/, (m, n) => `Прашкарите стрелят по всеки, който слиза по тяхната линия. Покрийте всички ${({ three: 'три', four: 'четири', five: 'пет', six: 'шест', seven: 'седем', eight: 'осем', nine: 'девет' })[n] ?? n} линии!`],
   [/^Fire at the Temple! (\d+) more vanguards to set it ablaze\.$/, (m, n) => `Огън в Храма! Още ${n} от авангарда, за да пламне.`],
+  [/^Reinforcements: (.+)$/, (m, list) => 'Подкрепления: ' + list.split(', ').map(x => { const [n, c] = x.split(' ×'); return bgName(n) + ' ×' + c }).join(', ')],
   [/^You held the line at (.+)$/, (m, b) => `Удържахте линията: ${bgName(b.replace(/^the /, 'The '))}`],
   [/^(Antony|Cleopatra)’s flagship turns to flee! Sink it before it escapes!$/, (m, who) => `Флагманът на ${(who === 'Antony' ? 'Антоний' : 'Клеопатра')} бяга! Потопете го, преди да се измъкне!`],
   [/^(Antony|Cleopatra) has escaped, as in history!$/, (m, who) => `${(who === 'Antony' ? 'Антоний' : 'Клеопатра')} се измъкна – като в историята!`],
