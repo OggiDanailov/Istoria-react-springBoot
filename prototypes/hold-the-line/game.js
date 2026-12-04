@@ -356,16 +356,15 @@ const LEVELS = [
     waves: [w(26, ['horsearcher']), w(42, ['clibanarius']), w(58, ['horsearcher', 'archer']), w(74, ['clibanarius', 'horsearcher']), w(90, ['archer', 'archer', 'shield']), w(106, ['iron3'], 'A wall of iron horsemen!'),
       w(122, ['horsearcher', 'horsearcher', 'archer', 'shield']), w(138, ['chief', 'iron3', 'clibanarius', 'horsearcher', 'horsearcher', 'archer'], 'Zenobia’s armoured horse charges!'), w(166, ['clibanarius', 'horsearcher', 'archer', 'iron3']),
       w(182, ['shield', 'shield', 'clibanarius', 'horsearcher']), w(198, ['zenobia', 'iron3', 'iron3', ...rep(2, 'clibanarius'), ...rep(3, 'horsearcher'), 'archer'], 'Zenobia herself leads the final charge!')] },
-  { id: 'milvian-bridge', name: 'The Milvian Bridge', year: 'AD 312', enemy: 'Maxentius', theme: 'milvian', start: 425, cols: 8, rows: 11, more: 1.45, foeHp: 1.35, closed: [0, 1, 6, 7], riverSides: true, chiRho: true, noSky: true, narrowLegion: true,
+  { id: 'milvian-bridge', name: 'The Milvian Bridge', year: 'AD 312', enemy: 'Maxentius', theme: 'milvian', start: 425, cols: 8, rows: 11, more: 1.45, foeHp: 1.35, closed: [0, 1, 6, 7], riverSides: true, chiRho: true, noSky: true, narrowLegion: true, cobbles: true,
     reinforce: { lead: 9, share: 0.12, stages: [[0, { sagittarius: 1 }], [0.3, { sagittarius: 2, legionary: 1, conhorse: 1 }], [0.62, { sagittarius: 1, conhorse: 1, legionary: 1, cohort: 1, legio: 1, labarum: 0.5 }]] },
-    twist: 'No grain here: Constantine’s army arrives in reinforcements before every wave, more when the attack is stronger, archers first, then foot and horsemen, and at the height of the battle cohorts and Legions; use each kind well. Maxentius has drawn up his army with the Tiber behind it, on narrow ground with the river on both sides. Romans fight Romans with the same arms: Maxentius’s men have green shields, yours bear the Chi-Rho. Anyone shoved off the edge drowns: Constantine’s horsemen push enemies into the river, and the Praetorians push your soldiers. Maxentius’s men come over his bridge of boats; hold out, and late in the battle it collapses under them.',
-    events: [{ t: 168, text: 'Maxentius’s army is being pushed back toward the river!' }, { t: 184, drown: 1.2, text: 'The bridge of boats collapses! Maxentius and the men on it are swept away by the Tiber.' }],
+    twist: 'No grain here: Constantine’s army arrives in reinforcements before every wave, more when the attack is stronger, archers first, then foot and horsemen, and at the height of the battle cohorts and Legions; use each kind well. Maxentius has drawn up his army with the Tiber behind it, on narrow ground with the river on both sides. Romans fight Romans with the same arms: Maxentius’s men have green shields, yours bear the Chi-Rho. Anyone shoved off the edge drowns: Constantine’s horsemen push enemies into the river, and the Praetorians push your soldiers. Maxentius’s men come over his bridge of boats.',
     units: ['sagittarius', 'legionary', 'conhorse', 'cohort', 'legio', 'labarum'], newUnit: ['labarum', 'conhorse'],
     blurb: 'October 312. Constantine marches on Rome against Maxentius. Before the battle, it was said, he saw a sign in the sky.',
     after: 'Maxentius drowned in the Tiber. Constantine entered Rome and soon gave the Christians freedom of worship. He was the first Christian emperor.',
     waves: [w(26, ['maxentian', 'maxarcher']), w(42, ['praetorian', 'maxentian', 'maxarcher']), w(58, ['maxentian', 'maxentian', 'maxarcher']), w(74, ['cavalry', 'praetorian', 'maxarcher']), w(90, ['maxentian', 'maxentian', 'praetorian', 'maxarcher', 'maxarcher']), w(106, ['cataphract', 'maxentian', 'maxarcher', 'maxarcher']),
       w(122, ['praetorian', 'praetorian', 'maxentian', 'maxentian', 'maxarcher', 'maxarcher']), w(138, ['chief', ...rep(3, 'praetorian'), ...rep(3, 'maxentian'), 'cavalry', ...rep(3, 'maxarcher')], 'The Praetorians attack!'), w(160, ['maxentian', 'maxentian', 'cataphract', ...rep(3, 'maxarcher')]),
-      w(176, ['praetorian', 'praetorian', ...rep(3, 'maxentian'), ...rep(3, 'maxarcher')]), w(196, ['chief', ...rep(4, 'praetorian'), ...rep(4, 'maxentian'), 'cavalry', ...rep(4, 'maxarcher')], 'Maxentius’s last stand!')] },
+      w(176, ['praetorian', 'praetorian', ...rep(3, 'maxentian'), ...rep(4, 'maxarcher')]), w(196, ['chief', ...rep(5, 'praetorian'), ...rep(5, 'maxentian'), 'cavalry', ...rep(7, 'maxarcher')], 'Maxentius’s last stand!'), w(206, [...rep(3, 'maxentian'), ...rep(5, 'maxarcher')])] },
   { id: 'adrianople', name: 'Adrianople', year: 'AD 378', enemy: 'the Goths', theme: 'adrianople', start: 475, cols: 8, rows: 11, twoFronts: true,
     houses: [[1, 1], [3, 1], [4, 1], [6, 1], [2, 2], [5, 2]],
     twist: 'The Goths fight from a ring of wagons on a hill, and burst out of it. Then their cavalry comes back from foraging and attacks you from behind, from below. Your soldiers face whichever side the enemy comes from.',
@@ -1715,6 +1714,17 @@ function paintField() {
   for (let r = 0; r < ROWS; r++) for (let col = 0; col < COLS; col++) {
     c.fillStyle = LAWN[theme][(r + col) % 2]
     c.fillRect(col * cell, ry(r), cell, cell)
+    if (LEVEL.cobbles) {   // a paved Roman road: four worn grey stones to a square, with dark joints between them
+      c.fillStyle = '#5f5a52'; c.fillRect(col * cell, ry(r), cell, cell)
+      const q = cell / 2, gap = Math.max(1.5, cell * 0.035)
+      for (let i = 0; i < 4; i++) { const x = col * cell + (i % 2) * q + gap / 2, y = ry(r) + Math.floor(i / 2) * q + gap / 2, v = rnd()
+        const d = (r + col) % 2 ? -16 : 0   // every other square a shade darker, so the squares can be told apart
+        c.fillStyle = `rgb(${Math.round(150 + d + v * 30)}, ${Math.round(146 + d + v * 28)}, ${Math.round(138 + d + v * 24)})`; rr(c, x, y, q - gap, q - gap, q * 0.18); c.fill()
+        c.fillStyle = 'rgba(255, 255, 255, .12)'; rr(c, x + q * 0.08, y + q * 0.08, (q - gap) * 0.55, (q - gap) * 0.3, q * 0.12); c.fill()   // the worn, lighter top of the stone
+        c.fillStyle = 'rgba(40, 36, 30, .18)'; c.fillRect(x + q * 0.2, y + (q - gap) * 0.75, (q - gap) * 0.5, 1)   // a crack or two
+      }
+      c.strokeStyle = 'rgba(35, 32, 28, .55)'; c.lineWidth = Math.max(1.5, cell * 0.04); c.strokeRect(col * cell + 0.5, ry(r) + 0.5, cell - 1, cell - 1)   // a deeper joint around each square
+    }
   }
   if (LEVEL.closed && LEVEL.riverSides) for (const l of LEVEL.closed) {   // the Tiber along both sides of the narrow ground
     c.fillStyle = '#4f87ab'; c.fillRect(l * cell, top, cell, ry(ROWS) - top)
