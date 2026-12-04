@@ -358,8 +358,9 @@ const LEVELS = [
       w(122, ['horsearcher', 'horsearcher', 'archer', 'shield']), w(138, ['chief', 'iron3', 'clibanarius', 'horsearcher', 'horsearcher', 'archer'], 'Zenobia’s armoured horse charges!'), w(166, ['clibanarius', 'horsearcher', 'archer', 'iron3']),
       w(182, ['shield', 'shield', 'clibanarius', 'horsearcher']), w(198, ['zenobia', 'iron3', 'iron3', ...rep(2, 'clibanarius'), ...rep(3, 'horsearcher'), 'archer'], 'Zenobia herself leads the final charge!')] },
   { id: 'milvian-bridge', name: 'The Milvian Bridge', year: 'AD 312', enemy: 'Maxentius', theme: 'milvian', start: 425, cols: 8, rows: 11, more: 1.45, foeHp: 1.35, closed: [0, 1, 6, 7], riverSides: true, chiRho: true, noSky: true, narrowLegion: true, cobbles: true,
-    reinforce: { lead: 9, share: 0.12, stages: [[0, { sagittarius: 1 }], [0.3, { sagittarius: 2, legionary: 1, conhorse: 1 }], [0.62, { sagittarius: 1, conhorse: 1, legionary: 1, cohort: 1, legio: 1, labarum: 0.5 }]] },
-    twist: 'No grain here: Constantine’s army arrives in reinforcements before every wave, more when the attack is stronger, archers first, then foot and horsemen, and at the height of the battle cohorts and Legions; use each kind well. Maxentius has drawn up his army with the Tiber behind it, on narrow ground with the river on both sides. Romans fight Romans with the same arms: Maxentius’s men have green shields, yours bear the Chi-Rho. Anyone shoved off the edge drowns: Constantine’s horsemen push enemies into the river, and the Praetorians push your soldiers. Maxentius’s men come over his bridge of boats.',
+    volleys: { from: 95, every: 28, warn: 2.5, rows: 4, dmg: 300 },
+    reinforce: { lead: 9, share: 0.12, taper: [1, 0.7, 0.45], cap: 8, stages: [[0, { sagittarius: 1 }], [0.3, { sagittarius: 2, legionary: 1, conhorse: 1 }], [0.62, { sagittarius: 1, conhorse: 1, legionary: 1, cohort: 1, legio: 1, labarum: 0.5 }]] },
+    twist: 'No grain here: Constantine’s army arrives in reinforcements before every wave, more when the attack is stronger, archers first, then foot and horsemen, and at the height of the battle cohorts and Legions; use each kind well. Maxentius has drawn up his army with the Tiber behind it, on narrow ground with the river on both sides. Romans fight Romans with the same arms: Maxentius’s men have green shields, yours bear the Chi-Rho. Anyone shoved off the edge drowns: Constantine’s horsemen push enemies into the river, and the Praetorians push your soldiers. Maxentius’s men come over his bridge of boats. In the second half his archers loose massed volleys: when rows are marked in red, move your soldiers out before the arrows fall. Your reserve holds at most eight men.',
     units: ['sagittarius', 'legionary', 'conhorse', 'cohort', 'legio', 'labarum'], newUnit: ['labarum', 'conhorse'],
     blurb: 'October 312. Constantine marches on Rome against Maxentius. Before the battle, it was said, he saw a sign in the sky.',
     after: 'Maxentius drowned in the Tiber. Constantine entered Rome and soon gave the Christians freedom of worship. He was the first Christian emperor.',
@@ -2232,6 +2233,15 @@ function collect(d) {
 
 function update(dt) {
   G.t += dt
+  if (LEVEL.volleys && G.t >= LEVEL.volleys.from) {   // the enemy's archers loose a massed volley: a band of rows is marked, then arrows rain on it
+    const V = LEVEL.volleys
+    if (!G.volley && G.t >= (G.nextVolley ?? V.from)) { const r0 = 1 + Math.floor(Math.random() * (ROWS - V.rows - 1)); G.volley = { r0, t: V.warn }; G.nextVolley = G.t + V.every * (0.85 + Math.random() * 0.3); announce(G.tips.volley ? 'Another volley! Get out of the marked rows!' : 'Maxentius’s archers darken the sky! Arrows will fall on the marked rows: move your soldiers out!', true, 3000); G.tips.volley = true }
+    if (G.volley && (G.volley.t -= dt) <= 0) {
+      const { r0 } = G.volley; G.volley = null; G.shake = Math.max(G.shake, 5); sfx.bow()
+      for (const u of [...G.units]) if (u.row >= r0 && u.row < r0 + V.rows && !u.travel) { u.hp -= V.dmg * (UNITS[u.type].arrowMul ?? 1); u.hurt = 0.3; if (u.hp <= 0) removeUnit(u) }
+      for (let i = 0; i < 60; i++) G.fx.push({ kind: 'shard', x: Math.random() * W, y: ry(r0 + Math.random() * V.rows), vx: (Math.random() - 0.5) * 20, vy: 40 + Math.random() * 40, t: 0.5 })
+    }
+  }
   if (G.reinf) while (G.reinf.length && G.t >= G.reinf[0].t) reinforce(G.reinf.shift())
   if (LEVEL.sandPatches) {   // the wind blows sand off the dunes, and now and then a sand storm sweeps the field (an effect only)
     if ((G.nextGust = (G.nextGust ?? 4) - dt) <= 0) { G.nextGust = 4 + Math.random() * 5; const [l, r] = LEVEL.sandPatches[Math.floor(Math.random() * LEVEL.sandPatches.length)]; G.gust = { x: lx(l) + cell * 0.1, y: ry(r) + cell * 0.25, t: 1.4 } }
@@ -3143,6 +3153,13 @@ function draw() {
     ctx.fillStyle = '#e0a63a'; for (const [ox, oy, a] of [[0, -0.75, 0], [-0.35, -0.6, -0.5], [0.35, -0.6, 0.5]]) { ctx.beginPath(); ctx.ellipse(d.x + ox * r, d.y + oy * r, r * 0.16, r * 0.3, a, 0, TAU); ctx.fill() }
     line(ctx, d.x - r * 0.3, d.y - r * 0.4, d.x + r * 0.3, d.y - r * 0.4, '#8a6a44', 2)
   }
+  if (G.volley) {   // the marked rows, flashing, with arrows coming down
+    const { r0, t } = G.volley, a = 0.18 + 0.14 * Math.abs(Math.sin(performance.now() / 120))
+    ctx.fillStyle = `rgba(190, 40, 30, ${a})`; ctx.fillRect(0, ry(r0), W, cell * LEVEL.volleys.rows)
+    ctx.strokeStyle = 'rgba(190, 40, 30, .8)'; ctx.lineWidth = 2; ctx.setLineDash([8, 6]); ctx.strokeRect(1, ry(r0) + 1, W - 2, cell * LEVEL.volleys.rows - 2); ctx.setLineDash([])
+    const fall = 1 - t / LEVEL.volleys.warn
+    for (let i = 0; i < 24; i++) { const x = ((i * 0.618) % 1) * W, y = ry(r0) - cell * 1.5 + fall * cell * (1.5 + ((i * 0.37) % 1) * LEVEL.volleys.rows); line(ctx, x, y - 10 * k, x, y + 6 * k, '#3f2a16', 1.5); line(ctx, x, y + 4 * k, x, y + 8 * k, '#9aa3aa', 1.6) }
+  }
   if (G.storm > 0) { ctx.fillStyle = `rgba(214, 184, 124, ${0.38 * Math.min(1, G.storm, 7 - G.storm)})`; ctx.fillRect(0, 0, W, H) }   // the sand storm hazes the field
   // effects
   for (const p of G.fx) {
@@ -3335,7 +3352,7 @@ function planReinforcements(score) {   // the harder the coming wave, the more m
   const R = LEVEL.reinforce, byWave = new Map()
   for (const e of G.queue) { const F = FOES[e.type], w = byWave.get(e.wave) ?? { t: e.t, power: 0 }; w.t = Math.min(w.t, e.t); w.power += (F.hp ?? 0) + (F.shield ?? 0); byWave.set(e.wave, w) }
   const waves = [...byWave.values()].sort((a, b) => a.t - b.t), last = waves.at(-1)?.t || 1, mult = Math.max(0.75, Math.min(1.3, 0.85 + (score - 60) * 0.012))
-  return waves.map(w => ({ t: Math.max(1.5, w.t - R.lead), budget: w.power * R.share * mult, stage: R.stages.findLastIndex(([at]) => w.t / last >= at) }))
+  return waves.map(w => { const stage = R.stages.findLastIndex(([at]) => w.t / last >= at); return { t: Math.max(1.5, w.t - R.lead), budget: w.power * R.share * mult * (R.taper?.[stage] ?? 1), stage } })   // (later deliveries can be a smaller share of a bigger wave)
 }
 function reinforce(r) {
   const mix = LEVEL.reinforce.stages[Math.max(0, r.stage)][1], got = {}
@@ -3343,11 +3360,12 @@ function reinforce(r) {
   for (let tries = 0; tries < 40; tries++) {
     const can = Object.entries(mix).filter(([t]) => UNITS[t].cost <= left + 30)
     if (!can.length) break
+    if (LEVEL.reinforce.cap && Object.values(G.vets).reduce((a, b) => a + b, 0) + Object.values(got).reduce((a, b) => a + b, 0) >= LEVEL.reinforce.cap) break   // the reserve holds only so many
     let pick = Math.random() * can.reduce((a, [, w]) => a + w, 0), type = can[0][0]
     for (const [t, w] of can) { if ((pick -= w) <= 0) { type = t; break } }
     got[type] = (got[type] ?? 0) + 1; left -= UNITS[type].cost
   }
-  if (!Object.keys(got).length) got[Object.keys(mix)[0]] = 1   // at least one man
+  if (!Object.keys(got).length) { if (LEVEL.reinforce.cap && Object.values(G.vets).reduce((a, b) => a + b, 0) >= LEVEL.reinforce.cap) { announce('No reinforcements: your reserve is full. Use the men you have!', false, 2600); return } got[Object.keys(mix)[0]] = 1 }   // at least one man
   for (const [t, n] of Object.entries(got)) G.vets[t] = (G.vets[t] ?? 0) + n
   sfx.place(); announce('Reinforcements: ' + Object.entries(got).map(([t, n]) => `${UNITS[t].short} ×${n}`).join(', '), false, 3200)
 }
