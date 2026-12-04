@@ -355,10 +355,10 @@ const LEVELS = [
     waves: [w(26, ['horsearcher']), w(42, ['clibanarius']), w(58, ['horsearcher', 'archer']), w(74, ['clibanarius', 'horsearcher']), w(90, ['archer', 'archer', 'shield']), w(106, ['iron3'], 'A wall of iron horsemen!'),
       w(122, ['horsearcher', 'horsearcher', 'archer', 'shield']), w(138, ['chief', 'iron3', 'clibanarius', 'horsearcher', 'horsearcher', 'archer'], 'Zenobia’s armoured horse charges!'), w(166, ['clibanarius', 'horsearcher', 'archer', 'iron3']),
       w(182, ['shield', 'shield', 'clibanarius', 'horsearcher']), w(198, ['zenobia', 'iron3', 'iron3', ...rep(2, 'clibanarius'), ...rep(3, 'horsearcher'), 'archer'], 'Zenobia herself leads the final charge!')] },
-  { id: 'milvian-bridge', name: 'The Milvian Bridge', year: 'AD 312', enemy: 'Maxentius', theme: 'milvian', start: 425, cols: 8, rows: 11, more: 1.22, ditch: 1, river: true, closed: [0, 1, 6, 7], riverSides: true, chiRho: true, noSky: true,
-    reinforce: { lead: 9, share: 0.3, stages: [[0, { sagittarius: 1 }], [0.3, { sagittarius: 2, legionary: 1, conhorse: 1 }], [0.62, { sagittarius: 1, conhorse: 1, legionary: 1, cohort: 1, legio: 1, labarum: 0.5 }]] },
-    twist: 'No grain here: Constantine’s army arrives in reinforcements before every wave, more when the attack is stronger, archers first, then foot and horsemen, and at the height of the battle cohorts and Legions; use each kind well. Maxentius has drawn up his army with the Tiber behind it, on narrow ground with the river on both sides. Romans fight Romans with the same arms: Maxentius’s men have green shields, yours bear the Chi-Rho. Anyone shoved off the edge drowns: Constantine’s horsemen push enemies into the river, and the Praetorians push your soldiers. Hold out: late in the battle his bridge of boats collapses.',
-    events: [{ t: 168, text: 'Maxentius’s army is being pushed back toward the river!' }, { t: 184, drown: 2.2, text: 'The bridge of boats collapses! Maxentius and the men on it are swept away by the Tiber.' }],
+  { id: 'milvian-bridge', name: 'The Milvian Bridge', year: 'AD 312', enemy: 'Maxentius', theme: 'milvian', start: 425, cols: 8, rows: 11, more: 1.45, foeHp: 1.35, closed: [0, 1, 6, 7], riverSides: true, chiRho: true, noSky: true, narrowLegion: true,
+    reinforce: { lead: 9, share: 0.12, stages: [[0, { sagittarius: 1 }], [0.3, { sagittarius: 2, legionary: 1, conhorse: 1 }], [0.62, { sagittarius: 1, conhorse: 1, legionary: 1, cohort: 1, legio: 1, labarum: 0.5 }]] },
+    twist: 'No grain here: Constantine’s army arrives in reinforcements before every wave, more when the attack is stronger, archers first, then foot and horsemen, and at the height of the battle cohorts and Legions; use each kind well. Maxentius has drawn up his army with the Tiber behind it, on narrow ground with the river on both sides. Romans fight Romans with the same arms: Maxentius’s men have green shields, yours bear the Chi-Rho. Anyone shoved off the edge drowns: Constantine’s horsemen push enemies into the river, and the Praetorians push your soldiers. Maxentius’s men come over his bridge of boats; hold out, and late in the battle it collapses under them.',
+    events: [{ t: 168, text: 'Maxentius’s army is being pushed back toward the river!' }, { t: 184, drown: 1.2, text: 'The bridge of boats collapses! Maxentius and the men on it are swept away by the Tiber.' }],
     units: ['sagittarius', 'legionary', 'conhorse', 'cohort', 'legio', 'labarum'], newUnit: ['labarum', 'conhorse'],
     blurb: 'October 312. Constantine marches on Rome against Maxentius. Before the battle, it was said, he saw a sign in the sky.',
     after: 'Maxentius drowned in the Tiber. Constantine entered Rome and soon gave the Christians freedom of worship. He was the first Christian emperor.',
@@ -1689,6 +1689,12 @@ function paintField() {
     c.fillStyle = '#eef0f2'; c.beginPath(); c.moveTo(W * 0.35, -top * 0.2); c.lineTo(W * 0.28, top * 0.25); c.lineTo(W * 0.42, top * 0.25); c.fill()
     c.fillStyle = '#5d93b5'; c.fillRect(W * 0.82, 0, W * 0.18, top)
   }
+  if (theme === 'milvian' && LEVEL.riverSides) {   // above the field: the Tiber, and Maxentius's bridge of boats over it
+    c.fillStyle = '#4f87ab'; c.fillRect(0, 0, W, top)
+    const bx0 = lx(2) - cell / 2, bx1 = lx(COLS - 3) + cell / 2
+    for (let i = 0; i < 5; i++) { const x = bx0 + (bx1 - bx0) * (i + 0.5) / 5; c.fillStyle = '#5a3a22'; c.beginPath(); c.ellipse(x, top * 0.5, (bx1 - bx0) / 12, top * 0.42, 0, 0, TAU); c.fill() }   // the boats
+    c.fillStyle = '#8a6236'; c.fillRect(bx0, top * 0.25, bx1 - bx0, top * 0.5); c.strokeStyle = 'rgba(60, 40, 20, .5)'; c.lineWidth = 1; for (let x = bx0; x < bx1; x += cell * 0.18) { c.beginPath(); c.moveTo(x, top * 0.25); c.lineTo(x, top * 0.75); c.stroke() }   // the planks laid across them
+  }
   if (theme === 'dacia') {   // the Carpathians: forested slopes and snowy peaks above the field
     c.fillStyle = '#7d8a9a'; c.beginPath(); c.moveTo(0, top); for (let i = 0; i <= 8; i++) c.lineTo(W * i / 8, top * (i % 2 ? 0.05 : 0.45) + (i % 3) * top * 0.08); c.lineTo(W, top); c.fill()
     c.fillStyle = '#eef1f4'; for (let i = 1; i <= 7; i += 2) { const x = W * i / 8, y = top * 0.05 + (i % 3) * top * 0.08; c.beginPath(); c.moveTo(x, y); c.lineTo(x - W * 0.035, y + top * 0.16); c.lineTo(x + W * 0.035, y + top * 0.16); c.fill() }   // snow on the peaks
@@ -1902,7 +1908,7 @@ function spawn(type, lane = null, y = -0.75, dir = 1) {
   }
   if (LEVEL.closed?.includes(lane)) lane = lane < COLS / 2 ? lane + 1 : lane - 1   // the woods close the outer lanes
   G.lastLane = lane
-  const hp = Math.round(F.hp * EASE), tired = LEVEL.tired && G.t < LEVEL.tired
+  const hp = Math.round(F.hp * EASE * (LEVEL.foeHp ?? 1)), tired = LEVEL.tired && G.t < LEVEL.tired
   const f = { id: ++G.ids, born: G.t, type, lane, fromLane: from, y, dir, hp, max: hp, shield: F.shield ?? 0, shieldMax: F.shield ?? 0, tired,
     speed: F.speed * (0.92 + Math.random() * 0.16) * (tired ? 0.55 : 1), jumped: false, jump: null, eating: null, flash: 0, cd: 1, anim: 0, shooting: false, fleeing: false, phase: Math.random() * TAU, dx: (Math.random() - 0.5) * 0.12 }
   G.foes.push(f)
@@ -2010,13 +2016,15 @@ function placeCohort(type, lane, row) {
   // all three or none: the square you chose is the middle man if it can be, otherwise the left or the right one
   const U = UNITS[type]
   let c = null, rows = [row]
+  const wide = U.deep && LEVEL.narrowLegion ? 2 : 3   // on narrow ground the legion forms two squares wide
+  const span = m => wide === 3 ? [m - 1, m, m + 1] : [m, m + 1]
   for (const rs of U.deep ? [[row, row + 1], [row - 1, row]] : [[row]]) {   // the legion stands two deep: the square you chose and the one behind it, or in front
-    c = [lane, lane - 1, lane + 1].find(m => m >= 1 && m <= COLS - 2 && [m - 1, m, m + 1].every(l => rs.every(r => canPlace(U.group, l, r))))
+    c = (wide === 3 ? [lane, lane - 1, lane + 1] : [lane, lane - 1]).find(m => span(m)[0] >= 0 && span(m).at(-1) <= COLS - 1 && (wide === 2 || (m >= 1 && m <= COLS - 2)) && span(m).every(l => rs.every(r => canPlace(U.group, l, r))))
     if (c != null) { rows = rs; break }
   }
   if (!LEVEL.units.includes(type)) { sfx.deny(); return false }
-  if (c == null) { sfx.deny(); announce(type === 'legio' ? 'A legion needs six free squares: three side by side, two deep.' : type === 'clubband' ? 'The club-men need three free squares side by side.' : type === 'legion' ? 'A Legion needs three free squares side by side.' : 'A cohort needs three free squares side by side.'); return false }
-  const lanes = [c - 1, c, c + 1]
+  if (c == null) { sfx.deny(); announce(type === 'legio' ? (wide === 2 ? 'A legion needs four free squares: two side by side, two deep.' : 'A legion needs six free squares: three side by side, two deep.') : type === 'clubband' ? 'The club-men need three free squares side by side.' : type === 'legion' ? 'A Legion needs three free squares side by side.' : 'A cohort needs three free squares side by side.'); return false }
+  const lanes = span(c)
   if (G.phase === 'deploy' || LEVEL.reinforce) { if (!(G.vets[type] > 0)) { sfx.deny(); return false } G.vets[type]-- }
   else { if (G.rations < U.cost || G.cool[type] > 0) { sfx.deny(); return false } G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge }
   const G2 = UNITS[U.group], band = ++G.ids   // the three move together from now on
