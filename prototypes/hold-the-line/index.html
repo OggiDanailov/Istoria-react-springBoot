@@ -370,15 +370,15 @@ const LEVELS = [
       w(122, ['horsearcher', 'horsearcher', 'archer', 'shield']), w(138, ['chief', 'iron3', 'clibanarius', 'horsearcher', 'horsearcher', 'archer'], 'Zenobia’s armoured horse charges!'), w(166, ['clibanarius', 'horsearcher', 'archer', 'iron3']),
       w(182, ['shield', 'shield', 'clibanarius', 'horsearcher']), w(198, ['zenobia', 'iron3', 'iron3', ...rep(2, 'clibanarius'), ...rep(3, 'horsearcher'), 'archer'], 'Zenobia herself leads the final charge!')] },
   { id: 'milvian-bridge', name: 'The Milvian Bridge', year: 'AD 312', enemy: 'Maxentius', theme: 'milvian', start: 425, cols: 8, rows: 11, more: 1.45, foeHp: 1.35, closed: [0, 1, 6, 7], riverSides: true, chiRho: true, noSky: true, narrowLegion: true, cobbles: true,
-    volleys: { from: 95, every: 32, warn: 2.5, rows: 4, dmg: 220 },
-    reinforce: { lead: 9, share: 0.12, taper: [1, 0.7, 0.45], cap: 10, stages: [[0, { sagittarius: 1 }], [0.3, { sagittarius: 2, legionary: 1, conhorse: 1 }], [0.62, { sagittarius: 1, conhorse: 1, legionary: 1, cohort: 1, legio: 1, labarum: 0.5 }]] },
+    volleys: { from: 77, every: 32, warn: 2.5, rows: 4, dmg: 220 },
+    reinforce: { lead: 9, share: 0.128, taper: [1, 0.7, 0.45], cap: 10, stages: [[0, { sagittarius: 1 }], [0.3, { sagittarius: 2, legionary: 1, conhorse: 1 }], [0.62, { sagittarius: 1, conhorse: 1, legionary: 1, cohort: 1, legio: 1, labarum: 0.5 }]] },
     twist: 'No grain here: Constantine’s army arrives in reinforcements before every wave, more when the attack is stronger, archers first, then foot and horsemen, and at the height of the battle cohorts and Legions; use each kind well. Maxentius has drawn up his army with the Tiber behind it, on narrow ground with the river on both sides. Romans fight Romans with the same arms: Maxentius’s men have green shields, yours bear the Chi-Rho. Anyone shoved off the edge drowns: Constantine’s horsemen push enemies into the river, and the Praetorians push your soldiers. Maxentius’s men come over his bridge of boats. In the second half his archers loose massed volleys: when rows are marked in red, move your soldiers out before the arrows fall. Your reserve holds at most ten men.',
     units: ['sagittarius', 'legionary', 'conhorse', 'cohort', 'legio', 'labarum'], newUnit: ['labarum', 'conhorse'],
     blurb: 'October 312. Constantine marches on Rome against Maxentius. Before the battle, it was said, he saw a sign in the sky.',
     after: 'Maxentius drowned in the Tiber. Constantine entered Rome and soon gave the Christians freedom of worship. He was the first Christian emperor.',
-    waves: [w(26, ['maxentian', 'maxarcher']), w(42, ['praetorian', 'maxentian', 'maxarcher']), w(58, ['maxentian', 'maxentian', 'maxarcher']), w(74, ['cavalry', 'praetorian', 'maxarcher']), w(90, ['maxentian', 'maxentian', 'praetorian', 'maxarcher', 'maxarcher']), w(106, ['cataphract', 'maxentian', 'maxarcher', 'maxarcher']),
-      w(122, ['praetorian', 'praetorian', 'maxentian', 'maxentian', 'maxarcher', 'maxarcher']), w(138, ['chief', ...rep(3, 'praetorian'), ...rep(3, 'maxentian'), 'cavalry', ...rep(3, 'maxarcher')], 'The Praetorians attack!'), w(160, ['maxentian', 'maxentian', 'cataphract', ...rep(3, 'maxarcher')]),
-      w(176, ['praetorian', 'praetorian', ...rep(3, 'maxentian'), ...rep(4, 'maxarcher')]), w(188, ['march'], 'Maxentius’s marching legion comes down the road!'), w(196, ['chief', ...rep(5, 'praetorian'), ...rep(5, 'maxentian'), 'cavalry', ...rep(7, 'maxarcher')], 'Maxentius’s last stand!'), w(206, ['march', ...rep(3, 'maxentian'), ...rep(5, 'maxarcher')])] },
+    waves: [w(8, ['maxentian', 'maxarcher']), w(24, ['praetorian', 'maxentian', 'maxarcher']), w(40, ['maxentian', 'maxentian', 'maxarcher']), w(56, ['cavalry', 'praetorian', 'maxarcher']), w(72, ['maxentian', 'maxentian', 'praetorian', 'maxarcher', 'maxarcher']), w(88, ['cataphract', 'maxentian', 'maxarcher', 'maxarcher']),
+      w(104, ['praetorian', 'praetorian', 'maxentian', 'maxentian', 'maxarcher', 'maxarcher']), w(120, ['chief', ...rep(3, 'praetorian'), ...rep(3, 'maxentian'), 'cavalry', ...rep(3, 'maxarcher')], 'The Praetorians attack!'), w(142, ['maxentian', 'maxentian', 'cataphract', ...rep(3, 'maxarcher')]),
+      w(158, ['praetorian', 'praetorian', ...rep(3, 'maxentian'), ...rep(4, 'maxarcher')]), w(170, ['march'], 'Maxentius’s marching legion comes down the road!'), w(178, ['chief', ...rep(5, 'praetorian'), ...rep(5, 'maxentian'), 'cavalry', ...rep(7, 'maxarcher')], 'Maxentius’s last stand!'), w(188, ['march', ...rep(3, 'maxentian'), ...rep(5, 'maxarcher')])] },
   { id: 'adrianople', name: 'Adrianople', year: 'AD 378', enemy: 'the Goths', theme: 'adrianople', start: 475, cols: 8, rows: 11, twoFronts: true,
     houses: [[1, 1], [3, 1], [4, 1], [6, 1], [2, 2], [5, 2]],
     twist: 'The Goths fight from a ring of wagons on a hill, and burst out of it. Then their cavalry comes back from foraging and attacks you from behind, from below. Your soldiers face whichever side the enemy comes from.',
@@ -4584,7 +4584,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 3 Dec, 22:48</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 3 Dec, 22:54</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
