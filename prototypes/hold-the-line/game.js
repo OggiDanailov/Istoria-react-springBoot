@@ -2242,7 +2242,12 @@ function update(dt) {
       for (let i = 0; i < 60; i++) G.fx.push({ kind: 'shard', x: Math.random() * W, y: ry(r0 + Math.random() * V.rows), vx: (Math.random() - 0.5) * 20, vy: 40 + Math.random() * 40, t: 0.5 })
     }
   }
-  if (G.reinf) while (G.reinf.length && G.t >= G.reinf[0].t) reinforce(G.reinf.shift())
+  if (G.reinf) while (G.reinf.length && G.t >= G.reinf[0].t) { G.lastReinf = G.t; reinforce(G.reinf.shift()) }
+  if (G.reinf && !G.reinf.length && G.t >= (G.lastReinf ?? 0) + 14 && G.phase === 'play') {   // after the last wave, help keeps coming while its men are still marching down the road
+    const R = LEVEL.reinforce, left = G.foes.filter(f => f.hp > 0).reduce((a, f) => a + f.hp + (f.shield ?? 0), 0)
+    G.lastReinf = G.t
+    if (left > 0) reinforce({ budget: left * R.share * G.reinfMult * (R.taper?.at(-1) ?? 1), stage: R.stages.length - 1 })
+  }
   if (LEVEL.sandPatches) {   // the wind blows sand off the dunes, and now and then a sand storm sweeps the field (an effect only)
     if ((G.nextGust = (G.nextGust ?? 4) - dt) <= 0) { G.nextGust = 4 + Math.random() * 5; const [l, r] = LEVEL.sandPatches[Math.floor(Math.random() * LEVEL.sandPatches.length)]; G.gust = { x: lx(l) + cell * 0.1, y: ry(r) + cell * 0.25, t: 1.4 } }
     if (G.gust && (G.gust.t -= dt) > 0) for (let i = 0; i < 2; i++) G.fx.push({ kind: 'sand', x: G.gust.x + (Math.random() - 0.5) * cell * 0.3, y: G.gust.y + (Math.random() - 0.5) * cell * 0.2, vx: (G.wind ?? 1) * (70 + Math.random() * 60), vy: -10 - Math.random() * 25, t: 0.9 + Math.random() * 0.5 })
@@ -3352,6 +3357,7 @@ function planReinforcements(score) {   // the harder the coming wave, the more m
   const R = LEVEL.reinforce, byWave = new Map()
   for (const e of G.queue) { const F = FOES[e.type], w = byWave.get(e.wave) ?? { t: e.t, power: 0 }; w.t = Math.min(w.t, e.t); w.power += (F.hp ?? 0) + (F.shield ?? 0); byWave.set(e.wave, w) }
   const waves = [...byWave.values()].sort((a, b) => a.t - b.t), last = waves.at(-1)?.t || 1, mult = Math.max(0.8, Math.min(1.6, 1 + (score - 60) * 0.0175)) / pressureFor(score)   // a better test score brings more men (and the extra enemies a weak score adds bring none)
+  G.reinfMult = mult
   return waves.map(w => { const stage = R.stages.findLastIndex(([at]) => w.t / last >= at); return { t: Math.max(1.5, w.t - R.lead), budget: w.power * R.share * mult * (R.taper?.[stage] ?? 1), stage } })   // (later deliveries can be a smaller share of a bigger wave)
 }
 function reinforce(r) {
