@@ -88,6 +88,7 @@ const FOES = {
   bowman:     { name: 'Carthaginian archer', hp: 180, speed: 0.22, dps: 30, bow: { range: 3.2, reload: 2.2, dmg: 25 }, intro: 'Carthaginian archers! They stop out of reach and shoot your front soldier. A siege shed protects your line.' },
   jengine:    { name: 'Captured Roman catapult', hp: 700, speed: 0, dps: 0, engine: { every: [10, 14], dmg: 25, reach: 3, grow: 90 }, intro: 'The defenders turn catapults they captured from the Romans against you. As the siege goes on they throw harder and faster.' },
   engine:     { name: 'Carthaginian catapult', hp: 700, speed: 0, dps: 0, engine: { every: [10, 14], dmg: 25, reach: 3 }, intro: 'Catapults inside the city throw stones over the wall at your soldiers. Break in to reach them, or answer with your own stone-thrower.' },
+  gothwagon:  { name: 'Burning wagon', hp: 260, speed: 0.45, dps: 0, wagon: 650, intro: 'The Goths set one of their wagons on fire and send it rolling down at you, with warriors behind it! Missiles can’t stop it and it crushes every soldier in its path: move your men out of its lane.' },
   wagon:      { name: 'Burning wagon', hp: 260, speed: 0.45, dps: 0, wagon: 650, intro: 'The Teutones set a wagon on fire and roll it at your line, with warriors charging behind it! Missiles can’t stop it, and it crushes every soldier in its path: only stakes break it.' },
   militia:    { name: 'Carthaginian citizen', hp: 170, speed: 0.24, dps: 35, intro: 'Carthage’s citizens defend their streets and homes.' },
   volunteer:  { name: 'Freed slave', hp: 120, speed: 0.4, dps: 30, intro: 'Carthage freed its slaves to fight. They are fast but lightly armed.' },
@@ -367,15 +368,15 @@ const LEVELS = [
     waves: [w(8, ['maxentian', 'maxarcher']), w(24, ['praetorian', 'maxentian', 'maxarcher']), w(40, ['maxentian', 'maxentian', 'maxarcher']), w(56, ['cavalry', 'praetorian', 'maxarcher']), w(72, ['maxentian', 'maxentian', 'praetorian', 'maxarcher', 'maxarcher']), w(88, ['cataphract', 'maxentian', 'maxarcher', 'maxarcher']),
       w(104, ['praetorian', 'praetorian', 'maxentian', 'maxentian', 'maxarcher', 'maxarcher']), w(120, ['chief', ...rep(3, 'praetorian'), ...rep(3, 'maxentian'), 'cavalry', ...rep(3, 'maxarcher')], 'The Praetorians attack!'), w(142, ['maxentian', 'maxentian', 'cataphract', ...rep(3, 'maxarcher')]),
       w(158, ['praetorian', 'praetorian', ...rep(3, 'maxentian'), ...rep(4, 'maxarcher')]), w(170, ['march'], 'Maxentius’s marching legion comes down the road!'), w(178, ['chief', ...rep(5, 'praetorian'), ...rep(5, 'maxentian'), 'cavalry', ...rep(7, 'maxarcher')], 'Maxentius’s last stand!'), w(188, ['march', ...rep(3, 'maxentian'), ...rep(5, 'maxarcher')])] },
-  { id: 'adrianople', name: 'Adrianople', year: 'AD 378', enemy: 'the Goths', theme: 'adrianople', start: 475, cols: 8, rows: 11, twoFronts: true,
+  { id: 'adrianople', name: 'Adrianople', year: 'AD 378', enemy: 'the Goths', theme: 'adrianople', start: 475, cols: 8, rows: 11, twoFronts: true, houseWagons: true, wagonBand: ['goth', 'goth'],
     houses: [[1, 1], [3, 1], [4, 1], [6, 1], [2, 2], [5, 2]],
-    twist: 'The Goths fight from a ring of wagons on a hill, and burst out of it. Then their cavalry comes back from foraging and attacks you from behind, from below. Your soldiers face whichever side the enemy comes from.',
-    units: ['cart', 'sagittarius', 'legionary', 'cohort', 'plumbata', 'triarius', 'caltrops', 'centurion', 'scorpio'], newUnit: 'plumbata',
+    twist: 'The Goths fight from a ring of wagons on a hill, and burst out of it. Now and then one of their wagons catches fire and rolls down its lane, crushing every soldier in its path (missiles can’t stop it): move your men and your supply carts out of the way. Then their cavalry comes back from foraging and attacks you from behind, from below. Your soldiers face whichever side the enemy comes from.',
+    units: ['cart', 'sagittarius', 'legionary', 'cohort', 'plumbata', 'triarius', 'scorpio'], newUnit: 'plumbata',
     blurb: '9 August 378. The eastern emperor Valens marches his tired, thirsty army against the Goths camped in a ring of wagons near Adrianople.',
     after: 'The Gothic cavalry surrounded Valens’s army; two thirds of it died, and so did Valens. Many historians see it as the beginning of the end for the West.',
-    waves: [w(26, ['goth']), w(42, ['goth', 'goth'], null, 'houses'), w(58, ['goth', 'warrior', 'goth']), w(74, ['goth', 'goth', 'shield'], null, 'houses'), w(90, ['goth', 'goth', 'warrior']),
-      w(106, ['gothrider', 'gothrider'], 'The Gothic cavalry is back! It attacks from behind!', 'below'), w(122, ['goth', 'goth', 'goth', 'shield'], null, 'houses'), w(138, ['chief', ...rep(4, 'goth'), 'shield', 'warrior'], 'The Goths charge from their wagons!'),
-      w(156, rep(3, 'gothrider'), null, 'below'), w(172, ['goth', 'goth', 'goth', 'warrior'], null, 'houses'), w(190, ['chief', ...rep(5, 'goth'), 'shield', 'shield'], 'The final attack!'), w(194, rep(3, 'gothrider'), 'The cavalry closes the ring!', 'below')] },
+    waves: [w(26, ['goth']), w(42, ['goth', 'goth'], null, 'houses'), w(58, ['goth', 'warrior', 'goth', 'gothwagon']), w(74, ['goth', 'goth', 'shield'], null, 'houses'), w(90, ['goth', 'goth', 'warrior', 'gothwagon']),
+      w(106, ['gothrider', 'gothrider'], 'The Gothic cavalry is back! It attacks from behind!', 'below'), w(122, ['goth', 'goth', 'goth', 'shield'], null, 'houses'), w(138, ['chief', ...rep(4, 'goth'), 'shield', 'warrior', 'gothwagon'], 'The Goths charge from their wagons!'),
+      w(156, rep(3, 'gothrider'), null, 'below'), w(166, ['gothwagon']), w(172, ['goth', 'goth', 'goth', 'warrior'], null, 'houses'), w(190, ['chief', ...rep(5, 'goth'), 'shield', 'shield', 'gothwagon', 'gothwagon'], 'The final attack!'), w(194, rep(3, 'gothrider'), 'The cavalry closes the ring!', 'below')] },
   { id: 'catalaunian', name: 'The Catalaunian Plains', year: 'AD 451', enemy: 'Attila and the Huns', theme: 'catalaunian', start: 475, cols: 8, rows: 11, uphill: 4,
     twist: 'The armies fight over a ridge: the enemy slows on the last four rows. Hunnic horse archers shoot and ride away; in the last wave Attila himself attacks.',
     units: ['cart', 'sagittarius', 'legionary', 'cohort', 'foederati', 'testudo', 'triarius', 'centurion', 'scorpio'], newUnit: 'foederati',
@@ -1836,7 +1837,7 @@ const BLOCKS = { phalanx3: { type: 'pikeman' }, legion3: { type: 'pompeian', hal
 function buildQueue(score = G?.score ?? quizScore) {
   const q = []
   let block = 0
-  const LEADERS = ['chief', 'legate', 'spartacus', 'flagship', 'cleoflag', 'wagon', 'boulder', 'firelog', 'warmachine', 'zenobia']
+  const LEADERS = ['chief', 'legate', 'spartacus', 'flagship', 'cleoflag', 'wagon', 'gothwagon', 'boulder', 'firelog', 'warmachine', 'zenobia']
   for (const w of LEVEL.waves) {
     const gap = LEVEL.gap ?? (w.big ? 0.7 : 1.6), troops = w.foes.filter(t => !LEADERS.includes(t))
     const extra = w.from === 'line' ? 0 : Math.round(troops.length * ((LEVEL.more ?? 1) * pressureFor(score) - 1))   // a wider field needs more men to fill it, and a weak test score brings more
@@ -1936,10 +1937,18 @@ function spawnEntry(e) {
   if (e.road) { const f = spawn(e.type, e.lane, e.y0); f.block = e.block; f.speed = FOES[e.type].speed; f.dx = 0; return f }   // a rank of the marching legion
   if (e.wave.from === 'line') { const f = spawn(e.type, e.lane); f.speed = FOES[e.type].speed; f.dx = 0; return f }   // in step, so the line stays a line
   if (e.lane != null) return spawn(e.type, e.lane)   // sent down a given lane (the warriors behind a wagon)
-  if (e.type === 'wagon' && LEVEL.wagonCarts) {   // a wagon at the top catches fire; two seconds later it rolls down its lane
+  if (FOES[e.type].wagon && LEVEL.houseWagons) {   // one of the wagons of the laager, inside the field, catches fire; two seconds later it rolls down its lane
+    const open = G.houses.filter(h => !h.burned && !G.igniting.some(g => g.house === h))
+    if (!open.length) return null   // none left to burn
+    const h = open[Math.floor(Math.random() * open.length)]
+    G.igniting.push({ lane: h.lane, row: h.row, house: h, at: G.t, roll: G.t + 2.2, type: e.type }); sfx.crack()
+    if (!G.tips.ignite) { G.tips.ignite = true; announce('A Gothic wagon catches fire! In a moment it will roll down its lane: get your men out of the way.', true, 3400) }
+    return null
+  }
+  if (FOES[e.type].wagon && LEVEL.wagonCarts) {   // a wagon at the top catches fire; two seconds later it rolls down its lane
     const lanes = G.carts.map((v, l) => v ? l : null).filter(l => l != null && !G.igniting.some(g => g.lane === l))
     const lane = lanes.length ? lanes[Math.floor(Math.random() * lanes.length)] : Math.floor(Math.random() * COLS)
-    G.igniting.push({ lane, at: G.t, roll: G.t + 2.2 }); sfx.crack()
+    G.igniting.push({ lane, at: G.t, roll: G.t + 2.2, type: e.type }); sfx.crack()
     if (!G.tips.ignite) { G.tips.ignite = true; announce('A wagon catches fire at the top! In a moment it will roll down its lane.', true, 3200) }
     return null
   }
@@ -2498,7 +2507,7 @@ function update(dt) {
   }
   if (G.cw) G.cw.hit = G.cw.hit.map(h => Math.max(0, h - dt))
   for (const g of G.igniting ?? []) if (G.t >= g.roll && !g.done) {   // the burning wagon starts to roll, and a band of warriors follows it down the lane
-    g.done = true; G.carts[g.lane] = false; const f = spawn('wagon', g.lane, -0.6); f.dx = 0
+    g.done = true; if (g.house) g.house.burned = true; else G.carts[g.lane] = false; const f = spawn(g.type ?? 'wagon', g.lane, g.house ? g.row + 0.6 : -0.6); f.dx = 0
     const band = LEVEL.wagonBand ?? [], wave = { t: G.t, foes: [] }
     band.forEach((type, i) => G.queue.push({ t: G.t + 2.5 + i * 1.2, type, wave, lane: g.lane }))
     if (band.length) { G.total += band.length; G.queue.sort((a, b) => a.t - b.t); updateCount() }
@@ -3190,6 +3199,16 @@ function draw() {
 }
 // a house of Carthage: whitewashed walls and a flat roof; it burns when a torch-bearer stands on it
 function drawHouse(h, T) {
+  const ig = G.igniting?.find(g => g.house === h)
+  if (ig) { ctx.save(); ctx.translate(Math.sin(T * 30) * 1.5, 0) }   // about to roll: it shakes
+  drawHouseBody(h, T)
+  if (ig) {
+    const x = lx(h.lane), y = ry(h.row) + cell * 0.45, fire = Math.min(1, (G.t - ig.at) / 2)
+    for (let i = 0; i < 4; i++) { const fx = x + (i - 1.5) * cell * 0.18, fh = cell * (0.25 + 0.3 * fire) * (0.8 + 0.3 * Math.sin(T * 11 + i * 2)); ctx.fillStyle = 'rgba(224, 100, 30, .9)'; ctx.beginPath(); ctx.moveTo(fx - cell * 0.07, y); ctx.quadraticCurveTo(fx, y - fh, fx + cell * 0.07, y); ctx.fill(); ctx.fillStyle = 'rgba(252, 210, 90, .95)'; ctx.beginPath(); ctx.moveTo(fx - cell * 0.035, y); ctx.quadraticCurveTo(fx, y - fh * 0.6, fx + cell * 0.035, y); ctx.fill() }
+    ctx.restore()
+  }
+}
+function drawHouseBody(h, T) {
   const x = h.lane * cell, y = ry(h.row), s = cell
   if (LEVEL.theme === 'adrianople') {   // a Gothic wagon of the laager
     ctx.fillStyle = 'rgba(25, 35, 10, .25)'; ctx.fillRect(x + s * 0.08, y + s * 0.8, s * 0.84, s * 0.1)
