@@ -3358,7 +3358,6 @@ function planReinforcements(score) {   // the harder the coming wave, the more m
   for (const e of G.queue) { const F = FOES[e.type], w = byWave.get(e.wave) ?? { t: e.t, power: 0 }; w.t = Math.min(w.t, e.t); w.power += (F.hp ?? 0) + (F.shield ?? 0); byWave.set(e.wave, w) }
   const waves = [...byWave.values()].sort((a, b) => a.t - b.t), last = waves.at(-1)?.t || 1
   let mult = Math.max(0.8, Math.min(1.6, 1 + (score - 60) * 0.0175)) / pressureFor(score)   // a better test score brings more men (and the extra enemies a weak score adds bring none)
-  if (score >= 70 && score < 80) mult *= 1.12   // a touch more help at 70% (60% stays hard, 80% as it is)
   G.reinfMult = mult
   return waves.map(w => { const stage = R.stages.findLastIndex(([at]) => w.t / last >= at); return { t: Math.max(1.5, w.t - R.lead), budget: w.power * R.share * mult * (R.taper?.[stage] ?? 1), stage } })   // (later deliveries can be a smaller share of a bigger wave)
 }
