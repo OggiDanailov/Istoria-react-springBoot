@@ -392,7 +392,7 @@ const LEVELS = [
     waves: [w(26, ['goth']), w(42, ['goth', 'goth'], null, 'houses'), w(58, ['goth', 'warrior', 'goth', 'gothwagon']), w(74, ['goth', 'goth', 'shield'], null, 'houses'), w(90, ['goth', 'goth', 'warrior', 'gothwagon']),
       w(106, ['gothrider', 'gothrider'], 'The Gothic cavalry is back from foraging! It charges!'), w(122, ['goth', 'goth', 'goth', 'shield'], null, 'houses'), w(138, ['chief', ...rep(4, 'goth'), 'shield', 'warrior', 'gothwagon'], 'The Goths charge from their wagons!'),
       w(156, rep(3, 'gothrider'), null), w(166, ['gothwagon']), w(172, ['goth', 'goth', 'goth', 'warrior'], null, 'houses'), w(190, ['chief', ...rep(5, 'goth'), 'shield', 'shield', 'gothwagon', 'gothwagon'], 'The final attack!'), w(194, rep(3, 'gothrider'), 'The Gothic cavalry charges again!')] },
-  { id: 'catalaunian', name: 'The Catalaunian Plains', year: 'AD 451', enemy: 'Attila and the Huns', theme: 'catalaunian', start: 475, cols: 8, rows: 11, uphill: 4, counters: true,
+  { id: 'catalaunian', name: 'The Catalaunian Plains', year: 'AD 451', enemy: 'Attila and the Huns', theme: 'catalaunian', start: 475, cols: 8, rows: 11, uphill: 4, counters: true, shotMul: 1.1,
     volleys: { from: 70, every: 30, warn: 2.5, rows: 3, dmg: 160, first: 'Hunnic arrows darken the sky! They will fall on the marked rows: move your soldiers out!', again: 'Another storm of Hunnic arrows! Get out of the marked rows!' },
     events: [{ t: 130, fury: 30, text: 'King Theodoric has fallen! The Visigoths fight on in fury!' }],
     twist: 'Five soldiers, each with one job: two Roman, two Visigoth, and the Alans. Archers do double damage to the Hunnic horsemen; the testudo holds a lane under their arrows (they do a tenth of their damage to it); Visigothic warbands do double damage to the Ostrogoth foot soldiers; Visigothic horsemen ride out at Huns who keep their distance and do double damage to riders; Alan horse archers shoot into three lanes at once, double against riders. Each does only half to the rest: the mark on a card shows what it is strong against. The armies fight over a ridge, where the enemy slows on the last four rows; Hunnic arrow storms fall on marked rows. Halfway through, King Theodoric falls and his Visigoths fight on in fury. In the last wave Attila himself attacks.',
@@ -2477,7 +2477,7 @@ function update(dt) {
         // shoot at the closest threat, up the field or (on two fronts) down it; with nobody in reach, at the wall
         const target = inReach.sort((a, b) => Math.abs(a.y - u.row - 0.5) - Math.abs(b.y - u.row - 0.5))[0], down = !!target && below(target) && !above(target)
         u.cd = U.reload * (blessed ? AUGUR.reload : 1); u.anim = 0.35
-        for (const l of lanes) G.shots.push({ ty: target?.y, src: u.type, splash: U.splash, lob: U.lob, lane: l, from: u.lane, dir: down ? 1 : -1, y: u.row + (down ? 0.8 : 0.45), y0: u.row + (down ? 0.8 : 0.45), kind: U.kind ?? (U.pierce ? 'bolt' : u.type === 'slinger' ? 'stone' : 'pilum'), fire: U.fire, heavy: U.heavy, pierce: U.pierce === true ? 99 : U.pierce || 0, grapple: U.grapple, dmg: U.dmg * pow, breaks: U.breaks, speed: U.pierce ? 9 : u.type === 'slinger' ? 7 : 6, end: down ? u.row + 0.5 + U.range + 0.3 : u.row + 0.5 - U.range - 0.3, x0: (Math.random() - 0.5) * 0.1 })
+        for (const l of lanes) G.shots.push({ ty: target?.y, src: u.type, splash: U.splash, lob: U.lob, lane: l, from: u.lane, dir: down ? 1 : -1, y: u.row + (down ? 0.8 : 0.45), y0: u.row + (down ? 0.8 : 0.45), kind: U.kind ?? (U.pierce ? 'bolt' : u.type === 'slinger' ? 'stone' : 'pilum'), fire: U.fire, heavy: U.heavy, pierce: U.pierce === true ? 99 : U.pierce || 0, grapple: U.grapple, dmg: U.dmg * pow * (LEVEL.shotMul ?? 1), breaks: U.breaks, speed: U.pierce ? 9 : u.type === 'slinger' ? 7 : 6, end: down ? u.row + 0.5 + U.range + 0.3 : u.row + 0.5 - U.range - 0.3, x0: (Math.random() - 0.5) * 0.1 })
         U.kind === 'arrow' ? sfx.bow() : u.type === 'slinger' ? sfx.sling() : sfx.throw()
       }
     }
@@ -4622,7 +4622,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 4 Dec, 22:15</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 4 Dec, 22:38</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
