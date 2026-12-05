@@ -803,14 +803,39 @@ const DRAW_UNIT = {
     drawEques(c, { state: u.anim > 0 ? 'charge' : 'ready', y: 0 }, T)
     c.fillStyle = '#8e2b22'; c.beginPath(); c.arc(-14, -30, 7, 0, TAU); c.fill(); c.strokeStyle = '#f0c24a'; c.lineWidth = 1.3; c.beginPath(); c.moveTo(-17, -33); c.lineTo(-11, -27); c.moveTo(-11, -33); c.lineTo(-17, -27); c.moveTo(-14, -35); c.lineTo(-14, -25); c.stroke(); c.beginPath(); c.arc(-12.8, -33.3, 1.5, -Math.PI / 2, Math.PI / 2); c.stroke()   // a round shield with the Chi-Rho
   },
-  alan(c, u, T) {   // an Alan horse archer: a rider in a pointed cap with a bow drawn
-    drawEques(c, { state: 'ready', y: 0 }, T)
-    c.fillStyle = '#7a5a3a'; c.beginPath(); c.moveTo(-5, -58); c.lineTo(0, -70); c.lineTo(5, -58); c.fill()   // the pointed cap
-    c.strokeStyle = '#5a3a22'; c.lineWidth = 2; c.beginPath(); c.arc(12, -40, 10, -1.2, 1.2); c.stroke(); line(c, 12 + 10 * Math.cos(-1.2), -40 + 10 * Math.sin(-1.2), 12 + 10 * Math.cos(1.2), -40 + 10 * Math.sin(1.2), '#d8cfc0', 0.8)   // the bow
+  alan(c, u, T) {   // an Alan horse archer: dark bay horse, red-brown coat, tall fur-trimmed steppe cap, bow drawn with an arrow nocked, a quiver
+    const g = Math.sin((T ?? 0) * 6) * 0.6
+    shadow(c, 13, 4)
+    line(c, -5, -14, -5 + g, -1, '#2a1a10', 3.6); line(c, 5, -14, 5 - g, -1, '#2a1a10', 3.6)   // legs
+    c.fillStyle = '#4a2c18'; c.beginPath(); c.ellipse(0, -20, 10, 13, 0, 0, TAU); c.fill()   // the dark bay horse
+    line(c, 0, -8, 0, 2, '#1e120a', 3)   // its black tail
+    c.fillStyle = '#9a4a2a'; c.beginPath(); c.moveTo(-8, -42); c.lineTo(8, -42); c.lineTo(11, -24); c.lineTo(-11, -24); c.fill()   // the long red-brown coat
+    c.fillStyle = '#6a3a1e'; c.fillRect(-8, -30, 16, 3)   // belt
+    c.fillStyle = '#5a3a22'; c.fillRect(7, -50, 5, 18); c.fillStyle = '#d8cfc0'; for (const x of [8, 9.5, 11]) c.fillRect(x, -54, 1, 5)   // the quiver, arrows showing
+    c.fillStyle = SKIN; c.beginPath(); c.arc(0, -47, 6, 0, TAU); c.fill()
+    c.fillStyle = '#c9a26a'; c.fillRect(-7, -52, 14, 3.5)   // the fur trim
+    c.fillStyle = '#7a3a2a'; c.beginPath(); c.moveTo(-6, -52); c.quadraticCurveTo(-2, -66, 3, -70); c.quadraticCurveTo(3, -60, 6, -52); c.fill()   // the tall pointed cap
+    c.strokeStyle = '#4a2a14'; c.lineWidth = 2.4; c.beginPath(); c.arc(0, -36, 15, Math.PI * 1.15, Math.PI * 1.85); c.stroke()   // the bow, held up across him
+    line(c, 15 * Math.cos(Math.PI * 1.15), -36 + 15 * Math.sin(Math.PI * 1.15), 0, -31, '#e8e0d0', 0.9); line(c, 15 * Math.cos(Math.PI * 1.85), -36 + 15 * Math.sin(Math.PI * 1.85), 0, -31, '#e8e0d0', 0.9)   // its string, drawn back
+    line(c, 0, -31, 0, -58, '#6b4a2b', 1.4); c.fillStyle = '#cfd4d8'; c.beginPath(); c.moveTo(0, -61); c.lineTo(-2, -56); c.lineTo(2, -56); c.fill()   // the arrow, nocked
   },
-  gothhorse(c, u, T) {   // a Visigothic horseman: an eques with long hair and a round painted shield
-    drawEques(c, { state: u.anim > 0 ? 'charge' : 'ready', y: 0 }, T)
-    c.fillStyle = '#2f5a8a'; c.beginPath(); c.arc(-14, -30, 7.5, 0, TAU); c.fill(); c.strokeStyle = '#e0b84a'; c.lineWidth = 1.4; c.stroke(); c.fillStyle = '#e0b84a'; c.beginPath(); c.arc(-14, -30, 2, 0, TAU); c.fill()   // the round shield
+  gothhorse(c, u, T) {   // a Visigothic horseman: light grey horse, mail shirt, long fair hair under a conical helmet, a big blue shield and a lance with a red pennant
+    const g = u.anim > 0 ? Math.sin((T ?? 0) * 16) : 0
+    shadow(c, 13, 4)
+    line(c, -5, -14, -5 + g * 2, -1, '#7a7a74', 3.6); line(c, 5, -14, 5 - g * 2, -1, '#7a7a74', 3.6)
+    c.fillStyle = '#c8c8c0'; c.beginPath(); c.ellipse(0, -20, 10, 13, 0, 0, TAU); c.fill()   // the light grey horse
+    c.fillStyle = 'rgba(110, 110, 104, .4)'; for (const [x, y] of [[-4, -24], [3, -18], [-2, -13], [5, -26]]) { c.beginPath(); c.arc(x, y, 2, 0, TAU); c.fill() }   // dapples
+    line(c, 0, -8, g * 2, 2, '#e8e8e0', 3)
+    c.fillStyle = '#8d939a'; c.beginPath(); c.moveTo(-8, -41); c.lineTo(8, -41); c.lineTo(10, -24); c.lineTo(-10, -24); c.fill()   // mail shirt
+    c.fillStyle = '#6d737a'; for (let y = -39; y < -26; y += 3) for (let x = -7 + (y % 2 ? 1.5 : 0); x < 8; x += 3) c.fillRect(x, y, 1.1, 1.1)
+    c.fillStyle = '#d9b25a'; c.fillRect(-7, -48, 14, 12)   // long fair hair down his back
+    c.fillStyle = SKIN; c.beginPath(); c.arc(0, -48, 6, 0, TAU); c.fill()
+    c.fillStyle = '#9aa3aa'; c.beginPath(); c.moveTo(-6.5, -50); c.lineTo(0, -60); c.lineTo(6.5, -50); c.closePath(); c.fill(); line(c, 0, -50, 0, -45, '#9aa3aa', 1.6)   // conical helmet with a nose guard
+    line(c, 10, -30, 16, -82, '#6b4a2b', 2.2); line(c, 15.6, -78, 16.3, -88, '#cfd4d8', 1.8)   // the lance
+    c.fillStyle = '#b8322a'; c.beginPath(); c.moveTo(15.6, -76); c.lineTo(26, -73 + Math.sin((T ?? 0) * 6) * 1.5); c.lineTo(15.3, -70); c.fill()   // its pennant
+    c.fillStyle = '#2f5a8a'; c.beginPath(); c.arc(-11, -32, 10, 0, TAU); c.fill(); c.strokeStyle = '#e0b84a'; c.lineWidth = 1.6; c.stroke()   // the big round shield
+    c.strokeStyle = 'rgba(224, 184, 74, .8)'; c.lineWidth = 1.2; for (let a = 0; a < 6; a++) { c.beginPath(); c.moveTo(-11, -32); c.lineTo(-11 + Math.cos(a * Math.PI / 3) * 9, -32 + Math.sin(a * Math.PI / 3) * 9); c.stroke() }   // painted spokes
+    c.fillStyle = '#e0b84a'; c.beginPath(); c.arc(-11, -32, 2.4, 0, TAU); c.fill()
   },
   gothband(c, u, T) {   // the card: three Visigothic warriors
     for (const [x, y] of [[13, -4], [-13, -4], [0, 3]]) { c.save(); c.translate(x, y); c.scale(0.62, 0.62); DRAW_UNIT.foederati(c, u, T); c.restore() }
