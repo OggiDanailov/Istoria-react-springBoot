@@ -392,7 +392,7 @@ const LEVELS = [
     waves: [w(26, ['goth']), w(42, ['goth', 'goth'], null, 'houses'), w(58, ['goth', 'warrior', 'goth', 'gothwagon']), w(74, ['goth', 'goth', 'shield'], null, 'houses'), w(90, ['goth', 'goth', 'warrior', 'gothwagon']),
       w(106, ['gothrider', 'gothrider'], 'The Gothic cavalry is back from foraging! It charges!'), w(122, ['goth', 'goth', 'goth', 'shield'], null, 'houses'), w(138, ['chief', ...rep(4, 'goth'), 'shield', 'warrior', 'gothwagon'], 'The Goths charge from their wagons!'),
       w(156, rep(3, 'gothrider'), null), w(166, ['gothwagon']), w(172, ['goth', 'goth', 'goth', 'warrior'], null, 'houses'), w(190, ['chief', ...rep(5, 'goth'), 'shield', 'shield', 'gothwagon', 'gothwagon'], 'The final attack!'), w(194, rep(3, 'gothrider'), 'The Gothic cavalry charges again!')] },
-  { id: 'catalaunian', name: 'The Catalaunian Plains', year: 'AD 451', enemy: 'Attila and the Huns', theme: 'catalaunian', start: 475, cols: 8, rows: 11, uphill: 4, counters: true, shotMul: 1.1,
+  { id: 'catalaunian', name: 'The Catalaunian Plains', year: 'AD 451', enemy: 'Attila and the Huns', theme: 'catalaunian', start: 475, cols: 8, rows: 11, uphill: 4, counters: true, shotMul: 1.1, rechargeMul: 0.5,
     volleys: { from: 70, every: 30, warn: 2.5, rows: 3, dmg: 160, first: 'Hunnic arrows darken the sky! They will fall on the marked rows: move your soldiers out!', again: 'Another storm of Hunnic arrows! Get out of the marked rows!' },
     events: [{ t: 130, fury: 30, text: 'King Theodoric has fallen! The Visigoths fight on in fury!' }],
     twist: 'Five soldiers, each with one job: two Roman, two Visigoth, and the Alans. Archers do double damage to the Hunnic horsemen; the testudo holds a lane under their arrows (they do a tenth of their damage to it); Visigothic warbands do double damage to the Ostrogoth foot soldiers; Visigothic horsemen ride out at Huns who keep their distance and do double damage to riders; Alan horse archers shoot into three lanes at once, double against riders. Each does only half to the rest: the mark on a card shows what it is strong against. The armies fight over a ridge, where the enemy slows on the last four rows; Hunnic arrow storms fall on marked rows. Halfway through, King Theodoric falls and his Visigoths fight on in fury. In the last wave Attila himself attacks.',
@@ -2059,7 +2059,7 @@ function place(type, lane, row) {
     G.vets[type]--
   } else {
     if (G.rations < U.cost || G.cool[type] > 0) { sfx.deny(); return false }
-    G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge
+    G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge * (LEVEL.rechargeMul ?? 1)
   }
   G.units.push({ type, lane, row, hp: U.hp, max: U.hp, cd: U.grain ? 5 : 0.4, anim: 0, hurt: 0, armed: false, arm: U.armTime ?? 0, aiming: false, fighting: false })
   for (let i = 0; i < 6; i++) G.fx.push({ kind: 'dust', x: lx(lane) + (Math.random() - 0.5) * cell * 0.6, y: ry(row + 0.82), vx: (Math.random() - 0.5) * 30, vy: -Math.random() * 20, t: 0.5 })
@@ -2081,7 +2081,7 @@ function placeCohort(type, lane, row) {
   if (c == null) { sfx.deny(); announce(type === 'legio' ? (wide === 2 ? 'A legion needs four free squares: two side by side, two deep.' : 'A legion needs six free squares: three side by side, two deep.') : type === 'clubband' ? 'The club-men need three free squares side by side.' : type === 'gothband' ? 'The warband needs three free squares side by side.' : type === 'legion' ? 'A Legion needs three free squares side by side.' : 'A cohort needs three free squares side by side.'); return false }
   const lanes = span(c)
   if (G.phase === 'deploy' || LEVEL.reinforce) { if (!(G.vets[type] > 0)) { sfx.deny(); return false } G.vets[type]-- }
-  else { if (G.rations < U.cost || G.cool[type] > 0) { sfx.deny(); return false } G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge }
+  else { if (G.rations < U.cost || G.cool[type] > 0) { sfx.deny(); return false } G.rations -= U.cost; G.cool[type] = LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge * (LEVEL.rechargeMul ?? 1) }
   const G2 = UNITS[U.group], band = ++G.ids   // the three move together from now on
   for (const r of rows) for (const l of lanes) {
     G.units.push({ band, type: U.group, lane: l, row: r, hp: U.hp, max: U.hp, cd: 0.4, anim: 0, hurt: 0, armed: false, arm: 0, aiming: false, fighting: false, cohort: l === c && r === rows[0] ? 'standard' : true })
@@ -3318,13 +3318,13 @@ const setText = (el, t) => { t = String(t); if (el.textContent !== t) el.textCon
 function syncTray() {
   for (const b of tray.children) {
     const type = b.dataset.type, U = UNITS[type]
-    const key = G.phase === 'deploy' || LEVEL.reinforce ? `d${G.vets[type]}${G.selected === type}` : `${G.rations < U.cost}${G.selected === type}${Math.ceil(G.cool[type] / U.recharge * 50)}`
+    const key = G.phase === 'deploy' || LEVEL.reinforce ? `d${G.vets[type]}${G.selected === type}` : `${G.rations < U.cost}${G.selected === type}${Math.ceil(G.cool[type] / (LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge * (LEVEL.rechargeMul ?? 1)) * 50)}`
     if (b._key === key) continue
     b._key = key
     if (G.phase === 'deploy' || LEVEL.reinforce) { b.querySelector('.n').textContent = G.vets[type] ?? 0; b.classList.toggle('poor', !G.vets[type]); b.classList.toggle('selected', G.selected === type); continue }
     b.classList.toggle('poor', G.rations < U.cost)
     b.classList.toggle('selected', G.selected === type)
-    b.querySelector('.cool').style.height = (Math.ceil(G.cool[type] / U.recharge * 50) * 2) + '%'
+    b.querySelector('.cool').style.height = (Math.ceil(G.cool[type] / (LEVEL.recharge?.[type] ?? LEVEL.rechargeAll ?? U.recharge * (LEVEL.rechargeMul ?? 1)) * 50) * 2) + '%'
   }
   const key = `${G.dismiss}${G.hasMedicus}${G.medicus}${Math.ceil(G.medicusWait)}${G.heal}${G.hasAugur}${G.augur}${Math.ceil(G.blessUntil - G.t)}`
   if (syncTray.key === key) return
@@ -4622,7 +4622,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 4 Dec, 22:38</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 4 Dec, 22:49</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
