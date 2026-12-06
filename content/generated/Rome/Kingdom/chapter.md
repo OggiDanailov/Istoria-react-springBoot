@@ -1,5 +1,17 @@
 # The Roman Kingdom (*Regnum Romanum*)
 
+## Why Rome Still Matters {#why-rome-matters}
+
+Rome is not just a story about the past. Over some twelve hundred years, a small town on the Tiber grew into an empire that stretched from Britain to the Euphrates, ringed the whole Mediterranean, which Romans called "our sea" (*mare nostrum*), and ruled tens of millions of people. Much of the world we live in was shaped there.
+
+Start with words. Latin, the language of Rome, became Italian, French, Spanish, Portuguese and Romanian. More than half of all English words come from Latin, directly or through French, and the alphabet you are reading is the Roman one. Bulgarian also borrowed many Latin words, and the lands of today's Bulgaria were themselves Roman provinces for centuries: Sofia grew from the Roman town of Serdica.
+
+Then law and government. Roman law, collected in the 6th century under the emperor Justinian, became the basis of the legal systems of most of continental Europe and Latin America. The Roman Republic (*res publica*, "the public thing") gave us words like *senate*, *veto* and *citizen*. The founders of the United States studied it closely: the American Senate takes its name from the Roman one, Congress meets in the Capitol, named after Rome's Capitoline Hill, and the Federalist Papers, which argued for the new constitution, were signed with the Roman name Publius.
+
+Rome also built the roads and cities on which Europe grew. London, Paris, Vienna and Cologne began or grew as Roman towns. Christianity spread across the empire and made Rome the seat of the popes. Even the calendar is Roman: July and August are named after Julius Caesar and Augustus.
+
+Yet nothing in Rome's beginnings suggested any of this. Around 750 BC it was a handful of huts on a few hills by a river, no grander than its neighbours, and surrounded by stronger peoples: Etruscans, Latins, Sabines and Greeks. How did those villages become the centre of the Mediterranean world? That is the story of this book, and it starts with the hills themselves.
+
 ## A City Built From Villages {#origins}
 
 Long before any king (*rex*), the site of Rome (*Roma*) had real advantages. A ford let travellers cross the Tiber River (*Tiberis*) in central Italy (*Italia*), and a cluster of steep, easily defended hills (*colles*, *montes*) rose from a wide, fertile plain.
