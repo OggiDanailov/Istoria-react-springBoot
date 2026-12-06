@@ -5108,7 +5108,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 5 Dec, 22:17</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 5 Dec, 22:20</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -6811,8 +6811,8 @@ function empireMap(year, since, { all = false, zoom = false } = {}) {
   art += `<text x="${(rx + (italy ? 6 : -4)).toFixed(1)}" y="${(ry - (italy ? 4 : 3)).toFixed(1)}" text-anchor="${italy ? 'start' : 'end'}">${LANG === 'bg' ? 'Рим' : 'Rome'}</text>`   // on the big map to the left, clear of Illyria
   return { svg: `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${LANG === 'bg' ? 'Карта на римската територия' : 'Map of Roman territory'}">${art}</svg>`, fresh: held.filter(isNew) }
 }
-const freshText = fresh => fresh.length ? `${LANG === 'bg' ? 'Ново' : 'New'}: ${fresh.map(r => `<b>${esc(regionName(r))}</b> (${yearText(r.from)})`).join(', ')}` : (LANG === 'bg' ? 'Без нови земи.' : 'No new lands.')
-const worldKey = () => `<div class="world-key"><span><i style="background:#d58c84"></i>${LANG === 'bg' ? 'римска земя' : 'Roman land'}</span><span><i style="background:#e0a63a"></i>${LANG === 'bg' ? 'ново в тази глава' : 'new in this chapter'}</span></div>`
+const freshText = fresh => fresh.length ? `${LANG === 'bg' ? 'Спечелено в тази глава' : 'Won in this chapter'}: ${fresh.map(r => `<b>${esc(regionName(r))}</b> (${yearText(r.from)})`).join(', ')}` : (LANG === 'bg' ? 'В тази глава няма спечелени земи.' : 'No land won in this chapter.')
+const worldKey = () => `<div class="world-key"><span><i style="background:#d58c84"></i>${LANG === 'bg' ? 'вече римска' : 'already Roman'}</span><span><i style="background:#e0a63a"></i>${LANG === 'bg' ? 'спечелена в тази глава' : 'won in this chapter'}</span></div>`
 // at the end of each chapter's chronicle: Rome after this chapter
 function empireEnd() {
   const i = CHAPTERS.indexOf(CH), y = chapterYear(CH)
