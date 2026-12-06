@@ -36,27 +36,26 @@
         0
       ],
       "difficulty": 2,
-      "textReference": "#servius-tullius",
+      "textReference": "#village-to-city",
       "explanation": "Император Клавдий направил това отъждествяване през I в. сл.н.е. Историкът Момилиано предупреждава, че Мастарна толкова се различава от традиционния Сервий, че е по-добре двамата да се разглеждат поотделно.",
       "sourceQuote": "The emperor Claudius, in the first century AD, identified Servius with Mastarna, an Etruscan adventurer who became king of Rome.",
       "reviewFlags": []
     },
     {
-      "question": "Кой сабински цар делял трона с Ромул, след като римляни и сабини се обединили?",
+      "question": "Какво бил *Asylum*, който според традицията отворил Ромул?",
       "options": [
-        "Нума Помпилий",
-        "Тит Таций",
-        "Ларс Порсена",
-        "Амулий",
-        "Анк Марций"
+        "Затвор за враговете му",
+        "Светилище за пришълци от всякакъв род, за да напълни града си с хора",
+        "Болница за ранени войници",
+        "Първото място за събрания на Сената"
       ],
       "correctAnswers": [
         1
       ],
       "difficulty": 2,
-      "textReference": "#romulus-the-king",
-      "explanation": "След като двата народа се обединили, сабинският цар Тит Таций управлявал заедно с Ромул. Съюзът последвал войната заради отвлечените сабинки.",
-      "sourceQuote": "The two peoples then united, and the Sabine king Titus Tatius shared the throne with Romulus.",
+      "textReference": "#romulus-and-remus",
+      "explanation": "Ромул приемал в *Asylum* пришълци от всякакъв род, дори избягали роби, за да напълни новия си град.",
+      "sourceQuote": "He opened a sanctuary, the *Asylum*, to newcomers of every kind, even runaway slaves, to fill his city with people.",
       "reviewFlags": []
     },
     {
@@ -91,7 +90,7 @@
         4
       ],
       "difficulty": 2,
-      "textReference": "#numa-tullus-ancus",
+      "textReference": "#village-to-city",
       "explanation": "Нума учредил весталките и създал длъжността върховен жрец. Той бил сабин, избран заради справедливостта и благочестието си.",
       "sourceQuote": "He also founded the Vestal Virgins and created the office of chief priest.",
       "reviewFlags": []
@@ -127,7 +126,7 @@
         3
       ],
       "difficulty": 2,
-      "textReference": "#servius-tullius",
+      "textReference": "#village-to-city",
       "explanation": "Петте имуществени класа на Сервий образували събрание, в което тежестта била на страната на богатите. По-късно обаче се говорело, че той облагодетелствал бедните за сметка на знатните.",
       "sourceQuote": "These classes became the basis of a new voting assembly, organised so that the rich had the most influence.",
       "reviewFlags": []
@@ -151,39 +150,37 @@
       "reviewFlags": []
     },
     {
-      "question": "Син на кой по-ранен цар бил Тарквиний Горди?",
+      "question": "Каква власт имал Сенатът над царя?",
       "options": [
-        "Тул Хостилий",
-        "Тарквиний Приск",
-        "Сервий Тулий",
-        "Нума Помпилий",
-        "Анк Марций"
+        "Никаква: при царете той не съществувал",
+        "Можел да го съветва, но рядко да го спре, макар че царят не можел да обяви война без одобрението му",
+        "Можел да го свали по всяко време",
+        "Сам избирал наследника му, без народа"
       ],
       "correctAnswers": [
         1
       ],
       "difficulty": 2,
-      "textReference": "#tarquin-the-proud",
-      "explanation": "Тарквиний Горди бил син на Тарквиний Приск, а Сервий Тулий му бил тъст. Според традицията той управлявал 25 години.",
-      "sourceQuote": "He was the son of the earlier king Tarquinius Priscus, and according to tradition he ruled for 25 years.",
+      "textReference": "#how-kings-ruled",
+      "explanation": "Сенатът съветвал царя, но той все пак имал нужда от одобрението му, за да обяви война.",
+      "sourceQuote": "The Senate could advise him but rarely stop him, though he could not declare war without its approval.",
       "reviewFlags": []
     },
     {
-      "question": "Тарквиний Приск добавил 100 нови членове в Сената. Колко станали те?",
+      "question": "Куриите гласували по единици, като всяка курия имала един глас. С коя съвременна система ги сравнява хрониката?",
       "options": [
-        "250",
-        "100",
-        "150",
-        "300",
-        "200"
+        "Британската Камара на лордовете",
+        "Избирателната колегия в САЩ",
+        "Национален референдум",
+        "Съвета за сигурност на ООН"
       ],
       "correctAnswers": [
-        4
+        1
       ],
       "difficulty": 2,
-      "textReference": "#tarquinius-priscus",
-      "explanation": "Допълнителните 100 членове увеличили Сената до 200. Според преданието Тарквиний удвоил и размера на Рим с войни срещу сабините и етруските.",
-      "sourceQuote": "He added 100 new members to the Senate, raising it to 200.",
+      "textReference": "#how-kings-ruled",
+      "explanation": "Както при Избирателната колегия в САЩ, важно било колко единици е спечелила всяка страна, а не колко граждани са гласували за нея.",
+      "sourceQuote": "It worked rather like the Electoral College that chooses the American president today",
       "reviewFlags": []
     }
   ]

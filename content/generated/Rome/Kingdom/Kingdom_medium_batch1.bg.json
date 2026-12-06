@@ -42,21 +42,20 @@
       "reviewFlags": []
     },
     {
-      "question": "След като Ромул изчезнал в буря, уважаван благородник твърдял, че Ромул му се явил във видение като кой бог?",
+      "question": "След като Ромул изчезнал по време на буря, като кой бог го почитали по-късно римляните?",
       "options": [
-        "Янус",
-        "Сатурн",
         "Марс",
-        "Юпитер",
-        "Квирин"
+        "Янус",
+        "Квирин",
+        "Юпитер"
       ],
       "correctAnswers": [
-        4
+        2
       ],
       "difficulty": 2,
-      "textReference": "#romulus-the-king",
-      "explanation": "Благородникът казал, че Ромул му се явил като бог Квирин. Други шепнели, че благородниците убили царя и скрили частите от тялото му.",
-      "sourceQuote": "But one respected nobleman claimed Romulus had appeared to him in a vision as the god Quirinus.",
+      "textReference": "#romulus-and-remus",
+      "explanation": "По-късно римляните почитали изчезналия Ромул като бог Квирин.",
+      "sourceQuote": "After a long reign Romulus vanished in a storm, and Romans later worshipped him as the god Quirinus.",
       "reviewFlags": []
     },
     {
@@ -96,39 +95,37 @@
       "reviewFlags": []
     },
     {
-      "question": "Според Ливий как загинал войнственият цар Тул Хостилий?",
+      "question": "Защо историците се съмняват в много от разказите за римските царе?",
       "options": [
-        "Паднал в битка срещу Алба Лонга",
-        "Изчезнал в буря по време на преглед на войската",
-        "Юпитер изгорил него и дома му с мълния",
-        "Удавил се, докато пресичал Тибър",
-        "Убил го син на Анк"
+        "Записани са векове по-късно, по устни предания, семейни истории и дори пиеси",
+        "Царете забранявали да се пише за тях",
+        "Всички разкази идват от враговете етруски",
+        "Археологията е доказала, че в Рим никога не е имало царе"
       ],
       "correctAnswers": [
-        2
+        0
       ],
       "difficulty": 2,
-      "textReference": "#numa-tullus-ancus",
-      "explanation": "Тул презирал боговете. Когато най-сетне на смъртния си одър помолил Юпитер за помощ, богът го поразил с мълния след 32-годишно управление.",
-      "sourceQuote": "According to Livy, when the dying king finally begged Jupiter for help, the god burned him and his house with lightning.",
+      "textReference": "#how-reliable",
+      "explanation": "Първата история на Рим се появила около три века след царете, а по-късните автори запълвали празнините с разкази, които учели на римски добродетели.",
+      "sourceQuote": "Writers like him relied on oral tradition, family stories and even plays, and they filled the gaps with tales that taught Roman virtues",
       "reviewFlags": []
     },
     {
-      "question": "Кой цар осиновил преселника Тарквиний Приск?",
+      "question": "Коя дума, която и днес използваме за встъпването на президент в длъжност, идва от церемонията на авгура за новия цар?",
       "options": [
-        "Тул Хостилий",
-        "Ромул",
-        "Анк Марций",
-        "Нума Помпилий",
-        "Сервий Тулий"
+        "Избор",
+        "Инаугурация",
+        "Коронация",
+        "Сенат"
       ],
       "correctAnswers": [
-        2
+        1
       ],
       "difficulty": 2,
-      "textReference": "#tarquinius-priscus",
-      "explanation": "След като се заселил в Рим, Тарквиний спечелил благоразположението на цар Анк Марций, който го осиновил. По-късно той станал петият цар на Рим.",
-      "sourceQuote": "After settling in Rome he won the favour of King Ancus Marcius, who adopted him as a son.",
+      "textReference": "#how-kings-ruled",
+      "explanation": "Церемонията на авгура се наричала *inauguratio* – оттам идва думата „инаугурация“.",
+      "sourceQuote": "a ceremony called the *inauguratio*; we still speak of a president's inauguration",
       "reviewFlags": []
     },
     {
@@ -144,7 +141,7 @@
         1
       ],
       "difficulty": 2,
-      "textReference": "#tarquin-the-proud",
+      "textReference": "#birth-of-the-republic",
       "explanation": "Тарквиний Горди довършил големия храм на Юпитер на Капитолийския хълм. Той бил енергичен владетел, превърнал Рим във водещата сила сред латинските градове.",
       "sourceQuote": "He finished the great temple of Jupiter on the Capitoline Hill.",
       "reviewFlags": []

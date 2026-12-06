@@ -22,11 +22,11 @@
           "reviewFlags": []
         },
         {
-          "label": "Numa adds January and February",
-          "when": "Under Numa, 2nd king",
-          "year": -700,
-          "fact": "Legend credits the peaceful Sabine king Numa Pompilius with creating a twelve-month calendar.",
-          "sectionId": "numa-tullus-ancus",
+          "label": "Etruscan kings make Rome a real city",
+          "when": "6th century BC",
+          "year": -580,
+          "fact": "A great drain dried the valley between the hills and the Forum became a paved public square.",
+          "sectionId": "village-to-city",
           "reviewFlags": []
         },
         {
@@ -48,55 +48,47 @@
       ]
     },
     {
-      "name": "The Seven Kings",
-      "blurb": "Put the reigns of Rome's traditional kings in order.",
+      "name": "From Huts to Republic",
+      "blurb": "How a village became a city-state, as archaeology and the sources show.",
       "events": [
         {
-          "label": "Romans seize the Sabine women",
-          "when": "Under Romulus, 1st king",
-          "year": -740,
-          "fact": "The war that followed ended when the captured women threw themselves between the armies.",
-          "sectionId": "romulus-the-king",
+          "label": "Huts stand on the Palatine",
+          "when": "8th century BC",
+          "year": -750,
+          "fact": "Archaeologists have found traces of huts on the Palatine Hill from this time.",
+          "sectionId": "origins",
           "reviewFlags": []
         },
         {
-          "label": "Numa closes the doors of Janus",
-          "when": "Under Numa, 2nd king",
-          "year": -700,
-          "fact": "Closing the temple of Janus, a god of beginnings, showed that Rome was at peace.",
-          "sectionId": "numa-tullus-ancus",
-          "reviewFlags": []
-        },
-        {
-          "label": "Tullus destroys Alba Longa",
-          "when": "Under Tullus Hostilius, 3rd king",
-          "year": -660,
-          "fact": "The warlike king moved the people of this Latin town, Romulus's legendary birthplace, to Rome.",
-          "sectionId": "numa-tullus-ancus",
-          "reviewFlags": []
-        },
-        {
-          "label": "Ancus founds the port of Ostia",
-          "when": "Under Ancus Marcius, 4th king",
-          "year": -630,
-          "fact": "Numa's grandson founded Ostia at the mouth of the Tiber.",
-          "sectionId": "numa-tullus-ancus",
-          "reviewFlags": []
-        },
-        {
-          "label": "Work begins on the Great Sewer",
-          "when": "Under Tarquinius Priscus, 5th king",
+          "label": "Rome is rebuilt around a paved Forum",
+          "when": "Around 600 BC",
           "year": -600,
-          "fact": "The Cloaca Maxima drained marshy ground between the hills, making room for the Roman Forum.",
-          "sectionId": "tarquinius-priscus",
+          "fact": "The Forum was drained and paved, houses got tiled roofs and the Regia, the \"king's house\", stood in the Forum.",
+          "sectionId": "how-reliable",
           "reviewFlags": []
         },
         {
-          "label": "Rome holds its first census",
-          "when": "Under Servius Tullius, 6th king",
-          "year": -560,
-          "fact": "Servius sorted citizens into five classes by wealth, giving the rich the most voting influence.",
-          "sectionId": "servius-tullius",
+          "label": "Rome counts its citizens in a first census",
+          "when": "6th century BC (tradition)",
+          "year": -550,
+          "fact": "Citizens were sorted into five classes by wealth, which decided their place in the army and the weight of their vote.",
+          "sectionId": "village-to-city",
+          "reviewFlags": []
+        },
+        {
+          "label": "Two consuls replace the king",
+          "when": "509 BC",
+          "year": -509,
+          "fact": "After the revolt against Tarquin the Proud, Rome elected two consuls each year: the Republic began.",
+          "sectionId": "birth-of-the-republic",
+          "reviewFlags": []
+        },
+        {
+          "label": "Livy writes his history of Rome",
+          "when": "Under Augustus, about 25 BC",
+          "year": -25,
+          "fact": "The fullest account of the kings was written nearly 500 years after the last of them.",
+          "sectionId": "how-reliable",
           "reviewFlags": []
         }
       ]
@@ -130,11 +122,11 @@
           "reviewFlags": []
         },
         {
-          "label": "Tarquin the Proud kills Servius",
-          "when": "End of the 6th king's 44-year reign",
-          "year": -534,
-          "fact": "Servius was murdered in a plot by his own daughter Tullia and her husband, the future last king.",
-          "sectionId": "servius-tullius",
+          "label": "An inscription in the Forum mentions a king",
+          "when": "6th century BC",
+          "year": -550,
+          "fact": "The inscription under the black stone called the Lapis Niger includes the word for \"king\".",
+          "sectionId": "how-reliable",
           "reviewFlags": []
         },
         {
@@ -166,7 +158,7 @@
           "when": "1st century AD",
           "year": 50,
           "fact": "The emperor Claudius identified the sixth king with Mastarna, an Etruscan adventurer who became king of Rome.",
-          "sectionId": "servius-tullius",
+          "sectionId": "village-to-city",
           "reviewFlags": []
         }
       ]
@@ -174,37 +166,37 @@
   ],
   "matchSets": [
     {
-      "name": "Kings and Their Deeds",
-      "blurb": "Match each traditional king of Rome to what he is remembered for.",
+      "name": "Then and Now",
+      "blurb": "Match each thing from royal Rome to its echo in today's world.",
       "pairs": [
         {
-          "name": "Romulus",
-          "match": "Chose 100 leading men, the fathers, as his advisers",
-          "sectionId": "romulus-the-king",
+          "name": "Fasces",
+          "match": "Still hang on the wall of the US House of Representatives",
+          "sectionId": "how-kings-ruled",
           "reviewFlags": []
         },
         {
-          "name": "Numa Pompilius",
-          "match": "Founded the Vestal Virgins and the office of chief priest",
-          "sectionId": "numa-tullus-ancus",
+          "name": "Voting by curiae",
+          "match": "Like the US Electoral College",
+          "sectionId": "how-kings-ruled",
           "reviewFlags": []
         },
         {
-          "name": "Tullus Hostilius",
-          "match": "Warlike king who destroyed Alba Longa",
-          "sectionId": "numa-tullus-ancus",
+          "name": "Inauguratio",
+          "match": "A president's inauguration",
+          "sectionId": "how-kings-ruled",
           "reviewFlags": []
         },
         {
-          "name": "Ancus Marcius",
-          "match": "Built Rome's first prison and founded a port at the Tiber's mouth",
-          "sectionId": "numa-tullus-ancus",
+          "name": "Census",
+          "match": "Every modern count of a country's people",
+          "sectionId": "village-to-city",
           "reviewFlags": []
         },
         {
-          "name": "Servius Tullius",
-          "match": "Held the first census and sorted citizens into five wealth classes",
-          "sectionId": "servius-tullius",
+          "name": "21 April",
+          "match": "Rome's birthday, still celebrated",
+          "sectionId": "romulus-and-remus",
           "reviewFlags": []
         }
       ]
@@ -240,7 +232,7 @@
         {
           "name": "Cloaca Maxima",
           "match": "The Great Sewer that drained marshy ground between the hills",
-          "sectionId": "tarquinius-priscus",
+          "sectionId": "village-to-city",
           "reviewFlags": []
         }
       ]
@@ -264,25 +256,25 @@
         {
           "name": "Patres",
           "match": "“Fathers”: Romulus’s first hundred advisers",
-          "sectionId": "romulus-the-king",
+          "sectionId": "romulus-and-remus",
           "reviewFlags": []
         },
         {
           "name": "Plebs",
           "match": "Rome’s common people",
-          "sectionId": "numa-tullus-ancus",
+          "sectionId": "village-to-city",
           "reviewFlags": []
         },
         {
           "name": "Mos maiorum",
           "match": "“The ways of the ancestors”",
-          "sectionId": "tarquin-the-proud",
+          "sectionId": "birth-of-the-republic",
           "reviewFlags": []
         },
         {
           "name": "Pontifex Maximus",
           "match": "The chief priest, an office created by Numa",
-          "sectionId": "numa-tullus-ancus",
+          "sectionId": "village-to-city",
           "reviewFlags": []
         }
       ]
@@ -315,38 +307,38 @@
           "reviewFlags": []
         },
         {
-          "claim": "After the war over the Sabine women, Romulus shared the throne with the Sabine king Titus Tatius.",
+          "claim": "Romulus opened a sanctuary, the Asylum, to newcomers of every kind.",
           "answer": true,
-          "why": "The two peoples united once the captured women threw themselves between the armies.",
-          "sectionId": "romulus-the-king",
+          "why": "He wanted to fill his new city with people, so he welcomed even runaway slaves.",
+          "sectionId": "romulus-and-remus",
           "reviewFlags": []
         },
         {
           "claim": "Romulus chose 300 leading men as his advisers.",
           "answer": false,
           "why": "He chose 100 men, the fathers; their descendants became the patricians, Rome's hereditary aristocracy.",
-          "sectionId": "romulus-the-king",
+          "sectionId": "romulus-and-remus",
           "reviewFlags": []
         },
         {
           "claim": "Numa Pompilius was remembered as Rome's most warlike king.",
           "answer": false,
           "why": "Numa's 43-year reign was remembered for peace and religion; the warlike king was Tullus Hostilius.",
-          "sectionId": "numa-tullus-ancus",
+          "sectionId": "village-to-city",
           "reviewFlags": []
         },
         {
-          "claim": "According to Livy, Jupiter burned Tullus Hostilius and his house with lightning.",
-          "answer": true,
-          "why": "The god struck when the dying king, long scornful of the gods, finally begged him for help.",
-          "sectionId": "numa-tullus-ancus",
+          "claim": "Historians can show that Romulus really founded Rome in 753 BC.",
+          "answer": false,
+          "why": "Most historians treat the founding story as myth; Rome grew slowly from hilltop villages.",
+          "sectionId": "romulus-and-remus",
           "reviewFlags": []
         },
         {
           "claim": "Ancus Marcius founded the port of Naples.",
           "answer": false,
           "why": "Ancus founded Ostia, a port at the mouth of the Tiber.",
-          "sectionId": "numa-tullus-ancus",
+          "sectionId": "village-to-city",
           "reviewFlags": []
         }
       ]
@@ -370,24 +362,24 @@
           "reviewFlags": []
         },
         {
-          "claim": "Tarquinius Priscus raised the Senate to 200 members.",
+          "claim": "Rome's great drain, the Cloaca Maxima, still carries water today.",
           "answer": true,
-          "why": "He added 100 new members to the Senate.",
-          "sectionId": "tarquinius-priscus",
+          "why": "Built to dry the marshy valley between the hills, it is still in use.",
+          "sectionId": "village-to-city",
           "reviewFlags": []
         },
         {
           "claim": "Servius Tullius sorted citizens into ten classes by wealth.",
           "answer": false,
           "why": "He sorted them into five classes, which became the basis of a new voting assembly.",
-          "sectionId": "servius-tullius",
+          "sectionId": "village-to-city",
           "reviewFlags": []
         },
         {
           "claim": "Tarquin the Proud finished the great temple of Jupiter on the Capitoline Hill.",
           "answer": true,
           "why": "Work began under his father Tarquinius Priscus, who did not live to finish it.",
-          "sectionId": "tarquin-the-proud",
+          "sectionId": "birth-of-the-republic",
           "reviewFlags": []
         },
         {
@@ -429,13 +421,13 @@
     },
     {
       "items": [
+        "Romulus",
+        "Remus",
         "Rhea Silvia",
-        "Titus Tatius",
-        "Numitor",
-        "Amulius"
+        "Lucretia"
       ],
-      "oddIndex": 1,
-      "why": "Rhea Silvia, Numitor and Amulius belong to the royal family of Alba Longa in the twins' legend; Titus Tatius was the Sabine king who shared Romulus's throne.",
+      "oddIndex": 3,
+      "why": "Three belong to the legend of Rome's founding; Lucretia belongs to the story of the kings' fall.",
       "sectionId": "romulus-and-remus",
       "reviewFlags": []
     },
@@ -460,30 +452,30 @@
       ],
       "oddIndex": 2,
       "why": "All four were kings of Rome. Tarquinius Priscus, Servius Tullius and Tarquin the Proud are remembered as Etruscan by birth or family; Numa was a Sabine.",
-      "sectionId": "numa-tullus-ancus",
+      "sectionId": "village-to-city",
       "reviewFlags": []
     },
     {
       "items": [
         "Cloaca Maxima",
-        "Temple of Diana",
         "Circus Maximus",
-        "Roman Forum"
+        "Roman Forum",
+        "The Asylum"
       ],
-      "oddIndex": 1,
-      "why": "Tarquinius Priscus built the Great Sewer, laid out the Circus Maximus and began the Forum; Servius Tullius built the Temple of Diana.",
-      "sectionId": "tarquinius-priscus",
+      "oddIndex": 3,
+      "why": "Three belong to Rome's growth into a real city under the Etruscan kings; the Asylum is Romulus's legendary sanctuary.",
+      "sectionId": "village-to-city",
       "reviewFlags": []
     },
     {
       "items": [
-        "Sextus Tarquinius",
         "Lucius Junius Brutus",
         "Collatinus",
-        "Publius Valerius Poplicola"
+        "Publius Valerius Poplicola",
+        "Lars Porsenna"
       ],
-      "oddIndex": 0,
-      "why": "Brutus, Collatinus and Poplicola led the revolt against the king; Sextus Tarquinius was the king's son whose crime against Lucretia sparked it.",
+      "oddIndex": 3,
+      "why": "Three led the revolt against the king; Porsenna marched on Rome to bring him back.",
       "sectionId": "birth-of-the-republic",
       "reviewFlags": []
     },
@@ -491,86 +483,86 @@
       "items": [
         "Lictors",
         "Fasces",
-        "Sella curulis",
+        "Imperium",
         "Pons Sublicius"
       ],
       "oddIndex": 3,
-      "why": "Lictors, the fasces and the curule chair were signs of the king's power; the Pons Sublicius was the wooden bridge over the Tiber.",
+      "why": "Three belong to the king's power; the Pons Sublicius was the bridge Horatius held.",
       "sectionId": "how-kings-ruled",
       "reviewFlags": []
     }
   ],
   "whoAmI": [
     {
-      "name": "Kings of Rome",
-      "blurb": "Which traditional king of Rome is speaking?",
+      "name": "Voices of Early Rome",
+      "blurb": "A founder, a noblewoman and two historians: who is speaking?",
       "people": [
         {
-          "name": "Numa Pompilius",
+          "name": "Romulus",
           "options": [
+            "Romulus",
+            "Remus",
             "Numa Pompilius",
-            "Tullus Hostilius",
-            "Ancus Marcius",
-            "Romulus"
+            "Lucius Junius Brutus"
           ],
           "clues": [
-            "Rome waited a year after the previous king vanished before choosing me.",
-            "I was a Sabine, famed for my justice and piety.",
-            "I founded the Vestal Virgins and created the office of chief priest.",
-            "I closed the doors of the temple of Janus to show Rome was at peace."
+            "Romans later worshipped me as the god Quirinus.",
+            "I opened a sanctuary for newcomers of every kind.",
+            "I chose 100 leading men, the \"fathers\", as my advisers.",
+            "A she-wolf fed me as a baby."
           ],
-          "sectionId": "numa-tullus-ancus",
+          "sectionId": "romulus-and-remus",
           "reviewFlags": []
         },
         {
-          "name": "Tullus Hostilius",
+          "name": "Lucretia",
           "options": [
-            "Tullus Hostilius",
-            "Ancus Marcius",
-            "Numa Pompilius",
-            "Tarquinius Priscus"
+            "Lucretia",
+            "Rhea Silvia",
+            "Collatinus",
+            "Lucius Junius Brutus"
           ],
           "clues": [
-            "I reigned for 32 years.",
-            "I built a senate house that lasted for centuries.",
-            "Livy says Jupiter burned me and my house with lightning.",
-            "I destroyed Alba Longa and moved its people to Rome."
+            "Shakespeare wrote a poem about me.",
+            "I was a noblewoman remembered for my virtue.",
+            "The king's son committed a crime against me.",
+            "My death sparked the uprising against the kings."
           ],
-          "sectionId": "numa-tullus-ancus",
+          "sectionId": "birth-of-the-republic",
           "reviewFlags": []
         },
         {
-          "name": "Tarquinius Priscus",
+          "name": "Livy",
           "options": [
-            "Tarquinius Priscus",
-            "Servius Tullius",
-            "Ancus Marcius",
-            "Tarquin the Proud"
+            "Livy",
+            "Fabius Pictor",
+            "Varro",
+            "Tim Cornell"
           ],
           "clues": [
-            "I celebrated the first triumph, a victory parade for generals.",
-            "I added 100 members to the Senate, raising it to 200.",
-            "An earlier king adopted me as his son after I moved to Rome.",
-            "I built the Great Sewer and laid out the Circus Maximus."
+            "I relied on oral tradition, family stories and even plays.",
+            "Mine is the fullest account of the kings that survives.",
+            "I lived nearly 500 years after the last king.",
+            "I wrote my great history of Rome under the emperor Augustus."
           ],
-          "sectionId": "tarquinius-priscus",
+          "sectionId": "how-reliable",
           "reviewFlags": []
         },
         {
-          "name": "Servius Tullius",
+          "name": "Tim Cornell",
           "options": [
-            "Servius Tullius",
-            "Tarquinius Priscus",
-            "Tarquin the Proud",
-            "Ancus Marcius"
+            "Tim Cornell",
+            "Arnaldo Momigliano",
+            "Mary Beard",
+            "Varro"
           ],
           "clues": [
-            "An emperor later claimed I was really an Etruscan adventurer called Mastarna.",
-            "I built the Temple of Diana on the Aventine Hill.",
-            "My own daughter Tullia helped plot my death.",
-            "I held Rome's first census and sorted citizens into five classes."
+            "I am a modern British historian.",
+            "My book is one of the standard modern books on early Rome.",
+            "I wrote The Beginnings of Rome.",
+            "I suggest the Etruscan king Porsenna may have ended Rome's monarchy himself."
           ],
-          "sectionId": "servius-tullius",
+          "sectionId": "how-reliable",
           "reviewFlags": []
         }
       ]
@@ -588,12 +580,12 @@
             "Lars Porsenna"
           ],
           "clues": [
-            "I fought the Volsci and made Rome the leading power among the Latin cities.",
+            "I was remembered as a tyrant who ignored the Senate and the customs of the ancestors.",
             "I finished the great temple of Jupiter on the Capitoline Hill.",
             "I died in exile at Cumae in 495 BC.",
-            "I seized the throne by murdering my father-in-law."
+            "I seized the throne by murdering the king before me."
           ],
-          "sectionId": "tarquin-the-proud",
+          "sectionId": "birth-of-the-republic",
           "reviewFlags": []
         },
         {
@@ -639,7 +631,7 @@
       "wikipediaTitle": "Alba Longa",
       "lat": 41.74691,
       "lon": 12.65026,
-      "why": "The Latin town where Romulus and Remus were born in legend, later destroyed by King Tullus Hostilius.",
+      "why": "The Latin town where Romulus and Remus were born in legend, later destroyed by Rome under its kings.",
       "sectionId": "romulus-and-remus",
       "coordinates": "Wikipedia: Alba Longa",
       "reviewFlags": []
@@ -649,8 +641,8 @@
       "wikipediaTitle": "Ostia Antica (archaeological site)",
       "lat": 41.75583333,
       "lon": 12.29166667,
-      "why": "The port at the mouth of the Tiber founded, by tradition, by King Ancus Marcius.",
-      "sectionId": "numa-tullus-ancus",
+      "why": "The port at the mouth of the Tiber, founded under the kings, which gave Rome salt and a way to the sea.",
+      "sectionId": "village-to-city",
       "coordinates": "Wikipedia: Ostia Antica",
       "reviewFlags": []
     },

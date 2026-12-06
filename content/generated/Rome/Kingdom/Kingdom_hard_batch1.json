@@ -6,62 +6,56 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "How did the reign of Tarquinius Priscus end after 38 years?",
+      "question": "What does archaeology show happened in Rome around 600 BC? (select all that apply)",
       "options": [
-        "He was struck by lightning from Jupiter",
-        "He was murdered by a son of Ancus Marcius",
-        "He died in exile at Cumae",
-        "He fell in battle against the Sabines",
-        "He vanished during a storm",
-        "He was killed by his daughter and her husband"
+        "The Forum was drained and paved",
+        "Houses got tiled roofs",
+        "A building called the Regia, the \"king's house\", stood in the Forum",
+        "The city was moved to the coast"
+      ],
+      "correctAnswers": [
+        0,
+        1,
+        2
+      ],
+      "difficulty": 3,
+      "textReference": "#how-reliable",
+      "explanation": "Around 600 BC Rome was rebuilt: the Forum was drained and paved, houses got tiled roofs and the Regia stood in the Forum. The city never moved.",
+      "sourceQuote": "Around 600 BC the city was rebuilt: the Forum was drained and paved, houses got tiled roofs, and a building called the *Regia*, the \"king's house\", stood in the Forum.",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does the Lapis Niger, a black stone in the Roman Forum, cover?",
+      "options": [
+        "The tomb of Romulus, as archaeologists have proved",
+        "An inscription from the 6th century BC that includes the word for \"king\"",
+        "The first Roman coins",
+        "A list of all seven kings in order"
       ],
       "correctAnswers": [
         1
       ],
       "difficulty": 3,
-      "textReference": "#tarquinius-priscus",
-      "explanation": "Tarquinius Priscus was murdered by a son of Ancus Marcius, the king who had adopted him. He is remembered for introducing the symbols of office and celebrating the first triumph.",
-      "sourceQuote": "After 38 years on the throne, he was murdered by a son of Ancus Marcius.",
+      "textReference": "#how-reliable",
+      "explanation": "The inscription under the Lapis Niger is one of the pieces of evidence that Rome really had kings.",
+      "sourceQuote": "A black stone in the Forum, the *Lapis Niger*, covers an inscription from the 6th century BC that includes the word for \"king\".",
       "reviewFlags": []
     },
     {
-      "question": "Which items formed part of a Roman king's traditional dress? (select all that apply)",
+      "question": "What do most historians think probably happened in Rome around 500 BC?",
       "options": [
-        "An iron ring of office",
-        "A golden laurel wreath",
-        "A lion-skin cloak",
-        "A purple robe embroidered with gold",
-        "A white band around his head",
-        "Red shoes"
+        "Lars Porsenna made Rome part of an Etruscan empire for centuries",
+        "Rome's leading families replaced the king with officials elected for a single year",
+        "The Gauls destroyed the city",
+        "Romulus's descendants were restored to the throne"
       ],
       "correctAnswers": [
-        3,
-        4,
-        5
+        1
       ],
       "difficulty": 3,
-      "textReference": "#how-kings-ruled",
-      "explanation": "The king wore a gold-embroidered purple robe, red shoes and a white band around his head, and he sat on a special chair. The historian Momigliano suggested the reality was rougher, with many kings really leading armed bands.",
-      "sourceQuote": "He sat on a special chair and wore a purple robe embroidered with gold, with red shoes and a white band around his head.",
-      "reviewFlags": []
-    },
-    {
-      "question": "Where and when did the exiled Tarquin the Proud die?",
-      "options": [
-        "At Veii in 490 BC",
-        "At Ardea in 495 BC",
-        "At Cumae in 495 BC",
-        "At Lake Regillus in 496 BC",
-        "At Cumae in 509 BC",
-        "At Clusium in 495 BC"
-      ],
-      "correctAnswers": [
-        2
-      ],
-      "difficulty": 3,
-      "textReference": "#birth-of-the-republic",
-      "explanation": "Tarquin died in exile at Cumae, a Greek city near Naples, in 495 BC. His attempts to return had failed, ending with Rome's victory over a Latin alliance at Lake Regillus.",
-      "sourceQuote": "Tarquin died in exile at Cumae, a Greek city near Naples, in 495 BC.",
+      "textReference": "#how-reliable",
+      "explanation": "Suddenly or step by step, Rome's leading families replaced the king with officials elected for one year: the beginning of the Republic.",
+      "sourceQuote": "Around 500 BC, suddenly or step by step, Rome's leading families replaced the king with officials elected for a single year.",
       "reviewFlags": []
     },
     {
@@ -84,43 +78,39 @@
       "reviewFlags": []
     },
     {
-      "question": "Legend credits King Numa with adding which two months to create a twelve-month calendar?",
+      "question": "Archaeologists found a building in the Forum from around 600 BC called the Regia. What does its name mean?",
       "options": [
-        "November and December",
-        "September and October",
-        "January and February",
-        "July and August",
-        "March and April",
-        "May and June"
+        "The king's house",
+        "The Senate house",
+        "The temple of Vesta",
+        "The market hall"
       ],
       "correctAnswers": [
-        2
+        0
       ],
       "difficulty": 3,
-      "textReference": "#numa-tullus-ancus",
-      "explanation": "Numa was said to have added January and February to make a twelve-month calendar. Rome waited a year after Romulus vanished before choosing him as king.",
-      "sourceQuote": "Legend credits him with adding January and February to make a twelve-month calendar.",
+      "textReference": "#how-reliable",
+      "explanation": "The Regia, the \"king's house\", is part of the evidence that Rome really had kings.",
+      "sourceQuote": "a building called the *Regia*, the \"king's house\", stood in the Forum",
       "reviewFlags": []
     },
     {
-      "question": "According to tradition, which kinds of newcomers did Romulus welcome into his new city? (select all that apply)",
+      "question": "Even if it is a myth, what did the legend of Romulus tell Romans about themselves? (select all that apply)",
       "options": [
-        "Carthaginian sailors",
-        "Criminals",
-        "Etruscan priests",
-        "Exiles",
-        "Greek merchants",
-        "Runaway slaves"
+        "They descended from a god of war",
+        "Their city was open to newcomers",
+        "They were ruled from the start by a Senate",
+        "They had always been ruled by Etruscans"
       ],
       "correctAnswers": [
+        0,
         1,
-        3,
-        5
+        2
       ],
       "difficulty": 3,
-      "textReference": "#romulus-the-king",
-      "explanation": "Romulus welcomed newcomers of every kind, including exiles, criminals and runaway slaves. He was also credited with creating Rome's basic institutions.",
-      "sourceQuote": "He welcomed newcomers of every kind, including exiles, criminals and runaway slaves.",
+      "textReference": "#romulus-and-remus",
+      "explanation": "The legend made Romans the people of Mars, a city that welcomed newcomers, governed from the start with a Senate.",
+      "sourceQuote": "it told Romans who they were, a people descended from a god of war, open to newcomers, and ruled from the start by a Senate",
       "reviewFlags": []
     },
     {
@@ -143,61 +133,55 @@
       "reviewFlags": []
     },
     {
-      "question": "Which of these achievements are credited to Servius Tullius? (select all that apply)",
+      "question": "What did the wealth classes created in Rome's first census decide? (select all that apply)",
       "options": [
-        "Building Rome's first prison",
-        "Founding the port of Ostia",
-        "Building the Temple of Diana on the Aventine",
-        "Dividing the city into four districts by residence",
-        "Finishing the temple of Jupiter",
-        "Laying out the Circus Maximus"
+        "A man's place in the army",
+        "The weight of his vote in a new assembly",
+        "Whether he could become king",
+        "Which god he had to worship"
       ],
       "correctAnswers": [
-        2,
-        3
+        0,
+        1
       ],
       "difficulty": 3,
-      "textReference": "#servius-tullius",
-      "explanation": "Servius divided Rome into four districts based on where people lived and built the Temple of Diana on the Aventine. Ostia and the first prison belong to Ancus Marcius, and the Circus Maximus to Tarquinius Priscus.",
-      "sourceQuote": "He also divided the city into four districts by where people lived, and he built the Temple of Diana on the Aventine Hill.",
+      "textReference": "#village-to-city",
+      "explanation": "The classes decided both a man's place in the army and the weight of his vote, so that the rich had the most influence.",
+      "sourceQuote": "The classes decided both a man's place in the army and the weight of his vote in a new assembly, arranged so that the rich had the most influence.",
       "reviewFlags": []
     },
     {
-      "question": "Which hill people living south-east of Rome did Tarquin the Proud fight?",
+      "question": "Why do some historians think Rome's kingship faded slowly rather than ending in one night?",
       "options": [
-        "The Volsci",
-        "The Samnites",
-        "The Sabines",
-        "The Hernici",
-        "The Aequi",
-        "The Gauls"
+        "The Republic kept a priest called the \"king of sacred rites\" (rex sacrorum)",
+        "Coins show kings until 400 BC",
+        "Livy says so directly",
+        "The Senate went on electing kings every year"
       ],
       "correctAnswers": [
         0
       ],
       "difficulty": 3,
-      "textReference": "#tarquin-the-proud",
-      "explanation": "Tarquin fought the Volsci, a hill people to the south-east. His wars made Rome the leading power among the Latin cities.",
-      "sourceQuote": "He fought Rome's neighbours, including the Volsci, a hill people to the south-east, and made Rome the leading power among the Latin cities.",
+      "textReference": "#how-reliable",
+      "explanation": "The rex sacrorum, a priest with the title of king, may be a last echo of the old kings.",
+      "sourceQuote": "The Republic kept a priest called the \"king of sacred rites\" (*rex sacrorum*), perhaps a last echo of the old kings.",
       "reviewFlags": []
     },
     {
-      "question": "In the legend, what did Romulus and Remus do once grown, before setting out to found their own city?",
+      "question": "By the end of the 6th century BC, what had Rome become?",
       "options": [
-        "Took the throne of Alba Longa for themselves",
-        "Served as priests of Mars in Alba Longa",
-        "Led the Latins against the Etruscans",
-        "Overthrew Amulius and restored their grandfather",
-        "Married Sabine princesses",
-        "Fled to Troy to find their ancestors"
+        "The largest city in its part of Italy and the leading power among the Latin towns",
+        "Still a small village of shepherds' huts",
+        "The capital of an empire around the Mediterranean",
+        "An Etruscan colony governed from Tarquinii"
       ],
       "correctAnswers": [
-        3
+        0
       ],
       "difficulty": 3,
-      "textReference": "#romulus-and-remus",
-      "explanation": "The twins overthrew Amulius, who had seized Alba Longa's throne, and restored their grandfather Numitor. They then quarrelled while founding their city, and Remus was killed.",
-      "sourceQuote": "Grown up, the twins overthrew Amulius and restored their grandfather.",
+      "textReference": "#village-to-city",
+      "explanation": "By about 500 BC Rome ruled perhaps 800 square kilometres and led the Latin towns: a city-state worth fighting over.",
+      "sourceQuote": "By the end of the 6th century BC, Rome was the largest city in its part of Italy, ruling perhaps 800 square kilometres of land by modern estimates, and the leading power among the Latin towns.",
       "reviewFlags": []
     }
   ]

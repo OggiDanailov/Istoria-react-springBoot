@@ -4,7 +4,7 @@
     {
       "name": "Ромул",
       "text": "Легендарен основател и първи цар на Рим; избрал първите сто сенатори.",
-      "sec": "romulus-the-king"
+      "sec": "romulus-and-remus"
     },
     {
       "name": "Рем",
@@ -18,38 +18,38 @@
     },
     {
       "name": "Нума Помпилий",
-      "text": "Мирният втори цар; основал ордена на весталките и, според легендата, добавил януари и февруари.",
-      "sec": "numa-tullus-ancus"
+      "text": "Мирният втори цар, запомнен с това, че дал на Рим неговата религия: весталките и върховния жрец.",
+      "sec": "village-to-city"
     },
     {
       "name": "Тул Хостилий",
-      "text": "Войнственият трети цар; разрушил Алба Лонга и построил сградата на Сената, Curia Hostilia.",
-      "sec": "numa-tullus-ancus"
+      "text": "Войнственият трети цар, запомнен с войните на Рим със съседите му.",
+      "sec": "village-to-city"
     },
     {
       "name": "Анк Марций",
-      "text": "Четвърти цар; основал пристанището Остия и построил първия мост над Тибър, Pons Sublicius.",
-      "sec": "numa-tullus-ancus"
+      "text": "Четвъртият цар; според традицията основал пристанището Остия в устието на Тибър.",
+      "sec": "village-to-city"
     },
     {
       "name": "Тарквиний Приск",
-      "text": "Първият етруски цар; построил Cloaca Maxima и Circus Maximus и отпразнувал първия триумф.",
-      "sec": "tarquinius-priscus"
+      "text": "Първият етруски цар, запомнен с големите си строежи като *Cloaca Maxima* и *Circus Maximus*.",
+      "sec": "village-to-city"
     },
     {
       "name": "Сервий Тулий",
       "text": "Шести цар; провел първото преброяване и разделил гражданите на пет класа според богатството.",
-      "sec": "servius-tullius"
+      "sec": "village-to-city"
     },
     {
       "name": "Тарквиний Горди",
       "text": "Tarquinius Superbus, седмият и последен цар, запомнен като тиранин.",
-      "sec": "tarquin-the-proud"
+      "sec": "birth-of-the-republic"
     },
     {
       "name": "Лукреция",
       "text": "Благородничка, чието изнасилване от сина на царя и смърт предизвикват въстанието срещу царете.",
-      "sec": "tarquin-the-proud"
+      "sec": "birth-of-the-republic"
     },
     {
       "name": "Луций Юний Брут",
@@ -65,6 +65,16 @@
       "name": "Хораций Коклес",
       "text": "Герой, който според легендата сам удържал Pons Sublicius, докато го разрушат.",
       "sec": "birth-of-the-republic"
+    },
+    {
+      "name": "Тит Ливий",
+      "text": "Римски историк при Август; неговата история е най-пълният разказ за царете, написан почти 500 години по-късно.",
+      "sec": "how-reliable"
+    },
+    {
+      "name": "Тим Корнел",
+      "text": "Британски историк, автор на „Началото на Рим“; предполага, че Порсена може да е сложил край на монархията.",
+      "sec": "how-reliable"
     }
   ],
   "dates": [
@@ -87,6 +97,11 @@
       "when": "ок. 600 г. пр.н.е.",
       "text": "Селцата са се превърнали в град с форум, внушителни сгради и храмове.",
       "sec": "origins"
+    },
+    {
+      "when": "VI в. пр.н.е.",
+      "text": "Надпис под *Lapis Niger* във Форума споменава цар.",
+      "sec": "how-reliable"
     },
     {
       "when": "509 г. пр.н.е.",
@@ -123,27 +138,27 @@
     {
       "latin": "senatus",
       "bulgarian": "Сенатът, от *senex*, „старец“",
-      "sec": "romulus-the-king"
+      "sec": "romulus-and-remus"
     },
     {
       "latin": "patres",
       "bulgarian": "„бащи“: първите сто съветници на Ромул",
-      "sec": "romulus-the-king"
+      "sec": "romulus-and-remus"
     },
     {
       "latin": "patricii",
       "bulgarian": "патриции, наследствената аристокрация на Рим",
-      "sec": "romulus-the-king"
+      "sec": "romulus-and-remus"
     },
     {
       "latin": "plebs",
       "bulgarian": "простият народ на Рим, плебеите",
-      "sec": "numa-tullus-ancus"
+      "sec": "village-to-city"
     },
     {
       "latin": "lictores",
       "bulgarian": "ликторите, дванадесетте служители, вървящи пред царя",
-      "sec": "romulus-the-king"
+      "sec": "how-kings-ruled"
     },
     {
       "latin": "fasces",
@@ -176,39 +191,34 @@
       "sec": "how-kings-ruled"
     },
     {
-      "latin": "sella curulis",
-      "bulgarian": "куруленият стол, седалището на царската власт",
-      "sec": "how-kings-ruled"
-    },
-    {
       "latin": "Pontifex Maximus",
       "bulgarian": "върховният жрец, длъжност, създадена от Нума",
-      "sec": "numa-tullus-ancus"
+      "sec": "village-to-city"
     },
     {
       "latin": "Cloaca Maxima",
       "bulgarian": "Големият канал, който отводнил земята между хълмовете",
-      "sec": "tarquinius-priscus"
+      "sec": "village-to-city"
     },
     {
       "latin": "triumphus",
       "bulgarian": "триумф: победното шествие на успешния пълководец",
-      "sec": "tarquinius-priscus"
+      "sec": "village-to-city"
     },
     {
       "latin": "census",
       "bulgarian": "преброяването на гражданите, проведено за първи път от Сервий Тулий",
-      "sec": "servius-tullius"
+      "sec": "village-to-city"
     },
     {
       "latin": "comitia centuriata",
       "bulgarian": "събранието по богатство, в което богатите имали най-голяма тежест",
-      "sec": "servius-tullius"
+      "sec": "village-to-city"
     },
     {
       "latin": "mos maiorum",
       "bulgarian": "„нравите на предците“: римският обичай",
-      "sec": "tarquin-the-proud"
+      "sec": "birth-of-the-republic"
     },
     {
       "latin": "consules",

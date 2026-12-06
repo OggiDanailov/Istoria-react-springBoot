@@ -321,6 +321,7 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .kg-meta { font-size: 13px; font-weight: 800; color: #8e2b22; letter-spacing: .02em; }
 .kg-facts { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 3px; font-size: 14.5px; line-height: 1.4; }
 .ctable th, .ctable td { text-align: left; padding: 5px 8px; border-bottom: 1px solid #e2d6bf; vertical-align: top; }
+.sheet-body .ctable td { color: var(--tile-ink); }   /* tables don't take the sheet's dark text on their own */
 .ctable th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #8e2b22; border-bottom: 2px solid #d9caa8; }
 .ctable td:first-child { font-weight: 700; }
 .cmap { margin: 4px 0 12px; }
@@ -919,7 +920,7 @@ function paragraphHtml(p) {
 }
 // interactive pieces at the end of a chronicle section (mounted when the chronicle opens)
 const CHRONICLE_EXTRAS = {
-  'kingdom:birth-of-the-republic': '<div class="pantheon kings" data-kings></div>',
+  'kingdom:village-to-city': '<div class="pantheon kings" data-kings></div>',
   'conflict-of-orders-resolution:battle-of-the-allia': '<div class="pantheon allia" data-replay="allia"></div>',
   'samnite-wars:caudine-forks': '<div class="pantheon allia" data-replay="caudine"></div>',
   'samnite-wars:third-war-sentinum': '<div class="pantheon allia" data-replay="sentinum"></div>',

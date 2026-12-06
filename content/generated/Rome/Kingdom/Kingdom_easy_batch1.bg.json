@@ -6,20 +6,20 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "Какво според преданието е било необичайно в произхода на цар Сервий Тулий?",
+      "question": "Какво станало с Рим при последните трима царе, запомнени като етруски?",
       "options": [
-        "Бил картагенски търговец",
-        "Отгледала го вълчица",
-        "Бил гръцки бежанец от Троя",
-        "Бил син на робиня"
+        "Станал истински град с отводнен Форум, големи сгради и храмове",
+        "Бил изоставен заради ново място край морето",
+        "Загубил Сената си и бил управляван от Етрурия",
+        "Отново се разпаднал на отделни селца по хълмовете"
       ],
       "correctAnswers": [
-        3
+        0
       ],
       "difficulty": 1,
-      "textReference": "#servius-tullius",
-      "explanation": "Според преданието Сервий бил син на робиня. Той се издигнал дотам, че се оженил за дъщерята на предишния цар Тарквиний Приск.",
-      "sourceQuote": "According to tradition, Rome's sixth king, Servius Tullius, was the son of a slave who married the daughter of the previous king, Tarquinius Priscus.",
+      "textReference": "#village-to-city",
+      "explanation": "При етруските царе голям канал отводнил долината, Форумът бил павиран и започнал строежът на огромен храм на Юпитер.",
+      "sourceQuote": "The last three kings were remembered as Etruscans, newcomers from the rich cities to the north, and under them Rome became a real city.",
       "reviewFlags": []
     },
     {
@@ -40,20 +40,20 @@
       "reviewFlags": []
     },
     {
-      "question": "Кой латински град, смятан за родно място на Ромул, бил разрушен от цар Тул Хостилий?",
+      "question": "Кой латински град, смятан за родно място на Ромул, разрушил Рим по времето на царете, като преселил жителите му в Рим?",
       "options": [
-        "Ардея",
-        "Вейи",
+        "Остия",
         "Алба Лонга",
-        "Остия"
+        "Куми",
+        "Клузий"
       ],
       "correctAnswers": [
-        2
+        1
       ],
       "difficulty": 1,
-      "textReference": "#numa-tullus-ancus",
-      "explanation": "Войнственият Тул Хостилий разрушил Алба Лонга и преселил жителите ѝ в Рим. Той построил и сграда на Сената, която просъществувала векове.",
-      "sourceQuote": "He fought Rome's neighbours and destroyed Alba Longa, the Latin town said to be Romulus's birthplace, moving its people to Rome.",
+      "textReference": "#village-to-city",
+      "explanation": "Рим разрушил Алба Лонга – според легендата родния град на Ромул – и преселил жителите ѝ в Рим.",
+      "sourceQuote": "His warlike successor destroyed Alba Longa, the town of Romulus's birth, and moved its people to Rome.",
       "reviewFlags": []
     },
     {
@@ -119,7 +119,7 @@
         3
       ],
       "difficulty": 1,
-      "textReference": "#servius-tullius",
+      "textReference": "#village-to-city",
       "explanation": "Сервий провел първото преброяване (census) в Рим и разделил гражданите на пет класи според богатството им. Трайната му слава се дължи на това преустройство на римското общество.",
       "sourceQuote": "He held Rome's first census, a count of citizens, and sorted people into five classes by wealth.",
       "reviewFlags": []
@@ -153,7 +153,7 @@
         1
       ],
       "difficulty": 1,
-      "textReference": "#romulus-the-king",
+      "textReference": "#romulus-and-remus",
       "explanation": "Потомците на стоте „бащи“ на Ромул станали патриции – наследствената аристокрация на Рим. Ромул бил придружаван и от дванадесет служители, наречени ликтори.",
       "sourceQuote": "They were called the \"fathers\", and their descendants became the patricians, Rome's hereditary aristocracy.",
       "reviewFlags": []

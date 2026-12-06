@@ -6,37 +6,37 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "Кое пристанище в устието на Тибър основал цар Анк Марций?",
+      "question": "Кое пристанище в устието на Тибър основал Рим по времето на царете, за да стигне до морето?",
       "options": [
-        "Анциум",
+        "Остия",
+        "Неапол",
         "Куми",
-        "Ардея",
-        "Остия"
+        "Ардея"
       ],
       "correctAnswers": [
-        3
+        0
       ],
       "difficulty": 1,
-      "textReference": "#numa-tullus-ancus",
-      "explanation": "Анк Марций основал Остия в устието на реката. Той заселил и покорени латини на Авентинския хълм, поставяйки началото на плебеите.",
-      "sourceQuote": "He founded Ostia, a port at the river's mouth, and settled conquered Latins on the Aventine Hill, forming the origins of the plebeians, Rome's common people.",
+      "textReference": "#village-to-city",
+      "explanation": "Остия, от латинското *ostium*, „устие“, дала на Рим излаз на морето, сол и място, където да пристават кораби.",
+      "sourceQuote": "founded Ostia (from *ostium*, \"river mouth\") at the mouth of the Tiber, where salt was gathered and ships could land",
       "reviewFlags": []
     },
     {
       "question": "Според традиционния разказ чие престъпление срещу благородничката Лукреция предизвикало въстанието срещу последния римски цар?",
       "options": [
-        "На авгура от Капитолия",
+        "На един авгур от Капитолия",
         "На етруския цар Ларс Порсена",
-        "На царския син Секст Тарквиний",
+        "На царския син",
         "На царския племенник Брут"
       ],
       "correctAnswers": [
         2
       ],
       "difficulty": 1,
-      "textReference": "#tarquin-the-proud",
-      "explanation": "Царският син Секст Тарквиний изнасилил Лукреция. Тя разказала на съпруга и баща си, след което се самоубила, а смъртта ѝ разпалила въстанието.",
-      "sourceQuote": "According to the traditional story, the crisis came when the king's son Sextus Tarquinius raped Lucretia, a virtuous noblewoman.",
+      "textReference": "#birth-of-the-republic",
+      "explanation": "Царският син изнасилил Лукреция. Тя разказала на съпруга и баща си, след което се самоубила, а смъртта ѝ разпалила въстанието.",
+      "sourceQuote": "According to the traditional story, the end came when the king's son raped Lucretia, a virtuous noblewoman.",
       "reviewFlags": []
     },
     {
@@ -68,7 +68,7 @@
         3
       ],
       "difficulty": 1,
-      "textReference": "#romulus-the-king",
+      "textReference": "#romulus-and-remus",
       "explanation": "Отвлечените жени спрели боя, като се хвърлили между армиите. След това римляните и сабините се обединили в един народ.",
       "sourceQuote": "It ended only when the captured women threw themselves between the armies.",
       "reviewFlags": []
@@ -125,20 +125,20 @@
       "reviewFlags": []
     },
     {
-      "question": "Според преданието петият римски цар Тарквиний Приск бил преселник от кой народ?",
+      "question": "Последните трима царе на Рим били запомнени като пришълци от кой народ?",
       "options": [
         "Гърците",
-        "Сабините",
         "Етруските",
-        "Волските"
+        "Галите",
+        "Сабините"
       ],
       "correctAnswers": [
-        2
+        1
       ],
       "difficulty": 1,
-      "textReference": "#tarquinius-priscus",
-      "explanation": "Според преданието Тарквиний Приск бил роден етруск – от богатите народи, живеещи северно от Рим в днешна Тоскана. Той станал първият етруски цар на Рим.",
-      "sourceQuote": "According to tradition he was born an Etruscan, one of the wealthy, powerful peoples living north of Rome in what is now Tuscany.",
+      "textReference": "#village-to-city",
+      "explanation": "Етруските били богат народ с градове на север от Рим, в днешна Тоскана. При техните царе Рим станал истински град.",
+      "sourceQuote": "The last three kings were remembered as Etruscans, newcomers from the rich cities to the north",
       "reviewFlags": []
     },
     {
@@ -170,7 +170,7 @@
         3
       ],
       "difficulty": 1,
-      "textReference": "#tarquin-the-proud",
+      "textReference": "#birth-of-the-republic",
       "explanation": "Историята на Лукреция вдъхновила поемата на Шекспир „Лукреция“. Тя вдъхновила и много картини през XVIII и XIX в.",
       "sourceQuote": "The tale later inspired Shakespeare's poem Lucrece and many paintings in the 18th and 19th centuries.",
       "reviewFlags": []

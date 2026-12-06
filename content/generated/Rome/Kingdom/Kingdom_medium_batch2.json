@@ -36,27 +36,26 @@
         0
       ],
       "difficulty": 2,
-      "textReference": "#servius-tullius",
+      "textReference": "#village-to-city",
       "explanation": "The emperor Claudius made this identification in the first century AD. The historian Momigliano warned that Mastarna is so unlike the traditional Servius that the two are best kept apart.",
       "sourceQuote": "The emperor Claudius, in the first century AD, identified Servius with Mastarna, an Etruscan adventurer who became king of Rome.",
       "reviewFlags": []
     },
     {
-      "question": "After the Romans and Sabines united, which Sabine king shared the throne with Romulus?",
+      "question": "What was the Asylum that Romulus opened, according to tradition?",
       "options": [
-        "Numa Pompilius",
-        "Titus Tatius",
-        "Lars Porsenna",
-        "Amulius",
-        "Ancus Marcius"
+        "A prison for his enemies",
+        "A sanctuary for newcomers of every kind, to fill his city with people",
+        "A hospital for wounded soldiers",
+        "The first meeting place of the Senate"
       ],
       "correctAnswers": [
         1
       ],
       "difficulty": 2,
-      "textReference": "#romulus-the-king",
-      "explanation": "Once the two peoples united, the Sabine king Titus Tatius ruled jointly with Romulus. The union followed the war over the seized Sabine women.",
-      "sourceQuote": "The two peoples then united, and the Sabine king Titus Tatius shared the throne with Romulus.",
+      "textReference": "#romulus-and-remus",
+      "explanation": "Romulus welcomed newcomers of every kind, even runaway slaves, to the Asylum to fill his new city.",
+      "sourceQuote": "He opened a sanctuary, the *Asylum*, to newcomers of every kind, even runaway slaves, to fill his city with people.",
       "reviewFlags": []
     },
     {
@@ -91,7 +90,7 @@
         4
       ],
       "difficulty": 2,
-      "textReference": "#numa-tullus-ancus",
+      "textReference": "#village-to-city",
       "explanation": "Numa founded the Vestal Virgins and created the office of chief priest. He was a Sabine chosen for his justice and piety.",
       "sourceQuote": "He also founded the Vestal Virgins and created the office of chief priest.",
       "reviewFlags": []
@@ -127,7 +126,7 @@
         3
       ],
       "difficulty": 2,
-      "textReference": "#servius-tullius",
+      "textReference": "#village-to-city",
       "explanation": "Servius's five wealth classes formed a voting assembly weighted towards the rich. Later, though, he was said to favour the poor at the nobles' expense.",
       "sourceQuote": "These classes became the basis of a new voting assembly, organised so that the rich had the most influence.",
       "reviewFlags": []
@@ -151,39 +150,37 @@
       "reviewFlags": []
     },
     {
-      "question": "Tarquin the Proud was the son of which earlier king?",
+      "question": "What power did the Senate have over the king?",
       "options": [
-        "Tullus Hostilius",
-        "Tarquinius Priscus",
-        "Servius Tullius",
-        "Numa Pompilius",
-        "Ancus Marcius"
+        "None at all: it did not exist under the kings",
+        "It could advise him but rarely stop him, though he could not declare war without its approval",
+        "It could remove him at any time",
+        "It chose his successor alone, without the people"
       ],
       "correctAnswers": [
         1
       ],
       "difficulty": 2,
-      "textReference": "#tarquin-the-proud",
-      "explanation": "Tarquin the Proud was the son of Tarquinius Priscus, while Servius Tullius was his father-in-law. According to tradition he ruled for 25 years.",
-      "sourceQuote": "He was the son of the earlier king Tarquinius Priscus, and according to tradition he ruled for 25 years.",
+      "textReference": "#how-kings-ruled",
+      "explanation": "The Senate advised the king; he still needed its approval to declare war.",
+      "sourceQuote": "The Senate could advise him but rarely stop him, though he could not declare war without its approval.",
       "reviewFlags": []
     },
     {
-      "question": "Tarquinius Priscus added 100 new members to the Senate. How large did that make it?",
+      "question": "The curiae voted unit by unit, each curia counting as one vote. Which modern system does the chronicle compare this to?",
       "options": [
-        "250",
-        "100",
-        "150",
-        "300",
-        "200"
+        "The British House of Lords",
+        "The US Electoral College",
+        "A national referendum",
+        "The United Nations Security Council"
       ],
       "correctAnswers": [
-        4
+        1
       ],
       "difficulty": 2,
-      "textReference": "#tarquinius-priscus",
-      "explanation": "The extra 100 members raised the Senate to 200. Tarquinius also reportedly doubled Rome's size through wars against the Sabines and Etruscans.",
-      "sourceQuote": "He added 100 new members to the Senate, raising it to 200.",
+      "textReference": "#how-kings-ruled",
+      "explanation": "As in the US Electoral College, what counted was how many units each side won, not how many citizens voted each way.",
+      "sourceQuote": "It worked rather like the Electoral College that chooses the American president today",
       "reviewFlags": []
     }
   ]

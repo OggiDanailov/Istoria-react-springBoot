@@ -6,62 +6,56 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "Как завършило царуването на Тарквиний Приск след 38 години?",
+      "question": "Какво показва археологията, че се е случило в Рим около 600 г. пр.н.е.? (изберете всички верни)",
       "options": [
-        "Поразила го мълния на Юпитер",
-        "Убил го син на Анк Марций",
-        "Умрял в изгнание в Куми",
-        "Паднал в битка срещу сабините",
-        "Изчезнал по време на буря",
-        "Убили го дъщеря му и съпругът ѝ"
+        "Форумът бил отводнен и павиран",
+        "Къщите получили керемидени покриви",
+        "Във Форума се издигала сграда, наречена *Regia* – „царският дом“",
+        "Градът бил преместен на брега"
+      ],
+      "correctAnswers": [
+        0,
+        1,
+        2
+      ],
+      "difficulty": 3,
+      "textReference": "#how-reliable",
+      "explanation": "Около 600 г. пр.н.е. Рим бил преустроен: Форумът бил отводнен и павиран, къщите получили керемидени покриви, а във Форума стояла *Regia*. Градът никога не се местил.",
+      "sourceQuote": "Around 600 BC the city was rebuilt: the Forum was drained and paved, houses got tiled roofs, and a building called the *Regia*, the \"king's house\", stood in the Forum.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво покрива *Lapis Niger* – черен камък в Римския форум?",
+      "options": [
+        "Гроба на Ромул, както са доказали археолозите",
+        "Надпис от VI в. пр.н.е., в който се среща думата за „цар“",
+        "Първите римски монети",
+        "Списък на седемте царе по ред"
       ],
       "correctAnswers": [
         1
       ],
       "difficulty": 3,
-      "textReference": "#tarquinius-priscus",
-      "explanation": "Тарквиний Приск бил убит от син на Анк Марций – царя, който го бил осиновил. Помнят го с въвеждането на символите на властта и с първия триумф.",
-      "sourceQuote": "After 38 years on the throne, he was murdered by a son of Ancus Marcius.",
+      "textReference": "#how-reliable",
+      "explanation": "Надписът под *Lapis Niger* е едно от доказателствата, че в Рим наистина е имало царе.",
+      "sourceQuote": "A black stone in the Forum, the *Lapis Niger*, covers an inscription from the 6th century BC that includes the word for \"king\".",
       "reviewFlags": []
     },
     {
-      "question": "Кои предмети били част от традиционното облекло на римския цар? (изберете всички верни)",
+      "question": "Какво смятат повечето историци, че вероятно се е случило в Рим около 500 г. пр.н.е.?",
       "options": [
-        "Железен пръстен на властта",
-        "Златен лавров венец",
-        "Наметало от лъвска кожа",
-        "Пурпурна дреха, извезана със злато",
-        "Бяла лента около главата",
-        "Червени обувки"
+        "Ларс Порсена превърнал Рим в част от етруска империя за векове",
+        "Водещите родове на Рим заменили царя с длъжностни лица, избирани само за една година",
+        "Галите разрушили града",
+        "Потомците на Ромул били върнати на престола"
       ],
       "correctAnswers": [
-        3,
-        4,
-        5
+        1
       ],
       "difficulty": 3,
-      "textReference": "#how-kings-ruled",
-      "explanation": "Царят носел пурпурна дреха, извезана със злато, червени обувки и бяла лента около главата и сядал на специален стол. Историкът Момилиано смята, че действителността е била по-груба и много царе всъщност са предвождали въоръжени дружини.",
-      "sourceQuote": "He sat on a special chair and wore a purple robe embroidered with gold, with red shoes and a white band around his head.",
-      "reviewFlags": []
-    },
-    {
-      "question": "Къде и кога умрял изгоненият Тарквиний Горди?",
-      "options": [
-        "Във Вейи през 490 г. пр.н.е.",
-        "В Ардея през 495 г. пр.н.е.",
-        "В Куми през 495 г. пр.н.е.",
-        "При Регилското езеро през 496 г. пр.н.е.",
-        "В Куми през 509 г. пр.н.е.",
-        "В Клузий през 495 г. пр.н.е."
-      ],
-      "correctAnswers": [
-        2
-      ],
-      "difficulty": 3,
-      "textReference": "#birth-of-the-republic",
-      "explanation": "Тарквиний умрял в изгнание в Куми, гръцки град край Неапол, през 495 г. пр.н.е. Опитите му да се върне се провалили и завършили с победата на Рим над латинския съюз при Регилското езеро.",
-      "sourceQuote": "Tarquin died in exile at Cumae, a Greek city near Naples, in 495 BC.",
+      "textReference": "#how-reliable",
+      "explanation": "Изведнъж или постепенно водещите родове на Рим заменили царя с длъжностни лица, избирани за една година – началото на Републиката.",
+      "sourceQuote": "Around 500 BC, suddenly or step by step, Rome's leading families replaced the king with officials elected for a single year.",
       "reviewFlags": []
     },
     {
@@ -84,43 +78,39 @@
       "reviewFlags": []
     },
     {
-      "question": "Кои два месеца според легендата добавил цар Нума, за да създаде дванадесетмесечен календар?",
+      "question": "Археолозите са открили във Форума сграда от около 600 г. пр.н.е., наречена *Regia*. Какво означава името ѝ?",
       "options": [
-        "Ноември и декември",
-        "Септември и октомври",
-        "Януари и февруари",
-        "Юли и август",
-        "Март и април",
-        "Май и юни"
+        "Царският дом",
+        "Сградата на Сената",
+        "Храмът на Веста",
+        "Пазарната зала"
       ],
       "correctAnswers": [
-        2
+        0
       ],
       "difficulty": 3,
-      "textReference": "#numa-tullus-ancus",
-      "explanation": "Смятало се, че Нума добавил януари и февруари и така календарът станал дванадесетмесечен. След изчезването на Ромул Рим чакал една година, преди да избере Нума за цар.",
-      "sourceQuote": "Legend credits him with adding January and February to make a twelve-month calendar.",
+      "textReference": "#how-reliable",
+      "explanation": "*Regia*, „царският дом“, е част от доказателствата, че в Рим наистина е имало царе.",
+      "sourceQuote": "a building called the *Regia*, the \"king's house\", stood in the Forum",
       "reviewFlags": []
     },
     {
-      "question": "Според преданието какви пришълци приемал Ромул в новия си град? (изберете всички верни)",
+      "question": "Дори да е мит, какво казвала легендата за Ромул на римляните за самите тях? (изберете всички верни)",
       "options": [
-        "Картагенски моряци",
-        "Престъпници",
-        "Етруски жреци",
-        "Изгнаници",
-        "Гръцки търговци",
-        "Избягали роби"
+        "Че произлизат от бога на войната",
+        "Че градът им е отворен за пришълци",
+        "Че от самото начало ги управлява Сенат",
+        "Че винаги са били управлявани от етруски"
       ],
       "correctAnswers": [
+        0,
         1,
-        3,
-        5
+        2
       ],
       "difficulty": 3,
-      "textReference": "#romulus-the-king",
-      "explanation": "Ромул приемал всякакви пришълци – изгнаници, престъпници и избягали роби. Приписвали му и създаването на основните римски институции.",
-      "sourceQuote": "He welcomed newcomers of every kind, including exiles, criminals and runaway slaves.",
+      "textReference": "#romulus-and-remus",
+      "explanation": "Легендата правела римляните народ на Марс, град, който приема пришълци и от самото начало се управлява със Сенат.",
+      "sourceQuote": "it told Romans who they were, a people descended from a god of war, open to newcomers, and ruled from the start by a Senate",
       "reviewFlags": []
     },
     {
@@ -143,61 +133,55 @@
       "reviewFlags": []
     },
     {
-      "question": "Кои от тези постижения се приписват на Сервий Тулий? (изберете всички верни)",
+      "question": "Какво определяли класовете по богатство, създадени при първото преброяване в Рим? (изберете всички верни)",
       "options": [
-        "Построяването на първия затвор в Рим",
-        "Основаването на пристанището Остия",
-        "Построяването на храма на Диана на Авентинския хълм",
-        "Разделянето на града на четири района според местоживеенето",
-        "Довършването на храма на Юпитер",
-        "Оформянето на Циркус Максимус"
+        "Мястото на човека във войската",
+        "Тежестта на гласа му в едно ново събрание",
+        "Дали може да стане цар",
+        "На кой бог трябва да се моли"
       ],
       "correctAnswers": [
-        2,
-        3
+        0,
+        1
       ],
       "difficulty": 3,
-      "textReference": "#servius-tullius",
-      "explanation": "Сервий разделил Рим на четири района според това къде живеят хората и построил храма на Диана на Авентинския хълм. Остия и първият затвор са дело на Анк Марций, а Циркус Максимус – на Тарквиний Приск.",
-      "sourceQuote": "He also divided the city into four districts by where people lived, and he built the Temple of Diana on the Aventine Hill.",
+      "textReference": "#village-to-city",
+      "explanation": "Класовете определяли както мястото на човека във войската, така и тежестта на гласа му, така че богатите да имат най-голямо влияние.",
+      "sourceQuote": "The classes decided both a man's place in the army and the weight of his vote in a new assembly, arranged so that the rich had the most influence.",
       "reviewFlags": []
     },
     {
-      "question": "С кой планински народ, живеещ югоизточно от Рим, воювал Тарквиний Горди?",
+      "question": "Защо някои историци смятат, че царската власт в Рим е угаснала постепенно, а не е свършила за една нощ?",
       "options": [
-        "Волските",
-        "Самнитите",
-        "Сабините",
-        "херниките",
-        "еквите",
-        "Галите"
+        "Републиката запазила жрец, наричан „цар на свещените обреди“ (*rex sacrorum*)",
+        "Монетите показват царе до 400 г. пр.н.е.",
+        "Ливий казва точно това",
+        "Сенатът продължил да избира цар всяка година"
       ],
       "correctAnswers": [
         0
       ],
       "difficulty": 3,
-      "textReference": "#tarquin-the-proud",
-      "explanation": "Тарквиний воювал с волските – планински народ на югоизток. Войните му превърнали Рим във водещата сила сред латинските градове.",
-      "sourceQuote": "He fought Rome's neighbours, including the Volsci, a hill people to the south-east, and made Rome the leading power among the Latin cities.",
+      "textReference": "#how-reliable",
+      "explanation": "*Rex sacrorum*, жрец с титлата „цар“, може би е последен отглас от старите царе.",
+      "sourceQuote": "The Republic kept a priest called the \"king of sacred rites\" (*rex sacrorum*), perhaps a last echo of the old kings.",
       "reviewFlags": []
     },
     {
-      "question": "Какво направили според легендата Ромул и Рем, когато пораснали, преди да тръгнат да основават свой град?",
+      "question": "Какво бил станал Рим към края на VI век пр.н.е.?",
       "options": [
-        "Заели трона на Алба Лонга за себе си",
-        "Станали жреци на Марс в Алба Лонга",
-        "Повели латините срещу етруските",
-        "Свалили Амулий и върнали дядо си на трона",
-        "Оженили се за сабински принцеси",
-        "Избягали в Троя да търсят предците си"
+        "Най-големият град в своята част от Италия и водещата сила сред латинските градове",
+        "Все още малко село от пастирски колиби",
+        "Столица на империя около Средиземно море",
+        "Етруска колония, управлявана от Тарквинии"
       ],
       "correctAnswers": [
-        3
+        0
       ],
       "difficulty": 3,
-      "textReference": "#romulus-and-remus",
-      "explanation": "Близнаците свалили Амулий, който бил заграбил трона на Алба Лонга, и върнали на власт дядо си Нумитор. После се скарали при основаването на своя град и Рем бил убит.",
-      "sourceQuote": "Grown up, the twins overthrew Amulius and restored their grandfather.",
+      "textReference": "#village-to-city",
+      "explanation": "Към 500 г. пр.н.е. Рим владеел около 800 квадратни километра и водел латинските градове – град-държава, за който си струвало да се воюва.",
+      "sourceQuote": "By the end of the 6th century BC, Rome was the largest city in its part of Italy, ruling perhaps 800 square kilometres of land by modern estimates, and the leading power among the Latin towns.",
       "reviewFlags": []
     }
   ]
