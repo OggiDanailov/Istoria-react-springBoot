@@ -255,8 +255,8 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .sheet-body em { color: #8e2b22; font-style: italic; }
 .sheet-body h3 .listen { margin-left: 10px; vertical-align: middle; font: 800 12px/1 var(--body); padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(27,23,21,.3); background: #fff8e8; color: var(--tile-ink); cursor: pointer; }   /* read this section aloud */
 .sheet-body .reading { background: #f3dfa9; border-radius: 8px; box-shadow: 0 0 0 6px #f3dfa9; transition: background .3s; }   /* the paragraph being read */
-.listen-bar { position: sticky; bottom: 0; display: flex; align-items: center; gap: 8px; padding: 10px 18px; background: #2a1f1a; color: #fbf3e4; }
-.listen-bar button { font: 800 13px/1 var(--body); white-space: nowrap; flex: none; padding: 8px 12px; border-radius: 999px; border: 0; background: #e0b84a; color: #1b1715; cursor: pointer; }
+.listen-bar { position: sticky; bottom: 0; display: flex; align-items: center; gap: 6px; padding: 10px 14px; background: #2a1f1a; color: #fbf3e4; }
+.listen-bar button { font: 800 14px/1 var(--body); white-space: nowrap; flex: none; min-width: 40px; padding: 9px 11px; border-radius: 999px; border: 0; background: #e0b84a; color: #1b1715; cursor: pointer; }
 .listen-bar .what { font-size: 13px; opacity: .85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .kf-tabs { display: flex; gap: 6px; margin: 4px 0 10px; position: sticky; top: -6px; background: var(--ink); padding: 6px 0; z-index: 1; }
 .kf-tabs button { border: 1.5px solid #c9b48a; background: transparent; color: var(--tile-ink); border-radius: 999px; padding: 6px 12px; font-weight: 800; font-size: 14px; }
@@ -470,7 +470,7 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
   <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
     <div class="sheet-head"><h2 id="sheet-title">The Chronicle</h2><button class="ghost dark" id="sheet-close">Close</button></div>
     <div class="sheet-body" id="sheet-body"></div>
-    <div class="listen-bar" id="listen-bar" hidden><button data-a="pause"></button><button data-a="next"></button><button data-a="stop"></button><span class="what"></span></div>
+    <div class="listen-bar" id="listen-bar" hidden><button data-a="back"></button><button data-a="pause"></button><button data-a="fwd"></button><button data-a="next"></button><button data-a="stop"></button><span class="what"></span></div>
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -5114,7 +5114,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 6 Dec, 12:21</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 6 Dec, 13:06</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5812,7 +5812,7 @@ const Listen = {
       b.addEventListener('click', () => this.start(h.parentElement)); h.append(b)
     })
     const bar = document.getElementById('listen-bar')
-    if (!bar.dataset.ready) { bar.dataset.ready = '1'; bar.addEventListener('click', e => { const a = e.target.closest('button')?.dataset.a; if (a === 'pause') this.toggle(); else if (a === 'next') this.next(); else if (a === 'stop') this.stop() }) }
+    if (!bar.dataset.ready) { bar.dataset.ready = '1'; bar.addEventListener('click', e => { const a = e.target.closest('button')?.dataset.a; if (a === 'pause') this.toggle(); else if (a === 'back') this.skip(-1); else if (a === 'fwd') this.skip(1); else if (a === 'next') this.next(); else if (a === 'stop') this.stop() }) }
   },
   start(sec) {
     this.stop(); this.voice = this.pickVoice()
@@ -5821,9 +5821,26 @@ const Listen = {
   },
   section() {
     const sec = this.secs[this.si]; if (!sec) return this.stop()
-    const h = sec.querySelector(':scope > h3'); this.items = [[h, this.text(h)]]
-    for (const p of sec.querySelectorAll(':scope > p')) { if (p.matches('.latin-note, .sources')) continue; for (const c of this.chunks(this.text(p))) this.items.push([p, c]) }
-    this.k = 0; this.paused = false; this.bar(this.text(h)); this.say()
+    this.items = this.itemsOf(sec); this.k = 0; this.paused = false; this.bar(this.items[0][1]); this.say()
+  },
+  itemsOf(sec) {
+    const h = sec.querySelector(':scope > h3'), items = [[h, this.text(h)]]
+    for (const p of sec.querySelectorAll(':scope > p')) { if (p.matches('.latin-note, .sources')) continue; for (const c of this.chunks(this.text(p))) items.push([p, c]) }
+    return items
+  },
+  skip(dir) {   // about 15 seconds back or forward: some 210 characters at this reading speed, to the nearest sentence
+    if (!this.items.length) return
+    this.run++; speechSynthesis.cancel(); if (this.paused) { speechSynthesis.resume(); this.paused = false }
+    let need = 210
+    if (dir > 0) { while (need > 0 && this.k < this.items.length) need -= this.items[this.k++][1].length; if (this.k >= this.items.length) { this.si++; return this.section() } }
+    else {
+      while (need > 0) {
+        if (this.k > 0) need -= this.items[--this.k][1].length
+        else if (this.si > 0) { this.si--; this.items = this.itemsOf(this.secs[this.si]); this.k = this.items.length }
+        else break
+      }
+    }
+    this.bar(this.items[0][1]); this.say()
   },
   say() {
     const run = this.run
@@ -5845,9 +5862,10 @@ const Listen = {
   },
   bar(what, onlyStop) {
     const bar = document.getElementById('listen-bar'); bar.hidden = false
-    const [pause, next, stop] = bar.querySelectorAll('button')
-    pause.hidden = next.hidden = !!onlyStop
-    pause.textContent = this.paused ? this.t('▶ Resume', '▶ Продължи') : this.t('⏸ Pause', '⏸ Пауза'); next.textContent = this.t('⏭ Next', '⏭ Напред'); stop.textContent = this.t('■ Stop', '■ Спри')
+    const [back, pause, fwd, next, stop] = bar.querySelectorAll('button')
+    back.hidden = pause.hidden = fwd.hidden = next.hidden = !!onlyStop
+    back.textContent = '⏪ 15'; fwd.textContent = '15 ⏩'; pause.textContent = this.paused ? '▶' : '⏸'; next.textContent = '⏭'; stop.textContent = '■'
+    for (const [b, en, bg] of [[back, '15 seconds back', '15 секунди назад'], [fwd, '15 seconds forward', '15 секунди напред'], [pause, this.paused ? 'Resume' : 'Pause', this.paused ? 'Продължи' : 'Пауза'], [next, 'Next section', 'Следващ раздел'], [stop, 'Stop', 'Спри']]) { b.title = this.t(en, bg); b.setAttribute('aria-label', this.t(en, bg)) }
     if (what != null) bar.querySelector('.what').textContent = what
   },
 }
