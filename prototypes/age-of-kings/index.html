@@ -253,6 +253,11 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .sheet-body h3 { font-size: 19px; margin-bottom: 6px; }
 .sheet-body p { margin: 0 0 10px; max-width: 65ch; line-height: 1.55; }
 .sheet-body em { color: #8e2b22; font-style: italic; }
+.sheet-body h3 .listen { margin-left: 10px; vertical-align: middle; font: 800 12px/1 var(--body); padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(27,23,21,.3); background: #fff8e8; color: var(--tile-ink); cursor: pointer; }   /* read this section aloud */
+.sheet-body .reading { background: #f3dfa9; border-radius: 8px; box-shadow: 0 0 0 6px #f3dfa9; transition: background .3s; }   /* the paragraph being read */
+.listen-bar { position: sticky; bottom: 0; display: flex; align-items: center; gap: 8px; padding: 10px 18px; background: #2a1f1a; color: #fbf3e4; }
+.listen-bar button { font: 800 13px/1 var(--body); white-space: nowrap; flex: none; padding: 8px 12px; border-radius: 999px; border: 0; background: #e0b84a; color: #1b1715; cursor: pointer; }
+.listen-bar .what { font-size: 13px; opacity: .85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .kf-tabs { display: flex; gap: 6px; margin: 4px 0 10px; position: sticky; top: -6px; background: var(--ink); padding: 6px 0; z-index: 1; }
 .kf-tabs button { border: 1.5px solid #c9b48a; background: transparent; color: var(--tile-ink); border-radius: 999px; padding: 6px 12px; font-weight: 800; font-size: 14px; }
 .kf-tabs button[aria-selected="true"] { background: var(--tile-ink); color: var(--ink); border-color: var(--tile-ink); }
@@ -465,6 +470,7 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
   <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
     <div class="sheet-head"><h2 id="sheet-title">The Chronicle</h2><button class="ghost dark" id="sheet-close">Close</button></div>
     <div class="sheet-body" id="sheet-body"></div>
+    <div class="listen-bar" id="listen-bar" hidden><button data-a="pause"></button><button data-a="next"></button><button data-a="stop"></button><span class="what"></span></div>
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -5108,7 +5114,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 5 Dec, 22:20</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 6 Dec, 12:20</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5733,7 +5739,7 @@ function openSheet(title, html, focusId) {
     if (sec) { body.scrollTop = sec.offsetTop - 8; sec.classList.add('focus'); setTimeout(() => sec.classList.remove('focus'), 2500) }
   }
 }
-function closeSheet() { document.getElementById('sheet').hidden = true }
+function closeSheet() { Listen.stop(); document.getElementById('sheet').hidden = true }
 const latinNote = () => CHAPTER.some(x => /\*[^*]+\*/.test(x.body)) ? (LANG === 'bg' ? '<p class="latin-note">Думите в <em>червен курсив</em> са на <b>латински</b> – езика, на който са говорели римляните. Много думи в съвременните езици идват от тях.</p>' : '<p class="latin-note">Words in <em>red italics</em> are <b>Latin</b>, the language the Romans spoke, given next to the English. Many English words come from them.</p>') : ''
 // A paragraph of the chronicle; a block of "| a | b |" lines is a table (first row: headings)
 const cells = line => line.trim().replace(/^\||\|$/g, '').split('|').map(c => inline(c.trim()))
@@ -5777,7 +5783,75 @@ const CHRONICLE_EXTRAS = {
 }
 const chronicleHtml = () => latinNote() + CHAPTER.map(s => `<section data-sec="${s.id}"><h3>${esc(s.title)}</h3>${(CH.chronicleMaps ?? []).filter(m => m.sec === s.id).map(chronicleMap).join('')}${s.body.split(/\n\s*\n/).map(paragraphHtml).join('')}${CHRONICLE_EXTRAS[CH.id + ':' + s.id] ?? ''}</section>`).join('') + empireEnd() +
   `<p class="sources">Sources: Wikipedia, ${CH.sources.map(t => `“${esc(t)}”`).join(', ')} · CC BY-SA 4.0</p>`
-const openChronicle = focusId => openSheet(CH.title, chronicleHtml(), focusId)
+const openChronicle = focusId => { Listen.stop(); openSheet(CH.title, chronicleHtml(), focusId); Listen.attach(document.getElementById('sheet-body')) }
+// ---------- listening: the chronicle read aloud by the device's own voice (free, offline; the quality depends on the device) ----------
+// Each section gets a Listen button. Reading goes paragraph by paragraph (in short pieces: some browsers cut off long
+// utterances), highlights the paragraph being read, and carries on into the next section until stopped. Latin terms in
+// brackets are skipped so the sentence flows; the English or Bulgarian translation around them is kept.
+const Listen = {
+  ok: typeof speechSynthesis !== 'undefined' && typeof SpeechSynthesisUtterance !== 'undefined',
+  run: 0, paused: false, secs: [], si: 0, items: [], k: 0, voice: null,
+  t(en, bg) { return LANG === 'bg' ? bg : en },
+  pickVoice() {
+    const want = LANG === 'bg' ? 'bg' : 'en', vs = speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(want))
+    const score = v => (/natural|premium|enhanced|neural|online/i.test(v.name) ? 4 : 0) + (/google|microsoft|siri|samantha|daniel|serena|daria/i.test(v.name) ? 2 : 0) + (want === 'en' && /en-(gb|us)/i.test(v.lang) ? 1 : 0)
+    return vs.sort((a, b) => score(b) - score(a))[0] ?? null
+  },
+  text(el) {   // what to say for a paragraph: its text, without the bracketed Latin terms
+    const c = el.cloneNode(true), words = []
+    c.querySelectorAll('button').forEach(b => b.remove())
+    c.querySelectorAll('em').forEach(e => { words.push(e.textContent); e.replaceWith('§' + (words.length - 1) + '§') })
+    let t = c.textContent.replace(/\(([^()]*)\)/g, (m, inner) => /§\d+§/.test(inner) ? '' : m).replace(/§(\d+)§/g, (m, i) => words[+i])
+    return t.replace(/\s+([,.;:!?])/g, '$1').replace(/\s{2,}/g, ' ').trim()
+  },
+  chunks(t) { const out = []; let cur = ''; for (const s of t.split(/(?<=[.!?…])\s+/)) { if (cur && (cur + ' ' + s).length > 220) { out.push(cur); cur = s } else cur = cur ? cur + ' ' + s : s } if (cur) out.push(cur); return out },
+  attach(body) {
+    if (!this.ok) return
+    body.querySelectorAll('section[data-sec] > h3').forEach(h => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'listen'; b.textContent = this.t('▶ Listen', '▶ Слушай'); b.setAttribute('aria-label', this.t('Listen to this section', 'Слушай този раздел'))
+      b.addEventListener('click', () => this.start(h.parentElement)); h.append(b)
+    })
+    const bar = document.getElementById('listen-bar')
+    if (!bar.dataset.ready) { bar.dataset.ready = '1'; bar.addEventListener('click', e => { const a = e.target.closest('button')?.dataset.a; if (a === 'pause') this.toggle(); else if (a === 'next') this.next(); else if (a === 'stop') this.stop() }) }
+  },
+  start(sec) {
+    this.stop(); this.voice = this.pickVoice()
+    if (!this.voice && speechSynthesis.getVoices().length) return this.bar(this.t('Your device has no English voice to read with.', 'Устройството ви няма български глас за четене.'), true)
+    this.secs = [...document.querySelectorAll('#sheet-body section[data-sec]')]; this.si = this.secs.indexOf(sec); this.section()
+  },
+  section() {
+    const sec = this.secs[this.si]; if (!sec) return this.stop()
+    const h = sec.querySelector(':scope > h3'); this.items = [[h, this.text(h)]]
+    for (const p of sec.querySelectorAll(':scope > p')) { if (p.matches('.latin-note, .sources')) continue; for (const c of this.chunks(this.text(p))) this.items.push([p, c]) }
+    this.k = 0; this.paused = false; this.bar(this.text(h)); this.say()
+  },
+  say() {
+    const run = this.run
+    if (this.k >= this.items.length) { this.si++; return this.section() }
+    const [el, t] = this.items[this.k]; this.mark(el)
+    const u = new SpeechSynthesisUtterance(t)
+    if (this.voice) { u.voice = this.voice; u.lang = this.voice.lang } else u.lang = this.t('en-GB', 'bg-BG')
+    u.rate = 0.95
+    u.onend = u.onerror = () => { if (run !== this.run) return; this.k++; this.say() }
+    speechSynthesis.speak(u)
+  },
+  mark(el) { document.querySelectorAll('#sheet-body .reading').forEach(x => x.classList.remove('reading')); el.classList.add('reading'); el.scrollIntoView({ block: 'center', behavior: 'smooth' }) },
+  toggle() { if (this.paused) { speechSynthesis.resume(); this.paused = false } else { speechSynthesis.pause(); this.paused = true } this.bar() },
+  next() { this.run++; speechSynthesis.cancel(); this.si++; this.section() },
+  stop() {
+    this.run++; if (this.ok) speechSynthesis.cancel(); this.paused = false
+    document.querySelectorAll('#sheet-body .reading').forEach(x => x.classList.remove('reading'))
+    const bar = document.getElementById('listen-bar'); if (bar) bar.hidden = true
+  },
+  bar(what, onlyStop) {
+    const bar = document.getElementById('listen-bar'); bar.hidden = false
+    const [pause, next, stop] = bar.querySelectorAll('button')
+    pause.hidden = next.hidden = !!onlyStop
+    pause.textContent = this.paused ? this.t('▶ Resume', '▶ Продължи') : this.t('⏸ Pause', '⏸ Пауза'); next.textContent = this.t('⏭ Next', '⏭ Напред'); stop.textContent = this.t('■ Stop', '■ Спри')
+    if (what != null) bar.querySelector('.what').textContent = what
+  },
+}
+if (Listen.ok) speechSynthesis.getVoices()   // (some browsers load their voices only when first asked)
 // ---------- battle replays in the chronicle: battles told in dots, step by step ----------
 // Each battle is data (REPLAYS): the ground (rivers, hills, woods, labels, things that appear: barricades, the yoke),
 // groups of dots with where they are at each moment (a line, or a cluster) and what befalls them (some fall, they
