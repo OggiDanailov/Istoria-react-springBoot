@@ -26,7 +26,7 @@ The Romans (*Romani*) told a far more dramatic story of their beginnings. Accord
 
 Amulius ordered the babies left to die by the Tiber. Instead a she-wolf (*lupa*) suckled them in a cave called the Lupercal, and a shepherd (*pastor*) named Faustulus raised them. Grown up, the twins overthrew Amulius and restored their grandfather. They then set out to found a city (*urbs*) of their own, but quarrelled, and Remus was killed. Romulus built his city on the Palatine Hill.
 
-The official founding date, worked out by the scholar Varro (*Marcus Terentius Varro*), was 753 BC, the year from which Romans counted *ab urbe condita* ("from the founding of the city", abbreviated AUC). It was celebrated on 21 April, the festival of the *Parilia*. Later Romans also traced the twins' family back to Aeneas, a hero who fled the fall of Troy (*Troia*). Most modern historians treat all this as myth. Even the name Romulus was probably invented from the city's name, making him, as the classicist Mary Beard put it, "Mr Rome".
+The official founding date, worked out by Varro (*Marcus Terentius Varro*), the most learned Roman scholar of the 1st century BC, was 753 BC, the year from which Romans counted *ab urbe condita* ("from the founding of the city", abbreviated AUC). It was celebrated on 21 April, the festival of the *Parilia*. Later Romans also traced the twins' family back to Aeneas, a hero who fled the fall of Troy (*Troia*). Most modern historians treat all this as myth. Even the name Romulus was probably invented from the city's name, making him, as the classicist Mary Beard put it, "Mr Rome".
 
 ## Romulus, the First King {#romulus-the-king}
 
@@ -46,7 +46,7 @@ Two more steps followed. A priest called an augur took the king-elect up to the 
 
 Twelve attendants (*lictores*) walked ahead of him carrying the *fasces*, a bundle of rods (*virgae*) around an axe (*securis*) that symbolised his power to punish. The symbol long outlived the kings: a pair of *fasces* still hangs on the wall of the US House of Representatives, and in the 20th century Mussolini's movement took its emblem and its name, fascism, from them. He sat on a special chair, the *sella curulis* (curule chair), and wore a purple robe embroidered with gold (*toga picta* or *trabea*), with red shoes (*calcei mullei*) and a white band around his head (*diadema*).
 
-The reality may have been rougher. The historian Arnaldo Momigliano suggested that many kings were really leaders of armed bands who won over the aristocracy by persuasion or force.
+The reality may have been rougher. Arnaldo Momigliano, an Italian-born historian who taught in London and was one of the 20th century's great authorities on the ancient world, suggested that many kings were really leaders of armed bands who won over the aristocracy by persuasion or force.
 
 ## Numa, Tullus and Ancus {#numa-tullus-ancus}
 
@@ -54,7 +54,7 @@ Tradition names seven kings (*septem reges*) of Rome. After Romulus came three v
 
 When Romulus vanished, Rome waited a year before choosing a Sabine named Numa Pompilius, famed for his justice (*iustitia*) and piety (*pietas*). His 43-year reign was remembered for peace (*pax*) and religion (*religio*). He closed the doors of the temple of Janus (*Ianus*, the shrine known as *Ianus Geminus*), a god of beginnings, as a sign that Rome was at peace. He also founded the Vestal Virgins (*Virgines Vestales*) and created the office of chief priest (*Pontifex Maximus*). Legend credits him with adding January (*Ianuarius*) and February (*Februarius*) to make a twelve-month calendar.
 
-Tullus Hostilius was the opposite: warlike and scornful of the gods. He fought Rome's neighbours and destroyed Alba Longa, the Latin town said to be Romulus's birthplace, moving its people to Rome. He built a senate house (*Curia Hostilia*, named after him) that lasted centuries. According to Livy (*Titus Livius*), when the dying king finally begged Jupiter (*Iuppiter*) for help, the god burned him and his house with lightning (*fulmen*). He had reigned 32 years.
+Tullus Hostilius was the opposite: warlike and scornful of the gods. He fought Rome's neighbours and destroyed Alba Longa, the Latin town said to be Romulus's birthplace, moving its people to Rome. He built a senate house (*Curia Hostilia*, named after him) that lasted centuries. According to Livy (*Titus Livius*), the Roman historian who wrote Rome's story under Augustus, some six centuries later, when the dying king finally begged Jupiter (*Iuppiter*) for help, the god burned him and his house with lightning (*fulmen*). He had reigned 32 years.
 
 Numa's grandson Ancus Marcius ruled peacefully for 25 years. He built Rome's first prison (*carcer*) and, tradition says, its first bridge over the Tiber, the wooden *Pons Sublicius*. He founded Ostia (from *ostium*, "river mouth"), a port at the river's mouth, and settled conquered Latins (*Latini*) on the Aventine Hill (*Mons Aventinus*), forming the origins of the plebeians (*plebs*, *plebeii*), Rome's common people.
 
@@ -102,7 +102,7 @@ Almost nothing written survives from the age of Rome's kings. Ancient writers bl
 
 Modern historians are therefore cautious. Seven kings ruling for 243 years means an average reign of almost 35 years, which seems far too long. Archaeology shows that Rome did have kings, but most scholars doubt the traditional stories about them.
 
-The overthrow is especially suspect. Lucretia's story closely resembles a Greek tale about the fall of the tyrants of Athens, around 510 BC. And the Roman historians Tacitus (*Publius Cornelius Tacitus*) and Pliny (*Gaius Plinius Secundus*, "Pliny the Elder") recorded that Lars Porsenna, the Etruscan king, actually captured Rome. The historian Tim Cornell suggests that Porsenna may have ended the monarchy himself.
+The overthrow is especially suspect. Lucretia's story closely resembles a Greek tale about the fall of the tyrants of Athens, around 510 BC. And the Roman historians Tacitus (*Publius Cornelius Tacitus*) and Pliny (*Gaius Plinius Secundus*, "Pliny the Elder") recorded that Lars Porsenna, the Etruscan king, actually captured Rome. Tim Cornell, a British historian and author of *The Beginnings of Rome*, one of the standard modern books on early Rome, suggests that Porsenna may have ended the monarchy himself.
 
 Others think the kingship faded slowly rather than falling in one dramatic night. Republican Rome kept a priest called the "king of sacred rites" (*rex sacrorum*), perhaps a last ceremonial echo of the old kings.
 
