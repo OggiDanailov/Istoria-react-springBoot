@@ -1,5 +1,6 @@
 # Roman Religion and Mythology (753 BC-AD 391)
 
+
 ## A Deal with the Gods {#roman-piety}
 
 The Romans thought of themselves as the most religious people on earth. They credited their rise to world power to their piety (*pietas*), the dutiful care with which they kept good relations with the gods. In their eyes, Rome's victories were proof of divine favour.
@@ -10,29 +11,11 @@ What mattered was doing it correctly. Every sacrifice needed a spoken prayer, an
 
 Neglect was dangerous, but so was too much zeal. Fearful grovelling, excessive devotion and prying into divine knowledge were condemned as superstition (*superstitio*). Secret rites were suspect too, as possible magic or conspiracy. Romans believed that any of these could provoke the anger of the gods and bring harm on the whole state.
 
-## Aeneas, Romulus and Remus {#aeneas-and-romulus}
-
-According to legend, Rome's story began at Troy, the city in Asia Minor destroyed by the Greeks. The Trojan prince Aeneas, son of the goddess Venus, escaped and sailed to Italy carrying sacred objects, including the household gods of Troy and the Palladium, a holy statue said to protect a city. Romans believed these treasures were still guarded in their own day by the Vestal priestesses. Aeneas married a local king's daughter, and through a long line of kings at Alba Longa, a Latin town in the hills south-east of Rome, his bloodline led to Rome's founders.
-
-Those founders were the twins Romulus and Remus. Their mother had been forced by her usurping uncle to stay a virgin, but she became pregnant by Mars, the god of war. The king ordered the babies abandoned, yet they survived through a series of miracles. Grown up, they restored their grandfather's throne and set out to build a new city, traditionally in 753 BC, first consulting the gods by watching birds. While the walls were rising, the brothers quarrelled and Romulus killed Remus.
-
-Romulus was credited with Rome's first temple to Jupiter and its first victory parade. He never died a normal death: he was mysteriously carried off and made a god. Romans treated such tales as history, but for Rome's earliest period, history and myth are hard to tell apart.
-
-## Numa, the Priest-King {#numa-pompilius}
-
-Romans believed that most of their religious institutions went back to Numa, the peaceful second king of Rome. He was a Sabine, from a hill people living north-east of Rome. Legend says he dealt directly with the gods and took advice from Egeria, a nymph of springs and prophecy who was his divine companion.
-
-Tradition credits Numa with an astonishing list of foundations: Rome's first calendar, the worship of Jupiter, Mars and Quirinus, and several priesthoods. These included the Vestals and the flamens (*flamines*), priests each devoted to a single god. Jupiter's own flamen was bound by such strict rules of ritual purity that he could barely pursue a political or military career.
-
-Numa also founded the Temple of Janus, the two-faced god of doorways. Its doors stood open in wartime and closed in peace. Under Numa they stayed shut. After his death, so the story went, they remained open for centuries, until the reign of Augustus, Rome's first emperor.
-
-Roman historians believed the essentials of their religion were complete by the end of Numa's reign. Later kings added more: an Etruscan king founded the great temple on the Capitoline Hill, and another built a temple to Diana to mark Rome's alliance with its Latin neighbours. These kings, however, are legendary or semi-legendary figures, and their deeds belong to tradition rather than reliable record.
-
 ## Jupiter and the Gods of Rome {#gods-of-rome}
 
 Rome had no creation myth of its own and few stories about the personalities of its gods. Instead it had a crowded heaven of gods with practical jobs. Janus guarded the door and Vesta the hearth, Ceres watched over the growing grain and Pomona the fruit. Old farming prayers called on a separate minor god for each stage of ploughing or sowing.
 
-At the top stood Jupiter, god of sky, rain and lightning, and protector of the state. In the earliest era he shared worship with Mars, god of war and farming, and Quirinus, patron of the citizens in peacetime. Modern scholars call this trio the Archaic Triad. It was later replaced by the Capitoline Triad: Jupiter, his wife Juno and his daughter Minerva, goddess of wisdom. One god with two goddesses was an unusual grouping, and it may come from the Etruscans, the powerful people of Etruria north of Rome, who worshipped a similar trio.
+At the top stood Jupiter, god of sky, rain and lightning, and protector of the state. In the earliest era he shared worship with Mars, god of war and farming, and Quirinus, patron of the citizens in peacetime, whom Romans later identified with their founder Romulus, made a god after his death. Modern scholars call this trio the Archaic Triad. It was later replaced by the Capitoline Triad: Jupiter, his wife Juno and his daughter Minerva, goddess of wisdom. One god with two goddesses was an unusual grouping, and it may come from the Etruscans, the powerful people of Etruria north of Rome, who worshipped a similar trio.
 
 The triad's great temple stood on the Capitoline Hill above the Forum, with three separate chambers: Juno on the left, Minerva on the right, Jupiter in the middle. Copies sprang up in towns across Italy and the provinces.
 
@@ -64,6 +47,24 @@ A pair was never quite the same god. Mars, father of Romulus and guardian of the
 
 The first twelve are the Harmonious Gods. Some Roman gods had no Greek twin at all. Janus, the two-faced god of doorways and beginnings, and Quirinus, patron of the citizens, were purely Roman.
 
+## Aeneas, Romulus and Remus {#aeneas-and-romulus}
+
+According to legend, Rome's story began at Troy, a city in Asia Minor (today's Turkey) destroyed by the Greeks. The Trojan prince Aeneas, son of Venus, the goddess of love, escaped and sailed to Italy carrying sacred objects, including the household gods of Troy, the Penates, who protected a family's food and fortune, and the Palladium, a holy statue said to protect a city. Romans believed these treasures were still guarded in their own day by the Vestal priestesses. Aeneas married a local king's daughter, and through a long line of kings at Alba Longa, a Latin town in the hills south-east of Rome, his bloodline led to Rome's founders.
+
+Those founders were the twins Romulus and Remus. Their mother had been forced by her usurping uncle to stay a virgin, but she became pregnant by Mars, the god of war. The king ordered the babies abandoned, yet they survived through a series of miracles. Grown up, they restored their grandfather's throne and set out to build a new city, traditionally in 753 BC, first consulting the gods by watching birds. While the walls were rising, the brothers quarrelled and Romulus killed Remus.
+
+Romulus was credited with Rome's first temple to Jupiter and its first victory parade. He never died a normal death: he was mysteriously carried off and made a god, worshipped as Quirinus. Romans treated such tales as history, but for Rome's earliest period, history and myth are hard to tell apart.
+
+## Numa, the Priest-King {#numa-pompilius}
+
+Romans believed that most of their religious institutions went back to Numa, the peaceful second king of Rome. He was a Sabine, from a hill people living north-east of Rome. Legend says he dealt directly with the gods and took advice from Egeria, a nymph of springs and prophecy who was his divine companion.
+
+Tradition credits Numa with an astonishing list of foundations: Rome's first calendar, the worship of Jupiter, Mars and Quirinus, and several priesthoods. These included the Vestals and the flamens (*flamines*), priests each devoted to a single god. Jupiter's own flamen was bound by such strict rules of ritual purity that he could barely pursue a political or military career.
+
+Numa also founded the Temple of Janus, the two-faced god of doorways. Its doors stood open in wartime and closed in peace. Under Numa they stayed shut. After his death, so the story went, they remained open for centuries, until the reign of Augustus, Rome's first emperor.
+
+Roman historians believed the essentials of their religion were complete by the end of Numa's reign. Later kings added more: an Etruscan king founded the great temple on the Capitoline Hill, and another built a temple to Diana to mark Rome's alliance with its Latin neighbours. These kings, however, are legendary or semi-legendary figures, and their deeds belong to tradition rather than reliable record.
+
 ## Priests, Augurs and Sacred Chickens {#priests-and-augurs}
 
 Rome had no separate priestly class. The same aristocrats who were elected to political office also served as priests, married, and led busy public lives. Priesthoods were unpaid and held for life, and were often sought as an honourable retirement after a career in war and politics. At the head stood the chief priest (*pontifex maximus*), who led the college of pontiffs (*pontifices*), Rome's experts in religious law.
@@ -88,7 +89,7 @@ Augustus, the first emperor, boosted their funding and gave them seats of honour
 
 For ordinary Romans, religion was part of daily life. Every home had a shrine to the Lares, guardian spirits of house and fields, and the Penates, gods of the household stores. The father of the family (*paterfamilias*) acted as its priest, making daily offerings, while his wife looked after the worship of Vesta at the hearth. Offerings were modest: grain, grapes, honey cakes, wine, incense, even food that fell on the floor during a meal.
 
-Roman calendars listed about forty annual religious festivals. Some featured games such as chariot races and plays. Others belonged to particular groups, like the rites of the Good Goddess, from which men were completely barred. Some festivals were so ancient that even learned Romans no longer knew what they meant.
+Roman calendars listed about forty annual religious festivals. Some featured games such as chariot races and plays. Others belonged to particular groups, like the rites of the Good Goddess (*Bona Dea*), a goddess of women and healing, from which men were completely barred. Some festivals were so ancient that even learned Romans no longer knew what they meant.
 
 The dead were cared for too. Wealthier families sacrificed a sow at the funeral pyre and shared a last meal with the deceased. Afterwards the dead were believed to join the spirits of the underworld, and tombstones were commonly dedicated "to the spirit-gods" (*Dis Manibus*). Each February the Parentalia, a festival of several days, honoured family ancestors. It was so popular that Christians were still attending it centuries later, until a church council forbade it in AD 567.
 
@@ -96,9 +97,9 @@ The dead were cared for too. Wealthier families sacrificed a sow at the funeral 
 
 Rome rarely tried to stamp out other peoples' gods. It absorbed them instead, believing that preserving tradition kept society stable. Gods from conquered Italian towns gained temples in Rome. A general at war might even invite the enemy's god to change sides, a ritual called *evocatio*. During the siege of Veii, a rival Etruscan city just north of Rome, a Roman commander promised Veii's goddess Juno a new home in Rome. After the city fell, her statue was carried there and installed in a temple on the Aventine Hill.
 
-Crises brought new arrivals. In 206 BC, during Rome's desperate second war against Carthage, the North African power that had invaded Italy, Rome's sacred prophecy books advised bringing in the Great Mother (*Magna Mater*), a goddess from Asia Minor. Her eunuch priests and frenzied rites unsettled Romans, and citizens were forbidden to join that priesthood.
+Crises brought new arrivals. In 206 BC, during Rome's desperate second war against Carthage, the North African power that had invaded Italy, Rome's sacred prophecy books advised bringing in the Great Mother (*Magna Mater*), also called Cybele, a mother goddess of nature and fertility from Asia Minor. Her eunuch priests and frenzied rites unsettled Romans, and citizens were forbidden to join that priesthood.
 
-Mystery cults, which offered secret initiations and hope for the afterlife, drew growing followings. Isis came from Egypt, and Mithras became a favourite of soldiers, with shrines as far away as Britain. Romans distrusted secrecy, though. In 186 BC the Senate cracked down on the Bacchanalia, the wildly popular rites of the wine god Bacchus, and placed them under strict state control.
+Mystery cults, which offered secret initiations and hope for the afterlife, drew growing followings. Isis, an Egyptian goddess of magic, motherhood and healing, won worshippers across the empire, and Mithras, a god of Persian origin, shown slaying a sacred bull, became a favourite of soldiers, with shrines as far away as Britain. Romans distrusted secrecy, though. In 186 BC the Senate cracked down on the Bacchanalia, the wildly popular rites of the wine god Bacchus, and placed them under strict state control.
 
 ## Caesar, Augustus and the Imperial Cult {#emperors-as-gods}
 
