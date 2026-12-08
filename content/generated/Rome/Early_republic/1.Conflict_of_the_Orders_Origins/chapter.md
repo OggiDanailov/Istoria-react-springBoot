@@ -76,6 +76,8 @@ They were a list of specific rules rather than a grand code. Trials ended at sun
 
 Debt rules were harsh but clear. A debtor had thirty days to pay; then his creditor could bind him in chains of at least 5 kg (fifteen pounds) and feed him about 330 g (a pound) of bread a day for sixty days. Not everything helped the plebs: one law banned marriage (*conubium*) between patricians and plebeians.
 
+How much of the Tables do we actually have? Only fragments. The original bronze tablets are lost, probably destroyed when the Gauls, invaders from the north, sacked Rome in 390 BC, and no complete copy survives. Everything we know comes from later writers who quoted single lines: lawyers explaining old rules, and authors such as Cicero, the great orator and statesman of the 1st century BC, who remembered learning the Tables by heart at school "as a required formula". Even the rules quoted above come from such quotations. Modern scholars have gathered a little over a hundred of these fragments and arranged them into twelve tables by subject, but the order, and often the exact wording, is their best guess. The standard modern edition is by the British historian Michael Crawford, in his collection *Roman Statutes* (1996).
+
 Later Romans revered the Tables, which formed the basis of Roman law for a thousand years.
 
 ## Appius Claudius, Verginia and the Second Secession {#appius-claudius-and-verginia}
