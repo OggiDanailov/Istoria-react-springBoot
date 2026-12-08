@@ -326,6 +326,7 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .ctable td:first-child { font-weight: 700; }
 .cmap { margin: 4px 0 12px; }
 .cmap svg { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #d9caa8; background: #e8dcbc; cursor: zoom-in; }
+.cmap.temple canvas { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #d9caa8; }
 .cmap figcaption { font-size: 13px; color: #5a4d40; margin-top: 6px; line-height: 1.4; }
 .cmap .tap { color: #8a7a68; }
 .cmap.zoom { position: fixed; inset: 0; z-index: 80; margin: 0; padding: 14px; background: rgba(251, 243, 228, .98); display: grid; align-content: center; gap: 8px; }
@@ -900,6 +901,7 @@ function openSheet(title, html, focusId) {
   body.scrollTop = 0
   body.querySelectorAll('[data-pantheon]').forEach(mountPantheonCard)
   body.querySelectorAll('[data-kings]').forEach(mountKingsCard)
+  body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-replay]').forEach(el => mountReplay(el, el.dataset.replay))
   document.getElementById('sheet-close').focus()
   if (focusId) {
@@ -1928,6 +1930,69 @@ function mountKingsCard(el) {
 // ---------- the Pantheon in the chronicle: the Roman and Greek twins, one pair at a time ----------
 // The Roman god (the one to learn) comes in as a marble statue, its Greek twin in colour beside it; tap the statue and
 // it takes on its colour and symbol: the twins shared them. Arrows, a swipe or the dots move between the 15 pairs; Play shows them all.
+// The temple of Jupiter Best and Greatest on the Capitoline, seen from the front: a pediment, columns, three doorways with
+// the statues of Juno, Jupiter and Minerva in their chambers, and the wide staircase. Simplified, not to scale.
+function drawTemple(cv) {
+  const W = 300, H = 236, k = Math.min(3, window.devicePixelRatio || 2)
+  cv.width = W * k; cv.height = H * k
+  const c = cv.getContext('2d'); c.scale(k, k)
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const sky = c.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#f6ecd2'); sky.addColorStop(1, '#e6d8b6')
+  c.fillStyle = sky; c.fillRect(0, 0, W, H)
+  const stone = '#e9dfc7', stoneDark = '#cdbf9f', line = '#a8977a'
+  // the staircase across the whole front, widest at the bottom
+  for (let i = 0; i < 6; i++) {
+    const y = 176 + i * 9, x0 = 30 - i * 4, x1 = 270 + i * 4
+    c.fillStyle = i % 2 ? '#e0d4b8' : '#e6dbc1'; c.fillRect(x0, y, x1 - x0, 9)
+    c.fillStyle = 'rgba(255,255,255,.55)'; c.fillRect(x0, y, x1 - x0, 1.2)
+    c.fillStyle = 'rgba(90,70,40,.18)'; c.fillRect(x0, y + 8, x1 - x0, 1)
+  }
+  // the wall of the three chambers
+  c.fillStyle = stone; c.fillRect(36, 70, 228, 106)
+  c.fillStyle = 'rgba(90,70,40,.08)'; for (let y = 78; y < 176; y += 10) c.fillRect(36, y, 228, 1)   // courses of stone
+  const doors = [['juno', 66, 94, 50, 0.95], ['jupiter', 150, 82, 66, 1.18], ['minerva', 234, 94, 50, 0.95]]
+  for (const [god, cx, top, w] of doors) {
+    const g = c.createLinearGradient(0, top, 0, 176); g.addColorStop(0, '#3a2a20'); g.addColorStop(1, '#6a4c36')
+    c.fillStyle = g; c.fillRect(cx - w / 2, top, w, 176 - top)
+    c.strokeStyle = stoneDark; c.lineWidth = 2; c.strokeRect(cx - w / 2 - 1, top - 1, w + 2, 177 - top)
+    const glow = c.createRadialGradient(cx, 150, 4, cx, 150, w * 0.8); glow.addColorStop(0, 'rgba(255, 210, 120, .35)'); glow.addColorStop(1, 'rgba(255, 210, 120, 0)')
+    c.fillStyle = glow; c.fillRect(cx - w / 2, top, w, 176 - top)   // lamplight inside
+  }
+  for (const [god, cx, , , sc] of doors) { c.save(); c.translate(cx, 172); c.scale(sc, sc); HoldTheLine.gods.draw(c, god, 0, { halo: true, tag: false }); c.restore() }
+  // four columns in front, with simple capitals and bases
+  for (const x of [26, 108, 192, 274]) {
+    const g = c.createLinearGradient(x - 6, 0, x + 6, 0); g.addColorStop(0, '#d9ceb2'); g.addColorStop(0.45, '#f7f1e2'); g.addColorStop(1, '#c9bb9a')
+    c.fillStyle = g; c.fillRect(x - 6, 72, 12, 102)
+    c.strokeStyle = 'rgba(90,70,40,.22)'; c.lineWidth = 0.6; for (const dx of [-3, 0, 3]) { c.beginPath(); c.moveTo(x + dx, 74); c.lineTo(x + dx, 172); c.stroke() }   // flutes
+    c.fillStyle = stoneDark; c.fillRect(x - 8, 68, 16, 5); c.fillRect(x - 8, 172, 16, 4)
+  }
+  // the beam above the columns, with the dedication to Jupiter Best and Greatest
+  c.fillStyle = '#ddd1b4'; c.fillRect(16, 56, 268, 13)
+  c.fillStyle = 'rgba(255,255,255,.5)'; c.fillRect(16, 56, 268, 1.2)
+  c.fillStyle = '#7a6448'; c.font = '700 7px system-ui, sans-serif'; c.textAlign = 'center'; c.fillText('IOVI · OPTIMO · MAXIMO', 150, 65.5)
+  // the pediment, with a wreath of oak, Jupiter's sacred tree
+  c.fillStyle = '#e6dcc2'; c.beginPath(); c.moveTo(10, 56); c.lineTo(150, 18); c.lineTo(290, 56); c.closePath(); c.fill()
+  c.strokeStyle = line; c.lineWidth = 1.4; c.stroke()
+  c.strokeStyle = 'rgba(120,100,70,.35)'; c.lineWidth = 1; c.beginPath(); c.moveTo(30, 52); c.lineTo(150, 25); c.lineTo(270, 52); c.closePath(); c.stroke()
+  for (let i = 0; i < 18; i++) {
+    const a = i / 18 * Math.PI * 2, x = 150 + Math.cos(a) * 9.5, y = 41 + Math.sin(a) * 8
+    c.save(); c.translate(x, y); c.rotate(a + Math.PI / 2); c.fillStyle = i % 2 ? '#7f8a4a' : '#98a35a'
+    c.beginPath(); c.ellipse(0, 0, 2.2, 4, 0, 0, Math.PI * 2); c.fill(); c.restore()
+  }
+  c.fillStyle = '#b08a3a'; c.beginPath(); c.arc(150, 49.5, 1.8, 0, Math.PI * 2); c.fill()
+  c.fillStyle = '#c8a24a'; for (const [x, y] of [[10, 56], [150, 16], [290, 56]]) { c.beginPath(); c.arc(x, y, 3.2, 0, Math.PI * 2); c.fill() }   // gilded tips
+  // a name tag on each statue's step, and what the god stood for
+  c.textAlign = 'center'
+  for (const [god, cx] of doors) {
+    const [name, of] = { juno: [t('Juno', 'Юнона'), t('queen of the gods', 'царица на боговете')], jupiter: [t('Jupiter', 'Юпитер'), t('king of the gods', 'цар на боговете')], minerva: [t('Minerva', 'Минерва'), t('goddess of wisdom', 'богиня на мъдростта')] }[god]
+    const big = god === 'jupiter'
+    c.font = `800 ${big ? 9.5 : 8.5}px system-ui, sans-serif`
+    const w = c.measureText(name.toUpperCase()).width + 12
+    c.fillStyle = '#8e2b22'; c.beginPath(); c.roundRect(cx - w / 2, 178, w, big ? 14 : 13, 5); c.fill()
+    c.fillStyle = '#fff'; c.fillText(name.toUpperCase(), cx, big ? 188.5 : 188)
+    c.fillStyle = '#3a2a20'; c.font = '700 7.5px system-ui, sans-serif'; c.fillText(of, cx, 203, 80)
+  }
+}
 function mountPantheonCard(el) {
   const list = HoldTheLine.gods.list, L = LANG === 'bg' ? 'bg' : 'en', n = list.length
   const t = (en, bg) => LANG === 'bg' ? bg : en
@@ -2083,6 +2148,8 @@ function stopWorld(redraw) { clearInterval(worldTimer); worldTimer = null; if (r
 // Drawn from the chapter's maps.json: a region map (coast, Tiber, towns, peoples, far-away places as arrows at the
 // edge) or a city map (hills, river, landmarks). Tap to enlarge.
 function chronicleMap(m) {
+  if (m.draw === 'temple' && HoldTheLine.gods) return `<figure class="cmap temple"><canvas data-temple aria-label="${esc(m.title)}"></canvas>
+    <figcaption><b>${esc(m.title)}.</b> ${esc(m.caption)}</figcaption></figure>`
   const b = m.bounds ?? { latMin: 0, latMax: 1, lonMin: 0, lonMax: 1 }, kx = Math.cos((b.latMin + b.latMax) / 2 * Math.PI / 180)
   const W = 300, H = Math.round(W * (b.latMax - b.latMin) / ((b.lonMax - b.lonMin) * kx))
   const P = (lat, lon) => [(lon - b.lonMin) / (b.lonMax - b.lonMin) * W, (b.latMax - lat) / (b.latMax - b.latMin) * H]

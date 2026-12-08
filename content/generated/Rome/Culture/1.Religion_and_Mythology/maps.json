@@ -66,7 +66,7 @@
       "id": "capitoline-temple",
       "sec": "gods-of-rome",
       "title": "The temple of the Capitoline Triad",
-      "caption": "The great temple on the Capitoline Hill had three chambers side by side: Juno on the left, Jupiter in the middle, Minerva on the right. A simplified plan.",
+      "caption": "The great temple on the Capitoline Hill had three chambers side by side, each with the statue of its god: Juno on the left, Jupiter in the middle, Minerva on the right. A wide staircase led up to the columns at the front. Simplified, not to scale.",
       "plan": true,
       "height": 190,
       "units": [
@@ -114,7 +114,8 @@
       "key": {
         "rome": "Jupiter",
         "enemy": "Juno, Minerva and the front"
-      }
+      },
+      "draw": "temple"
     }
   ]
 }
