@@ -66,7 +66,7 @@ In 462 BC a tribune declared that the consuls had become more oppressive than th
 
 The pressure continued. According to Livy, envoys were sent to study the laws of Athens and other Greek cities. Some modern scholars doubt this, suggesting they visited only Greek cities in southern Italy, or borrowed nothing.
 
-Around 450 BC, all regular offices were suspended. A board of ten men, the decemvirs (*decemviri*, "ten men"), was given one year of unchallengeable power to write down Rome's laws.
+Around 450 BC Rome took an unusual step. For one year it elected none of its usual officials: no consuls and, crucially for the plebs, no tribunes to protect them. Instead a board of ten men, the decemvirs (*decemviri*, "ten men"), ran the whole state and wrote down Rome's laws. Their power was unchallengeable: no one could appeal against their decisions. It was a little like a country suspending its parliament and courts while a committee writes a new constitution, a trust that could easily be abused.
 
 ## The Twelve Tables {#twelve-tables}
 
