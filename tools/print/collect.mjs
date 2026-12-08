@@ -12,11 +12,13 @@ const MODE = process.env.MODE
 const data = await page.evaluate(([MODE, lang]) => {
   if (MODE === 'book') {
     setLang(lang)
+    // pictures drawn on a canvas (the Capitoline temple) go into the print as images
+    const drawn = html => { if (!html.includes('data-temple')) return html; const d = document.createElement('div'); d.innerHTML = html; d.querySelectorAll('[data-temple]').forEach(cv => { drawTemple(cv); const img = document.createElement('img'); img.src = cv.toDataURL('image/png'); img.style.width = '100%'; cv.replaceWith(img) }); return d.innerHTML }
     return CHAPTERS.map((c, i) => {
       loadChapter(i)
       const era = ERAS.find(e => e.id === CH.era)
       return { era: era.name, eraPeriod: era.period, title: CH.title, period: CH.period, battle: CH.battle?.name ?? null,
-        html: CHAPTER.map(s => `<section><h3>${esc(s.title)}</h3>${(CH.chronicleMaps ?? []).filter(m => m.sec === s.id).map(chronicleMap).join('')}${s.body.split(/\n\s*\n/).map(paragraphHtml).join('')}</section>`).join('') + empireEnd().replace(/<p><button[^]*?<\/p>/, ''),
+        html: CHAPTER.map(s => `<section><h3>${esc(s.title)}</h3>${(CH.chronicleMaps ?? []).filter(m => m.sec === s.id).map(m => drawn(chronicleMap(m))).join('')}${s.body.split(/\n\s*\n/).map(paragraphHtml).join('')}</section>`).join('') + empireEnd().replace(/<p><button[^]*?<\/p>/, ''),
         sources: CH.sources, words: CHAPTER.reduce((n, s) => n + s.body.split(/\s+/).length, 0) }
     })
   }
