@@ -347,6 +347,11 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .world-step .row { display: flex; gap: 10px; align-items: center; justify-content: space-between; }
 .world-new { font-size: 14px; color: #3b2a1c; min-height: 2.6em; }
 .world-card { display: block; width: 100%; text-align: left; margin: 14px 0 4px; }
+.cmap .region { fill-opacity: .55; stroke: rgba(60, 40, 20, .35); stroke-width: .5; }
+.cmap text.region-name { font-size: 8.5px; font-weight: 800; fill: #2a1f1a; paint-order: stroke; stroke: rgba(251, 243, 228, .85); stroke-width: 2.4px; }
+.cmap.anim .region, .cmap.anim text.region-name { opacity: 0; }   /* in the app the peoples appear one by one; in print they are simply there */
+.cmap.anim.play .region, .cmap.anim.play text.region-name { animation: region-in .8s ease forwards; animation-delay: calc(var(--i) * .9s + .3s); }
+@keyframes region-in { from { opacity: 0; } to { opacity: 1; } }
 .cmap .river { fill: none; stroke: #5b93b8; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .cmap .river.big { stroke-width: 9; stroke: #8fb7cf; }
 .cmap .river.big.small { stroke-width: 4; }
@@ -902,6 +907,11 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-pantheon]').forEach(mountPantheonCard)
   body.querySelectorAll('[data-kings]').forEach(mountKingsCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
+  body.querySelectorAll('.cmap.regions').forEach(f => {   // play the peoples' map when it scrolls into view
+    f.classList.add('anim')
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { f.classList.add('play'); io.disconnect() } }, { root: body, threshold: 0.4 })
+    io.observe(f)
+  })
   body.querySelectorAll('[data-replay]').forEach(el => mountReplay(el, el.dataset.replay))
   document.getElementById('sheet-close').focus()
   if (focusId) {
@@ -2196,6 +2206,13 @@ function chronicleMap(m) {
     art += `<rect class="sea" x="0" y="0" width="${W}" height="${H}"/>`
     // tiny outlines (San Marino, the Vatican) would show as stray shapes at this scale
     art += `<path class="land" d="${LAND.filter(l => l.pts.length > 6).map(l => path(l.pts.map(([lo, la]) => [la, lo])) + 'Z').join(' ')}"/>`
+    // regions: where peoples lived, shaded (rough outlines); they appear one by one when the map scrolls into view
+    if (m.regions) {   // cut to the coastline, so a rough outline never spills into the sea
+      const land = LAND.filter(l => l.pts.length > 6).map(l => path(l.pts.map(([lo, la]) => [la, lo])) + 'Z').join(' ')
+      art += `<clipPath id="land-${m.id}"><path d="${land}"/></clipPath><g clip-path="url(#land-${m.id})">`
+      for (const [i, g] of m.regions.entries()) for (const pts of g.parts) art += `<path class="region" style="fill:${g.color};--i:${i}" d="${path(pts)}Z"/>`
+      art += '</g>'
+    }
     art += `<path class="river" d="${path(TIBER)}"/>`
     for (const r of m.rivers ?? []) { art += `<path class="river" d="${path(r.pts)}"/>`; if (r.name) { const [x, y] = P(...r.pts[Math.floor(r.pts.length / 2)]); art += `<text class="river-name" x="${(x + 5).toFixed(1)}" y="${y.toFixed(1)}">${esc(r.name)}</text>` } }
     // routes: a dashed line with an arrowhead at the end
@@ -2211,12 +2228,13 @@ function chronicleMap(m) {
         : `<circle class="${p.kind === 'rome' ? 'rome' : 'town'}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${p.kind === 'rome' ? 5 : 3}"/>`
       art += label(x, y, p)
     }
+    for (const [i, g] of (m.regions ?? []).entries()) { const [x, y] = P(...g.label); art += `<text class="region-name" style="--i:${i}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle">${esc(g.name)}</text>` }
     for (const e of m.edges ?? []) {
       const x = P(b.latMin, e.lon)[0], top = e.dir === 'n'
       art += `<text class="edge" x="${x.toFixed(1)}" y="${top ? 12 : H - 6}" text-anchor="middle">${top ? '↑' : '↓'} ${esc(e.text)} · ${e.km} km</text>`
     }
   }
-  return `<figure class="cmap" tabindex="0" aria-label="Map: ${esc(m.title)}. Tap to enlarge.">
+  return `<figure class="cmap${m.regions ? ' regions' : ''}" tabindex="0" aria-label="Map: ${esc(m.title)}. Tap to enlarge.">
     <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(m.title)}">${art}</svg>
     <figcaption><b>${esc(m.title)}.</b> ${esc(m.caption)} <span class="tap">Tap the map to enlarge it.</span></figcaption>
   </figure>`
