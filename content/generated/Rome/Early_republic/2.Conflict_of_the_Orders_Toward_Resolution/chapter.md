@@ -12,9 +12,24 @@ The record tells a different story. Between 444 and 401 BC, only two of about a 
 
 How can anyone tell, 2,400 years later, who was a patrician? Mainly by family name. Every Roman man carried the name of his clan (*gens*), and the patrician clans were a small, well-known group: the Cornelii, Fabii, Claudii, Valerii, Julii and a few dozen more. Lists of each year's officials, the *fasti*, survive in Livy and on marble tablets set up in the Forum under Augustus, the *Fasti Capitolini*, now in Rome's Capitoline Museums. So historians check each name on the lists against the patrician clans. The method is not perfect. Some clans had both patrician and plebeian branches, and the earliest lists include a few names that were later plebeian, such as Junius and Sempronius, among the consuls of the first years of the Republic. The British historian Tim Cornell sees this as a sign that the line between the two orders hardened only gradually; others suspect that the early lists were later altered.
 
+## Rome and Its Neighbours {#rome-and-neighbours}
+
+To understand what happened next, step back and look at the wider picture. Around 450 BC Rome was one of the larger towns of Latium, the plain south of the Tiber, but far from the strongest power in Italy. It was surrounded by rivals, and almost every summer its citizens marched out to fight one of them.
+
+| People | Where they lived | What they meant for Rome |
+|---|---|---|
+| Latins | a dozen towns around Rome | Rome's own kin; allies by a treaty of mutual defence, the *foedus Cassianum*, from 493 BC |
+| Volsci and Aequi | the hills to the south-east and east | raiders who struck the farms of Latium almost every year |
+| Etruscans | rich cities north of the Tiber | Veii, the nearest, competed with Rome for the salt beds at the river mouth and the trade along the Tiber |
+| Greeks | cities in southern Italy and Sicily | traders and a model of culture; in 474 BC a Greek fleet crushed the Etruscans off Cumae |
+| Carthage | North Africa, today's Tunisia | already held parts of Sicily and Sardinia; Polybius, a Greek historian, records a first treaty with Rome in 509 BC |
+| Gauls | beyond the Alps, then northern Italy | Celtic peoples who, around 400 BC, poured into the Po valley and drove the Etruscans out |
+
+These wars and the Conflict of the Orders were two sides of the same story. Rome's army was its citizens, most of them plebeian farmers. The more Rome fought, the more it needed the plebs, and the more the plebs could demand: a share of conquered land, pay for long campaigns, and a voice in the offices that decided war and peace. Many historians even think the consular tribunes were created because Rome needed more commanders to fight on several fronts at once.
+
 ## The Fall of Veii {#siege-of-veii}
 
-Veii was a large Etruscan city just 16 km (10 miles) from Rome. The Etruscans were a wealthy people whose cities lay in what is now Tuscany. For years Rome and Veii fought a long, seesawing war, with victories and defeats on both sides.
+Veii was a large Etruscan city just 16 km (10 miles) from Rome, its nearest and richest rival. For years Rome and Veii fought a long, seesawing war, with victories and defeats on both sides. The final siege lasted so long that, according to Livy, Rome for the first time began to pay its soldiers (*stipendium*), so that farmers could afford to stay away from their fields.
 
 Around 396 BC, after a string of Roman setbacks, the Romans chose Marcus Furius Camillus as dictator. In the Republic, a dictator was an emergency commander given sweeping powers for six months, not a tyrant. When Camillus took over, Rome was already besieging Veii, and the defenders had destroyed much of the Roman siege equipment.
 
@@ -22,7 +37,7 @@ So the Romans went underground. They dug a tunnel (*cuniculus*) through the soft
 
 Camillus then threw his larger army at the walls from every side. The astonished defenders rushed to man them. Meanwhile, picked Roman troops climbed out of the tunnel inside Juno's own temple and overwhelmed the city.
 
-The survivors were enslaved and Romans resettled the site. The destruction of Veii secured Rome's growing place in central Italy.
+The survivors were enslaved and Romans resettled the site. The destruction of Veii secured Rome's growing place in central Italy. It also roughly doubled Rome's land, and that land soon went to Roman settlers, most of them plebeians: the first great reward of conquest for the plebs, and a sign of what they could gain from Rome's wars.
 
 ## Disaster at the Allia {#battle-of-the-allia}
 
@@ -58,13 +73,15 @@ Archaeology finds no layer of destruction from this date. Scorch marks once link
 
 Livy wrote that Rome was burned and then rebuilt in a hurry, leaving it with tangled streets. Cornell thinks the Gauls mainly wanted loot. In his view they left most buildings standing and went home once they were paid. Haphazard street plans, he notes, were common in ancient cities anyway.
 
-Rome bounced back quickly. It bound newly conquered Veii closer by giving its people citizenship without the right to vote (*civitas sine suffragio*). It also strengthened its alliance with Caere. A few years after the sack, Rome began a huge new city wall, 11 km long. The old wall had used crumbly local stone. The new one was built of a better yellow stone quarried in Veii's territory.
+Rome bounced back quickly. It settled Roman citizens on the conquered land of Veii, and in 387 BC organised them, together with the people of Veii who had sided with Rome, into four new voting districts (*tribus*). It also strengthened its alliance with Caere, a friendly Etruscan city that had sheltered Rome's priestesses and sacred objects during the sack. A few years after the sack, Rome began a huge new city wall, 11 km long. The old wall had used crumbly local stone. The new one was built of a better yellow stone quarried in Veii's territory.
 
 The memory of the Gauls cast a long shadow. Gallic raiders struck the surrounding region in 350 and 349 BC. Even after Rome crushed the Senones in 295 BC, fear persisted. In 228, 216 and 114 BC, Romans buried alive a pair of Gauls and a pair of Greeks, although human sacrifice was not a Roman custom.
 
 Later writers treated the anniversary of the Allia as a day of ritual prohibition (*dies religiosus*), when public business stopped. Some scholars caution, however, that this custom is attested only from the 1st century BC and may be a later invention.
 
 ## Ten Years of Struggle {#licinius-and-sextius}
+
+Meanwhile, the old quarrel was back. Rebuilding after the sack and years of war left many small farmers deep in debt, and the question of who should get conquered land, like Veii's, divided rich and poor.
 
 In 375 BC, two tribunes of the plebs (*tribuni plebis*), Gaius Licinius Stolo and Lucius Sextius Lateranus, launched a campaign that would last a decade. Tribunes were officials elected by the plebeians to protect them, and they could block official business with a veto ("I forbid").
 
