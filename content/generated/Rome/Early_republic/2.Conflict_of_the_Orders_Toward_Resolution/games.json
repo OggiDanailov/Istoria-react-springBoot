@@ -25,7 +25,7 @@
           "label": "Camillus captures Veii",
           "when": "Around 396 BC",
           "year": -396,
-          "fact": "Roman troops climbed out of a tunnel inside Juno's temple while Veii's defenders rushed to the walls.",
+          "fact": "Livy tells of a tunnel into the city; certain is that Veii's land roughly doubled Rome's.",
           "sectionId": "siege-of-veii",
           "reviewFlags": []
         },
@@ -63,7 +63,7 @@
           "label": "Romans routed at the Allia",
           "when": "390 BC by tradition (c. 387 BC)",
           "year": -390,
-          "fact": "Brennus attacked the Roman reserves on a hill, panic spread, and many Romans drowned in the Tiber.",
+          "fact": "The Roman line broke; many drowned in the Tiber and most survivors fled to Veii.",
           "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
@@ -109,7 +109,7 @@
           "label": "Romans tunnel into Veii",
           "when": "Around 396 BC",
           "year": -396,
-          "fact": "The Romans dug through the soft volcanic rock beneath Veii after the defenders wrecked their siege equipment.",
+          "fact": "Livy's tunnel story may have been inspired by real drainage tunnels cut into the rock around Veii.",
           "sectionId": "siege-of-veii",
           "reviewFlags": []
         },
@@ -117,8 +117,8 @@
           "label": "Gauls sack Rome",
           "when": "390 BC by tradition (c. 387 BC)",
           "year": -390,
-          "fact": "According to Livy, the Gauls found the gates open, massacred the old ex-officials and plundered and burned houses.",
-          "sectionId": "sack-of-rome",
+          "fact": "The Gauls plundered Rome; only the Capitoline held out until a ransom in gold was paid.",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
@@ -179,32 +179,32 @@
       "pairs": [
         {
           "name": "Marcus Furius Camillus",
-          "match": "Dictator who took Veii by tunnel",
+          "match": "Dictator who took Veii around 396 BC",
           "sectionId": "siege-of-veii",
           "reviewFlags": []
         },
         {
           "name": "Brennus",
-          "match": "Gallic chief who threw his sword on the scales",
-          "sectionId": "sack-of-rome",
+          "match": "Gallic chief at the Allia",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
-          "name": "Marcus Manlius",
-          "match": "Ex-consul, woken by geese, who threw the first Gaul off the cliff",
-          "sectionId": "sack-of-rome",
+          "name": "Polybius",
+          "match": "Greek historian who never mentions Camillus's rescue",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
-          "name": "Lucius Albinus",
-          "match": "Citizen who carried the Vestal Virgins to Caere by wagon",
-          "sectionId": "sack-of-rome",
+          "name": "Tim Cornell",
+          "match": "Historian who thinks the Senones were a war band, perhaps mercenaries",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
-          "name": "Marcus Papirius",
-          "match": "Old ex-official who struck a Gaul for stroking his beard",
-          "sectionId": "sack-of-rome",
+          "name": "Dionysius I",
+          "match": "Ruler of Syracuse who hired Gauls soon after the sack",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         }
       ]
@@ -252,7 +252,7 @@
         {
           "name": "Vae victis!",
           "match": "“Woe to the vanquished!”, said by Brennus",
-          "sectionId": "sack-of-rome",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
@@ -301,10 +301,10 @@
           "reviewFlags": []
         },
         {
-          "claim": "Roman troops emerged from their tunnel inside the temple of Apollo at Veii.",
+          "claim": "Archaeology shows a thick layer of ash from the Gallic sack of Rome.",
           "answer": false,
-          "why": "They climbed out inside the temple of Juno, Veii's protecting goddess. Apollo was promised a tenth of the spoils.",
-          "sectionId": "siege-of-veii",
+          "why": "No destruction layer from this time has been found; scorch marks once linked to the sack are a century older.",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
@@ -315,31 +315,31 @@
           "reviewFlags": []
         },
         {
-          "claim": "Rome handed the three Fabius brothers over to the Gauls to avoid war.",
-          "answer": false,
-          "why": "Instead of handing them over, the Romans elected the brothers consular tribunes for the next year, which enraged the Gauls.",
+          "claim": "Most Roman survivors of the Allia fled to Veii.",
+          "answer": true,
+          "why": "Many drowned in the Tiber, and most of those who escaped fled to Veii.",
           "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
-          "claim": "The honking of Juno's sacred geese woke Marcus Manlius during a night attack.",
+          "claim": "According to Livy, the honking of Juno's sacred geese woke the defenders of the Capitoline.",
           "answer": true,
-          "why": "While guards and dogs slept, the geese roused Manlius, who hurled the first attacker down the slope.",
-          "sectionId": "sack-of-rome",
+          "why": "It is one of the best-known legends of the sack, told by Livy.",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
-          "claim": "The Romans agreed to pay the Gauls a ransom of about 33 kg (a hundred pounds) of gold.",
+          "claim": "The Gauls captured the Capitoline Hill until Camillus drove them out.",
           "answer": false,
-          "why": "Famine and disease forced a deal of about 330 kg (a thousand pounds) of gold.",
-          "sectionId": "sack-of-rome",
+          "why": "The Capitoline was the one place that held out, and Camillus's rescue is probably a later invention.",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
           "claim": "The Greek historians Polybius and Diodorus both describe Camillus rescuing Rome.",
           "answer": false,
           "why": "Neither Polybius nor Diodorus mentions Camillus, which is why many historians see his rescue as a later addition.",
-          "sectionId": "sack-reliability",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
@@ -429,38 +429,38 @@
     },
     {
       "items": [
-        "Veii",
-        "Ardea",
-        "Clusium",
-        "Caere"
+        "The sacred geese",
+        "Brennus's sword on the scales",
+        "Camillus's last-minute rescue",
+        "No destruction layer in the ground"
       ],
-      "oddIndex": 1,
-      "why": "Veii, Clusium and Caere are described as Etruscan cities. Ardea is simply a town south of Rome, where Camillus lived in exile.",
-      "sectionId": "sack-reliability",
+      "oddIndex": 3,
+      "why": "Three are stories told by Livy; the last is what archaeologists actually found.",
+      "sectionId": "battle-of-the-allia",
       "reviewFlags": []
     },
     {
       "items": [
-        "Vowed a tenth of spoils to Apollo",
+        "Took Veii around 396 BC",
+        "Appointed dictator for the war",
         "Invited Juno to move to Rome",
-        "Attacked walls from every side",
-        "Recalled from exile at Ardea"
+        "Hired Gauls for a war in southern Italy"
       ],
       "oddIndex": 3,
-      "why": "The first three are what Camillus did to take Veii. His recall from exile at Ardea belongs to Livy's story of the Gallic sack.",
+      "why": "Three are told of Camillus; it was Dionysius I of Syracuse who hired Gauls.",
       "sectionId": "siege-of-veii",
       "reviewFlags": []
     },
     {
       "items": [
-        "Fighting men",
-        "Able-bodied senators",
-        "Old former officeholders",
-        "Vestal Virgins"
+        "Land for plebeian settlers",
+        "Pay for soldiers",
+        "Roughly doubled Rome's land",
+        "Juno's sacred geese"
       ],
-      "oddIndex": 2,
-      "why": "Fighting men and senators withdrew to the Capitoline and the Vestals fled to Caere. The old ex-officials stayed outside their houses and were massacred.",
-      "sectionId": "sack-of-rome",
+      "oddIndex": 3,
+      "why": "Three came from the war with Veii; the geese belong to the legend of the Gallic sack.",
+      "sectionId": "siege-of-veii",
       "reviewFlags": []
     },
     {
@@ -503,21 +503,21 @@
   "whoAmI": [
     {
       "name": "Faces of the Gallic Crisis",
-      "blurb": "Romans and Gauls caught up in the fall of Rome.",
+      "blurb": "Romans, Gauls and Greeks caught up in the crisis.",
       "people": [
         {
           "name": "Marcus Furius Camillus",
           "options": [
             "Marcus Furius Camillus",
-            "Marcus Manlius",
-            "Publius Manlius Capitolinus",
-            "Lucius Albinus"
+            "Brennus",
+            "Dionysius I",
+            "Lucius Sextius Lateranus"
           ],
           "clues": [
             "Many modern historians think my most famous rescue was added to the story later.",
-            "Livy says Rome recalled me from exile at Ardea to be dictator.",
-            "I vowed a tenth of the spoils to Apollo and invited Juno to move to Rome.",
-            "As dictator, I captured Veii by sending troops through a tunnel."
+            "Livy says I arrived at the last moment to cancel the ransom and rout the Gauls.",
+            "I was appointed dictator for the war against Veii.",
+            "Livy says my troops entered Veii through a tunnel."
           ],
           "sectionId": "siege-of-veii",
           "reviewFlags": []
@@ -526,54 +526,52 @@
           "name": "Brennus",
           "options": [
             "Brennus",
-            "Aruns",
             "Dionysius I",
-            "Marcus Papirius"
+            "Marcus Furius Camillus",
+            "Lucius Sextius Lateranus"
           ],
           "clues": [
-            "My warriors struck the Roman reserves on a hill, and panic spread.",
+            "My Senones broke the Roman line at the Allia.",
             "I led the Gauls at the battle where many Romans drowned in the Tiber.",
-            "When the Romans complained about rigged weights, I threw my sword onto the scales.",
+            "Livy says I threw my sword onto the scales when the ransom was weighed.",
             "I declared, 'Woe to the vanquished!'"
           ],
-          "sectionId": "sack-of-rome",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
-          "name": "Marcus Manlius",
+          "name": "Dionysius I",
           "options": [
-            "Marcus Manlius",
-            "Marcus Papirius",
-            "Lucius Albinus",
-            "Marcus Furius Camillus"
+            "Dionysius I",
+            "Brennus",
+            "Marcus Furius Camillus",
+            "Polybius"
           ],
           "clues": [
-            "I had once served as consul of Rome.",
-            "I was among the defenders on the Capitoline, Rome's citadel hill, during the siege.",
-            "One night I was roused while the guards and dogs slept.",
-            "Woken by Juno's honking geese, I hurled the first Gallic climber down the slope."
+            "I was a Greek, not a Gaul or a Roman.",
+            "I ruled Syracuse in Sicily.",
+            "Historians use me to argue that the Senones were mercenaries.",
+            "A few months after the sack of Rome, I was hiring Gauls for my wars."
           ],
-          "sectionId": "sack-of-rome",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
-          "name": "Lucius Albinus",
+          "name": "Polybius",
           "options": [
-            "Lucius Albinus",
-            "Marcus Papirius",
-            "Marcus Manlius",
-            "Aruns"
+            "Polybius",
+            "Livy",
+            "Diodorus Siculus",
+            "Tim Cornell"
           ],
           "clues": [
-            "Aristotle's 'certain Lucius' who saved Rome might have been me.",
-            "I was no magistrate, just a citizen passing by as Rome emptied.",
-            "I carried sacred objects to Caere, an allied Etruscan city on the coast.",
-            "I gave the Vestal Virgins a lift on my wagon."
+            "My silence is one reason historians doubt Livy's story of Camillus.",
+            "I never mention Camillus rescuing Rome from the Gauls.",
+            "I recorded a first treaty between Rome and Carthage in 509 BC.",
+            "I was a Greek historian."
           ],
-          "sectionId": "sack-of-rome",
-          "reviewFlags": [
-            "a clue contains the person’s name"
-          ]
+          "sectionId": "battle-of-the-allia",
+          "reviewFlags": []
         }
       ]
     },
@@ -595,7 +593,7 @@
             "I wrote that the patricians and plebeians were 'at length brought into harmony'.",
             "I am the Roman historian in whose story Camillus arrives just in time to cancel the ransom."
           ],
-          "sectionId": "sack-of-rome",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
@@ -608,11 +606,11 @@
           ],
           "clues": [
             "Like Polybius, I never mention Camillus in the story of the sack.",
-            "In my account, the Gauls had gone on to southern Italy before they were beaten.",
+            "My name means \"the Sicilian\".",
             "I was a Greek historian writing about Rome's past.",
-            "I say an Etruscan army defeated the Gauls on their way back from southern Italy."
+            "Modern scholars note that I never mention Camillus's rescue."
           ],
-          "sectionId": "sack-reliability",
+          "sectionId": "battle-of-the-allia",
           "reviewFlags": []
         },
         {
@@ -625,7 +623,7 @@
           ],
           "clues": [
             "I think the Gauls left most of Rome standing and went home once paid.",
-            "I doubt the tale of Aruns's revenge and suspect the Senones were mercenaries.",
+            "I suspect the Senones were a war band, perhaps mercenaries.",
             "I argue the new plebeian leaders joined the patricians in a new aristocracy.",
             "I am a modern historian who trusts very little of Livy's dramatic story."
           ],
@@ -641,7 +639,7 @@
       "wikipediaTitle": "Veii",
       "lat": 42.02333333,
       "lon": 12.38972222,
-      "why": "Rome's great Etruscan rival, captured by Camillus through a tunnel around 396 BC.",
+      "why": "Rome's great Etruscan rival, captured around 396 BC; its land roughly doubled Rome's.",
       "sectionId": "siege-of-veii",
       "coordinates": "Wikipedia: Veii",
       "reviewFlags": []
@@ -651,7 +649,7 @@
       "wikipediaTitle": "Chiusi",
       "lat": 43.01666667,
       "lon": 11.95,
-      "why": "The Etruscan town, now Chiusi, whose appeal to Rome against the Senones led to the Gallic war.",
+      "why": "The Etruscan town, now Chiusi, on the Gauls' road south towards Rome.",
       "sectionId": "battle-of-the-allia",
       "coordinates": "Wikipedia: Chiusi",
       "reviewFlags": []
@@ -661,22 +659,20 @@
       "wikipediaTitle": "Caere",
       "lat": 42.00166667,
       "lon": 12.10833333,
-      "why": "Rome's coastal Etruscan ally, where the Vestal Virgins took the sacred objects during the sack.",
-      "sectionId": "sack-of-rome",
+      "why": "Rome's coastal Etruscan ally, which some ancient writers credited with defeating the Gauls.",
+      "sectionId": "battle-of-the-allia",
       "coordinates": "Wikipedia: Caere",
       "reviewFlags": []
     },
     {
-      "name": "Ardea",
-      "wikipediaTitle": "Ardea, Lazio",
-      "lat": 41.6122,
-      "lon": 12.5414,
-      "why": "The town south of Rome where, according to Livy, Camillus was living in exile when recalled as dictator.",
-      "sectionId": "sack-reliability",
-      "coordinates": "model estimate",
-      "reviewFlags": [
-        "no coordinates on Wikipedia \"Ardea, Lazio\"; position is the model's estimate"
-      ]
+      "name": "Rimini",
+      "wikipediaTitle": "Rimini",
+      "lat": 44.0594,
+      "lon": 12.5683,
+      "why": "Near here, on the Adriatic coast, the Senones had settled before they marched on Rome.",
+      "sectionId": "battle-of-the-allia",
+      "coordinates": "Wikipedia: Rimini",
+      "reviewFlags": []
     },
     {
       "name": "Velitrae",

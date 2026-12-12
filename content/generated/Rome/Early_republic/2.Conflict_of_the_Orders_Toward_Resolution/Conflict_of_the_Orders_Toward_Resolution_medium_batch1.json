@@ -6,56 +6,53 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "Which former consul, roused by the geese, hurled the first Gallic attacker off the Capitoline?",
+      "question": "Why, according to many modern scholars, was Camillus's last-minute rescue added to the story?",
       "options": [
-        "Gaius Licinius",
-        "Marcus Papirius",
-        "Marcus Manlius",
-        "Publius Manlius Capitolinus",
-        "Lucius Sextius"
-      ],
-      "correctAnswers": [
-        2
-      ],
-      "difficulty": 2,
-      "textReference": "#sack-of-rome",
-      "explanation": "The honking geese of Juno woke Marcus Manlius, who threw the first attacker down the slope, saving the citadel.",
-      "sourceQuote": "Their noise roused Marcus Manlius, a former consul, who hurled the first attacker down the slope.",
-      "reviewFlags": []
-    },
-    {
-      "question": "According to Livy, where was Camillus living in exile before being recalled as dictator to fight the Gauls?",
-      "options": [
-        "Veii",
-        "Clusium",
-        "Caere",
-        "Cumae",
-        "Ardea"
-      ],
-      "correctAnswers": [
-        4
-      ],
-      "difficulty": 2,
-      "textReference": "#sack-reliability",
-      "explanation": "Livy places Camillus in exile at Ardea, a town south of Rome. Yet the Greek historians Polybius and Diodorus Siculus never mention him.",
-      "sourceQuote": "According to Livy, Camillus was in exile at Ardea, a town south of Rome, and was recalled as dictator.",
-      "reviewFlags": []
-    },
-    {
-      "question": "When the Gauls demanded the Fabius brothers be handed over, what did Rome do?",
-      "options": [
-        "Elected them consular tribunes for the next year",
-        "Put them on trial for murder",
-        "Sent them to negotiate again",
-        "Exiled them to Ardea",
-        "Handed them over in chains"
+        "To soften the humiliation of the sack",
+        "To honour the god Apollo",
+        "To explain the new city wall",
+        "To flatter the Gauls"
       ],
       "correctAnswers": [
         0
       ],
       "difficulty": 2,
       "textReference": "#battle-of-the-allia",
-      "explanation": "Instead of surrendering the envoys who broke neutrality, Rome honoured them with election as consular tribunes. Enraged, the Gauls marched on Rome.",
+      "explanation": "Many scholars see the rescue as a later invention that made a humiliating defeat easier for Romans to remember.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Which day became a day of ill omen for Romans?",
+      "options": [
+        "18 July, the day of the Allia",
+        "21 April, Rome's birthday",
+        "15 March",
+        "1 January"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#battle-of-the-allia",
+      "explanation": "The anniversary of the Allia, 18 July, became an ill-omened day (dies Alliensis).",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "According to Livy, what did Rome begin to do for the first time during the long siege of Veii?",
+      "options": [
+        "Pay its soldiers",
+        "Elect plebeian consuls",
+        "Mint gold coins",
+        "Hire Gallic mercenaries"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#siege-of-veii",
+      "explanation": "The siege dragged on so long that Rome began to pay its soldiers (stipendium), so farmers could afford to stay away from their fields.",
       "sourceQuote": "Instead, the Romans elected them consular tribunes for the next year.",
       "reviewFlags": []
     },
@@ -74,7 +71,7 @@
       "difficulty": 2,
       "textReference": "#licinius-and-sextius",
       "explanation": "Manlius Capitolinus chose a plebeian deputy, upsetting the patricians. Licinius and Sextius then won a tenth term, and their whole package went through.",
-      "sourceQuote": "A second dictator, Publius Manlius Capitolinus, angered patricians by picking a plebeian deputy.",
+      "sourceQuote": "",
       "reviewFlags": []
     },
     {
@@ -114,21 +111,20 @@
       "reviewFlags": []
     },
     {
-      "question": "Which elderly Roman struck a Gaul with his ivory staff, triggering the massacre in the city?",
+      "question": "Roughly how much did the conquest of Veii add to Rome's land?",
       "options": [
-        "Marcus Papirius",
-        "Marcus Furius Camillus",
-        "Lucius Albinus",
-        "Lucius Genucius",
-        "Marcus Manlius"
+        "It roughly doubled it",
+        "About one per cent",
+        "It made it ten times larger",
+        "Nothing: the land was given back"
       ],
       "correctAnswers": [
         0
       ],
       "difficulty": 2,
-      "textReference": "#sack-of-rome",
-      "explanation": "A Gaul stroked Marcus Papirius's long beard, and Papirius struck him with his staff. The massacre began, and houses were plundered and burned.",
-      "sourceQuote": "Then one Gaul stroked the long beard of Marcus Papirius, who struck him with his ivory staff.",
+      "textReference": "#siege-of-veii",
+      "explanation": "Taking over Veii's territory roughly doubled Rome's land.",
+      "sourceQuote": "",
       "reviewFlags": []
     },
     {

@@ -6,56 +6,53 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "Кой бивш консул, събуден от гъските, хвърлил първия гал нападател от Капитолийския хълм?",
+      "question": "Защо, според много съвременни учени, спасението в последния момент от Камил е добавено към разказа?",
       "options": [
-        "Гай Лициний",
-        "Марк Папирий",
-        "Марк Манлий",
-        "Публий Манлий Капитолин",
-        "Луций Секстий"
-      ],
-      "correctAnswers": [
-        2
-      ],
-      "difficulty": 2,
-      "textReference": "#sack-of-rome",
-      "explanation": "Гакащите гъски на Юнона събудили Марк Манлий, който хвърлил първия нападател по склона и спасил крепостта.",
-      "sourceQuote": "Their noise roused Marcus Manlius, a former consul, who hurled the first attacker down the slope.",
-      "reviewFlags": []
-    },
-    {
-      "question": "Според Ливий къде живял Камил в изгнание, преди да бъде повикан обратно като диктатор срещу галите?",
-      "options": [
-        "Вейи",
-        "Клузий",
-        "Цере",
-        "Куми",
-        "Ардея"
-      ],
-      "correctAnswers": [
-        4
-      ],
-      "difficulty": 2,
-      "textReference": "#sack-reliability",
-      "explanation": "Ливий поставя изгнанието на Камил в Ардея, град южно от Рим. Гръцките историци Полибий и Диодор Сицилийски обаче изобщо не го споменават.",
-      "sourceQuote": "According to Livy, Camillus was in exile at Ardea, a town south of Rome, and was recalled as dictator.",
-      "reviewFlags": []
-    },
-    {
-      "question": "Когато галите поискали да им бъдат предадени братята Фабии, какво направил Рим?",
-      "options": [
-        "Избра ги за консулски трибуни за следващата година",
-        "Съди ги за убийство",
-        "Отново ги прати да преговарят",
-        "Изпрати ги в изгнание в Ардея",
-        "Предаде ги в окови"
+        "За да смекчи унижението от разграбването",
+        "За да почете бог Аполон",
+        "За да обясни новата градска стена",
+        "За да поласкае галите"
       ],
       "correctAnswers": [
         0
       ],
       "difficulty": 2,
       "textReference": "#battle-of-the-allia",
-      "explanation": "Вместо да предаде пратениците, нарушили неутралитета, Рим ги почете, като ги избра за консулски трибуни. Разярени, галите тръгнали срещу Рим.",
+      "explanation": "Много учени смятат спасението за по-късна измислица, която правела унизителното поражение по-поносимо за римския спомен.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кой ден станал зловещ за римляните?",
+      "options": [
+        "18 юли, денят на Алия",
+        "21 април, рожденият ден на Рим",
+        "15 март",
+        "1 януари"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#battle-of-the-allia",
+      "explanation": "Годишнината от Алия, 18 юли, станала зловещ ден (*dies Alliensis*).",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Според Ливий какво започнал да прави Рим за първи път по време на дългата обсада на Вейи?",
+      "options": [
+        "Да плаща на войниците си",
+        "Да избира консули плебеи",
+        "Да сече златни монети",
+        "Да наема галски наемници"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#siege-of-veii",
+      "explanation": "Обсадата се проточила толкова, че Рим започнал да плаща на войниците си (*stipendium*), за да могат земеделците да стоят далеч от нивите си.",
       "sourceQuote": "Instead, the Romans elected them consular tribunes for the next year.",
       "reviewFlags": []
     },
@@ -74,7 +71,7 @@
       "difficulty": 2,
       "textReference": "#licinius-and-sextius",
       "explanation": "Манлий Капитолин избрал плебей за заместник и разстроил патрициите. После Лициний и Секстий спечелили десети мандат и целият им пакет бил приет.",
-      "sourceQuote": "A second dictator, Publius Manlius Capitolinus, angered patricians by picking a plebeian deputy.",
+      "sourceQuote": "",
       "reviewFlags": []
     },
     {
@@ -114,21 +111,20 @@
       "reviewFlags": []
     },
     {
-      "question": "Кой възрастен римлянин ударил гал с жезъла си от слонова кост и така предизвикал клането в града?",
+      "question": "Приблизително с колко завладяването на Вейи увеличило земята на Рим?",
       "options": [
-        "Марк Папирий",
-        "Марк Фурий Камил",
-        "Луций Албиний",
-        "Луций Генуций",
-        "Марк Манлий"
+        "Почти я удвоило",
+        "С около един процент",
+        "Направило я десет пъти по-голяма",
+        "С нищо: земята била върната"
       ],
       "correctAnswers": [
         0
       ],
       "difficulty": 2,
-      "textReference": "#sack-of-rome",
-      "explanation": "Един гал погалил дългата брада на Марк Папирий, а Папирий го ударил с жезъла си. Започнало клане, а къщите били разграбени и опожарени.",
-      "sourceQuote": "Then one Gaul stroked the long beard of Marcus Papirius, who struck him with his ivory staff.",
+      "textReference": "#siege-of-veii",
+      "explanation": "Завземането на земите на Вейи почти удвоило земята на Рим.",
+      "sourceQuote": "",
       "reviewFlags": []
     },
     {

@@ -29,45 +29,21 @@ These wars and the Conflict of the Orders were two sides of the same story. Rome
 
 ## The Fall of Veii {#siege-of-veii}
 
-Veii was a large Etruscan city just 16 km (10 miles) from Rome, its nearest and richest rival. For years Rome and Veii fought a long, seesawing war, with victories and defeats on both sides. The final siege lasted so long that, according to Livy, Rome for the first time began to pay its soldiers (*stipendium*), so that farmers could afford to stay away from their fields.
+Veii was a large Etruscan city just 16 km (10 miles) from Rome, its nearest and richest rival. The two fought on and off for most of the 5th century BC. The final siege dragged on for years, and according to Livy it was then that Rome first began to pay its soldiers (*stipendium*), so that farmers could afford to stay away from their fields.
 
-Around 396 BC, after a string of Roman setbacks, the Romans chose Marcus Furius Camillus as dictator. In the Republic, a dictator was an emergency commander given sweeping powers for six months, not a tyrant. When Camillus took over, Rome was already besieging Veii, and the defenders had destroyed much of the Roman siege equipment.
+Around 396 BC Veii fell to Marcus Furius Camillus, appointed dictator for the war. In the Republic a dictator was an emergency commander with full powers for six months, not a tyrant. Livy tells how Roman soldiers dug a tunnel (*cuniculus*) through the soft volcanic rock and climbed out inside the temple of Juno, Veii's protecting goddess, whom Camillus had invited to move to Rome. Archaeologists have found many ancient drainage tunnels cut into the rock around Veii, which may have inspired the story, but its details belong to legend.
 
-So the Romans went underground. They dug a tunnel (*cuniculus*) through the soft volcanic rock on which Veii stood. According to Livy, Camillus vowed a tenth of the spoils (*praeda*) to the god Apollo. He also invited Juno (*Iuno Regina*, "Queen Juno"), Veii's protecting goddess, to move to Rome and receive a worthy temple there.
+What is certain is the result. Many of Veii's people were enslaved, and Rome took over its territory, roughly doubling its own land. That land went to Roman settlers, most of them plebeians: the first great reward of conquest for the plebs, and a sign of what they could gain from Rome's wars. Rome was now the leading power of the lower Tiber valley.
 
-Camillus then threw his larger army at the walls from every side. The astonished defenders rushed to man them. Meanwhile, picked Roman troops climbed out of the tunnel inside Juno's own temple and overwhelmed the city.
+## The Gauls Sack Rome {#battle-of-the-allia}
 
-The survivors were enslaved and Romans resettled the site. The destruction of Veii secured Rome's growing place in central Italy. It also roughly doubled Rome's land, and that land soon went to Roman settlers, most of them plebeians: the first great reward of conquest for the plebs, and a sign of what they could gain from Rome's wars.
+Only a few years later Rome suffered the worst disaster of its early history. The Senones, a tribe of Gauls (*Galli*), Celtic warriors who had recently settled on the Adriatic coast near today's Rimini, swept south through Etruria. Around 387 BC (Roman tradition says 390) they met the Roman army at the Allia, a stream that joins the Tiber about 16 km north of the city. The Roman line broke and fled; many drowned in the Tiber, and most survivors escaped to Veii. Rome was left almost undefended, and the Gauls entered and plundered it. Only the fortified Capitoline Hill held out, until the Romans paid a ransom in gold and the Gauls left.
 
-## Disaster at the Allia {#battle-of-the-allia}
+Roman writers turned these events into famous legends. Livy tells of the sacred geese (*anseres*) of Juno that woke the defenders of the Capitoline during a night attack, of the Gallic chief Brennus throwing his sword onto the scales with the words "Woe to the vanquished!" (*Vae victis!*), and of Camillus arriving at the last moment to cancel the ransom and rout the Gauls.
 
-The Senones were a tribe of Gauls (*Galli*), one of several Celtic peoples who had recently pushed into northern Italy. They settled on the Adriatic coast around modern Rimini.
+Historians treat most of this with caution. All the accounts were written centuries later, and the Greek historians Polybius and Diodorus Siculus never mention Camillus's rescue; many modern scholars see it as a later invention to soften the humiliation. Other ancient writers credited Rome's Etruscan ally Caere with defeating the Gauls. Tim Cornell thinks the Senones were a war band, perhaps mercenaries on their way south: a few months later Dionysius I, the ruler of Syracuse in Sicily, was hiring Gauls for his wars. And archaeology finds no layer of destruction from this time; scorch marks once linked to the sack turned out to be a century older.
 
-According to Livy, a man named Aruns brought the Senones to Clusium, an Etruscan town now called Chiusi. He wanted revenge on a local nobleman whose son had seduced his wife. Alarmed, Clusium appealed to Rome. Rome sent three brothers of the powerful Fabius family as ambassadors. When fighting broke out, the brothers joined in and one killed a Gallic chieftain. This broke the rule that envoys must stay neutral. The Gauls demanded the brothers be handed over. Instead, the Romans elected them consular tribunes for the next year. Enraged, the Gauls marched on Rome.
-
-The armies met where the Allia brook joins the river Tiber, about 16 km north of the city. Livy says the Romans pitched no camp and failed to consult the gods. They also stretched their line dangerously thin. Brennus, the Gallic chief, attacked the Roman reserves on a hill, and panic spread. Many Romans drowned in the Tiber. Most survivors fled to Veii, while others ran back to Rome.
-
-Tradition dates the battle to 390 BC, but modern historians prefer around 387 BC. Its anniversary, 18 July, became an ill-omened day (*dies Alliensis*, "the day of the Allia").
-
-## The Gauls in Rome {#sack-of-rome}
-
-According to Livy, the Gauls found Rome's gates open and its walls unguarded. The fighting men and able-bodied senators had withdrawn to the Capitoline (*Capitolium*), Rome's fortified citadel (*arx*) hill. The Vestal Virgins (*Virgines Vestales*), priestesses who guarded the sacred hearth of the city, carried off the sacred objects. A passing citizen, Lucius Albinus, gave them a lift on his wagon to Caere, an allied Etruscan city on the coast.
-
-The old men who had held high office stayed behind. They sat outside their houses on ivory chairs (*sellae curules*), dressed in their ceremonial robes. The Gauls stared at them as if they were statues. Then one Gaul stroked the long beard of Marcus Papirius, who struck him with his ivory staff (*scipio eburneus*). The massacre began, and houses were plundered and burned.
-
-One night the Gauls scaled the Capitoline cliff. The guards and dogs slept, but the sacred geese (*anseres*) of Juno honked. Their noise roused Marcus Manlius, a former consul, who hurled the first attacker down the slope.
-
-Famine and disease finally forced a deal: a ransom of about 330 kg (a thousand pounds) of gold. When the Romans complained that the Gauls were using rigged weights, Brennus threw his sword onto the scales and declared, “Woe to the vanquished!” (*Vae victis!*) In Livy's telling, Camillus arrived just in time, cancelled the deal and routed the Gauls.
-
-## Did Camillus Really Save Rome? {#sack-reliability}
-
-All accounts of the Allia and the sack of Rome were written centuries after the events, so their reliability is doubtful. The biggest suspect is the heroic rescue by Camillus, the conqueror of Veii. According to Livy, Camillus was in exile at Ardea, a town south of Rome, and was recalled as dictator. But the Greek historians Polybius and Diodorus Siculus never mention him. Many modern historians see his role as a later addition.
-
-Other ancient writers told different stories. Diodorus says an Etruscan army defeated the Gauls as they returned from southern Italy. The geographer Strabo claims that Caere, Rome's Etruscan ally, beat them and recovered the ransom gold. The Greek philosopher Aristotle reportedly said Rome's saviour was “a certain Lucius”. That might be Lucius Albinus, the man who carried the priestesses to Caere.
-
-The historian T. J. Cornell doubts the romantic tale of Aruns's revenge. No account mentions Gallic wives or children, so the Senones looked like a warrior band, not migrants seeking land. He thinks they were mercenaries. A few months later, Dionysius I, the ruler of Syracuse in Sicily, hired Gauls for a war in southern Italy.
-
-Archaeology finds no layer of destruction from this date. Scorch marks once linked to the sack have been redated to the fall of the monarchy over a century earlier.
+The lasting damage was to Rome's confidence. The day of the Allia, 18 July, became a day of ill omen (*dies Alliensis*), and the fear of the Gauls would haunt Romans for centuries.
 
 ## Recovery and a Lasting Fear {#rome-after-the-sack}
 

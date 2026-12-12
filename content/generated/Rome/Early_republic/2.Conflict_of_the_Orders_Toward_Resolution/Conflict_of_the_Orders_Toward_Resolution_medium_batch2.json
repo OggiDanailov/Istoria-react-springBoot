@@ -6,21 +6,20 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "What had happened to the Roman siege of Veii by the time Camillus took command?",
+      "question": "What may have inspired Livy's story of the tunnel into Veii?",
       "options": [
-        "Veii had offered to surrender on terms",
-        "The Roman army had already abandoned the siege",
-        "The defenders had destroyed much of the siege equipment",
-        "The Gauls had arrived to help Veii",
-        "A plague had wiped out the defenders"
+        "Real ancient drainage tunnels cut into the rock around Veii",
+        "A Greek play about Troy",
+        "A painting in Juno's temple",
+        "Nothing: Livy says so himself"
       ],
       "correctAnswers": [
-        2
+        0
       ],
       "difficulty": 2,
       "textReference": "#siege-of-veii",
-      "explanation": "Rome was already besieging Veii, but the defenders had wrecked much of the Roman siege equipment. So the Romans went underground and dug a tunnel.",
-      "sourceQuote": "When Camillus took over, Rome was already besieging Veii, and the defenders had destroyed much of the Roman siege equipment.",
+      "explanation": "Archaeologists have found many drainage tunnels around Veii, which may have inspired the story; its details belong to legend.",
+      "sourceQuote": "",
       "reviewFlags": []
     },
     {
@@ -110,7 +109,7 @@
         0
       ],
       "difficulty": 2,
-      "textReference": "#sack-reliability",
+      "textReference": "#battle-of-the-allia",
       "explanation": "Dionysius I of Syracuse hired Gauls shortly afterwards, which supports Cornell's view that the Senones were mercenaries.",
       "sourceQuote": "A few months later, Dionysius I, the ruler of Syracuse in Sicily, hired Gauls for a war in southern Italy.",
       "reviewFlags": []
@@ -134,56 +133,53 @@
       "reviewFlags": []
     },
     {
-      "question": "According to the geographer Strabo, who defeated the Gauls and recovered the ransom gold?",
+      "question": "When did the Gauls sack Rome, according to modern historians?",
       "options": [
-        "Camillus, recalled from exile",
-        "The city of Clusium",
-        "The tyrant of Syracuse",
-        "Marcus Manlius's garrison",
-        "Caere, Rome's Etruscan ally"
+        "Around 387 BC (Roman tradition says 390)",
+        "509 BC",
+        "264 BC",
+        "AD 410"
       ],
       "correctAnswers": [
-        4
-      ],
-      "difficulty": 2,
-      "textReference": "#sack-reliability",
-      "explanation": "Strabo credits Caere with beating the Gauls and recovering the gold. Diodorus instead says an Etruscan army defeated them on their way back from southern Italy.",
-      "sourceQuote": "The geographer Strabo claims that Caere, Rome's Etruscan ally, beat them and recovered the ransom gold.",
-      "reviewFlags": []
-    },
-    {
-      "question": "What ransom did famine and disease force the Romans to agree to pay the Gauls?",
-      "options": [
-        "A hundred talents of silver",
-        "The temple treasures of Juno",
-        "Ten thousand head of cattle",
-        "Half of all public land",
-        "About 330 kg (a thousand pounds) of gold"
-      ],
-      "correctAnswers": [
-        4
-      ],
-      "difficulty": 2,
-      "textReference": "#sack-of-rome",
-      "explanation": "Famine and disease led to a deal of about 330 kg (a thousand pounds) of gold. The Romans complained the Gauls were using rigged weights.",
-      "sourceQuote": "Famine and disease finally forced a deal: a ransom of about 330 kg (a thousand pounds) of gold.",
-      "reviewFlags": []
-    },
-    {
-      "question": "According to Livy, why did a man named Aruns bring the Senones to Clusium?",
-      "options": [
-        "To win back land stolen from his family",
-        "To take revenge on a nobleman whose son seduced his wife",
-        "To sell wine to the Gauls",
-        "To overthrow the Roman consuls",
-        "To avenge his father's murder by Romans"
-      ],
-      "correctAnswers": [
-        1
+        0
       ],
       "difficulty": 2,
       "textReference": "#battle-of-the-allia",
-      "explanation": "Livy says Aruns sought revenge on a local nobleman whose son had seduced his wife. Historian T. J. Cornell doubts this romantic tale.",
+      "explanation": "Roman tradition dates the Allia and the sack to 390 BC; modern historians prefer around 387 BC.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "How did the Gauls finally leave Rome?",
+      "options": [
+        "The Romans paid a ransom in gold",
+        "A storm drove them away",
+        "Caere's fleet blockaded them",
+        "They became Roman allies"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#battle-of-the-allia",
+      "explanation": "The Capitoline held out until the Romans paid a ransom in gold, and the Gauls left.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Which Greek historians never mention Camillus's rescue of Rome?",
+      "options": [
+        "Polybius and Diodorus Siculus",
+        "Herodotus and Thucydides",
+        "Livy and Tacitus",
+        "Plato and Aristotle"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#battle-of-the-allia",
+      "explanation": "Their silence is one reason many modern scholars see the rescue as a later invention.",
       "sourceQuote": "He wanted revenge on a local nobleman whose son had seduced his wife.",
       "reviewFlags": []
     }

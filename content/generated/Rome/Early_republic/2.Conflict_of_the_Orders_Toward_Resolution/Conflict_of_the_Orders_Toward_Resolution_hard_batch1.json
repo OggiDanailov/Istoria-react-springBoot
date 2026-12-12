@@ -25,22 +25,20 @@
       "reviewFlags": []
     },
     {
-      "question": "According to Livy, what did Camillus vow to the god Apollo during the siege of Veii?",
+      "question": "What evidence suggests the Gauls did not burn Rome to the ground?",
       "options": [
-        "The walls of the conquered city",
-        "A golden statue on the Capitoline",
-        "A hundred oxen each year",
-        "A tenth of the spoils",
-        "Half of all captives taken",
-        "A new temple inside Veii"
+        "Archaeology finds no destruction layer from that time",
+        "Livy says the city was untouched",
+        "The Gauls left a written promise",
+        "Coins show the city intact"
       ],
       "correctAnswers": [
-        3
+        0
       ],
       "difficulty": 3,
-      "textReference": "#siege-of-veii",
-      "explanation": "Livy says Camillus vowed a tenth of the spoils to Apollo. He also invited Juno, Veii's protecting goddess, to move to Rome.",
-      "sourceQuote": "According to Livy, Camillus vowed a tenth of the spoils to the god Apollo.",
+      "textReference": "#battle-of-the-allia",
+      "explanation": "No layer of destruction has been found; scorch marks once linked to the sack turned out to be a century older.",
+      "sourceQuote": "",
       "reviewFlags": []
     },
     {
@@ -82,63 +80,54 @@
       "reviewFlags": []
     },
     {
-      "question": "A passing citizen, Lucius Albinus, carried the Vestal Virgins and their sacred objects to safety in which city?",
+      "question": "Which Etruscan ally of Rome did some ancient writers credit with defeating the Gauls?",
       "options": [
-        "Clusium",
         "Caere",
-        "Cumae",
-        "Velitrae",
         "Veii",
-        "Ardea"
+        "Clusium",
+        "Tarquinii"
       ],
       "correctAnswers": [
-        1
-      ],
-      "difficulty": 3,
-      "textReference": "#sack-of-rome",
-      "explanation": "Albinus gave the Vestals a lift on his wagon to Caere, an allied Etruscan coastal city. Aristotle's 'certain Lucius' who saved Rome might have been this same man.",
-      "sourceQuote": "A passing citizen, Lucius Albinus, gave them a lift on his wagon to Caere, an allied Etruscan city on the coast.",
-      "reviewFlags": []
-    },
-    {
-      "question": "According to Livy, which Roman mistakes contributed to the disaster at the Allia? (select all that apply)",
-      "options": [
-        "They attacked at night across the Tiber",
-        "They stretched their line dangerously thin",
-        "They split the army between two consuls",
-        "They pitched no camp",
-        "They failed to consult the gods",
-        "They left the reserves inside Rome"
-      ],
-      "correctAnswers": [
-        1,
-        3,
-        4
+        0
       ],
       "difficulty": 3,
       "textReference": "#battle-of-the-allia",
-      "explanation": "Livy blames the Romans for pitching no camp, neglecting the gods and overextending their line. Brennus struck the reserves on a hill and panic spread.",
+      "explanation": "Instead of Camillus, other ancient writers credited Rome's ally Caere with beating the Gauls.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Why do many historians doubt that Camillus saved Rome from the Gauls? (select all that apply)",
+      "options": [
+        "The accounts were written centuries later",
+        "Polybius and Diodorus never mention his rescue",
+        "Livy admits he invented it",
+        "Camillus's tomb was found in Gaul"
+      ],
+      "correctAnswers": [
+        0,
+        1
+      ],
+      "difficulty": 3,
+      "textReference": "#battle-of-the-allia",
+      "explanation": "All the accounts are centuries later, and the Greek historians Polybius and Diodorus Siculus say nothing of Camillus's rescue.",
       "sourceQuote": "Livy says the Romans pitched no camp and failed to consult the gods.",
       "reviewFlags": []
     },
     {
-      "question": "Which ancient writers told stories crediting someone other than Camillus with defeating the Gauls or saving Rome? (select all that apply)",
+      "question": "What happened to the land of Veii after the city fell?",
       "options": [
-        "Diodorus Siculus",
-        "Aristotle",
-        "Livy",
-        "Strabo",
-        "Polybius",
-        "T. J. Cornell"
+        "It went to Roman settlers, most of them plebeians, roughly doubling Rome's land",
+        "It was left empty as a sacred grove",
+        "It was given to the Gauls",
+        "It stayed with Veii's nobles"
       ],
       "correctAnswers": [
-        0,
-        1,
-        3
+        0
       ],
       "difficulty": 3,
-      "textReference": "#sack-reliability",
-      "explanation": "Diodorus credited an Etruscan army, Strabo credited Caere, and Aristotle reportedly named 'a certain Lucius'. Livy is the source of the Camillus rescue, and Cornell is a modern historian.",
+      "textReference": "#siege-of-veii",
+      "explanation": "Veii's territory roughly doubled Rome's land and went to settlers, most of them plebeians: the first great reward of conquest for the plebs.",
       "sourceQuote": "Other ancient writers told different stories.",
       "reviewFlags": []
     },

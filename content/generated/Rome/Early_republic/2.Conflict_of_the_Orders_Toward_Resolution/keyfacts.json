@@ -3,32 +3,22 @@
   "people": [
     {
       "name": "Marcus Furius Camillus",
-      "text": "Dictator who took Veii through a tunnel; in Livy’s story he also drove the Gauls out of Rome.",
+      "text": "Dictator who took Veii around 396 BC; in Livy's story he also drove the Gauls out of Rome, which many historians doubt.",
       "sec": "siege-of-veii"
+    },
+    {
+      "name": "Polybius",
+      "text": "Greek historian whose account never mentions Camillus's rescue of Rome.",
+      "sec": "battle-of-the-allia"
+    },
+    {
+      "name": "Dionysius I",
+      "text": "Ruler of Syracuse who hired Gauls a few months after the sack.",
+      "sec": "battle-of-the-allia"
     },
     {
       "name": "Brennus",
       "text": "The Gallic chief who won at the Allia and said “Woe to the vanquished!”",
-      "sec": "sack-of-rome"
-    },
-    {
-      "name": "Marcus Manlius",
-      "text": "Former consul woken by the sacred geese, who threw the first Gaul off the Capitoline.",
-      "sec": "sack-of-rome"
-    },
-    {
-      "name": "Lucius Albinus",
-      "text": "Citizen who carried the Vestal Virgins and the sacred objects to Caere on his wagon.",
-      "sec": "sack-of-rome"
-    },
-    {
-      "name": "Marcus Papirius",
-      "text": "Old former magistrate who struck a Gaul with his ivory staff, starting the massacre.",
-      "sec": "sack-of-rome"
-    },
-    {
-      "name": "Aruns",
-      "text": "The man who, Livy says, brought the Gauls to Clusium to take revenge.",
       "sec": "battle-of-the-allia"
     },
     {
@@ -106,18 +96,13 @@
       "sec": "conflict-of-the-orders"
     },
     {
+      "latin": "stipendium",
+      "english": "pay for soldiers, first given during the siege of Veii",
+      "sec": "siege-of-veii"
+    },
+    {
       "latin": "cuniculus",
       "english": "the tunnel into Veii",
-      "sec": "siege-of-veii"
-    },
-    {
-      "latin": "praeda",
-      "english": "spoils of war",
-      "sec": "siege-of-veii"
-    },
-    {
-      "latin": "Iuno Regina",
-      "english": "“Queen Juno”, Veii’s goddess, invited to Rome",
       "sec": "siege-of-veii"
     },
     {
@@ -131,24 +116,14 @@
       "sec": "battle-of-the-allia"
     },
     {
-      "latin": "arx",
-      "english": "the citadel on the Capitoline",
-      "sec": "sack-of-rome"
-    },
-    {
-      "latin": "sellae curules",
-      "english": "the ivory chairs of high office",
-      "sec": "sack-of-rome"
-    },
-    {
       "latin": "anseres",
       "english": "the sacred geese of Juno",
-      "sec": "sack-of-rome"
+      "sec": "battle-of-the-allia"
     },
     {
       "latin": "Vae victis!",
       "english": "“Woe to the vanquished!”",
-      "sec": "sack-of-rome"
+      "sec": "battle-of-the-allia"
     },
     {
       "latin": "tribus",
