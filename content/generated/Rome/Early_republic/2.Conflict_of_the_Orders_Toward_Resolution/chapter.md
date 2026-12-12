@@ -10,6 +10,8 @@ From 444 BC, Rome often replaced its two consuls with a stranger arrangement. In
 
 The record tells a different story. Between 444 and 401 BC, only two of about a hundred consular tribunes were plebeians. Around 400 BC this changed, and in some years plebeians made up the majority. Consular tribunes governed Rome in many years up to 376 BC.
 
+How can anyone tell, 2,400 years later, who was a patrician? Mainly by family name. Every Roman man carried the name of his clan (*gens*), and the patrician clans were a small, well-known group: the Cornelii, Fabii, Claudii, Valerii, Julii and a few dozen more. Lists of each year's officials, the *fasti*, survive in Livy and on marble tablets set up in the Forum under Augustus, the *Fasti Capitolini*, now in Rome's Capitoline Museums. So historians check each name on the lists against the patrician clans. The method is not perfect. Some clans had both patrician and plebeian branches, and the earliest lists include a few names that were later plebeian, such as Junius and Sempronius, among the consuls of the first years of the Republic. The British historian Tim Cornell sees this as a sign that the line between the two orders hardened only gradually; others suspect that the early lists were later altered.
+
 ## The Fall of Veii {#siege-of-veii}
 
 Veii was a large Etruscan city just 16 km (10 miles) from Rome. The Etruscans were a wealthy people whose cities lay in what is now Tuscany. For years Rome and Veii fought a long, seesawing war, with victories and defeats on both sides.
