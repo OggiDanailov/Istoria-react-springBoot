@@ -81,7 +81,7 @@ A fourth law concerned the Sibylline Books (*Libri Sibyllini*), a collection of 
 
 ## The First Plebeian Consul {#first-plebeian-consul}
 
-The most famous of the laws of Licinius and Sextius ended government by consular tribunes. It brought back the two consuls each year and required one of them to be a plebeian.
+The most famous of the laws of Licinius and Sextius ended government by consular tribunes, the boards of three to six "military tribunes with consular power" that had often replaced the two consuls since 444 BC, as described at the start of this chapter. It brought back the two consuls each year and required one of them to be a plebeian.
 
 In 366 BC Lucius Sextius Lateranus, one of the two tribunes who had led the long campaign, became Rome's first plebeian consul. The patricians refused to confirm his election, and riots broke out. The plebeians came close to seceding (*secessio*), that is, staging a mass walkout from the city, as they had done before.
 
