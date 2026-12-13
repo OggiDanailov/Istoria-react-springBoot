@@ -299,20 +299,23 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .summary .sm-line .tick { fill: #d9caa8; transition: fill .4s; } .summary .sm-line .tick.past { fill: #8e2b22; }
 .summary .sm-line text { font: 700 7px var(--body); fill: #8a7a68; } .summary .sm-line text.on { fill: #8e2b22; font-size: 8px; }
 .summary .sm-line .marker { transition: transform .8s cubic-bezier(.45, 0, .2, 1); }
-.summary .sm-head { align-items: center; } .summary .sm-head b { font-size: 16px; }
-.summary .sm-nav { display: flex; gap: 6px; } .summary .sm-nav button { padding: 4px 10px; font-size: 13px; min-width: 34px; color: var(--tile-ink); border-color: rgba(27,23,21,.3); }
+.summary { padding: 8px 10px; gap: 6px; } .summary .sm-head { align-items: center; } .summary .sm-head b { font-size: 15px; line-height: 1.15; }
+.summary .sm-nav { display: flex; gap: 6px; } .summary .sm-nav button { padding: 3px 9px; font-size: 12.5px; min-width: 30px; color: var(--tile-ink); border-color: rgba(27,23,21,.3); }
 .summary .sm-stage { position: relative; } .summary .sm-scene { position: absolute; inset: 0; width: 100%; border-radius: 12px; border: 1px solid #d9caa8; opacity: 0; transition: opacity .6s; pointer-events: none; }
 .summary .sm-stage.scene .sm-scene { opacity: 1; } .summary .sm-stage .sm-map { transition: opacity .6s; } .summary .sm-stage.scene .sm-map { opacity: 0; }
 .summary .sm-frame { border: 1px solid #d9caa8; border-radius: 12px; overflow: hidden; background: #fbf3e4; }   /* the text band and the picture, one frame */
-.summary .sm-textbox { min-height: 6.6em; padding: 9px 12px 8px; background: #f3e6c8; border-bottom: 1px solid #d9caa8; } .summary .sm-textbox p { font-size: 14.5px; line-height: 1.4; }
+.summary .sm-textbox { min-height: 6.6em; padding: 6px 10px 6px; background: #f3e6c8; border-bottom: 1px solid #d9caa8; } .summary .sm-textbox p { font-size: 13.5px; line-height: 1.35; }
 .summary .sm-frame .sm-map svg, .summary .sm-frame .sm-scene { border: 0; border-radius: 0; }
+.summary .sm-frame .sm-map svg { margin: 0 auto; }   /* never taller than about 42% of the screen (see mountSummary) */
+.summary .sm-dot { transition: none; }
+.summary .sm-map path, .summary .sm-map line, .summary .sm-map circle:not(.sm-dot):not(.sm-wall), .summary .sm-map ellipse { vector-effect: non-scaling-stroke; }   /* lines keep their width when the map zooms */
 .summary .sm-map { margin: 0; } .summary .sm-map svg { cursor: default; display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #d9caa8; }
 .summary .sm-map .region, .summary .sm-map text.region-name { transition: opacity .7s, fill-opacity .7s, stroke-width .7s; }
 .summary .sm-map .off { opacity: 0; }
 .summary .sm-map .region.focus { fill-opacity: .8; stroke: #8e2b22; stroke-width: 1.4; }
 .summary .sm-map .route, .summary .sm-map .route-head { transition: opacity .7s; }
-.summary .sm-when { font: 800 12px var(--body); letter-spacing: .08em; text-transform: uppercase; color: #8e2b22; margin: 0 !important; }
-.summary .sm-title { font: 700 17px var(--display, inherit); margin: 2px 0 3px !important; }
+.summary .sm-when { font: 800 11px var(--body); letter-spacing: .08em; text-transform: uppercase; color: #8e2b22; margin: 0 !important; }
+.summary .sm-title { font: 700 15.5px var(--display, inherit); margin: 1px 0 2px !important; }
 .summary .sm-text { margin: 0 !important; animation: sm-in .6s ease; }
 @keyframes sm-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 .pantheon { margin: 6px 0 14px; padding: 12px; border-radius: 16px; background: #fbf3e4; border: 2px solid #d9caa8; display: grid; gap: 8px; max-width: 560px; }
@@ -2096,11 +2099,65 @@ function mountSummary(el) {
   const mapSvg = S.map ? chronicleMap(S.map).replace(/^[\s\S]*?(<svg[\s\S]*?<\/svg>)[\s\S]*$/, '$1') : ''
   el.innerHTML = `<div class="pn-head sm-head"><b>${esc(S.title ?? t('The chapter in one minute', 'Главата за една минута'))}</b>
       <span class="sm-nav"><button class="ghost" data-sm="prev" aria-label="${t('Previous', 'Предишна')}">◀</button><button class="ghost pn-play" data-sm="play"></button><button class="ghost" data-sm="next" aria-label="${t('Next', 'Следваща')}">▶</button></span></div>
-    <svg class="sm-line" viewBox="0 0 ${W} 40" aria-hidden="true"><line x1="16" y1="14" x2="${W - 16}" y2="14" stroke="#d9caa8" stroke-width="2"/>
-      ${S.steps.map((s, k) => `<circle class="tick" cx="${x(k)}" cy="14" r="4"/><text x="${x(k)}" y="32" text-anchor="middle">${esc(s.tick)}</text>`).join('')}
-      <g class="marker"><circle cx="0" cy="14" r="7" fill="#e0b84a" stroke="#8e2b22" stroke-width="2"/></g></svg>
+    <svg class="sm-line" viewBox="0 0 ${W} 28" aria-hidden="true"><line x1="16" y1="9" x2="${W - 16}" y2="9" stroke="#d9caa8" stroke-width="2"/>
+      ${S.steps.map((s, k) => `<circle class="tick" cx="${x(k)}" cy="9" r="3.5"/><text x="${x(k)}" y="25" text-anchor="middle">${esc(s.tick)}</text>`).join('')}
+      <g class="marker"><circle cx="0" cy="9" r="6" fill="#e0b84a" stroke="#8e2b22" stroke-width="2"/></g></svg>
     <div class="sm-frame"><div class="pn-text sm-textbox" aria-live="polite"></div>
       <div class="sm-stage"><div class="sm-map cmap nozoom">${mapSvg}</div><canvas class="sm-scene" aria-hidden="true"></canvas></div></div>`
+  // the map's own projection, so dots can be placed by latitude and longitude
+  const svg = el.querySelector('.sm-map svg'), vb = svg ? { width: svg.viewBox.baseVal.width, height: svg.viewBox.baseVal.height } : null, B = S.map?.bounds   // a copy: the live viewBox changes as the map zooms
+  const P = (la, lo) => [(lo - B.lonMin) / (B.lonMax - B.lonMin) * vb.width, (B.latMax - la) / (B.latMax - B.latMin) * vb.height]
+  const NS = 'http://www.w3.org/2000/svg', layer = svg ? svg.appendChild(document.createElementNS(NS, 'g')) : null
+  const COL = { rome: '#b8322a', gaul: '#2f5f9a', settler: '#c98a2a' }
+  let anim = null, frame = 0
+  const along = (pts, f) => {   // a point a fraction f of the way along a path of [lat, lon] points
+    const q = pts.map(p => P(...p)), seg = q.slice(1).map((b, j) => Math.hypot(b[0] - q[j][0], b[1] - q[j][1])), tot = seg.reduce((a, b) => a + b, 0) || 1
+    let d = Math.max(0, Math.min(1, f)) * tot, j = 0; while (j < seg.length - 1 && d > seg[j]) { d -= seg[j]; j++ }
+    const u = seg[j] ? d / seg[j] : 0, b = q[j + 1] ?? q[j]; return [q[j][0] + (b[0] - q[j][0]) * u, q[j][1] + (b[1] - q[j][1]) * u]
+  }
+  let view = svg ? [0, 0, vb.width, vb.height] : null, lastZ = 1, texts = null, marks = null
+  const viewFor = z => { const w = vb.width / z.scale, h = vb.height / z.scale, [cx, cy] = z.at ? P(...z.at) : [vb.width / 2, vb.height / 2]; return [Math.max(0, Math.min(vb.width - w, cx - w / 2)), Math.max(0, Math.min(vb.height - h, cy - h / 2)), w, h] }
+  function runAnim(items, zoom) {
+    cancelAnimationFrame(frame); if (!layer) return; layer.innerHTML = ''
+    texts ??= [...svg.querySelectorAll('text, tspan')].map(tx => [tx, parseFloat(getComputedStyle(tx).fontSize) || 8])
+    marks ??= [...svg.querySelectorAll('circle.town, circle.rome, path.battle, ellipse.lake, path.route-head')].map(m => { const b = m.getBBox(); return [m, b.x + b.width / 2, b.y + b.height / 2] })
+    const keys = (zoom ?? [{ t: 0, scale: 1 }]).map(z => ({ t: z.t ?? 0, v: viewFor(z) })), from = view.slice()
+    const zoomAt = t => {   // the view at time t: glide (1.2 s) from the previous view to each keyframe in turn
+      let v = from
+      for (const k of keys) { if (t < k.t) break; const f = Math.min(1, (t - k.t) / 1.2), e = f * f * (3 - 2 * f); v = v.map((a, j) => a + (k.v[j] - a) * e) }
+      return v
+    }
+    if (!items?.length && !zoom) { view = [0, 0, vb.width, vb.height]; svg.setAttribute('viewBox', view.join(' ')); for (const [tx] of texts) tx.style.fontSize = ''; for (const [m] of marks) m.removeAttribute('transform'); lastZ = 1; return }
+    items ??= []
+    const rnd = (k => () => (k = (k * 16807) % 2147483647) / 2147483647)(7), els = []
+    for (const a of items) {
+      if (a.type === 'wall') { const [cx, cy] = P(...a.at), c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', cx); c.setAttribute('cy', cy); c.setAttribute('r', a.r); c.setAttribute('fill', 'none'); c.setAttribute('class', 'sm-wall'); c.setAttribute('stroke', '#6a5a44'); c.setAttribute('stroke-width', 2.2 * (a.size ?? 1)); c.setAttribute('stroke-dasharray', 2 * Math.PI * a.r); layer.append(c); els.push({ a, c, len: 2 * Math.PI * a.r }); continue }
+      for (let k = 0; k < (a.n ?? 10); k++) {
+        const c = document.createElementNS(NS, 'circle'); c.setAttribute('r', (a.type === 'fire' ? 1.6 + rnd() * 2.4 : 2.1) * (a.size ?? 1)); c.setAttribute('fill', a.type === 'fire' ? (rnd() < 0.5 ? '#f08a24' : '#e8452a') : COL[a.side] ?? '#555')
+        c.setAttribute('class', 'sm-dot'); layer.append(c); els.push({ a, c, k, jx: (rnd() - 0.5) * (a.spread ?? 8), jy: (rnd() - 0.5) * (a.spread ?? 8), ph: rnd() * Math.PI * 2, lag: rnd() * (a.stagger ?? 0.8) })
+      }
+    }
+    const t0 = performance.now()
+    const tick = now => {
+      if (!el.isConnected) return   // the chronicle was closed
+      const t = (now - t0) / 1000
+      view = zoomAt(t); svg.setAttribute('viewBox', view.map(v => v.toFixed(2)).join(' '))
+      const z = vb.width / view[2]; if (Math.abs(z - lastZ) > 0.01) { lastZ = z; for (const [tx, fs] of texts) tx.style.fontSize = (fs / z).toFixed(2) + 'px'; for (const [m, cx, cy] of marks) m.setAttribute('transform', `translate(${cx} ${cy}) scale(${(1 / z).toFixed(3)}) translate(${-cx} ${-cy})`) }   // names and markers keep their size on screen
+      for (const e of els) {
+        const a = e.a, f = Math.max(0, Math.min(1, (t - (a.t0 ?? 0) - (e.lag ?? 0)) / ((a.t1 ?? 4) - (a.t0 ?? 0))))
+        if (a.type === 'wall') { e.c.setAttribute('stroke-dashoffset', e.len * (1 - Math.max(0, Math.min(1, (t - (a.t0 ?? 0)) / ((a.t1 ?? 4) - (a.t0 ?? 0)))))); continue }
+        let x, y, show = t >= (a.t0 ?? 0) + (e.lag ?? 0) || a.type === 'hold'
+        if (a.type === 'fire') { [x, y] = P(...a.at); x += e.jx; y += e.jy; e.c.setAttribute('opacity', show ? 0.35 + 0.65 * Math.abs(Math.sin(t * 5 + e.ph)) : 0) }
+        else if (a.type === 'siege') { const [cx, cy] = P(...a.at), r = (a.r ?? 9) * (1 - (a.close ?? 0) * f), w = e.ph + t * 0.25; x = cx + Math.cos(w) * r; y = cy + Math.sin(w) * r * 0.8; e.c.setAttribute('opacity', show ? 1 : 0) }
+        else { [x, y] = along(a.path, f); x += e.jx * (a.keep ? 1 : Math.sin(Math.PI * f) * 0.6 + 0.4); y += e.jy * (a.keep ? 1 : Math.sin(Math.PI * f) * 0.6 + 0.4); e.c.setAttribute('opacity', show ? (a.fade && f >= 1 ? 0 : 1) : 0) }
+        e.c.setAttribute('cx', x.toFixed(1)); e.c.setAttribute('cy', y.toFixed(1))
+      }
+      frame = requestAnimationFrame(tick)
+    }
+    frame = requestAnimationFrame(tick)
+  }
+  // on a wide screen a full-width map would be taller than the screen: cap it, and let the scene follow the map's size
+  if (svg) { const r = vb.height / vb.width, w = el.querySelector('.sm-stage').clientWidth || 300, maxH = Math.max(180, innerHeight * 0.42); if (w * r > maxH) { svg.style.height = maxH + 'px'; svg.style.width = (maxH / r) + 'px' } }
   const regions = [...el.querySelectorAll('.sm-map .region')], names = [...el.querySelectorAll('.sm-map text.region-name')], routes = [...el.querySelectorAll('.sm-map .route, .sm-map .route-head')]
   const idx = e => +getComputedStyle(e).getPropertyValue('--i')
   const play = el.querySelector('.pn-play'), stage = el.querySelector('.sm-stage'), cv = el.querySelector('.sm-scene'), mapBox = el.querySelector('.sm-map')
@@ -2113,15 +2170,16 @@ function mountSummary(el) {
     el.querySelectorAll('.sm-line text').forEach((c, j) => c.classList.toggle('on', j === i))
     for (const r of [...regions, ...names]) { const j = idx(r); r.classList.toggle('off', !(s.show ?? []).includes(j)); r.classList.toggle('focus', s.focus === j) }
     for (const r of routes) r.classList.toggle('off', !s.route)
+    runAnim(s.scene ? null : s.anim, s.scene ? null : s.zoom)
     const scene = !!s.scene || !S.map
     stage.classList.toggle('scene', scene)
     if (scene) { const r = (mapBox.querySelector('svg') ?? stage).getBoundingClientRect(), w = Math.round(r.width || stage.clientWidth), h = Math.round(r.height || w * 0.7); cv.style.height = h + 'px'; drawScene(cv, s.scene ?? {}, w, h, t) }
     el.querySelector('.sm-textbox').innerHTML = `<p class="sm-when">${esc(s.when)} · ${i + 1}/${n}</p><p class="sm-title">${esc(s.title)}</p><p class="sm-text">${esc(s.text)}</p>`
   }
-  const view = () => el.scrollIntoView({ block: 'start', behavior: 'smooth' })   // the whole card on screen: picture, text and buttons together
+  const toView = () => el.scrollIntoView({ block: 'start', behavior: 'smooth' })   // the whole card on screen: picture, text and buttons together
   el.addEventListener('click', e => {
     const a = e.target.closest('[data-sm]')?.dataset.sm; if (!a) return
-    view()
+    toView()
     if (a === 'play') { if (timer) return stop(); if (i === n - 1) show(0); play.textContent = '❚❚'; timer = setInterval(() => { if (i >= n - 1) return stop(); show(i + 1) }, 8000) }
     else { stop(); show(i + (a === 'next' ? 1 : -1)) }
   })
