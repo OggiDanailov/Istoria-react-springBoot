@@ -303,7 +303,9 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .summary .sm-nav { display: flex; gap: 6px; } .summary .sm-nav button { padding: 4px 10px; font-size: 13px; min-width: 34px; color: var(--tile-ink); border-color: rgba(27,23,21,.3); }
 .summary .sm-stage { position: relative; } .summary .sm-scene { position: absolute; inset: 0; width: 100%; border-radius: 12px; border: 1px solid #d9caa8; opacity: 0; transition: opacity .6s; pointer-events: none; }
 .summary .sm-stage.scene .sm-scene { opacity: 1; } .summary .sm-stage .sm-map { transition: opacity .6s; } .summary .sm-stage.scene .sm-map { opacity: 0; }
-.summary .sm-textbox { min-height: 7.5em; } .summary .sm-textbox p { font-size: 15px; line-height: 1.45; }
+.summary .sm-frame { border: 1px solid #d9caa8; border-radius: 12px; overflow: hidden; background: #fbf3e4; }   /* the text band and the picture, one frame */
+.summary .sm-textbox { min-height: 6.6em; padding: 9px 12px 8px; background: #f3e6c8; border-bottom: 1px solid #d9caa8; } .summary .sm-textbox p { font-size: 14.5px; line-height: 1.4; }
+.summary .sm-frame .sm-map svg, .summary .sm-frame .sm-scene { border: 0; border-radius: 0; }
 .summary .sm-map { margin: 0; } .summary .sm-map svg { cursor: default; display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #d9caa8; }
 .summary .sm-map .region, .summary .sm-map text.region-name { transition: opacity .7s, fill-opacity .7s, stroke-width .7s; }
 .summary .sm-map .off { opacity: 0; }
@@ -2097,8 +2099,8 @@ function mountSummary(el) {
     <svg class="sm-line" viewBox="0 0 ${W} 40" aria-hidden="true"><line x1="16" y1="14" x2="${W - 16}" y2="14" stroke="#d9caa8" stroke-width="2"/>
       ${S.steps.map((s, k) => `<circle class="tick" cx="${x(k)}" cy="14" r="4"/><text x="${x(k)}" y="32" text-anchor="middle">${esc(s.tick)}</text>`).join('')}
       <g class="marker"><circle cx="0" cy="14" r="7" fill="#e0b84a" stroke="#8e2b22" stroke-width="2"/></g></svg>
-    <div class="sm-stage"><div class="sm-map cmap nozoom">${mapSvg}</div><canvas class="sm-scene" aria-hidden="true"></canvas></div>
-    <div class="pn-text sm-textbox" aria-live="polite"></div>`
+    <div class="sm-frame"><div class="pn-text sm-textbox" aria-live="polite"></div>
+      <div class="sm-stage"><div class="sm-map cmap nozoom">${mapSvg}</div><canvas class="sm-scene" aria-hidden="true"></canvas></div></div>`
   const regions = [...el.querySelectorAll('.sm-map .region')], names = [...el.querySelectorAll('.sm-map text.region-name')], routes = [...el.querySelectorAll('.sm-map .route, .sm-map .route-head')]
   const idx = e => +getComputedStyle(e).getPropertyValue('--i')
   const play = el.querySelector('.pn-play'), stage = el.querySelector('.sm-stage'), cv = el.querySelector('.sm-scene'), mapBox = el.querySelector('.sm-map')
@@ -2123,7 +2125,12 @@ function mountSummary(el) {
     if (a === 'play') { if (timer) return stop(); if (i === n - 1) show(0); play.textContent = '❚❚'; timer = setInterval(() => { if (i >= n - 1) return stop(); show(i + 1) }, 8000) }
     else { stop(); show(i + (a === 'next' ? 1 : -1)) }
   })
-  stop(); requestAnimationFrame(() => show(0))
+  stop(); requestAnimationFrame(() => {
+    // the text band is as tall as the longest step, so the picture below never jumps while it plays
+    const box = el.querySelector('.sm-textbox'); let h = 0
+    for (let k = 0; k < n; k++) { show(k); h = Math.max(h, box.offsetHeight) }
+    box.style.minHeight = h + 'px'; show(0)
+  })
 }
 function mountPantheonCard(el) {
   const list = HoldTheLine.gods.list, L = LANG === 'bg' ? 'bg' : 'en', n = list.length
