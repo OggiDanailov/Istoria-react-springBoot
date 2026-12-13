@@ -251,6 +251,8 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
   .sheet-head { padding: 7px 12px 6px 16px; gap: 10px; }
   .sheet-head h2 { font-size: 16px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   #sheet-close { padding: 4px 11px; font-size: 13px; }
+  .sheet-head h2.full { white-space: normal; overflow: visible; }   /* held down (or tapped): the whole title */
+  .sheet-head h2 { cursor: pointer; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
   #sheet-close:focus { outline-width: 2px; outline-offset: 1px; }
 }
 .ghost.dark { border-color: rgba(27,23,21,.35); color: var(--tile-ink); }
@@ -5128,7 +5130,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 12 Dec, 19:32</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 12 Dec, 23:27</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5758,6 +5760,16 @@ function openSheet(title, html, focusId) {
     const sec = body.querySelector(`[data-sec="${focusId}"]`)
     if (sec) { body.scrollTop = sec.offsetTop - 8; sec.classList.add('focus'); setTimeout(() => sec.classList.remove('focus'), 2500) }
   }
+}
+// On a phone the sheet's title is cut to one line: hold it (or tap it) to read it in full
+{
+  const h = document.getElementById('sheet-title'); let timer = null
+  const show = () => { clearTimeout(timer); h.classList.add('full') }, hide = (after = 0) => { clearTimeout(timer); timer = setTimeout(() => h.classList.remove('full'), after) }
+  let down = 0
+  h.addEventListener('pointerdown', () => { down = performance.now(); show() })
+  h.addEventListener('pointerup', () => hide(performance.now() - down < 300 ? 2500 : 0))   // a quick tap shows it for a moment, a hold until the finger lifts
+  h.addEventListener('pointercancel', () => hide()); h.addEventListener('pointerleave', () => { if (down && performance.now() - down >= 300) hide() })
+  h.addEventListener('contextmenu', e => e.preventDefault())
 }
 function closeSheet() { Listen.stop(); document.getElementById('sheet').hidden = true }
 const latinNote = () => CHAPTER.some(x => /\*[^*]+\*/.test(x.body)) ? (LANG === 'bg' ? '<p class="latin-note">Думите в <em>червен курсив</em> са на <b>латински</b> – езика, на който са говорели римляните. Много думи в съвременните езици идват от тях.</p>' : '<p class="latin-note">Words in <em>red italics</em> are <b>Latin</b>, the language the Romans spoke, given next to the English. Many English words come from them.</p>') : ''
