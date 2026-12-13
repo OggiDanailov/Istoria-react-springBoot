@@ -185,6 +185,24 @@
       "explanation": "The debt and land bills served the poor, the consulship bill the plebeian elite; together they gave the reform broad support.",
       "sourceQuote": "",
       "reviewFlags": []
+    },
+    {
+      "question": "Which offices were still closed to plebeians around 350 BC? (select all that apply)",
+      "options": [
+        "The praetorship",
+        "The colleges of pontiffs and augurs",
+        "The consulship",
+        "The tribunate of the plebs"
+      ],
+      "correctAnswers": [
+        0,
+        1
+      ],
+      "difficulty": 3,
+      "textReference": "#first-plebeian-consul",
+      "explanation": "Plebeians could become praetor only from 337 BC, and pontiffs or augurs only from 300 BC; the consulship was open from 367 BC.",
+      "sourceQuote": "",
+      "reviewFlags": []
     }
   ]
 }

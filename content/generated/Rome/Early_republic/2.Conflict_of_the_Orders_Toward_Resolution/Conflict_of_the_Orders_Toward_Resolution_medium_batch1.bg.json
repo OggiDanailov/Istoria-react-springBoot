@@ -198,6 +198,23 @@
       "difficulty": 2,
       "textReference": "#rome-and-neighbours",
       "reviewFlags": []
+    },
+    {
+      "question": "Кои длъжностни лица провеждали преброяването и преразглеждали списъка на сенаторите?",
+      "options": [
+        "Цензорите",
+        "Народните трибуни",
+        "Едилите",
+        "Авгурите"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#first-plebeian-consul",
+      "explanation": "Двама цензори, избирани на всеки пет години, провеждали преброяването, преразглеждали списъка на сенаторите и сключвали държавните договори.",
+      "sourceQuote": "",
+      "reviewFlags": []
     }
   ]
 }

@@ -198,6 +198,23 @@
       "difficulty": 2,
       "textReference": "#rome-and-neighbours",
       "reviewFlags": []
+    },
+    {
+      "question": "Which officials took the census and revised the list of senators?",
+      "options": [
+        "The censors",
+        "The tribunes of the plebs",
+        "The aediles",
+        "The augurs"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#first-plebeian-consul",
+      "explanation": "Two censors, elected every five years, took the census, revised the list of senators and let state contracts.",
+      "sourceQuote": "",
+      "reviewFlags": []
     }
   ]
 }
