@@ -1005,15 +1005,17 @@ const Listen = {
   },
   chunks(t) { const out = []; let cur = ''; for (const s of t.split(/(?<=[.!?…])\s+/)) { if (cur && (cur + ' ' + s).length > 220) { out.push(cur); cur = s } else cur = cur ? cur + ' ' + s : s } if (cur) out.push(cur); return out },
   attach(body) {
-    if (!this.ok) return
     body.querySelectorAll('section[data-sec] > h3').forEach(h => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'listen'; b.textContent = this.t('▶ Listen', '▶ Слушай'); b.setAttribute('aria-label', this.t('Listen to this section', 'Слушай този раздел'))
       b.addEventListener('click', () => this.start(h.parentElement)); h.append(b)
     })
     const bar = document.getElementById('listen-bar')
+    if (!this.ok) return
     if (!bar.dataset.ready) { bar.dataset.ready = '1'; bar.addEventListener('click', e => { const a = e.target.closest('button')?.dataset.a; if (a === 'pause') this.toggle(); else if (a === 'back') this.skip(-1); else if (a === 'fwd') this.skip(1); else if (a === 'next') this.next(); else if (a === 'stop') this.stop() }) }
   },
   start(sec) {
+    // a browser inside another app (Viber, Messenger, Gmail...) often cannot speak: say so instead of hiding the button
+    if (!this.ok) return toast(this.t('This browser cannot read aloud. Open the page in Safari or Chrome to listen.', 'Този браузър не може да чете на глас. Отворете страницата в Safari или Chrome, за да слушате.'), 5000)
     this.stop(); this.voice = this.pickVoice()
     if (!this.voice && speechSynthesis.getVoices().length) return this.bar(this.t('Your device has no English voice to read with.', 'Устройството ви няма български глас за четене.'), true)
     this.secs = [...document.querySelectorAll('#sheet-body section[data-sec]')]; this.si = this.secs.indexOf(sec); this.section()
