@@ -330,7 +330,12 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .kg-meta { font-size: 13px; font-weight: 800; color: #8e2b22; letter-spacing: .02em; }
 .kg-facts { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 3px; font-size: 14.5px; line-height: 1.4; }
 .ctable th, .ctable td { text-align: left; padding: 5px 8px; border-bottom: 1px solid #e2d6bf; vertical-align: top; }
-.sheet-body .ctable td { color: var(--tile-ink); }   /* tables don't take the sheet's dark text on their own */
+.sheet-body .ctable td { color: var(--tile-ink); }
+.ctable-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 4px 0 14px; }   /* a wide table swipes sideways inside its box; the page never does */
+.ctable-wrap .ctable { margin: 0; }
+.ctable-wrap.wide { background: linear-gradient(to left, rgba(142, 43, 34, .16), rgba(142, 43, 34, 0) 22px) right / 22px 100% no-repeat local, linear-gradient(to left, rgba(142, 43, 34, .16), rgba(142, 43, 34, 0) 22px) right / 22px 100% no-repeat scroll; }
+.ctable-wrap.wide .ctable { min-width: 460px; }
+.sheet-body { overflow-x: hidden; }   /* tables don't take the sheet's dark text on their own */
 .ctable th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #8e2b22; border-bottom: 2px solid #d9caa8; }
 .ctable td:first-child { font-weight: 700; }
 .cmap { margin: 4px 0 12px; }
@@ -916,6 +921,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-pantheon]').forEach(mountPantheonCard)
   body.querySelectorAll('[data-kings]').forEach(mountKingsCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
+  body.querySelectorAll('.ctable-wrap').forEach(w => w.classList.toggle('wide', w.scrollWidth > w.clientWidth + 1 || w.querySelectorAll('th').length >= 4 && w.clientWidth < 420))   // swipe hint where the table is wider than the screen
   body.querySelectorAll('.cmap.regions').forEach(f => {   // play the peoples' map when it scrolls into view
     f.classList.add('anim')
     const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { f.classList.add('play'); io.disconnect() } }, { root: body, threshold: 0.4 })
@@ -947,7 +953,7 @@ function paragraphHtml(p) {
   if (!p.startsWith('|')) return `<p>${inline(p)}</p>`
   const [head, ...rows] = p.split('\n').filter(l => !/^\|[\s|:-]+\|$/.test(l.trim()))
   const gods = /^\|\s*(Roman|Римски)\s*\|\s*(Greek|Гръцки)/.test(head.trim()) && HoldTheLine.gods   // the table of the Roman and Greek gods
-  return `${gods ? '<div class="pantheon" data-pantheon></div>' : ''}<table class="ctable"><thead><tr>${cells(head).map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${cells(r).map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`
+  return `${gods ? '<div class="pantheon" data-pantheon></div>' : ''}<div class="ctable-wrap"><table class="ctable"><thead><tr>${cells(head).map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${cells(r).map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
 }
 // interactive pieces at the end of a chronicle section (mounted when the chronicle opens)
 const CHRONICLE_EXTRAS = {
