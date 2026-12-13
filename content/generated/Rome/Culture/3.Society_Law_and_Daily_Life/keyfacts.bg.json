@@ -1,0 +1,149 @@
+{
+  "description": "Key facts for the Society, Law and Daily Life chapter: written by hand from the chapter text. Every entry links to the section that explains it.",
+  "people": [
+    {
+      "name": "Полибий",
+      "text": "Гръцки историк в Рим, който възхвалявал балансираното „смесено управление“ на Републиката.",
+      "sec": "how-rome-was-governed"
+    },
+    {
+      "name": "Цицерон",
+      "text": "Оратор и държавник от I в. пр.н.е., който си създал име в съдилищата.",
+      "sec": "roman-law"
+    },
+    {
+      "name": "Гай",
+      "text": "Юрист, написал Институции – учебник по римско право – около 160 г. сл.н.е.",
+      "sec": "roman-law"
+    },
+    {
+      "name": "Каракала",
+      "text": "Император, който през 212 г. сл.н.е. дал гражданство почти на всеки свободен човек в империята.",
+      "sec": "who-was-who"
+    },
+    {
+      "name": "Юстиниан",
+      "text": "Император в Константинопол, който събрал цялото римско право през 529–534 г. сл.н.е.",
+      "sec": "roman-law"
+    },
+    {
+      "name": "Ювенал",
+      "text": "Сатиричен поет, който осмял желанието на народа за „хляб и зрелища“.",
+      "sec": "games-and-leisure"
+    },
+    {
+      "name": "Клавдия Севера",
+      "text": "Съпруга на офицер, чиято покана за рожден ден е открита във Виндоланда.",
+      "sec": "how-we-know"
+    },
+    {
+      "name": "Уилям Харис",
+      "text": "Американски историк, според когото не повече от 10–15% от хората са можели да четат.",
+      "sec": "education"
+    }
+  ],
+  "dates": [
+    {
+      "when": "ок. 450 г. пр.н.е.",
+      "text": "Дванадесетте таблици записват основните правила на Рим.",
+      "sec": "roman-law"
+    },
+    {
+      "when": "312 г. пр.н.е.",
+      "text": "Първият акведукт, Aqua Appia.",
+      "sec": "city-life"
+    },
+    {
+      "when": "264 г. пр.н.е.",
+      "text": "Първото гладиаторско представление в Рим.",
+      "sec": "games-and-leisure"
+    },
+    {
+      "when": "58 г. пр.н.е.",
+      "text": "Зърното за гражданите в Рим става безплатно.",
+      "sec": "city-life"
+    },
+    {
+      "when": "79 г. сл.н.е.",
+      "text": "Везувий затрупва Помпей и Херкуланум.",
+      "sec": "how-we-know"
+    },
+    {
+      "when": "212 г. сл.н.е.",
+      "text": "Каракала дава гражданство почти на всички свободни хора.",
+      "sec": "who-was-who"
+    },
+    {
+      "when": "529–534 г. сл.н.е.",
+      "text": "Кодексът на Юстиниан събира цялото римско право.",
+      "sec": "roman-law"
+    }
+  ],
+  "terms": [
+    {
+      "latin": "cives",
+      "bulgarian": "граждани",
+      "sec": "who-was-who"
+    },
+    {
+      "latin": "peregrini",
+      "bulgarian": "свободни хора, които не били граждани",
+      "sec": "who-was-who"
+    },
+    {
+      "latin": "liberti",
+      "bulgarian": "освободени роби",
+      "sec": "who-was-who"
+    },
+    {
+      "latin": "paterfamilias",
+      "bulgarian": "бащата на семейството, глава на домакинството",
+      "sec": "family"
+    },
+    {
+      "latin": "patria potestas",
+      "bulgarian": "властта на бащата над семейството",
+      "sec": "family"
+    },
+    {
+      "latin": "patronus / clientes",
+      "bulgarian": "закрилник и зависимите от него",
+      "sec": "patrons-and-clients"
+    },
+    {
+      "latin": "salutatio",
+      "bulgarian": "сутрешният поздрав на клиентите в дома на патрона",
+      "sec": "patrons-and-clients"
+    },
+    {
+      "latin": "ius civile",
+      "bulgarian": "правото на римските граждани; оттам „гражданско право“",
+      "sec": "roman-law"
+    },
+    {
+      "latin": "domus / insula",
+      "bulgarian": "собствена къща / жилищен блок",
+      "sec": "city-life"
+    },
+    {
+      "latin": "vigiles",
+      "bulgarian": "пожарната команда на Рим, от 6 г. сл.н.е.",
+      "sec": "city-life"
+    },
+    {
+      "latin": "latifundia",
+      "bulgarian": "огромни имения, обработвани от роби",
+      "sec": "country-life"
+    },
+    {
+      "latin": "tabernae",
+      "bulgarian": "малки магазини",
+      "sec": "work-and-money"
+    },
+    {
+      "latin": "panem et circenses",
+      "bulgarian": "„хляб и зрелища“",
+      "sec": "games-and-leisure"
+    }
+  ]
+}

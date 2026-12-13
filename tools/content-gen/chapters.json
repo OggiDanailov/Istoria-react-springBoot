@@ -158,6 +158,35 @@
       "locked": true
     },
     {
+      "id": "society-and-daily-life",
+      "folder": "Rome/Culture/3.Society_Law_and_Daily_Life",
+      "chapterName": "Society, Law and Daily Life (c. 450 BC-AD 235)",
+      "period": "c. 450 BC-AD 235",
+      "sources": [
+        "Social class in ancient Rome",
+        "Roman law",
+        "Roman citizenship",
+        "Pater familias",
+        "Patronage in ancient Rome",
+        "Insula (building)",
+        "Roman currency",
+        "Bread and circuses",
+        "Education in ancient Rome",
+        "Vindolanda tablets"
+      ],
+      "counts": {
+        "easy": 20,
+        "medium": 16,
+        "hard": 8
+      },
+      "short": "Society and Daily Life",
+      "era": "early-republic",
+      "mapArea": "wide",
+      "maxNames": 8,
+      "locked": true,
+      "written": "by hand"
+    },
+    {
       "id": "samnite-wars",
       "folder": "Rome/Early_republic/3.Samnite_Wars",
       "chapterName": "Early Republic: The Samnite Wars (367-290 BCE)",

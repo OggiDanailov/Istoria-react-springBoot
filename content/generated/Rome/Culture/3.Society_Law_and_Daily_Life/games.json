@@ -1,0 +1,614 @@
+{
+  "chapterName": "Society, Law and Daily Life (c. 450 BC-AD 235)",
+  "model": "written by hand",
+  "briefing": {
+    "title": "Rome, from the inside",
+    "paragraphs": [
+      "This chapter pauses the story of wars and politics to look at how Romans actually lived: who counted as a citizen, how families and the law worked, and what life was like in the city and the countryside.",
+      "There is no battle here: pass the test to open the next chapter."
+    ]
+  },
+  "timelines": [
+    {
+      "name": "Roman Law",
+      "blurb": "From the Twelve Tables to Justinian.",
+      "events": [
+        {
+          "label": "The Twelve Tables are written",
+          "when": "c. 450 BC",
+          "year": -450,
+          "fact": "Rome's basic rules were written down for all to see.",
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        },
+        {
+          "label": "The praetor begins issuing edicts",
+          "when": "from 367 BC",
+          "year": -367,
+          "fact": "Each year the praetor said how he would apply the law, slowly adding new rules.",
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        },
+        {
+          "label": "Gaius writes his Institutes",
+          "when": "c. AD 160",
+          "year": 160,
+          "fact": "A textbook of Roman law that survives to this day.",
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        },
+        {
+          "label": "Caracalla gives citizenship to almost all",
+          "when": "AD 212",
+          "year": 212,
+          "fact": "Almost every free person in the empire became a Roman citizen.",
+          "sectionId": "who-was-who",
+          "reviewFlags": []
+        },
+        {
+          "label": "Justinian's great law code",
+          "when": "AD 529–534",
+          "year": 530,
+          "fact": "All of Roman law was collected in one code, later the basis of European civil law.",
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Life in the City",
+      "blurb": "Water, food and entertainment for a million people.",
+      "events": [
+        {
+          "label": "The first aqueduct, the Aqua Appia",
+          "when": "312 BC",
+          "year": -312,
+          "fact": "It brought fresh water into Rome from the hills.",
+          "sectionId": "city-life",
+          "reviewFlags": []
+        },
+        {
+          "label": "The first gladiator show in Rome",
+          "when": "264 BC",
+          "year": -264,
+          "fact": "It was held at an aristocrat's funeral.",
+          "sectionId": "games-and-leisure",
+          "reviewFlags": []
+        },
+        {
+          "label": "Cheap grain for citizens",
+          "when": "123 BC",
+          "year": -123,
+          "fact": "The state began selling grain cheaply; from 58 BC it was free.",
+          "sectionId": "city-life",
+          "reviewFlags": []
+        },
+        {
+          "label": "Rome's first permanent theatre",
+          "when": "55 BC",
+          "year": -55,
+          "fact": "The Theatre of Pompey, after centuries of refusal by the Senate.",
+          "sectionId": "games-and-leisure",
+          "reviewFlags": []
+        },
+        {
+          "label": "Augustus creates a fire brigade",
+          "when": "AD 6",
+          "year": 6,
+          "fact": "The vigiles fought the fires that plagued the apartment blocks.",
+          "sectionId": "city-life",
+          "reviewFlags": []
+        },
+        {
+          "label": "The Colosseum opens",
+          "when": "AD 80",
+          "year": 80,
+          "fact": "It seated around 50,000 people.",
+          "sectionId": "games-and-leisure",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "How We Know",
+      "blurb": "Coins, volcanoes and letters.",
+      "events": [
+        {
+          "label": "The silver denarius is introduced",
+          "when": "c. 211 BC",
+          "year": -211,
+          "fact": "It became the main silver coin of Rome.",
+          "sectionId": "work-and-money",
+          "reviewFlags": []
+        },
+        {
+          "label": "Vesuvius buries Pompeii and Herculaneum",
+          "when": "AD 79",
+          "year": 79,
+          "fact": "The ash preserved a snapshot of Roman town life.",
+          "sectionId": "how-we-know",
+          "reviewFlags": []
+        },
+        {
+          "label": "The Vindolanda tablets are written",
+          "when": "c. AD 100",
+          "year": 100,
+          "fact": "Letters and lists from a fort near Hadrian's Wall in Britain.",
+          "sectionId": "how-we-know",
+          "reviewFlags": []
+        },
+        {
+          "label": "Juvenal mocks \"bread and circuses\"",
+          "when": "c. AD 100–125",
+          "year": 110,
+          "fact": "The satirist said the people wanted only food and games.",
+          "sectionId": "games-and-leisure",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "name": "Latin Words",
+      "blurb": "Match each Latin word to its meaning.",
+      "pairs": [
+        {
+          "name": "paterfamilias",
+          "match": "The father of the family, head of the household",
+          "sectionId": "family",
+          "reviewFlags": []
+        },
+        {
+          "name": "insula",
+          "match": "An apartment block",
+          "sectionId": "city-life",
+          "reviewFlags": []
+        },
+        {
+          "name": "liberti",
+          "match": "Freed slaves",
+          "sectionId": "who-was-who",
+          "reviewFlags": []
+        },
+        {
+          "name": "peregrini",
+          "match": "Free people who were not citizens",
+          "sectionId": "who-was-who",
+          "reviewFlags": []
+        },
+        {
+          "name": "tabernae",
+          "match": "Small shops on the street",
+          "sectionId": "work-and-money",
+          "reviewFlags": []
+        },
+        {
+          "name": "latifundia",
+          "match": "Great estates worked by slaves",
+          "sectionId": "country-life",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Then and Now",
+      "blurb": "Match each Roman idea to its echo in today's world.",
+      "pairs": [
+        {
+          "name": "Ius civile",
+          "match": "The \"civil law\" of continental Europe and Latin America",
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        },
+        {
+          "name": "Panem et circenses",
+          "match": "Keeping people quiet with handouts and entertainment",
+          "sectionId": "games-and-leisure",
+          "reviewFlags": []
+        },
+        {
+          "name": "The four racing teams",
+          "match": "Passionate fans, like modern football clubs",
+          "sectionId": "games-and-leisure",
+          "reviewFlags": []
+        },
+        {
+          "name": "The mixed constitution",
+          "match": "Separate branches of government in the US constitution",
+          "sectionId": "how-rome-was-governed",
+          "reviewFlags": []
+        },
+        {
+          "name": "The vigiles",
+          "match": "A city's fire brigade",
+          "sectionId": "city-life",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Coins",
+      "blurb": "Match each coin to its description.",
+      "pairs": [
+        {
+          "name": "as",
+          "match": "The basic small bronze coin",
+          "sectionId": "work-and-money",
+          "reviewFlags": []
+        },
+        {
+          "name": "sestertius",
+          "match": "Four asses; prices were usually counted in it",
+          "sectionId": "work-and-money",
+          "reviewFlags": []
+        },
+        {
+          "name": "denarius",
+          "match": "The silver coin introduced around 211 BC",
+          "sectionId": "work-and-money",
+          "reviewFlags": []
+        },
+        {
+          "name": "aureus",
+          "match": "The gold coin, worth 25 denarii",
+          "sectionId": "work-and-money",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "trueFalseDecks": [
+    {
+      "name": "People and Family",
+      "blurb": "Citizens, slaves, women and children.",
+      "cards": [
+        {
+          "claim": "Freed slaves in Rome became citizens.",
+          "answer": true,
+          "why": "They became citizens, though they owed duties to their former owners and could not hold high office.",
+          "sectionId": "who-was-who",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Roman women could vote in the assemblies.",
+          "answer": false,
+          "why": "Women could not vote or hold office, though they could own and inherit property.",
+          "sectionId": "family",
+          "reviewFlags": []
+        },
+        {
+          "claim": "In AD 212 almost every free person in the empire became a citizen.",
+          "answer": true,
+          "why": "The emperor Caracalla extended citizenship almost to the whole free population.",
+          "sectionId": "who-was-who",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The paterfamilias owned even what his adult sons earned.",
+          "answer": true,
+          "why": "In law he owned all the family property for as long as he lived.",
+          "sectionId": "family",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Most Romans lived in large cities.",
+          "answer": false,
+          "why": "Perhaps four out of five lived in the countryside.",
+          "sectionId": "country-life",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Divorce was difficult and rare in Rome.",
+          "answer": false,
+          "why": "By the late Republic divorce was easy for both partners.",
+          "sectionId": "family",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "City, Work and Games",
+      "blurb": "How Romans lived, worked and played.",
+      "cards": [
+        {
+          "claim": "Most people in Rome lived in apartment blocks.",
+          "answer": true,
+          "why": "Only the rich had a private house; most rented rooms in insulae.",
+          "sectionId": "city-life",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Every gladiator fight ended in death.",
+          "answer": false,
+          "why": "Trained gladiators were expensive, so many fights did not end in death.",
+          "sectionId": "games-and-leisure",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Senators were expected to grow rich from trade.",
+          "answer": false,
+          "why": "Senators looked down on trade and were even forbidden to own large trading ships.",
+          "sectionId": "work-and-money",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The Circus Maximus was built for chariot races.",
+          "answer": true,
+          "why": "It held perhaps 150,000 spectators.",
+          "sectionId": "games-and-leisure",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Rome had free public schools for every child.",
+          "answer": false,
+          "why": "There was no public school system; families paid teachers.",
+          "sectionId": "education",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Under Augustus, about 200,000 men in Rome received free grain.",
+          "answer": true,
+          "why": "From 58 BC the grain ration was free.",
+          "sectionId": "city-life",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "oddOneOut": [
+    {
+      "items": [
+        "Citizens",
+        "Freedmen",
+        "Foreigners",
+        "Gladiators"
+      ],
+      "oddIndex": 3,
+      "why": "Three are legal groups of people; gladiators were a profession, mostly of slaves.",
+      "sectionId": "who-was-who",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Aqueducts",
+        "Public baths",
+        "Street fountains",
+        "Latifundia"
+      ],
+      "oddIndex": 3,
+      "why": "Three brought or used water in the city; latifundia were great country estates.",
+      "sectionId": "city-life",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Pompeii",
+        "Vindolanda",
+        "Herculaneum",
+        "Carthage"
+      ],
+      "oddIndex": 3,
+      "why": "Three are places whose finds tell us about daily life, described in this chapter; Carthage is not.",
+      "sectionId": "how-we-know",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Litterator",
+        "Grammaticus",
+        "Rhetor",
+        "Lictor"
+      ],
+      "oddIndex": 3,
+      "why": "Three were teachers; a lictor was an attendant who carried the fasces.",
+      "sectionId": "education",
+      "reviewFlags": []
+    }
+  ],
+  "whoAmI": [
+    {
+      "name": "Voices from Roman Life",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Juvenal",
+          "options": [
+            "Juvenal",
+            "Cicero",
+            "Gaius",
+            "Polybius"
+          ],
+          "clues": [
+            "I wrote around AD 100.",
+            "I was a satirical poet.",
+            "I complained about what the Roman people had become.",
+            "I said they wanted only \"bread and circuses\"."
+          ],
+          "sectionId": "games-and-leisure",
+          "reviewFlags": []
+        },
+        {
+          "name": "Claudia Severa",
+          "options": [
+            "Claudia Severa",
+            "Juvenal",
+            "Gaius",
+            "Cicero"
+          ],
+          "clues": [
+            "My husband was an officer in Roman Britain.",
+            "I wrote to a friend at a fort near Hadrian's Wall.",
+            "My letter was found at Vindolanda.",
+            "I sent a birthday invitation, perhaps the oldest handwriting by a woman in Latin."
+          ],
+          "sectionId": "how-we-know",
+          "reviewFlags": []
+        },
+        {
+          "name": "Cicero",
+          "options": [
+            "Cicero",
+            "Juvenal",
+            "Polybius",
+            "Justinian"
+          ],
+          "clues": [
+            "I lived in the 1st century BC.",
+            "I was a statesman and an orator.",
+            "Advocates like me were not supposed to take a fee.",
+            "I made my name in the courts of Rome."
+          ],
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Law and Learning",
+      "blurb": "Lawmakers and scholars, ancient and modern.",
+      "people": [
+        {
+          "name": "Gaius",
+          "options": [
+            "Gaius",
+            "Justinian",
+            "Caracalla",
+            "William Harris"
+          ],
+          "clues": [
+            "I lived in the 2nd century AD.",
+            "I was a jurist, an expert in law.",
+            "My book still survives today.",
+            "Around AD 160 I wrote the Institutes, a textbook of Roman law."
+          ],
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        },
+        {
+          "name": "Justinian",
+          "options": [
+            "Justinian",
+            "Caracalla",
+            "Augustus",
+            "Gaius"
+          ],
+          "clues": [
+            "I ruled from Constantinople.",
+            "I lived long after the fall of the West.",
+            "My lawyers worked from AD 529 to 534.",
+            "I had all of Roman law collected in one great code."
+          ],
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        },
+        {
+          "name": "Caracalla",
+          "options": [
+            "Caracalla",
+            "Justinian",
+            "Augustus",
+            "Polybius"
+          ],
+          "clues": [
+            "I was an emperor.",
+            "Great baths in Rome bear my name.",
+            "I acted in AD 212.",
+            "I gave citizenship to almost every free person in the empire."
+          ],
+          "sectionId": "who-was-who",
+          "reviewFlags": []
+        },
+        {
+          "name": "William Harris",
+          "options": [
+            "William Harris",
+            "Peter Brunt",
+            "Walter Scheidel",
+            "Bruce Frier"
+          ],
+          "clues": [
+            "I am a modern American historian.",
+            "I published my study in 1989.",
+            "My book is called Ancient Literacy.",
+            "I concluded that no more than 10 to 15 percent of people could read and write."
+          ],
+          "sectionId": "education",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Rome",
+      "wikipediaTitle": "Rome",
+      "lat": 41.893,
+      "lon": 12.483,
+      "why": "The largest city of the ancient world, with perhaps a million people under Augustus.",
+      "sectionId": "city-life",
+      "coordinates": "Wikipedia: Rome",
+      "reviewFlags": []
+    },
+    {
+      "name": "Ostia",
+      "wikipediaTitle": "Ostia Antica",
+      "lat": 41.7558,
+      "lon": 12.2919,
+      "why": "Rome's port, where the grain ships from Sicily, Africa and Egypt arrived.",
+      "sectionId": "city-life",
+      "coordinates": "Wikipedia: Ostia Antica",
+      "reviewFlags": []
+    },
+    {
+      "name": "Pompeii",
+      "wikipediaTitle": "Pompeii",
+      "lat": 40.7497,
+      "lon": 14.4869,
+      "why": "Buried by Vesuvius in AD 79, it preserves a whole Roman town.",
+      "sectionId": "how-we-know",
+      "coordinates": "Wikipedia: Pompeii",
+      "reviewFlags": []
+    },
+    {
+      "name": "Herculaneum",
+      "wikipediaTitle": "Herculaneum",
+      "lat": 40.8059,
+      "lon": 14.3478,
+      "why": "The second town buried by Vesuvius in AD 79.",
+      "sectionId": "how-we-know",
+      "coordinates": "Wikipedia: Herculaneum",
+      "reviewFlags": []
+    },
+    {
+      "name": "Vindolanda",
+      "wikipediaTitle": "Vindolanda",
+      "lat": 54.9911,
+      "lon": -2.3608,
+      "why": "A fort near Hadrian's Wall where hundreds of wooden writing tablets were found.",
+      "sectionId": "how-we-know",
+      "coordinates": "Wikipedia: Vindolanda",
+      "reviewFlags": []
+    },
+    {
+      "name": "Constantinople",
+      "wikipediaTitle": "Constantinople",
+      "lat": 41.0082,
+      "lon": 28.9784,
+      "why": "From here Justinian had all of Roman law collected in AD 529–534.",
+      "sectionId": "roman-law",
+      "coordinates": "Wikipedia: Constantinople",
+      "reviewFlags": []
+    },
+    {
+      "name": "Bologna",
+      "wikipediaTitle": "Bologna",
+      "lat": 44.4949,
+      "lon": 11.3426,
+      "why": "Where Justinian's code was taught again from the late 11th century.",
+      "sectionId": "roman-law",
+      "coordinates": "Wikipedia: Bologna",
+      "reviewFlags": []
+    }
+  ]
+}

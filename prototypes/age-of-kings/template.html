@@ -2520,7 +2520,13 @@ function testCardHtml() {
       <p class="task">Unlocks when all ${rounds.length} rounds of the test are done. Your score then sets your army.</p>
     </section>`}`
   }
-  // a chapter whose battle isn't built yet: finishing the test opens the next chapter
+  // a chapter without a battle (or whose battle isn't built yet): passing the test opens the next chapter
+  if (!L && score < PASS) return `<section class="battle-card locked">
+      <span class="eyebrow">${tl('Test complete', 'Тестът е завършен')} · ${score}%</span>
+      <h2>${tl(`Below ${PASS}%`, `Под ${PASS}%`)}</h2>
+      <p class="task">${tl(`Re-read the chronicle and retake the test: ${PASS}% opens the next chapter.`, `Препрочетете хрониката и направете теста отново: ${PASS}% отваря следващата глава.`)}</p>
+      <div class="actions"><button class="primary" id="retake">${tl('Retake the test', 'Направи теста отново')}</button><button class="ghost" id="chronicle-r">${tl('Read the chronicle', 'Прочети хрониката')}</button></div>
+    </section>`
   if (!L) {
     if (!t.won) { t.won = true; saveTests() }
     return `<section class="battle-card won">
@@ -3299,8 +3305,10 @@ function renderResult() {
   const r = state, g = GAMES[r.type], t = testOf(CH), next = nextTestRound(t)
   // What to do next: the next round of the test, then the battle
   const actions = r.completed
-    ? pct(t.score) < PASS ? `<p class="task"><b>${tl('Test complete', 'Тестът е завършен')}: ${pct(t.score)}%.</b> ${tl(`Below ${PASS}% the army won’t march. Re-read and retake the test.`, `Под ${PASS}% армията няма да тръгне. Препрочетете и направете теста отново.`)}</p>
+    ? pct(t.score) < PASS ? `<p class="task"><b>${tl('Test complete', 'Тестът е завършен')}: ${pct(t.score)}%.</b> ${!levelOf(chapterIndex) ? tl(`Below ${PASS}% the next chapter stays locked. Re-read and retake the test.`, `Под ${PASS}% следващата глава остава заключена. Препрочетете и направете теста отново.`) : tl(`Below ${PASS}% the army won’t march. Re-read and retake the test.`, `Под ${PASS}% армията няма да тръгне. Препрочетете и направете теста отново.`)}</p>
        <div class="actions"><button class="primary" id="to-chapter">${tl('Back to the chapter', 'Обратно към главата')}</button></div>`
+    : !levelOf(chapterIndex) ? `<p class="task"><b>${tl('Test complete', 'Тестът е завършен')}: ${pct(t.score)}%.</b> ${tl('Chapter complete.', 'Главата е завършена.')}</p>
+       <div class="actions">${CHAPTERS[chapterIndex + 1] ? `<button class="primary" id="next-chapter-r">${tl('Next chapter', 'Следваща глава')}: ${esc(CHAPTERS[chapterIndex + 1].short)}</button>` : `<button class="primary" id="to-chapter">${tl('Back to the chapter', 'Обратно към главата')}</button>`}</div>`
     : `<p class="task"><b>${tl('Test complete', 'Тестът е завършен')}: ${pct(t.score)}%.</b> ${tl('Your army', 'Вашата армия')}: ${armyLine(pct(t.score))}.</p>
        <div class="actions"><button class="primary" id="to-battle">${tl(`To ${esc(battleOf(chapterIndex))}`, `Към ${esc(battleOf(chapterIndex))}`)}</button><button class="ghost" id="to-chapter">Back to the chapter</button></div>`
     : !testComplete(t)
@@ -3378,6 +3386,7 @@ function renderResult() {
   app.querySelector('#next-round')?.addEventListener('click', () => startGame(next.type, next.set))
   app.querySelector('#to-battle')?.addEventListener('click', () => { window.scrollTo(0, 0); go({ screen: 'battle' }) })
   app.querySelector('#to-chapter')?.addEventListener('click', () => { window.scrollTo(0, 0); go({ screen: 'home' }) })
+  app.querySelector('#next-chapter-r')?.addEventListener('click', () => { loadChapter(chapterIndex + 1); window.scrollTo(0, 0); go({ screen: 'home' }) })
 }
 function renderRunDone() {
   const t = testOf(CH), score = pct(t.score)

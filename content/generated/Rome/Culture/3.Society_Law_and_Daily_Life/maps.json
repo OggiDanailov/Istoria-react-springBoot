@@ -1,0 +1,60 @@
+{
+  "description": "Maps for the Society chapter, written by hand",
+  "maps": [
+    {
+      "id": "evidence",
+      "sec": "how-we-know",
+      "title": "Where the evidence comes from",
+      "caption": "Pompeii and Herculaneum near Naples, buried by Vesuvius; Ostia, Rome's port; Vindolanda by Hadrian's Wall in Britain, with its wooden writing tablets; and Egypt, where the dry sand preserved papyri.",
+      "bounds": {
+        "latMin": 29.5,
+        "latMax": 56.5,
+        "lonMin": -7.5,
+        "lonMax": 33.0
+      },
+      "places": [
+        {
+          "name": "Rome",
+          "latin": "Roma",
+          "lat": 41.893,
+          "lon": 12.483,
+          "kind": "rome",
+          "side": "l",
+          "dy": -4
+        },
+        {
+          "name": "Ostia",
+          "lat": 41.756,
+          "lon": 12.292,
+          "side": "l",
+          "dy": 8
+        },
+        {
+          "name": "Pompeii and Herculaneum",
+          "lat": 40.78,
+          "lon": 14.42,
+          "side": "r",
+          "dy": 4
+        },
+        {
+          "name": "Vindolanda",
+          "lat": 54.991,
+          "lon": -2.361,
+          "side": "r"
+        }
+      ],
+      "peoples": [
+        {
+          "name": "EGYPT",
+          "lat": 30.6,
+          "lon": 29.5
+        },
+        {
+          "name": "BRITAIN",
+          "lat": 52.2,
+          "lon": -1.6
+        }
+      ]
+    }
+  ]
+}
