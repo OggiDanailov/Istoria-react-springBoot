@@ -59,19 +59,21 @@ Later writers treated the anniversary of the Allia as a day of ritual prohibitio
 
 Meanwhile, the old quarrel was back. Rebuilding after the sack and years of war left many small farmers deep in debt, and the question of who should get conquered land, like Veii's, divided rich and poor.
 
-In 375 BC, two tribunes of the plebs (*tribuni plebis*), Gaius Licinius Stolo and Lucius Sextius Lateranus, launched a campaign that would last a decade. Tribunes were officials elected by the plebeians to protect them, and they could block official business with a veto ("I forbid").
+In 375 BC two tribunes of the plebs (*tribuni plebis*), Gaius Licinius Stolo and Lucius Sextius Lateranus, took up these grievances. Tribunes were officials elected by the plebeians to protect them, and they could block official business with a veto ("I forbid"). The two put three bills (*rogationes*) to the Plebeian Council (*concilium plebis*), the assembly of the plebeians:
 
-The pair put three bills (*rogationes*) to the Plebeian Council (*concilium plebis*), the assembly of the plebeians. One eased debt and one limited land holdings. The third abolished the consular tribunes, restored the consuls and required one consul to be a plebeian.
+| Bill | What it proposed | Whom it served |
+|---|---|---|
+| Debt | interest (*faenus*) already paid would be subtracted from the debt, and the rest paid in three yearly instalments | poor farmers in debt |
+| Land | no one could hold more than about 120 hectares (300 acres) of public land | small farmers, against the great landowners |
+| Consulship | the consular tribunes would be abolished, the two consuls restored, and one consul would have to be a plebeian | wealthy plebeians who wanted high office |
 
-The patricians were furious about the last bill. They persuaded other tribunes to veto it. Licinius and Sextius struck back by blocking the election of consular tribunes for five years. They gave way only in 370 BC, when Velitrae, a town of the Volscians, a people south-east of Rome, attacked Roman territory.
+The first two bills answered the needs of the poor; the third, the ambitions of the plebeian elite. Bundling them together gave the reform a broad base of support, which, as we will see, many historians regard as the key to what happened.
 
-The pair were re-elected year after year. In 368 BC the Senate named Camillus dictator, and he threatened violence before resigning for unclear reasons. The plebeians passed the land and debt bills but rejected the consulship bill. The tribunes insisted on all or nothing.
-
-A second dictator, Publius Manlius Capitolinus, angered patricians by picking a plebeian deputy, a "master of the horse" (*magister equitum*). Licinius and Sextius won a tenth term, and their whole package went through. In 367 BC, battered by years of strife, the Senate accepted it.
+The patricians resisted, above all the consulship bill, and used other tribunes' vetoes to block it. Licinius and Sextius answered in kind: for five years they blocked the election of the consular tribunes, giving way only in 370 BC, when the Volscian town of Velitrae attacked Roman land. According to Livy, the two were re-elected tribune year after year, ten times in all, until in 367 BC the Senate accepted the whole package. Historians accept this outcome, but treat Livy's year-by-year account, with its dramatic dictators and confrontations, as largely reconstructed later.
 
 ## Debt, Land and Sacred Books {#licinian-laws}
 
-The laws of Licinius and Sextius tackled the plebeians' most painful problems. Debt weighed heavily on small farmers, whose creditors were usually wealthy patricians. Under the new debt law, interest (*faenus*) already paid was subtracted from the sum owed. The rest could be paid off in three equal yearly instalments.
+The debt and land laws answered real hardship. Debt weighed heavily on small farmers, whose creditors were usually wealthy patricians.
 
 The land law targeted public land (*ager publicus*) owned by the Roman state. Ordinary citizens received small plots of about half a hectare (one and a quarter acres), barely enough to feed a family. Rich landowners, meanwhile, grabbed huge swathes of public land for themselves. The law limited any individual to about 120 hectares (300 acres) of it. It also banned grazing more than 100 cattle there, to protect the common pasture poor farmers relied on. Such laws were easy to dodge. Licinius himself was later fined for breaking his own limit.
 
