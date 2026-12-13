@@ -175,7 +175,42 @@
       "text": "Rome often replaces its two consuls with three to six consular tribunes. In theory plebeians may hold the post; for decades almost all are patricians.",
       "show": [
         0
-      ]
+      ],
+      "scene": {
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "patrician"
+          },
+          {
+            "look": "patrician",
+            "label": "patrician"
+          },
+          {
+            "look": "patrician",
+            "label": "patrician"
+          },
+          {
+            "look": "patrician",
+            "label": "patrician"
+          },
+          {
+            "look": "patrician",
+            "label": "patrician"
+          },
+          {
+            "look": "plebeian",
+            "label": "plebeian"
+          }
+        ],
+        "groups": [
+          {
+            "from": 0.02,
+            "to": 0.98,
+            "text": "Consular tribunes: almost all patricians"
+          }
+        ]
+      }
     },
     {
       "tick": "406",
@@ -230,7 +265,26 @@
       "show": [
         0,
         1
-      ]
+      ],
+      "scene": {
+        "tablets": [
+          "Debt",
+          "Land",
+          "Consulship"
+        ],
+        "figures": [
+          {
+            "look": "tribune",
+            "label": "Licinius",
+            "x": 0.36
+          },
+          {
+            "look": "tribune",
+            "label": "Sextius",
+            "x": 0.64
+          }
+        ]
+      }
     },
     {
       "tick": "367",
@@ -240,7 +294,27 @@
       "show": [
         0,
         1
-      ]
+      ],
+      "scene": {
+        "figures": [
+          {
+            "look": "consul",
+            "label": "patrician consul",
+            "x": 0.25
+          },
+          {
+            "look": "senator",
+            "label": "praetor (new)",
+            "x": 0.5,
+            "scale": 0.8
+          },
+          {
+            "look": "plebconsul",
+            "label": "plebeian consul",
+            "x": 0.75
+          }
+        ]
+      }
     },
     {
       "tick": "350",
@@ -250,7 +324,48 @@
       "show": [
         0,
         1
-      ]
+      ],
+      "scene": {
+        "figures": [
+          {
+            "look": "senator",
+            "label": "patrician",
+            "x": 0.1
+          },
+          {
+            "look": "patrician",
+            "label": "patrician",
+            "x": 0.26
+          },
+          {
+            "look": "plebconsul",
+            "label": "rich plebeian",
+            "x": 0.42
+          },
+          {
+            "look": "poor",
+            "label": "poor",
+            "x": 0.7
+          },
+          {
+            "look": "poor",
+            "label": "poor",
+            "x": 0.86
+          }
+        ],
+        "groups": [
+          {
+            "from": 0.02,
+            "to": 0.52,
+            "text": "The new nobility"
+          },
+          {
+            "from": 0.6,
+            "to": 0.96,
+            "text": "The poor plebs"
+          }
+        ]
+      }
     }
   ]
 }
