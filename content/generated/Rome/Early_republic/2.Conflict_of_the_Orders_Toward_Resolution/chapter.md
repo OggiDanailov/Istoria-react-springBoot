@@ -89,6 +89,23 @@ According to Livy, the aged Camillus brokered a compromise. The nobles accepted 
 
 The new arrangement did not end every barrier. Plebeians had to wait thirty years, until 337 BC, before one of them was elected praetor. Other priesthoods opened to plebeians over time, although patricians kept some of the oldest for themselves.
 
+By the middle of the 4th century BC, then, power in Rome was spread over several offices, each held by more than one man and almost all for a single year. This was the Republic's answer to the hated kings: no one should hold power alone or for long.
+
+| Office | Number, term | What they did | Open to plebeians |
+|---|---|---|---|
+| Consuls (*consules*) | 2, one year | led the armies, presided over the Senate and the assemblies | from 367 BC; one plebeian every year from 342 BC |
+| Praetor (*praetor*) | 1, one year | chief judge; could also command an army | from 337 BC |
+| Censors (*censores*) | 2, elected every five years | took the census, revised the list of senators, let state contracts | from 351 BC |
+| Quaestors (*quaestores*) | several, one year | managed public money | from 409 BC |
+| Aediles (*aediles*) | 4, one year | looked after streets, markets, buildings and public games | two posts plebeian from the start |
+| Tribunes of the plebs (*tribuni plebis*) | 10, one year | protected plebeians; could veto almost any official act | plebeians only |
+| Dictator (*dictator*) | 1, at most six months | emergency commander, above all others | from 356 BC |
+| Senate (*senatus*) | about 300, for life | advised the officials; in practice guided policy | gradually, as plebeian ex-officials joined |
+| Chief priest and pontiffs (*pontifices*), augurs (*augures*) | small colleges, for life | religious law, the calendar, reading the signs of the gods | from 300 BC |
+| Keepers of the Sibylline Books | 10, for life | consulted the prophecies in times of crisis | 5 of the 10 from 367 BC |
+
+The officials were elected by the people's assemblies. The richest citizens carried most weight in the Centuriate Assembly (*comitia centuriata*), which chose the consuls, praetors and censors, while the Plebeian Council (*concilium plebis*) chose the tribunes.
+
 ## What Historians Make of It {#modern-verdict}
 
 The historian T. J. Cornell believes very little of Livy's dramatic story can be trusted. However, he considers the actual changes in government reasonably certain.
