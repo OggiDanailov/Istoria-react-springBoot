@@ -295,6 +295,19 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .campaign-strip { margin: 4px 0 0; font-weight: 800; font-size: 14px; color: var(--ochre); }
 .ctable { width: 100%; border-collapse: collapse; margin: 4px 0 14px; font-size: 14px; }
 /* the Pantheon above the gods' table */
+.summary .sm-line { display: block; width: 100%; height: auto; }
+.summary .sm-line .tick { fill: #d9caa8; transition: fill .4s; } .summary .sm-line .tick.past { fill: #8e2b22; }
+.summary .sm-line text { font: 700 7px var(--body); fill: #8a7a68; } .summary .sm-line text.on { fill: #8e2b22; font-size: 8px; }
+.summary .sm-line .marker { transition: transform .8s cubic-bezier(.45, 0, .2, 1); }
+.summary .sm-map { margin: 0; } .summary .sm-map svg { cursor: default; display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #d9caa8; }
+.summary .sm-map .region, .summary .sm-map text.region-name { transition: opacity .7s, fill-opacity .7s, stroke-width .7s; }
+.summary .sm-map .off { opacity: 0; }
+.summary .sm-map .region.focus { fill-opacity: .8; stroke: #8e2b22; stroke-width: 1.4; }
+.summary .sm-map .route, .summary .sm-map .route-head { transition: opacity .7s; }
+.summary .sm-when { font: 800 12px var(--body); letter-spacing: .08em; text-transform: uppercase; color: #8e2b22; margin: 0 !important; }
+.summary .sm-title { font: 700 18px var(--display, inherit); margin: 2px 0 4px !important; }
+.summary .sm-text { margin: 0 !important; animation: sm-in .6s ease; }
+@keyframes sm-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 .pantheon { margin: 6px 0 14px; padding: 12px; border-radius: 16px; background: #fbf3e4; border: 2px solid #d9caa8; display: grid; gap: 8px; max-width: 560px; }
 .pn-head { display: flex; justify-content: space-between; align-items: baseline; }
 .pn-head b { font-family: var(--display); font-weight: 400; font-size: 20px; }
@@ -577,7 +590,7 @@ new MutationObserver(ms => {
 function applyLang() {
   document.documentElement.lang = LANG
   for (const c of CHAPTERS) {
-    c.en ??= { title: c.title, short: c.short, period: c.period, sections: c.sections, keyFacts: c.keyFacts, chronicleMaps: c.chronicleMaps, briefing: c.briefing, timelines: c.timelines, matches: c.matches, decks: c.decks, odds: c.odds, whos: c.whos, maps: c.maps, quizPool: c.quizPool }
+    c.en ??= { title: c.title, short: c.short, period: c.period, sections: c.sections, keyFacts: c.keyFacts, chronicleMaps: c.chronicleMaps, summary: c.summary, briefing: c.briefing, timelines: c.timelines, matches: c.matches, decks: c.decks, odds: c.odds, whos: c.whos, maps: c.maps, quizPool: c.quizPool }
     const bg = LANG === 'bg' && c.bg ? c.bg : {}
     for (const k of Object.keys(c.en)) c[k] = bg[k] ?? c.en[k]
   }
@@ -921,6 +934,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-pantheon]').forEach(mountPantheonCard)
   body.querySelectorAll('[data-kings]').forEach(mountKingsCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
+  body.querySelectorAll('[data-summary]').forEach(mountSummary)
   body.querySelectorAll('.ctable-wrap').forEach(w => w.classList.toggle('wide', w.scrollWidth > w.clientWidth + 1 || w.querySelectorAll('th').length >= 4 && w.clientWidth < 420))   // swipe hint where the table is wider than the screen
   body.querySelectorAll('.cmap.regions').forEach(f => {   // play the peoples' map when it scrolls into view
     f.classList.add('anim')
@@ -987,6 +1001,7 @@ const CHRONICLE_EXTRAS = {
   'rome-turns-east:pydna': '<div class="pantheon allia" data-replay="pydna"></div>',
 }
 const chronicleHtml = () => latinNote() + CHAPTER.map(s => `<section data-sec="${s.id}"><h3>${esc(s.title)}</h3>${(CH.chronicleMaps ?? []).filter(m => m.sec === s.id).map(chronicleMap).join('')}${s.body.split(/\n\s*\n/).map(paragraphHtml).join('')}${CHRONICLE_EXTRAS[CH.id + ':' + s.id] ?? ''}</section>`).join('') + empireEnd() +
+  (CH.summary ? '<div class="pantheon summary" data-summary></div>' : '') +
   `<p class="sources">Sources: Wikipedia, ${CH.sources.map(t => `“${esc(t)}”`).join(', ')} · CC BY-SA 4.0</p>`
 const openChronicle = focusId => { Listen.stop(); openSheet(CH.title, chronicleHtml(), focusId); Listen.attach(document.getElementById('sheet-body')) }
 // ---------- listening: the chronicle read aloud by the device's own voice (free, offline; the quality depends on the device) ----------
@@ -2030,6 +2045,40 @@ function drawTemple(cv) {
     c.fillStyle = '#3a2a20'; c.font = '700 7.5px system-ui, sans-serif'; c.fillText(of, cx, 203, 80)
   }
 }
+// 'The chapter in one minute': the chapter's key moments in order, on a timeline bar, with a small map that changes
+// with each step (regions appear and the one that matters is outlined). Data: summary.json next to the chapter.
+function mountSummary(el) {
+  const S = CH.summary, n = S.steps.length, t = (en, bg) => LANG === 'bg' ? bg : en
+  let i = 0, timer = null
+  const W = 300, x = k => 16 + k * (W - 32) / Math.max(1, n - 1)
+  el.innerHTML = `<div class="pn-head"><b>${esc(S.title ?? t('The chapter in one minute', 'Главата за една минута'))}</b><span class="pn-count"></span></div>
+    <svg class="sm-line" viewBox="0 0 ${W} 40" aria-hidden="true"><line x1="16" y1="14" x2="${W - 16}" y2="14" stroke="#d9caa8" stroke-width="2"/>
+      ${S.steps.map((s, k) => `<circle class="tick" cx="${x(k)}" cy="14" r="4"/><text x="${x(k)}" y="32" text-anchor="middle">${esc(s.tick)}</text>`).join('')}
+      <g class="marker"><circle cx="0" cy="14" r="7" fill="#e0b84a" stroke="#8e2b22" stroke-width="2"/></g></svg>
+    ${S.map ? `<div class="sm-map cmap nozoom">${chronicleMap(S.map).replace(/^[\s\S]*?(<svg[\s\S]*?<\/svg>)[\s\S]*$/, '$1')}</div>` : ''}
+    <div class="pn-text" aria-live="polite"></div>
+    <div class="pn-nav"><button class="ghost" data-sm="prev" aria-label="${t('Previous', 'Предишна')}">◀</button><button class="ghost pn-play" data-sm="play"></button><button class="ghost" data-sm="next" aria-label="${t('Next', 'Следваща')}">▶</button></div>`
+  const regions = [...el.querySelectorAll('.sm-map .region')], names = [...el.querySelectorAll('.sm-map text.region-name')], routes = [...el.querySelectorAll('.sm-map .route, .sm-map .route-head')]
+  const idx = e => +getComputedStyle(e).getPropertyValue('--i')
+  const play = el.querySelector('.pn-play')
+  const stop = () => { clearInterval(timer); timer = null; play.textContent = '▶ ' + t('Play', 'Пусни') }
+  function show(k) {
+    i = Math.max(0, Math.min(n - 1, k)); const s = S.steps[i]
+    el.querySelector('.pn-count').textContent = `${i + 1} / ${n}`
+    el.querySelector('.marker').style.transform = `translateX(${x(i)}px)`
+    el.querySelectorAll('.sm-line .tick').forEach((c, j) => c.classList.toggle('past', j <= i))
+    el.querySelectorAll('.sm-line text').forEach((c, j) => c.classList.toggle('on', j === i))
+    for (const r of [...regions, ...names]) { const j = idx(r); r.classList.toggle('off', !(s.show ?? []).includes(j)); r.classList.toggle('focus', s.focus === j) }
+    for (const r of routes) r.classList.toggle('off', !s.route)
+    el.querySelector('.pn-text').innerHTML = `<p class="sm-when">${esc(s.when)}</p><p class="sm-title">${esc(s.title)}</p><p class="sm-text">${esc(s.text)}</p>`
+  }
+  el.addEventListener('click', e => {
+    const a = e.target.closest('[data-sm]')?.dataset.sm; if (!a) return
+    if (a === 'play') { if (timer) return stop(); if (i === n - 1) show(0); play.textContent = '❚❚ ' + t('Pause', 'Пауза'); timer = setInterval(() => { if (i >= n - 1) return stop(); show(i + 1) }, 8000) }
+    else { stop(); show(i + (a === 'next' ? 1 : -1)) }
+  })
+  stop(); show(0)
+}
 function mountPantheonCard(el) {
   const list = HoldTheLine.gods.list, L = LANG === 'bg' ? 'bg' : 'en', n = list.length
   const t = (en, bg) => LANG === 'bg' ? bg : en
@@ -2303,7 +2352,7 @@ function openKeyFacts(tab = 'people') {
 }
 document.getElementById('sheet-body').addEventListener('click', e => {
   const map = e.target.closest('.cmap')
-  if (map) { map.classList.toggle('zoom'); return }
+  if (map && !map.classList.contains('nozoom')) { map.classList.toggle('zoom'); return }
   const kf = e.target.closest('[data-kf]'), read = e.target.closest('.kf-read'), qa = e.target.closest('[data-qa]')
   if (kf) openKeyFacts(kf.dataset.kf)
   if (qa) openAnswers(qa.dataset.qa)

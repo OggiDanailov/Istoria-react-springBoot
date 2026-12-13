@@ -87,6 +87,8 @@ for (const c of CONFIG.chapters) {
     // optional, written by hand: small maps shown at the start of chronicle sections
     chronicleMaps: fs.existsSync(path.join(dir, 'maps.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'maps.json'), 'utf8')).maps : [],
     keyFacts: fs.existsSync(path.join(dir, 'keyfacts.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'keyfacts.json'), 'utf8')) : null,
+    // optional, written by hand: 'the chapter in one minute', an animated summary at the end of the chronicle
+    summary: fs.existsSync(path.join(dir, 'summary.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'summary.json'), 'utf8')) : null,
   }
   // the Bulgarian version, where it exists: the chronicle, Key facts and the chapter's names (from content-gen)
   const bgFile = path.join(dir, 'chapter.bg.md')
@@ -96,7 +98,7 @@ for (const c of CONFIG.chapters) {
     const h1 = (md.match(/^# (.+)$/m) ?? [])[1] ?? ch.title
     const kfFile = path.join(dir, 'keyfacts.bg.json'), kf = fs.existsSync(kfFile) ? JSON.parse(fs.readFileSync(kfFile, 'utf8')) : null
     if (kf) kf.terms = kf.terms.map(t => ({ ...t, english: t.bulgarian ?? t.english }))
-    ch.bg = { title: h1.replace(/\s*\([^)]*\)\s*$/, '').replace(/^[^:]{3,30}:\s+(?=\S)/, m => /република|империя|царство/i.test(m) ? '' : m), short: BG_SHORTS[c.id] ?? null, period: bgPeriod(ch.period), sections: bgSections, keyFacts: kf, chronicleMaps: fs.existsSync(path.join(dir, 'maps.bg.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'maps.bg.json'), 'utf8')).maps : null }
+    ch.bg = { title: h1.replace(/\s*\([^)]*\)\s*$/, '').replace(/^[^:]{3,30}:\s+(?=\S)/, m => /република|империя|царство/i.test(m) ? '' : m), short: BG_SHORTS[c.id] ?? null, period: bgPeriod(ch.period), sections: bgSections, keyFacts: kf, chronicleMaps: fs.existsSync(path.join(dir, 'maps.bg.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'maps.bg.json'), 'utf8')).maps : null, summary: fs.existsSync(path.join(dir, 'summary.bg.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'summary.bg.json'), 'utf8')) : null }
     const gbgFile = path.join(dir, 'games.bg.json')
     if (fs.existsSync(gbgFile)) { const gb = JSON.parse(fs.readFileSync(gbgFile, 'utf8')); Object.assign(ch.bg, gameSets(gb, c), { briefing: gb.briefing, quizPool: quizPool(dir, true) }) }
   }

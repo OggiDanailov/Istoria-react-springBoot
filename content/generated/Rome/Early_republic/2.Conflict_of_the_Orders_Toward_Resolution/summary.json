@@ -1,0 +1,256 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-toward-equality",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 41.6,
+      "latMax": 44.3,
+      "lonMin": 10.4,
+      "lonMax": 14.8
+    },
+    "regions": [
+      {
+        "name": "Rome's land",
+        "color": "#d58c84",
+        "parts": [
+          [
+            [
+              42.0,
+              12.2
+            ],
+            [
+              42.05,
+              12.75
+            ],
+            [
+              41.75,
+              12.95
+            ],
+            [
+              41.6,
+              12.55
+            ],
+            [
+              41.7,
+              12.2
+            ]
+          ]
+        ],
+        "label": [
+          41.66,
+          13.05
+        ]
+      },
+      {
+        "name": "Veii's land",
+        "color": "#e0a63a",
+        "parts": [
+          [
+            [
+              42.3,
+              11.95
+            ],
+            [
+              42.3,
+              12.55
+            ],
+            [
+              42.03,
+              12.55
+            ],
+            [
+              41.95,
+              12.25
+            ],
+            [
+              42.0,
+              11.95
+            ]
+          ]
+        ],
+        "label": [
+          42.22,
+          12.2
+        ]
+      },
+      {
+        "name": "Senones (Gauls)",
+        "color": "#c46a3a",
+        "parts": [
+          [
+            [
+              44.25,
+              11.9
+            ],
+            [
+              44.15,
+              12.9
+            ],
+            [
+              43.5,
+              13.75
+            ],
+            [
+              43.2,
+              13.3
+            ],
+            [
+              43.75,
+              12.3
+            ]
+          ]
+        ],
+        "label": [
+          43.85,
+          12.95
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "latin": "Roma",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "l",
+        "dy": 4
+      },
+      {
+        "name": "Veii",
+        "lat": 42.023,
+        "lon": 12.39,
+        "side": "l",
+        "dy": -2
+      },
+      {
+        "name": "Allia",
+        "lat": 42.03,
+        "lon": 12.58,
+        "kind": "battle",
+        "side": "r"
+      },
+      {
+        "name": "Clusium",
+        "lat": 43.017,
+        "lon": 11.95,
+        "side": "l"
+      }
+    ],
+    "routes": [
+      {
+        "pts": [
+          [
+            43.95,
+            12.55
+          ],
+          [
+            43.45,
+            12.15
+          ],
+          [
+            43.017,
+            11.95
+          ],
+          [
+            42.55,
+            12.2
+          ],
+          [
+            42.06,
+            12.56
+          ]
+        ]
+      }
+    ]
+  },
+  "steps": [
+    {
+      "tick": "444",
+      "when": "444 BC",
+      "title": "A puzzling new office",
+      "text": "Rome often replaces its two consuls with three to six consular tribunes. In theory plebeians may hold the post; for decades almost all are patricians.",
+      "show": [
+        0
+      ]
+    },
+    {
+      "tick": "406",
+      "when": "c. 406 BC",
+      "title": "War with Veii",
+      "text": "Rome fights its nearest Etruscan rival, only 16 km away. The siege is so long that, Livy says, soldiers are paid for the first time.",
+      "show": [
+        0,
+        1
+      ],
+      "focus": 1
+    },
+    {
+      "tick": "396",
+      "when": "c. 396 BC",
+      "title": "Veii falls",
+      "text": "Rome takes Veii's land and roughly doubles its own. The land goes to settlers, mostly plebeians: the first great reward of conquest for the plebs.",
+      "show": [
+        0,
+        1
+      ],
+      "focus": 0
+    },
+    {
+      "tick": "387",
+      "when": "c. 387 BC",
+      "title": "The Gauls sack Rome",
+      "text": "The Senones rout the Romans at the Allia and plunder the city; only the Capitoline holds out until a ransom is paid. Legends later add the geese and Camillus.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "focus": 2,
+      "route": true
+    },
+    {
+      "tick": "378",
+      "when": "387–378 BC",
+      "title": "Recovery",
+      "text": "Settlers on Veii's land fill four new voting districts, and Rome begins a great new city wall. The fear of the Gauls will last for centuries.",
+      "show": [
+        0,
+        1
+      ]
+    },
+    {
+      "tick": "375",
+      "when": "375 BC",
+      "title": "Licinius and Sextius",
+      "text": "Two tribunes propose three bills: debt relief, a limit on public land, and a plebeian consul. A decade of deadlock follows.",
+      "show": [
+        0,
+        1
+      ]
+    },
+    {
+      "tick": "367",
+      "when": "367–366 BC",
+      "title": "The reforms pass",
+      "text": "The Senate accepts the whole package. In 366 BC Sextius becomes the first plebeian consul, and a new patrician office, the praetor, is created.",
+      "show": [
+        0,
+        1
+      ]
+    },
+    {
+      "tick": "350",
+      "when": "c. 350 BC",
+      "title": "A new ruling class",
+      "text": "Rich plebeian families now share power with the patricians. As Tim Cornell argues, the movement's wealthy leaders gained more than the poor who had backed them.",
+      "show": [
+        0,
+        1
+      ]
+    }
+  ]
+}
