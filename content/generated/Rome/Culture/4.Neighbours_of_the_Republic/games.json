@@ -1,0 +1,576 @@
+{
+  "chapterName": "Rome's Neighbours I: The Republic's World (c. 800-100 BC)",
+  "model": "written by hand",
+  "briefing": {
+    "title": "The world around Rome",
+    "paragraphs": [
+      "Before Rome crosses the sea, meet its neighbours: the Etruscans, the Greeks, the Hellenistic kingdoms, Carthage and the Celts.",
+      "There is no battle here: pass the test to open the next chapter."
+    ]
+  },
+  "timelines": [
+    {
+      "name": "Founders and Kingdoms",
+      "blurb": "When the neighbours rose.",
+      "events": [
+        {
+          "label": "Carthage is founded (tradition)",
+          "when": "814 BC",
+          "year": -814,
+          "fact": "Phoenicians from Tyre founded it in today's Tunisia.",
+          "sectionId": "carthage",
+          "reviewFlags": []
+        },
+        {
+          "label": "Etruscan city-states flourish",
+          "when": "from c. 800 BC",
+          "year": -790,
+          "fact": "A league of cities between the Arno and the Tiber.",
+          "sectionId": "etruscans",
+          "reviewFlags": []
+        },
+        {
+          "label": "Greeks found Cumae",
+          "when": "8th century BC",
+          "year": -740,
+          "fact": "One of the oldest Greek colonies in Italy, near Naples.",
+          "sectionId": "magna-graecia",
+          "reviewFlags": []
+        },
+        {
+          "label": "Celtic La Tène culture spreads",
+          "when": "from c. 450 BC",
+          "year": -450,
+          "fact": "From Spain and Britain to the Danube.",
+          "sectionId": "celts",
+          "reviewFlags": []
+        },
+        {
+          "label": "Alexander the Great dies",
+          "when": "323 BC",
+          "year": -323,
+          "fact": "His generals divide his empire into kingdoms.",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Rome Meets Its Neighbours",
+      "blurb": "Treaties, raids and conquests.",
+      "events": [
+        {
+          "label": "First treaty between Rome and Carthage",
+          "when": "509 BC",
+          "year": -509,
+          "fact": "Recorded by the Greek historian Polybius.",
+          "sectionId": "carthage",
+          "reviewFlags": []
+        },
+        {
+          "label": "Celts settle in the Po valley",
+          "when": "c. 400 BC",
+          "year": -400,
+          "fact": "The Romans called it Cisalpine Gaul.",
+          "sectionId": "celts",
+          "reviewFlags": []
+        },
+        {
+          "label": "Celts attack Delphi",
+          "when": "279 BC",
+          "year": -279,
+          "fact": "Some went on into Asia Minor and became the Galatians.",
+          "sectionId": "celts",
+          "reviewFlags": []
+        },
+        {
+          "label": "Rome first crosses the Adriatic",
+          "when": "229 BC",
+          "year": -229,
+          "fact": "A war against Illyrian pirates.",
+          "sectionId": "further-afield",
+          "reviewFlags": []
+        },
+        {
+          "label": "Archimedes is killed at Syracuse",
+          "when": "212 BC",
+          "year": -212,
+          "fact": "He died when the Romans took the city.",
+          "sectionId": "magna-graecia",
+          "reviewFlags": []
+        },
+        {
+          "label": "Rome conquers Macedon",
+          "when": "168 BC",
+          "year": -168,
+          "fact": "The first of the Hellenistic kingdoms to fall.",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "The End of the Kingdoms",
+      "blurb": "How the Hellenistic world became Roman.",
+      "events": [
+        {
+          "label": "Pergamon is left to Rome",
+          "when": "133 BC",
+          "year": -133,
+          "fact": "Its last king willed his kingdom to the Roman people.",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        },
+        {
+          "label": "The Seleucid kingdom is absorbed",
+          "when": "63 BC",
+          "year": -63,
+          "fact": "By then it had shrunk to Syria.",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        },
+        {
+          "label": "Cleopatra's death ends Ptolemaic Egypt",
+          "when": "30 BC",
+          "year": -30,
+          "fact": "Egypt became a Roman province.",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "name": "Peoples and Places",
+      "blurb": "Match each people to its land.",
+      "pairs": [
+        {
+          "name": "Etruscans",
+          "match": "Between the Arno and the Tiber, today's Tuscany",
+          "sectionId": "etruscans",
+          "reviewFlags": []
+        },
+        {
+          "name": "Carthaginians",
+          "match": "The coast of North Africa, today's Tunisia",
+          "sectionId": "carthage",
+          "reviewFlags": []
+        },
+        {
+          "name": "Numidians",
+          "match": "North Africa, west of Carthage",
+          "sectionId": "further-afield",
+          "reviewFlags": []
+        },
+        {
+          "name": "Illyrians",
+          "match": "The eastern coast of the Adriatic",
+          "sectionId": "further-afield",
+          "reviewFlags": []
+        },
+        {
+          "name": "Samnites",
+          "match": "The mountains of south-central Italy",
+          "sectionId": "peoples-of-italy",
+          "reviewFlags": []
+        },
+        {
+          "name": "Galatians",
+          "match": "Celts who settled in Asia Minor",
+          "sectionId": "celts",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "What Rome Took",
+      "blurb": "Match each gift to the people who gave it.",
+      "pairs": [
+        {
+          "name": "The alphabet",
+          "match": "From the Greeks of Cumae, by way of the Etruscans",
+          "sectionId": "magna-graecia",
+          "reviewFlags": []
+        },
+        {
+          "name": "The fasces and the triumph",
+          "match": "The Etruscans, said the Romans",
+          "sectionId": "etruscans",
+          "reviewFlags": []
+        },
+        {
+          "name": "A farming manual",
+          "match": "Mago of Carthage, translated by order of the Senate",
+          "sectionId": "carthage",
+          "reviewFlags": []
+        },
+        {
+          "name": "Philosophy and literature",
+          "match": "The Greeks: \"captive Greece took her conqueror captive\"",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Hellenistic Kingdoms",
+      "blurb": "Match each kingdom to its end.",
+      "pairs": [
+        {
+          "name": "Macedon",
+          "match": "Conquered by Rome, 168 BC",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        },
+        {
+          "name": "Pergamon",
+          "match": "Left to Rome by its last king, 133 BC",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        },
+        {
+          "name": "The Seleucid kingdom",
+          "match": "Absorbed by Rome, 63 BC",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        },
+        {
+          "name": "Ptolemaic Egypt",
+          "match": "Ended with Cleopatra, 30 BC",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "trueFalseDecks": [
+    {
+      "name": "Neighbours True or False",
+      "blurb": "Etruscans, Greeks and Carthaginians.",
+      "cards": [
+        {
+          "claim": "Etruscan is closely related to Latin.",
+          "answer": false,
+          "why": "It is unrelated to Latin, Greek or any other known European language.",
+          "sectionId": "etruscans",
+          "reviewFlags": []
+        },
+        {
+          "claim": "We can read Etruscan words aloud, but understand only part of the language.",
+          "answer": true,
+          "why": "Their alphabet came from the Greeks, but the language is still a puzzle.",
+          "sectionId": "etruscans",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Carthage was founded by Phoenicians from Tyre.",
+          "answer": true,
+          "why": "Tradition dates its founding to 814 BC.",
+          "sectionId": "carthage",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Rome and Carthage were enemies from the very start.",
+          "answer": false,
+          "why": "They signed treaties in 509 and 348 BC; war came only in 264 BC.",
+          "sectionId": "carthage",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Archimedes lived in Syracuse.",
+          "answer": true,
+          "why": "He was killed when the Romans took the city in 212 BC.",
+          "sectionId": "magna-graecia",
+          "reviewFlags": []
+        },
+        {
+          "claim": "After Alexander died, his empire stayed united under one king.",
+          "answer": false,
+          "why": "His generals divided it into rival kingdoms.",
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Celts and Others",
+      "blurb": "Beyond the Mediterranean cities.",
+      "cards": [
+        {
+          "claim": "The Celts were a single nation with one king.",
+          "answer": false,
+          "why": "They were many peoples with related languages and a shared culture.",
+          "sectionId": "celts",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Archaeology shows the Celts built fortified towns with workshops and coins.",
+          "answer": true,
+          "why": "These towns are called oppida.",
+          "sectionId": "celts",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The word \"barbarian\" comes from Greek.",
+          "answer": true,
+          "why": "To Greek ears, foreign languages sounded like \"bar-bar\".",
+          "sectionId": "roman-eyes",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Oscan disappeared as soon as Rome conquered Pompeii.",
+          "answer": false,
+          "why": "Oscan was still written at Pompeii centuries later.",
+          "sectionId": "peoples-of-italy",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Masinissa, king of the Numidians, became Rome's ally against Carthage.",
+          "answer": true,
+          "why": "His horsemen fought on Rome's side.",
+          "sectionId": "further-afield",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "oddOneOut": [
+    {
+      "items": [
+        "Macedon",
+        "Seleucid Empire",
+        "Ptolemaic Egypt",
+        "Etruria"
+      ],
+      "oddIndex": 3,
+      "why": "Three were kingdoms carved from Alexander's empire; Etruria was a league of cities in Italy.",
+      "sectionId": "hellenistic-kingdoms",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Syracuse",
+        "Tarentum",
+        "Cumae",
+        "Carthage"
+      ],
+      "oddIndex": 3,
+      "why": "Three were Greek cities; Carthage was Phoenician.",
+      "sectionId": "magna-graecia",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Veii",
+        "Caere",
+        "Tarquinii",
+        "Croton"
+      ],
+      "oddIndex": 3,
+      "why": "Three were Etruscan cities; Croton was Greek.",
+      "sectionId": "etruscans",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Senones",
+        "Galatians",
+        "Druids",
+        "Suffetes"
+      ],
+      "oddIndex": 3,
+      "why": "Three belong to the Celtic world; the suffetes were the magistrates of Carthage.",
+      "sectionId": "celts",
+      "reviewFlags": []
+    }
+  ],
+  "whoAmI": [
+    {
+      "name": "Voices of the Neighbours",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Archimedes",
+          "options": [
+            "Archimedes",
+            "Pythagoras",
+            "Polybius",
+            "Mago"
+          ],
+          "clues": [
+            "I was the greatest mathematician and engineer of my age.",
+            "I lived in a great Greek city in Sicily.",
+            "My city was Syracuse.",
+            "I was killed when the Romans took my city in 212 BC."
+          ],
+          "sectionId": "magna-graecia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Polybius",
+          "options": [
+            "Polybius",
+            "Horace",
+            "Aristotle",
+            "Archimedes"
+          ],
+          "clues": [
+            "I was a Greek who lived in Rome in the 2nd century BC.",
+            "I wrote history.",
+            "I quote treaties between Rome and Carthage.",
+            "Thanks to me we know of their treaties of 509 and 348 BC."
+          ],
+          "sectionId": "carthage",
+          "reviewFlags": []
+        },
+        {
+          "name": "Horace",
+          "options": [
+            "Horace",
+            "Polybius",
+            "Claudius",
+            "Aristotle"
+          ],
+          "clues": [
+            "I was a Roman poet.",
+            "I wrote under the emperor Augustus.",
+            "I admired Greek culture.",
+            "I wrote that \"captive Greece took her savage conqueror captive\"."
+          ],
+          "sectionId": "hellenistic-kingdoms",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Scholars and Kings",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Aristotle",
+          "options": [
+            "Aristotle",
+            "Polybius",
+            "Archimedes",
+            "Horace"
+          ],
+          "clues": [
+            "I was a Greek philosopher.",
+            "I studied how states were governed.",
+            "I wrote about a city in North Africa.",
+            "I praised Carthage's constitution as one of the best."
+          ],
+          "sectionId": "carthage",
+          "reviewFlags": []
+        },
+        {
+          "name": "Masinissa",
+          "options": [
+            "Masinissa",
+            "Mago",
+            "Archimedes",
+            "Claudius"
+          ],
+          "clues": [
+            "I was a king in North Africa.",
+            "My people were famous horsemen.",
+            "We lived west of Carthage.",
+            "I became Rome's ally against Carthage."
+          ],
+          "sectionId": "further-afield",
+          "reviewFlags": []
+        },
+        {
+          "name": "Claudius",
+          "options": [
+            "Claudius",
+            "Horace",
+            "Polybius",
+            "Masinissa"
+          ],
+          "clues": [
+            "I was a Roman emperor.",
+            "I was also a keen historian.",
+            "My great book is now lost.",
+            "I wrote a history of the Etruscans in 20 books."
+          ],
+          "sectionId": "etruscans",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Carthage",
+      "wikipediaTitle": "Carthage",
+      "lat": 36.853,
+      "lon": 10.323,
+      "why": "The great Phoenician trading city in North Africa.",
+      "sectionId": "carthage",
+      "coordinates": "Wikipedia: Carthage",
+      "reviewFlags": []
+    },
+    {
+      "name": "Syracuse",
+      "wikipediaTitle": "Syracuse, Sicily",
+      "lat": 37.075,
+      "lon": 15.287,
+      "why": "The greatest Greek city of Sicily, home of Archimedes.",
+      "sectionId": "magna-graecia",
+      "coordinates": "Wikipedia: Syracuse, Sicily",
+      "reviewFlags": []
+    },
+    {
+      "name": "Alexandria",
+      "wikipediaTitle": "Alexandria",
+      "lat": 31.2,
+      "lon": 29.92,
+      "why": "Capital of Ptolemaic Egypt, with its Library and lighthouse.",
+      "sectionId": "hellenistic-kingdoms",
+      "coordinates": "Wikipedia: Alexandria",
+      "reviewFlags": []
+    },
+    {
+      "name": "Tarquinii",
+      "wikipediaTitle": "Tarquinia",
+      "lat": 42.249,
+      "lon": 11.756,
+      "why": "Etruscan city famous for its painted tombs.",
+      "sectionId": "etruscans",
+      "coordinates": "Wikipedia: Tarquinia",
+      "reviewFlags": []
+    },
+    {
+      "name": "Delphi",
+      "wikipediaTitle": "Delphi",
+      "lat": 38.482,
+      "lon": 22.501,
+      "why": "Greek sanctuary attacked by the Celts in 279 BC.",
+      "sectionId": "celts",
+      "coordinates": "Wikipedia: Delphi",
+      "reviewFlags": []
+    },
+    {
+      "name": "Pergamon",
+      "wikipediaTitle": "Pergamon",
+      "lat": 39.132,
+      "lon": 27.184,
+      "why": "Kingdom in Asia Minor left to Rome by its last king in 133 BC.",
+      "sectionId": "hellenistic-kingdoms",
+      "coordinates": "Wikipedia: Pergamon",
+      "reviewFlags": []
+    },
+    {
+      "name": "Cumae",
+      "wikipediaTitle": "Cumae",
+      "lat": 40.848,
+      "lon": 14.053,
+      "why": "One of the oldest Greek colonies in Italy, source of the alphabet.",
+      "sectionId": "magna-graecia",
+      "coordinates": "Wikipedia: Cumae",
+      "reviewFlags": []
+    }
+  ]
+}

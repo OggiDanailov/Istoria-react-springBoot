@@ -240,6 +240,31 @@
       "locked": true
     },
     {
+      "id": "neighbours-republic",
+      "folder": "Rome/Culture/4.Neighbours_of_the_Republic",
+      "chapterName": "Rome's Neighbours I: The Republic's World (c. 800-100 BC)",
+      "period": "c. 800-100 BC",
+      "sources": [
+        "Etruscan civilization",
+        "Magna Graecia",
+        "Hellenistic period",
+        "Ancient Carthage",
+        "Celts",
+        "Ancient peoples of Italy"
+      ],
+      "counts": {
+        "easy": 20,
+        "medium": 15,
+        "hard": 8
+      },
+      "short": "Rome's Neighbours I",
+      "era": "middle-republic",
+      "mapArea": "wide",
+      "maxNames": 8,
+      "locked": true,
+      "written": "by hand"
+    },
+    {
       "id": "first-punic-war",
       "folder": "Rome/Middle_republic/1.First_Punic_War",
       "chapterName": "Middle Republic: The First Punic War (264-241 BCE)",
