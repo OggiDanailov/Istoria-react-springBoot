@@ -151,6 +151,154 @@
       ]
     },
     {
+      "id": "magna-graecia",
+      "sec": "magna-graecia",
+      "title": "Magna Graecia",
+      "caption": "Each city shows its Greek name, the city or people that founded it in brackets, and its modern name below. Rome is far to the north-west. Greek cities also lined the east and south of Sicily.",
+      "bounds": {
+        "latMin": 36.55,
+        "latMax": 41.25,
+        "lonMin": 12.3,
+        "lonMax": 19.25
+      },
+      "places": [
+        {
+          "name": "Cumae",
+          "note": "Chalcis",
+          "latin": "Cuma",
+          "lat": 40.85,
+          "lon": 14.05,
+          "side": "l",
+          "dy": -4
+        },
+        {
+          "name": "Neapolis",
+          "note": "Cumae",
+          "latin": "Naples",
+          "lat": 40.85,
+          "lon": 14.27,
+          "side": "r",
+          "dy": -6
+        },
+        {
+          "name": "Poseidonia",
+          "note": "Sybaris",
+          "latin": "Paestum",
+          "lat": 40.42,
+          "lon": 15.005,
+          "side": "l",
+          "dy": -2
+        },
+        {
+          "name": "Elea",
+          "note": "Phocaea",
+          "latin": "Velia",
+          "lat": 40.16,
+          "lon": 15.15,
+          "side": "l",
+          "dy": 8
+        },
+        {
+          "name": "Sybaris / Thurii",
+          "note": "Achaeans; Athens",
+          "latin": "near Sibari",
+          "lat": 39.72,
+          "lon": 16.49,
+          "side": "l",
+          "dy": 0
+        },
+        {
+          "name": "Croton",
+          "note": "Achaeans",
+          "latin": "Crotone",
+          "lat": 39.08,
+          "lon": 17.12,
+          "side": "r",
+          "dy": 0
+        },
+        {
+          "name": "Metapontum",
+          "note": "Achaeans",
+          "latin": "Metaponto",
+          "lat": 40.38,
+          "lon": 16.82,
+          "side": "l",
+          "dy": -10
+        },
+        {
+          "name": "Taras",
+          "note": "Sparta",
+          "latin": "Taranto",
+          "lat": 40.47,
+          "lon": 17.24,
+          "side": "r",
+          "dy": -4
+        },
+        {
+          "name": "Heraclea",
+          "note": "Taras, Thurii",
+          "latin": "Policoro",
+          "lat": 40.22,
+          "lon": 16.67,
+          "side": "r",
+          "dy": 12
+        },
+        {
+          "name": "Locri",
+          "note": "Locrians",
+          "latin": "Locri",
+          "lat": 38.24,
+          "lon": 16.26,
+          "side": "r",
+          "dy": 0
+        },
+        {
+          "name": "Rhegion",
+          "note": "Chalcis",
+          "latin": "Reggio Calabria",
+          "lat": 38.11,
+          "lon": 15.65,
+          "side": "l",
+          "dy": 0
+        },
+        {
+          "name": "Syracuse",
+          "note": "Corinth",
+          "latin": "Siracusa",
+          "lat": 37.075,
+          "lon": 15.286,
+          "side": "r",
+          "dy": 0
+        },
+        {
+          "name": "Akragas",
+          "note": "Gela",
+          "latin": "Agrigento",
+          "lat": 37.29,
+          "lon": 13.59,
+          "side": "r",
+          "dy": 2
+        }
+      ],
+      "peoples": [
+        {
+          "name": "Lucanians",
+          "lat": 40.12,
+          "lon": 16.0
+        },
+        {
+          "name": "Bruttians",
+          "lat": 39.15,
+          "lon": 16.45
+        },
+        {
+          "name": "Carthaginians",
+          "lat": 37.75,
+          "lon": 13.3
+        }
+      ]
+    },
+    {
       "id": "pyrrhus-italy",
       "sec": "heraclea-and-asculum",
       "title": "Pyrrhus in Italy",

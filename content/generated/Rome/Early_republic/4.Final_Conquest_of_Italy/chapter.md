@@ -32,9 +32,37 @@ A likelier explanation, scholars argue, is land. The Third Samnite War had won R
 
 Still, the harsh measures taken by Rome's top officials, the consuls (*consules*), suggest there was real unrest in the city too. With both town and countryside demanding change, and the army needing men, reform became unavoidable. Such a well-crafted law probably also needed organisers, most likely the plebeian tribunes. The law did contain one oddity: it banned votes on market days (*nundinae*), which made it harder for country farmers to vote when they came to town.
 
+## Magna Graecia: "Great Greece" {#magna-graecia}
+
+From the 8th century BC onward, Greeks sailed west and founded new cities along the coasts of southern Italy and Sicily. Some left home because there was too little farmland for growing families; others came to trade for metals, grain and timber. The first settlement was a trading post on the island of Pithekoussai, today's Ischia in the Bay of Naples, around 770 BC. Within two centuries Greek cities lined the coast from the Bay of Naples to the heel and toe of Italy. The Romans later called the region *Magna Graecia*, "Great Greece", a translation of the Greek *Megale Hellas*.
+
+A Greek colony (*apoikia*, "a home away from home") was very different from the Roman colonies described earlier in this chapter. It was a fully independent city. It kept the dialect, gods and customs of the city that founded it, its "mother city" (*metropolis*), but it was not ruled from there. Many colonies went on to found colonies of their own: Sybaris founded Poseidonia, and Cumae founded Naples, whose Greek name *Neapolis* simply means "New City". The dates below come from ancient writers and are only approximate, but archaeology broadly confirms their order.
+
+| City (modern name) | Founded by | Traditional date | Known for |
+|---|---|---|---|
+| Cumae (Cuma) | Chalcis, on the Greek island of Euboea | about 740 BC | The oldest Greek city on the Italian mainland; through it the Greek alphabet reached the Etruscans and, through them, the Romans |
+| Neapolis (Naples) | Cumae | about 470 BC | Still one of Italy's great cities; Greek was spoken there well into Roman times |
+| Poseidonia (Paestum) | Sybaris | about 600 BC | Three Greek temples that still stand, among the best preserved anywhere |
+| Elea (Velia) | Phocaea, a Greek city in today's Turkey | about 540 BC | The philosophers Parmenides and Zeno |
+| Sybaris, later Thurii | Achaeans from the northern Peloponnese; Thurii by Athens and other Greeks | about 720 BC; Thurii 444 BC | Sybaris was so rich that a "sybarite" still means a lover of luxury; Croton destroyed it in 510 BC. The historian Herodotus is said to have settled in Thurii |
+| Croton (Crotone) | Achaeans | about 710 BC | The school of the philosopher and mathematician Pythagoras; Olympic champions such as the wrestler Milo |
+| Metapontum (Metaponto) | Achaeans | 7th century BC | Rich farmland, which archaeologists have mapped farm by farm |
+| Taras (Taranto) | Sparta | 706 BC | The strongest Greek city of the south in Rome's time; it called in Pyrrhus |
+| Heraclea (Policoro) | Taras and Thurii | 433 BC | Site of Pyrrhus's first victory over Rome |
+| Locri (Locri) | Locrians of central Greece | about 680 BC | Zaleucus, said to have written the first Greek law code; the bronze tablets described at the end of this chapter |
+| Rhegion (Reggio Calabria) | Chalcis | about 720 BC | Guarded the strait between Italy and Sicily; the Riace bronzes, two Greek warrior statues found in the sea nearby in 1972, are in its museum |
+| Syracuse (Siracusa) | Corinth | 733 BC | The greatest Greek city of the west; it called Pyrrhus to Sicily |
+| Akragas (Agrigento) | Gela, itself founded by settlers from Rhodes and Crete | 580 BC | The "Valley of the Temples" |
+
+By Rome's time Magna Graecia had passed its peak. Its cities had often fought one another, and from the late 5th century BC Italian peoples from the mountains, the Lucanians and the Bruttians, captured several of them; Greek Poseidonia became a Lucanian town, later known by its Latin name, Paestum. The surviving cities, led by Tarentum, hired generals from Greece to defend them. Before Pyrrhus came the Spartan king Archidamus, who died fighting in Italy in 338 BC, and King Alexander of Epirus, an uncle of Alexander the Great. Pyrrhus was the last and most famous of these hired champions.
+
+For the Romans, these cities were a window onto Greek culture. Greek gods, art, theatre and, later, philosophy reached Rome largely through the south. Even today a few villages in Calabria and in Salento, the heel of Italy, speak dialects of Greek, known as Griko; scholars still debate whether they descend from ancient Magna Graecia or from Greek-speaking settlers of the Byzantine era, many centuries later.
+
+Many scholars have studied the Greek west. The French archaeologist Jean Bérard wrote the classic study of Greek colonisation in Italy and Sicily (1941). The Italian archaeologist Emanuele Greco has written widely on the cities of Magna Graecia, and the British archaeologist John Boardman described the Greeks abroad in *The Greeks Overseas* (1964). The Israeli historian Irad Malkin sees the colonies as points in a great network linked by the sea, rather than as copies of their mother cities. At Metapontum, the American archaeologist Joseph Coleman Carter mapped hundreds of ancient farmhouses in the city's countryside, showing how its settlers actually lived.
+
 ## Tarentum and the Road to War {#tarentum-calls-for-help}
 
-Southern Italy was home to *Magna Graecia*, or Great Greece, a string of rich Greek cities founded by colonists centuries earlier. As Rome pushed south after defeating the Samnites, it began making alliances with some of these cities.
+As Rome pushed south after defeating the Samnites, it began making alliances with some of the Greek cities of Magna Graecia.
 
 One ally was Thurii, a Greek city on the Gulf of Taranto. When Thurii came under attack from a Samnite-led alliance, Rome stepped in to help. This alarmed Tarentum, the most powerful Greek city in the south, which stood on the instep of Italy's boot and wanted no Roman meddling in its backyard.
 
