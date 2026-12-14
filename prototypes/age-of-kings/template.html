@@ -121,6 +121,12 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 /* Chronology Jam */
 .road { position: relative; background: #2a2420; border-radius: var(--radius); padding: 12px 10px; overflow-x: auto; scrollbar-width: none; }
 .road::-webkit-scrollbar { display: none; }
+/* scrollbars in the Pompeian red of the design (standard property for Chrome/Firefox, webkit rules for Safari) */
+html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
+.sheet-body::-webkit-scrollbar, .ctable-wrap::-webkit-scrollbar { width: 10px; height: 8px; }
+.sheet-body::-webkit-scrollbar-track, .ctable-wrap::-webkit-scrollbar-track { background: transparent; }
+.sheet-body::-webkit-scrollbar-thumb, .ctable-wrap::-webkit-scrollbar-thumb { background: var(--wall); border-radius: 6px; border: 2px solid transparent; background-clip: padding-box; }
+.sheet-body::-webkit-scrollbar-thumb:hover, .ctable-wrap::-webkit-scrollbar-thumb:hover { background-color: var(--wall-deep); }
 .road::before { content: ""; position: absolute; left: 10px; right: 10px; top: 50%; border-top: 2px dashed rgba(224,166,58,.35); }
 .road.drop-target { box-shadow: 0 0 0 3px var(--ochre); }
 .lanes { position: relative; display: flex; gap: 8px; min-height: 64px; align-items: center; }
