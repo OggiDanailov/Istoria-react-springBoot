@@ -1010,8 +1010,8 @@ const CHRONICLE_EXTRAS = {
   'scipio-and-zama:battle-of-zama': '<div class="pantheon allia" data-replay="zama"></div>',
   'rome-turns-east:pydna': '<div class="pantheon allia" data-replay="pydna"></div>',
 }
-const chronicleHtml = () => latinNote() + CHAPTER.map(s => `<section data-sec="${s.id}"><h3>${esc(s.title)}</h3>${(CH.chronicleMaps ?? []).filter(m => m.sec === s.id).map(chronicleMap).join('')}${s.body.split(/\n\s*\n/).map(paragraphHtml).join('')}${CHRONICLE_EXTRAS[CH.id + ':' + s.id] ?? ''}</section>`).join('') + empireEnd() +
-  (CH.summary ? '<div class="pantheon summary" data-summary></div>' : '') +
+const chronicleHtml = () => latinNote() + CHAPTER.map(s => `<section data-sec="${s.id}"><h3>${esc(s.title)}</h3>${(CH.chronicleMaps ?? []).filter(m => m.sec === s.id).map(chronicleMap).join('')}${s.body.split(/\n\s*\n/).map(paragraphHtml).join('')}${CHRONICLE_EXTRAS[CH.id + ':' + s.id] ?? ''}</section>`).join('') +
+  (CH.summary ? '<div class="pantheon summary" data-summary></div>' : '') + empireEnd() +
   `<p class="sources">Sources: Wikipedia, ${CH.sources.map(t => `“${esc(t)}”`).join(', ')} · CC BY-SA 4.0</p>`
 const openChronicle = focusId => { Listen.stop(); openSheet(CH.title, chronicleHtml(), focusId); Listen.attach(document.getElementById('sheet-body')) }
 // ---------- listening: the chronicle read aloud by the device's own voice (free, offline; the quality depends on the device) ----------

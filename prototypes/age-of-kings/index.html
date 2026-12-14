@@ -5158,7 +5158,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 13 Dec, 22:43</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 13 Dec, 23:06</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5843,8 +5843,8 @@ const CHRONICLE_EXTRAS = {
   'scipio-and-zama:battle-of-zama': '<div class="pantheon allia" data-replay="zama"></div>',
   'rome-turns-east:pydna': '<div class="pantheon allia" data-replay="pydna"></div>',
 }
-const chronicleHtml = () => latinNote() + CHAPTER.map(s => `<section data-sec="${s.id}"><h3>${esc(s.title)}</h3>${(CH.chronicleMaps ?? []).filter(m => m.sec === s.id).map(chronicleMap).join('')}${s.body.split(/\n\s*\n/).map(paragraphHtml).join('')}${CHRONICLE_EXTRAS[CH.id + ':' + s.id] ?? ''}</section>`).join('') + empireEnd() +
-  (CH.summary ? '<div class="pantheon summary" data-summary></div>' : '') +
+const chronicleHtml = () => latinNote() + CHAPTER.map(s => `<section data-sec="${s.id}"><h3>${esc(s.title)}</h3>${(CH.chronicleMaps ?? []).filter(m => m.sec === s.id).map(chronicleMap).join('')}${s.body.split(/\n\s*\n/).map(paragraphHtml).join('')}${CHRONICLE_EXTRAS[CH.id + ':' + s.id] ?? ''}</section>`).join('') +
+  (CH.summary ? '<div class="pantheon summary" data-summary></div>' : '') + empireEnd() +
   `<p class="sources">Sources: Wikipedia, ${CH.sources.map(t => `“${esc(t)}”`).join(', ')} · CC BY-SA 4.0</p>`
 const openChronicle = focusId => { Listen.stop(); openSheet(CH.title, chronicleHtml(), focusId); Listen.attach(document.getElementById('sheet-body')) }
 // ---------- listening: the chronicle read aloud by the device's own voice (free, offline; the quality depends on the device) ----------
