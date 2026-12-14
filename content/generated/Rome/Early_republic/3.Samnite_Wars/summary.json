@@ -1,0 +1,808 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-samnite-wars",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 40.4,
+      "latMax": 44.2,
+      "lonMin": 10.9,
+      "lonMax": 17.0
+    },
+    "regions": [
+      {
+        "name": "Rome",
+        "color": "#d58c84",
+        "parts": [
+          [
+            [
+              42.3,
+              11.9
+            ],
+            [
+              42.3,
+              13.2
+            ],
+            [
+              41.5,
+              13.9
+            ],
+            [
+              41.2,
+              13.7
+            ],
+            [
+              41.3,
+              12.9
+            ],
+            [
+              41.8,
+              12.2
+            ]
+          ]
+        ],
+        "label": [
+          41.75,
+          12.95
+        ]
+      },
+      {
+        "name": "Campania",
+        "color": "#e0a63a",
+        "parts": [
+          [
+            [
+              41.4,
+              13.8
+            ],
+            [
+              41.25,
+              14.6
+            ],
+            [
+              40.6,
+              14.9
+            ],
+            [
+              40.55,
+              14.3
+            ],
+            [
+              40.95,
+              13.9
+            ]
+          ]
+        ],
+        "label": [
+          40.75,
+          14.6
+        ]
+      },
+      {
+        "name": "Samnites",
+        "color": "#b06a3a",
+        "parts": [
+          [
+            [
+              42.2,
+              14.0
+            ],
+            [
+              42.1,
+              14.9
+            ],
+            [
+              41.6,
+              15.3
+            ],
+            [
+              41.0,
+              15.2
+            ],
+            [
+              40.9,
+              14.6
+            ],
+            [
+              41.3,
+              14.1
+            ],
+            [
+              41.7,
+              13.9
+            ]
+          ]
+        ],
+        "label": [
+          41.95,
+          14.6
+        ]
+      },
+      {
+        "name": "Etruscans",
+        "color": "#7f9f6a",
+        "parts": [
+          [
+            [
+              43.4,
+              11.0
+            ],
+            [
+              43.3,
+              12.3
+            ],
+            [
+              42.5,
+              12.5
+            ],
+            [
+              42.1,
+              12.2
+            ],
+            [
+              42.3,
+              11.0
+            ]
+          ]
+        ],
+        "label": [
+          42.9,
+          11.7
+        ]
+      },
+      {
+        "name": "Umbrians",
+        "color": "#9a8fb5",
+        "parts": [
+          [
+            [
+              43.4,
+              12.3
+            ],
+            [
+              43.3,
+              13.0
+            ],
+            [
+              42.5,
+              13.0
+            ],
+            [
+              42.5,
+              12.45
+            ]
+          ]
+        ],
+        "label": [
+          42.75,
+          12.75
+        ]
+      },
+      {
+        "name": "Gauls",
+        "color": "#d08f42",
+        "parts": [
+          [
+            [
+              44.1,
+              12.2
+            ],
+            [
+              44.0,
+              13.2
+            ],
+            [
+              43.4,
+              13.7
+            ],
+            [
+              43.3,
+              13.1
+            ],
+            [
+              43.6,
+              12.5
+            ]
+          ]
+        ],
+        "label": [
+          43.85,
+          12.9
+        ]
+      },
+      {
+        "name": "Lucanians",
+        "color": "#8fa8b5",
+        "parts": [
+          [
+            [
+              40.85,
+              15.2
+            ],
+            [
+              40.7,
+              16.4
+            ],
+            [
+              40.0,
+              16.4
+            ],
+            [
+              40.1,
+              15.3
+            ]
+          ]
+        ],
+        "label": [
+          40.45,
+          15.85
+        ]
+      },
+      {
+        "name": "Roman Italy, 290 BC",
+        "color": "#d58c84",
+        "parts": [
+          [
+            [
+              44.0,
+              12.3
+            ],
+            [
+              43.4,
+              13.7
+            ],
+            [
+              42.2,
+              14.9
+            ],
+            [
+              41.5,
+              15.6
+            ],
+            [
+              40.9,
+              16.4
+            ],
+            [
+              40.4,
+              15.5
+            ],
+            [
+              40.6,
+              14.3
+            ],
+            [
+              41.2,
+              13.0
+            ],
+            [
+              42.0,
+              11.8
+            ],
+            [
+              43.3,
+              11.0
+            ]
+          ]
+        ],
+        "label": [
+          42.6,
+          13.9
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "latin": "Roma",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "l",
+        "dy": 4
+      },
+      {
+        "name": "Capua",
+        "lat": 41.08,
+        "lon": 14.25,
+        "side": "l"
+      },
+      {
+        "name": "Naples",
+        "lat": 40.85,
+        "lon": 14.27,
+        "side": "l",
+        "dy": 4
+      },
+      {
+        "name": "Caudine Forks",
+        "lat": 41.06,
+        "lon": 14.62,
+        "kind": "battle",
+        "side": "r"
+      },
+      {
+        "name": "Sentinum",
+        "lat": 43.37,
+        "lon": 12.95,
+        "kind": "battle",
+        "side": "l"
+      },
+      {
+        "name": "Aquilonia",
+        "lat": 41.65,
+        "lon": 14.45,
+        "kind": "battle",
+        "side": "r"
+      },
+      {
+        "name": "Venusia",
+        "lat": 40.96,
+        "lon": 15.82,
+        "side": "r"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "tick": "354",
+      "when": "354 BC",
+      "title": "Two powers, one border",
+      "text": "Rome and the Samnites, the strongest hill peoples of the Apennines, sign a treaty, probably making the River Liris their dividing line. Between them lies rich Campania.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "tick": "343",
+      "when": "343–341 BC",
+      "title": "The First Samnite War",
+      "text": "Capua asks Rome for help against the Samnites. Livy tells of three Roman victories, though historians doubt much of his account. Peace in 341 BC leaves Capua tied to Rome.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "focus": 1,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.4,
+            13.9
+          ],
+          "scale": 2.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              41.893,
+              12.483
+            ],
+            [
+              41.5,
+              13.4
+            ],
+            [
+              41.08,
+              14.25
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 3.0,
+          "spread": 4,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 12,
+          "path": [
+            [
+              41.6,
+              14.55
+            ],
+            [
+              40.99,
+              14.43
+            ]
+          ],
+          "t0": 0.5,
+          "t1": 3.0,
+          "spread": 4,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "326",
+      "when": "326 BC",
+      "title": "The Great Samnite War begins",
+      "text": "Rome besieges Naples, defended by Samnite troops, and wins it. To keep a general in command until the job is done, Rome invents the proconsul.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.0,
+            14.3
+          ],
+          "scale": 2.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 10,
+          "path": [
+            [
+              41.08,
+              14.25
+            ],
+            [
+              40.85,
+              14.27
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.0,
+          "spread": 2.5,
+          "fade": true,
+          "size": 0.5
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 12,
+          "at": [
+            40.85,
+            14.27
+          ],
+          "r": 2.4,
+          "close": 0.6,
+          "t0": 2.0,
+          "t1": 5.0,
+          "stagger": 0.3,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "321",
+      "when": "321 BC",
+      "title": "The Caudine Forks",
+      "text": "Lured by a false rumour, a whole Roman army marches into a narrow pass and is trapped. The Romans must surrender and pass under the yoke: Rome's most humiliating defeat.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "focus": 2,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.1,
+            14.45
+          ],
+          "scale": 3.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              41.08,
+              14.25
+            ],
+            [
+              41.06,
+              14.62
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.6,
+          "spread": 1.4,
+          "keep": true,
+          "size": 0.45
+        },
+        {
+          "type": "siege",
+          "side": "gaul",
+          "n": 18,
+          "at": [
+            41.06,
+            14.62
+          ],
+          "r": 3.2,
+          "close": 0.35,
+          "t0": 2.4,
+          "t1": 5.0,
+          "stagger": 0.5,
+          "size": 0.45
+        }
+      ]
+    },
+    {
+      "tick": "305",
+      "when": "320–304 BC",
+      "title": "Rome fights back",
+      "text": "Rome recovers, presses into the Samnite mountains and, in 305 BC, takes Bovianum, capital of the largest Samnite tribe. In 304 BC the Samnites ask for peace.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "focus": 2,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.4,
+            14.3
+          ],
+          "scale": 1.8
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              41.893,
+              12.483
+            ],
+            [
+              41.6,
+              13.6
+            ],
+            [
+              41.49,
+              14.47
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 3.2,
+          "spread": 4,
+          "fade": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 12,
+          "at": [
+            41.49,
+            14.47
+          ],
+          "r": 3.5,
+          "close": 0.6,
+          "t0": 3.0,
+          "t1": 6.0,
+          "stagger": 0.3,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "295",
+      "when": "295 BC",
+      "title": "Sentinum: four peoples against Rome",
+      "text": "Samnites, Etruscans, Umbrians and Gauls unite. At Sentinum the consul Decius sacrifices his own life to rally his men, and the coalition collapses.",
+      "show": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "focus": 5,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            42.7,
+            13.0
+          ],
+          "scale": 1.5
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 10,
+          "path": [
+            [
+              41.6,
+              14.55
+            ],
+            [
+              42.4,
+              14.0
+            ],
+            [
+              43.37,
+              12.95
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 3.2,
+          "spread": 4,
+          "fade": true,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 10,
+          "path": [
+            [
+              43.85,
+              12.9
+            ],
+            [
+              43.37,
+              12.95
+            ]
+          ],
+          "t0": 0.6,
+          "t1": 2.8,
+          "spread": 4,
+          "fade": true,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              41.893,
+              12.483
+            ],
+            [
+              42.6,
+              12.7
+            ],
+            [
+              43.37,
+              12.95
+            ]
+          ],
+          "t0": 0.4,
+          "t1": 3.3,
+          "spread": 4,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "293",
+      "when": "293 BC",
+      "title": "Aquilonia",
+      "text": "The Samnites raise one last great army, including the Linen Legion sworn never to flee. Rome takes Aquilonia, and Samnite resistance begins to break.",
+      "show": [
+        0,
+        2
+      ],
+      "focus": 2,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.6,
+            14.2
+          ],
+          "scale": 2.4
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              41.6,
+              13.5
+            ],
+            [
+              41.65,
+              14.45
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.6,
+          "spread": 3,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "siege",
+          "side": "gaul",
+          "n": 14,
+          "at": [
+            41.65,
+            14.45
+          ],
+          "r": 2.5,
+          "close": -1.2,
+          "t0": 2.6,
+          "t1": 5.5,
+          "stagger": 0.3,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "290",
+      "when": "291–290 BC",
+      "title": "Rome, master of central Italy",
+      "text": "Rome founds its largest colony yet at Venusia, and the Samnites are forced into an unequal alliance. Rome now dominates Italy from coast to coast.",
+      "show": [
+        7
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "scale": 1
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "settler",
+          "n": 16,
+          "path": [
+            [
+              41.893,
+              12.483
+            ],
+            [
+              41.3,
+              14.3
+            ],
+            [
+              40.96,
+              15.82
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 3.6,
+          "spread": 6,
+          "keep": true,
+          "size": 1.0
+        }
+      ]
+    }
+  ]
+}
