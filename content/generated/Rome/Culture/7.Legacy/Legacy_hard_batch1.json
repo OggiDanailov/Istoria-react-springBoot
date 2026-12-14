@@ -1,0 +1,145 @@
+{
+  "batchName": "Rome's Legacy (AD 476 to today) - hard_batch1",
+  "chapterName": "Rome's Legacy (AD 476 to today)",
+  "difficulty": 3,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "About how many kilometres of paved roads did the Romans build?",
+      "options": [
+        "About 80,000 km",
+        "About 8,000,000 km",
+        "About 80 km",
+        "About 800 km"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 3,
+      "textReference": "#cities-engineering",
+      "explanation": "Many modern roads still follow their routes.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "When was the Pantheon's dome finished?",
+      "options": [
+        "In 1582",
+        "In 1453",
+        "Around AD 125",
+        "Around 500 BC"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 3,
+      "textReference": "#cities-engineering",
+      "explanation": "It is still the largest unreinforced concrete dome in the world.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What was Roman Aquincum?",
+      "options": [
+        "Sofia",
+        "Vienna",
+        "Cologne",
+        "Budapest"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 3,
+      "textReference": "#cities-engineering",
+      "explanation": "It stood on the Danube frontier.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Who took Constantinople in 1453?",
+      "options": [
+        "The Persians",
+        "The Franks",
+        "The Huns",
+        "The Ottoman Turks"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 3,
+      "textReference": "#after-the-fall",
+      "explanation": "It was the end of the eastern Roman Empire.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "When was the Antonine Plague?",
+      "options": [
+        "In 476",
+        "In the 160s",
+        "In 79",
+        "In 1453"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 3,
+      "textReference": "#model-or-warning",
+      "explanation": "Kyle Harper sees epidemics like it as a cause of Rome's troubles.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Which Roman poet's myths inspired Shakespeare and countless painters?",
+      "options": [
+        "Horace",
+        "Juvenal",
+        "Ovid",
+        "Virgil"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 3,
+      "textReference": "#ideas",
+      "explanation": "Ovid retold the Greek and Roman myths.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Which language family does English belong to, despite its many Latin words?",
+      "options": [
+        "Germanic",
+        "Slavic",
+        "Celtic",
+        "Romance"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 3,
+      "textReference": "#language",
+      "explanation": "More than half of its words come from Latin, directly or through French.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "When did the Roman Empire make Christianity its official religion?",
+      "options": [
+        "In the 4th century",
+        "Never",
+        "In the 1st century BC",
+        "In 1453"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 3,
+      "textReference": "#religion",
+      "explanation": "It gave the Church its structure of bishops in Roman cities.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "chapterName": "Rome's Legacy (AD 476 to today)",
+  "model": "written by hand",
+  "briefing": {
+    "title": "Какво ни остави Рим",
+    "paragraphs": [
+      "Последната глава: как Рим живее в нашите езици, закони, вяра, градове, идеи и символи – и дали е образец, или предупреждение.",
+      "Тук няма битка: издържете теста, за да завършите книгата."
+    ]
+  },
+  "timelines": [
+    {
+      "name": "Рим след Рим",
+      "blurb": "Дългият живот на империята след края ѝ.",
+      "events": [
+        {
+          "label": "Западната империя свършва",
+          "when": "476 г. сл.н.е.",
+          "year": 476,
+          "fact": "Изтокът продължава, управляван от Константинопол.",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "label": "Карл Велики коронясан за император на римляните",
+          "when": "800 г.",
+          "year": 800,
+          "fact": "Коронясан от папата на Коледа.",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "label": "Константинопол пада пред османците",
+          "when": "1453 г.",
+          "year": 1453,
+          "fact": "Краят на Източната Римска, или Византийска, империя.",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "label": "Григорианският календар",
+          "when": "1582 г.",
+          "year": 1582,
+          "fact": "Папа Григорий XIII поправя календара на Юлий Цезар.",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "label": "Принципите на Нютон, написани на латински",
+          "when": "1687 г.",
+          "year": 1687,
+          "fact": "Латинският все още бил езикът на науката.",
+          "sectionId": "language",
+          "reviewFlags": []
+        },
+        {
+          "label": "Свещената Римска империя свършва",
+          "when": "1806 г.",
+          "year": 1806,
+          "fact": "Хиляда години след Карл Велики.",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Спомен за Рим",
+      "blurb": "Как по-късните епохи гледали назад.",
+      "events": [
+        {
+          "label": "Ренесансът започва в Италия",
+          "when": "XIV век",
+          "year": 1350,
+          "fact": "Учените се заемат да възродят знанието на Древен Рим.",
+          "sectionId": "ideas",
+          "reviewFlags": []
+        },
+        {
+          "label": "Гибън издава „Упадък и гибел“",
+          "when": "1776–1789 г.",
+          "year": 1780,
+          "fact": "Най-известната история за падането на Рим.",
+          "sectionId": "ideas",
+          "reviewFlags": []
+        },
+        {
+          "label": "Франция отново има консули",
+          "when": "1799–1804 г.",
+          "year": 1800,
+          "fact": "Революционерите заимствали римски титли.",
+          "sectionId": "law-government",
+          "reviewFlags": []
+        },
+        {
+          "label": "Кайл Харпър издава „Съдбата на Рим“",
+          "when": "2017 г.",
+          "year": 2017,
+          "fact": "Той посочва климатичните промени и епидемиите.",
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "name": "Римски градове днес",
+      "blurb": "Свържете всяко римско име със съвременния град.",
+      "pairs": [
+        {
+          "name": "Londinium",
+          "match": "Лондон",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Lutetia",
+          "match": "Париж",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Vindobona",
+          "match": "Виена",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Aquincum",
+          "match": "Будапеща",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Serdica",
+          "match": "София",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Colonia",
+          "match": "Кьолн",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Думи от Рим",
+      "blurb": "Свържете всяка дума с римския ѝ произход.",
+      "pairs": [
+        {
+          "name": "Палат",
+          "match": "Палатинският хълм, домът на императорите",
+          "sectionId": "symbols",
+          "reviewFlags": []
+        },
+        {
+          "name": "Монета",
+          "match": "Храмът на Юнона Монета, където се сечели монети",
+          "sectionId": "symbols",
+          "reviewFlags": []
+        },
+        {
+          "name": "Кайзер и цар",
+          "match": "Името Цезар",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "name": "Диоцез",
+          "match": "Римска административна област",
+          "sectionId": "religion",
+          "reviewFlags": []
+        },
+        {
+          "name": "Юли",
+          "match": "Юлий Цезар",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Тогава и сега",
+      "blurb": "Свържете всяко римско нещо с днешния му отглас.",
+      "pairs": [
+        {
+          "name": "Триумфална арка",
+          "match": "Триумфалната арка в Париж",
+          "sectionId": "symbols",
+          "reviewFlags": []
+        },
+        {
+          "name": "Pontifex Maximus",
+          "match": "Титла на папата",
+          "sectionId": "religion",
+          "reviewFlags": []
+        },
+        {
+          "name": "Календарът на Юлий Цезар",
+          "match": "Нашият календар, поправен през 1582 г.",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Латинският",
+          "match": "Италиански, испански, португалски, френски и румънски",
+          "sectionId": "language",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "trueFalseDecks": [
+    {
+      "name": "Наследството на Рим",
+      "blurb": "Какво оцеляло след падането.",
+      "cards": [
+        {
+          "claim": "Римската империя изчезнала напълно през 476 г. сл.н.е.",
+          "answer": false,
+          "why": "Изтокът, управляван от Константинопол, просъществувал до 1453 г.",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Повече от половината английски думи идват от латински, пряко или чрез френски.",
+          "answer": true,
+          "why": "Английският не е романски език, но е заимствал много.",
+          "sectionId": "language",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Учените наименуват видовете на латински.",
+          "answer": true,
+          "why": "Като се започне от Homo sapiens.",
+          "sectionId": "language",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Куполът на Пантеона и днес е най-големият купол от неармиран бетон в света.",
+          "answer": true,
+          "why": "Завършен е около 125 г. сл.н.е.",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Латиницата се използва само в Европа.",
+          "answer": false,
+          "why": "Тя е най-широко използваната писменост в света – от турски до виетнамски и суахили.",
+          "sectionId": "language",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Католическата и Православната църква отразяват старото разделение между Запад и Изток.",
+          "answer": true,
+          "why": "Рим и латинският на Запад, Константинопол и гръцкият на Изток.",
+          "sectionId": "religion",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Образец или предупреждение?",
+      "blurb": "Как историците съдят Рим.",
+      "cards": [
+        {
+          "claim": "Историците са единодушни за една-единствена причина за падането на Запада.",
+          "answer": false,
+          "why": "Повечето виждат много преплитащи се причини.",
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Кайл Харпър посочва климатичните промени и епидемиите.",
+          "answer": true,
+          "why": "В „Съдбата на Рим“ (2017).",
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Рим бил общество без робство.",
+          "answer": false,
+          "why": "Бил изграден върху робство, завоевания и голямо неравенство.",
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Гибън обвинявал изгубената гражданска добродетел и възхода на християнството.",
+          "answer": true,
+          "why": "Историята му излязла между 1776 и 1789 г.",
+          "sectionId": "ideas",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Археологията показва, че жизненият стандарт на Запад се повишил след падането.",
+          "answer": false,
+          "why": "Брайън Уорд-Пъркинс показал колко рязко паднал.",
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "oddOneOut": [
+    {
+      "items": [
+        "Италиански",
+        "Испански",
+        "Румънски",
+        "Английски"
+      ],
+      "oddIndex": 3,
+      "why": "Три са романски езици; английският е германски, макар да е заимствал много латински думи.",
+      "sectionId": "language",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Питър Хедър",
+        "Кайл Харпър",
+        "Брайън Уорд-Пъркинс",
+        "Вергилий"
+      ],
+      "oddIndex": 3,
+      "why": "Трима са съвременни историци на падането; Вергилий е римски поет.",
+      "sectionId": "model-or-warning",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Кайзер",
+        "Цар",
+        "Цезар",
+        "Фараон"
+      ],
+      "oddIndex": 3,
+      "why": "Три идват от името Цезар; фараон е египетска дума.",
+      "sectionId": "after-the-fall",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Енеида",
+        "Метаморфози",
+        "Писмата на Цицерон",
+        "Божествена комедия"
+      ],
+      "oddIndex": 3,
+      "why": "Три са римски творби; Божествената комедия е на Данте, вдъхновен от Вергилий.",
+      "sectionId": "ideas",
+      "reviewFlags": []
+    }
+  ],
+  "whoAmI": [
+    {
+      "name": "Наследници на Рим",
+      "blurb": "Кой говори?",
+      "people": [
+        {
+          "name": "Карл Велики",
+          "options": [
+            "Карл Велики",
+            "Юстиниан",
+            "Константин",
+            "Гибън"
+          ],
+          "clues": [
+            "Бях крал на франките.",
+            "Управлявах голяма част от Западна Европа.",
+            "Бях коронясан на Коледа.",
+            "През 800 г. папата ме короняса за император на римляните."
+          ],
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "name": "Исак Нютон",
+          "options": [
+            "Исак Нютон",
+            "Едуард Гибън",
+            "Данте",
+            "Карл Велики"
+          ],
+          "clues": [
+            "Бях английски учен.",
+            "Обясних гравитацията.",
+            "Писах на езика на науката от моето време.",
+            "Принципите ми от 1687 г. са написани на латински."
+          ],
+          "sectionId": "language",
+          "reviewFlags": []
+        },
+        {
+          "name": "Едуард Гибън",
+          "options": [
+            "Едуард Гибън",
+            "Кайл Харпър",
+            "Тацит",
+            "Данте"
+          ],
+          "clues": [
+            "Бях английски историк.",
+            "Издадох труда си между 1776 и 1789 г.",
+            "Обвиних изгубената гражданска добродетел и възхода на християнството.",
+            "Написах „Историята на упадъка и гибелта на Римската империя“."
+          ],
+          "sectionId": "ideas",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Историци на падането",
+      "blurb": "Кой говори?",
+      "people": [
+        {
+          "name": "Кайл Харпър",
+          "options": [
+            "Кайл Харпър",
+            "Питър Хедър",
+            "Брайън Уорд-Пъркинс",
+            "Едуард Гибън"
+          ],
+          "clues": [
+            "Аз съм американски историк.",
+            "Книгата ми излезе през 2017 г.",
+            "Казва се „Съдбата на Рим“.",
+            "Посочвам климатичните промени и епидемиите."
+          ],
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        },
+        {
+          "name": "Питър Хедър",
+          "options": [
+            "Питър Хедър",
+            "Кайл Харпър",
+            "Едуард Гибън",
+            "Брайън Уорд-Пъркинс"
+          ],
+          "clues": [
+            "Аз съм съвременен историк.",
+            "Преподавам в Кингс Колидж в Лондон.",
+            "Изучавам края на Западната империя.",
+            "Подчертавам натиска на хуните и германските народи."
+          ],
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        },
+        {
+          "name": "Брайън Уорд-Пъркинс",
+          "options": [
+            "Брайън Уорд-Пъркинс",
+            "Питър Хедър",
+            "Кайл Харпър",
+            "Гибън"
+          ],
+          "clues": [
+            "Работя в Оксфорд.",
+            "Използвам археологията.",
+            "Изучавам керамика, сгради и монети.",
+            "Показах колко рязко паднал жизненият стандарт след падането на Запада."
+          ],
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Лондон",
+      "wikipediaTitle": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "why": "Римският Лондиниум.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: London",
+      "reviewFlags": []
+    },
+    {
+      "name": "Париж",
+      "wikipediaTitle": "Paris",
+      "lat": 48.857,
+      "lon": 2.352,
+      "why": "Римската Лутеция.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: Paris",
+      "reviewFlags": []
+    },
+    {
+      "name": "Кьолн",
+      "wikipediaTitle": "Cologne",
+      "lat": 50.938,
+      "lon": 6.96,
+      "why": "Римската Колония – „колония“.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: Cologne",
+      "reviewFlags": []
+    },
+    {
+      "name": "Виена",
+      "wikipediaTitle": "Vienna",
+      "lat": 48.208,
+      "lon": 16.373,
+      "why": "Римската Виндобона, крепост на Дунав.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: Vienna",
+      "reviewFlags": []
+    },
+    {
+      "name": "Будапеща",
+      "wikipediaTitle": "Budapest",
+      "lat": 47.498,
+      "lon": 19.04,
+      "why": "Римският Аквинкум.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: Budapest",
+      "reviewFlags": []
+    },
+    {
+      "name": "София",
+      "wikipediaTitle": "Sofia",
+      "lat": 42.698,
+      "lon": 23.322,
+      "why": "Римската Сердика.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: Sofia",
+      "reviewFlags": []
+    },
+    {
+      "name": "Истанбул",
+      "wikipediaTitle": "Istanbul",
+      "lat": 41.008,
+      "lon": 28.978,
+      "why": "Константинопол, столица на източната империя до 1453 г.",
+      "sectionId": "after-the-fall",
+      "coordinates": "Wikipedia: Istanbul",
+      "reviewFlags": []
+    }
+  ]
+}

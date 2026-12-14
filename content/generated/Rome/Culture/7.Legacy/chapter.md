@@ -1,0 +1,78 @@
+# Rome's Legacy (AD 476 to today)
+
+## After the Fall {#after-the-fall}
+
+The Western Roman Empire ended in AD 476, but Rome did not simply disappear. In the east, the empire ruled from Constantinople lasted almost a thousand years more, until the city fell to the Ottoman Turks in 1453. Its people called themselves Romans to the end; modern historians call their state the Byzantine Empire.
+
+In the west, the idea of Rome refused to die. On Christmas Day 800, the pope crowned the Frankish king Charlemagne "emperor of the Romans", and a Holy Roman Empire existed in central Europe, in one form or another, until 1806. The very word for emperor in several languages comes from Caesar: *Kaiser* in German and *tsar* among the Slavic peoples of Bulgaria, Serbia and Russia.
+
+This last chapter looks at what Rome left behind: in our languages, laws, religions, cities, buildings, ideas and symbols. It also asks a harder question: should Rome be admired, or is it a warning?
+
+## Language and Writing {#language}
+
+Latin, the language of a small town on the Tiber, became the mother of the Romance languages: Italian, Spanish, Portuguese, French and Romanian, spoken today by more than 900 million people. For a thousand years after Rome fell, Latin remained the language of the Church, of universities and of science across Europe; Isaac Newton still wrote his great work on gravity, the *Principia*, in Latin in 1687.
+
+English is not a Romance language, but more than half of its words come from Latin, directly or through French. Scientists still name every species of plant and animal in Latin, from *Homo sapiens* ("wise man") onward, and doctors and lawyers use Latin terms every day.
+
+The Roman alphabet itself is the most widely used writing system in the world, used for English, most European languages, Turkish, Vietnamese, Indonesian, Swahili and many more.
+
+## Law and Government {#law-government}
+
+As the chapter on law and government showed, Roman law, collected by Justinian, became the basis of the "civil law" of most of continental Europe and Latin America. Its ideas, that laws should be written and public, that contracts bind both sides, that the accuser must prove the case, are part of legal systems around the world.
+
+Roman government left an equally deep mark. The founders of the United States and the leaders of the French Revolution saw themselves as heirs of the Roman Republic. They gave their new states senates and consuls (France had consuls from 1799 to 1804), built capitols, and wrote under Roman pen names. The idea of a republic, a state belonging to its citizens rather than to a king, is perhaps Rome's most influential political gift.
+
+## Religion {#religion}
+
+Christianity began in the Roman province of Judaea and spread along Roman roads and sea routes, in a world united by Roman peace and the Greek and Latin languages. When the empire made Christianity its official religion in the 4th century, it gave the Church its structure: bishops were based in Roman cities, the word *diocese* comes from a Roman administrative district, and the bishop of Rome, the pope, still uses the ancient title *Pontifex Maximus*.
+
+The split of the empire into West and East shaped Christianity too. The Catholic Church, centred on Rome and using Latin, grew in the West; the Orthodox Church, centred on Constantinople and using Greek, grew in the East and spread to the Slavic peoples. The line between them still runs through Europe today.
+
+## Cities, Roads and Engineering {#cities-engineering}
+
+Many of Europe's great cities began or grew as Roman towns or forts: London (*Londinium*), Paris (*Lutetia*), Cologne (*Colonia*), Vienna (*Vindobona*), Budapest (*Aquincum*) and Sofia (*Serdica*), among others. Modern roads in many countries still follow routes laid out by Roman engineers, who built some 80,000 km (50,000 miles) of paved highways.
+
+Roman engineering set standards that were not matched for centuries. The Romans perfected concrete, which allowed them to build arches, vaults and domes on a huge scale; the dome of the Pantheon in Rome, finished around AD 125, is still the largest unreinforced concrete dome in the world. Their aqueducts, bridges and harbours were copied and admired throughout the Middle Ages and the Renaissance.
+
+Even our calendar is Roman. Julius Caesar's calendar of 365 days with a leap year every four years was used across Europe until Pope Gregory XIII adjusted it in 1582, giving us the calendar used worldwide today, with months still named after Roman gods, rulers and numbers: January after Janus, July after Julius Caesar and August after Augustus.
+
+## Ideas and Culture {#ideas}
+
+Roman writers have been read without interruption for two thousand years. Virgil's *Aeneid* guided Dante through his *Divine Comedy*; Ovid's myths inspired Shakespeare and countless painters; Cicero's letters and speeches taught generations how to write and argue. In the 14th and 15th centuries, Italian scholars of the Renaissance, which means "rebirth", set out to revive the learning and art of ancient Rome, and their movement transformed Europe.
+
+Rome also gave the world its most famous lesson in rise and fall. Between 1776 and 1789 the English historian Edward Gibbon published *The History of the Decline and Fall of the Roman Empire*, which blamed Rome's collapse on lost civic virtue and the rise of Christianity. Since then, politicians and writers in every age have looked to Rome to understand, or to warn about, their own times.
+
+## Symbols and Echoes {#symbols}
+
+Look around and Rome is everywhere:
+
+| Roman original | Today |
+|---|---|
+| The eagle of the legions | echoed in the national emblems of the United States, Germany, Russia and others |
+| The *fasces* | on the wall of the US House of Representatives; it also gave fascism its name |
+| Triumphal arches | the Arc de Triomphe in Paris, the Marble Arch in London |
+| SPQR, "the Senate and People of Rome" | still on the drain covers and buildings of the city of Rome |
+| The Palatine Hill, home of the emperors | the word *palace* |
+| The temple of Juno Moneta, where coins were made | the words *money* and *mint* |
+
+Rome also lives on in entertainment: films, novels and video games about gladiators, legions and emperors are watched and played by millions, though they often show Rome very differently from what historians know.
+
+## Model or Warning? {#model-or-warning}
+
+Rome is admired for its laws, its engineering and its ability to turn conquered peoples into citizens. But it was also a society built on slavery, on brutal conquest and on enormous inequality, where entertainment included killing people in the arena. Historians today try to see both sides: Rome's achievements, and the millions of people who paid for them.
+
+Why the Western Empire fell is still debated. Gibbon blamed decline from within. Many modern historians, such as Peter Heather of King's College London, stress the pressure of the Huns and the Germanic peoples on the frontiers. Others, like the American historian Kyle Harper in *The Fate of Rome* (2017), point to climate change and terrible epidemics, such as the Antonine Plague of the 160s. Archaeologists such as Bryan Ward-Perkins of Oxford have shown how sharply living standards fell in the West after the empire collapsed. Most historians now agree that there was no single cause, but many interacting ones.
+
+## Why It Still Matters {#why-it-still-matters}
+
+This book began by asking why Rome still matters. After following its story from a few huts on the Palatine to an empire stretching from Britain to the Euphrates and its long afterlife, the answer is everywhere around us: in the words we speak, the laws that govern us, the faith of hundreds of millions, the shape of our cities and the ideals, and the warnings, of our politics.
+
+Rome reminds us that great powers rise and fall, that institutions matter, and that no civilisation is built alone. It grew by borrowing from its neighbours and, in the end, was transformed by them. Understanding Rome is, in many ways, understanding how our own world came to be.
+
+---
+Based on Wikipedia:
+- [Legacy of the Roman Empire](https://en.wikipedia.org/wiki/Legacy_of_the_Roman_Empire), CC BY-SA 4.0
+- [Byzantine Empire](https://en.wikipedia.org/wiki/Byzantine_Empire), CC BY-SA 4.0
+- [Romance languages](https://en.wikipedia.org/wiki/Romance_languages), CC BY-SA 4.0
+- [Roman concrete](https://en.wikipedia.org/wiki/Roman_concrete), CC BY-SA 4.0
+- [Fall of the Western Roman Empire](https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire), CC BY-SA 4.0

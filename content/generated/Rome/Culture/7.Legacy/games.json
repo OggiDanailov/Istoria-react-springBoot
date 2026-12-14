@@ -1,0 +1,544 @@
+{
+  "chapterName": "Rome's Legacy (AD 476 to today)",
+  "model": "written by hand",
+  "briefing": {
+    "title": "What Rome left us",
+    "paragraphs": [
+      "The last chapter: how Rome lives on in our languages, laws, faiths, cities, ideas and symbols, and whether it is a model or a warning.",
+      "There is no battle here: pass the test to complete the book."
+    ]
+  },
+  "timelines": [
+    {
+      "name": "Rome After Rome",
+      "blurb": "The long afterlife of the empire.",
+      "events": [
+        {
+          "label": "The Western Empire ends",
+          "when": "AD 476",
+          "year": 476,
+          "fact": "The East continues, ruled from Constantinople.",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "label": "Charlemagne crowned emperor of the Romans",
+          "when": "AD 800",
+          "year": 800,
+          "fact": "Crowned by the pope on Christmas Day.",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "label": "Constantinople falls to the Ottomans",
+          "when": "1453",
+          "year": 1453,
+          "fact": "The end of the eastern Roman, or Byzantine, Empire.",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "label": "The Gregorian calendar",
+          "when": "1582",
+          "year": 1582,
+          "fact": "Pope Gregory XIII adjusts Julius Caesar's calendar.",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "label": "Newton's Principia, written in Latin",
+          "when": "1687",
+          "year": 1687,
+          "fact": "Latin was still the language of science.",
+          "sectionId": "language",
+          "reviewFlags": []
+        },
+        {
+          "label": "The Holy Roman Empire ends",
+          "when": "1806",
+          "year": 1806,
+          "fact": "A thousand years after Charlemagne.",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Remembering Rome",
+      "blurb": "How later ages looked back.",
+      "events": [
+        {
+          "label": "The Renaissance begins in Italy",
+          "when": "14th century",
+          "year": 1350,
+          "fact": "Scholars set out to revive the learning of ancient Rome.",
+          "sectionId": "ideas",
+          "reviewFlags": []
+        },
+        {
+          "label": "Gibbon publishes Decline and Fall",
+          "when": "1776–1789",
+          "year": 1780,
+          "fact": "The most famous history of Rome's fall.",
+          "sectionId": "ideas",
+          "reviewFlags": []
+        },
+        {
+          "label": "France has consuls again",
+          "when": "1799–1804",
+          "year": 1800,
+          "fact": "Revolutionaries borrowed Roman titles.",
+          "sectionId": "law-government",
+          "reviewFlags": []
+        },
+        {
+          "label": "Kyle Harper publishes The Fate of Rome",
+          "when": "2017",
+          "year": 2017,
+          "fact": "He points to climate change and epidemics.",
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "name": "Roman Cities Today",
+      "blurb": "Match each Roman name to the modern city.",
+      "pairs": [
+        {
+          "name": "Londinium",
+          "match": "London",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Lutetia",
+          "match": "Paris",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Vindobona",
+          "match": "Vienna",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Aquincum",
+          "match": "Budapest",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Serdica",
+          "match": "Sofia",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Colonia",
+          "match": "Cologne",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Words from Rome",
+      "blurb": "Match each word to its Roman origin.",
+      "pairs": [
+        {
+          "name": "Palace",
+          "match": "The Palatine Hill, home of the emperors",
+          "sectionId": "symbols",
+          "reviewFlags": []
+        },
+        {
+          "name": "Money",
+          "match": "The temple of Juno Moneta, where coins were made",
+          "sectionId": "symbols",
+          "reviewFlags": []
+        },
+        {
+          "name": "Kaiser and tsar",
+          "match": "The name Caesar",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "name": "Diocese",
+          "match": "A Roman administrative district",
+          "sectionId": "religion",
+          "reviewFlags": []
+        },
+        {
+          "name": "July",
+          "match": "Julius Caesar",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Then and Now",
+      "blurb": "Match each Roman thing to its modern echo.",
+      "pairs": [
+        {
+          "name": "Triumphal arch",
+          "match": "The Arc de Triomphe in Paris",
+          "sectionId": "symbols",
+          "reviewFlags": []
+        },
+        {
+          "name": "Pontifex Maximus",
+          "match": "A title of the pope",
+          "sectionId": "religion",
+          "reviewFlags": []
+        },
+        {
+          "name": "Julius Caesar's calendar",
+          "match": "Our calendar, adjusted in 1582",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "name": "Latin",
+          "match": "Italian, Spanish, Portuguese, French and Romanian",
+          "sectionId": "language",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "trueFalseDecks": [
+    {
+      "name": "Rome's Legacy",
+      "blurb": "What survived the fall.",
+      "cards": [
+        {
+          "claim": "The Roman Empire ended completely in AD 476.",
+          "answer": false,
+          "why": "The East, ruled from Constantinople, lasted until 1453.",
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "claim": "More than half of English words come from Latin, directly or through French.",
+          "answer": true,
+          "why": "English is not a Romance language, but it borrowed heavily.",
+          "sectionId": "language",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Scientists name species in Latin.",
+          "answer": true,
+          "why": "From Homo sapiens onward.",
+          "sectionId": "language",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The Pantheon's dome is still the largest unreinforced concrete dome in the world.",
+          "answer": true,
+          "why": "It was finished around AD 125.",
+          "sectionId": "cities-engineering",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The Roman alphabet is used only in Europe.",
+          "answer": false,
+          "why": "It is the most widely used writing system in the world, from Turkish to Vietnamese and Swahili.",
+          "sectionId": "language",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The Catholic and Orthodox Churches reflect the old split between West and East.",
+          "answer": true,
+          "why": "Rome and Latin in the West, Constantinople and Greek in the East.",
+          "sectionId": "religion",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Model or Warning?",
+      "blurb": "How historians judge Rome.",
+      "cards": [
+        {
+          "claim": "Historians agree on one single cause of the fall of the West.",
+          "answer": false,
+          "why": "Most see many interacting causes.",
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Kyle Harper points to climate change and epidemics.",
+          "answer": true,
+          "why": "In The Fate of Rome (2017).",
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Rome was a society without slavery.",
+          "answer": false,
+          "why": "It was built on slavery, conquest and great inequality.",
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Gibbon blamed lost civic virtue and the rise of Christianity.",
+          "answer": true,
+          "why": "His history appeared between 1776 and 1789.",
+          "sectionId": "ideas",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Archaeology shows living standards in the West rose after the fall.",
+          "answer": false,
+          "why": "Bryan Ward-Perkins showed how sharply they fell.",
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "oddOneOut": [
+    {
+      "items": [
+        "Italian",
+        "Spanish",
+        "Romanian",
+        "English"
+      ],
+      "oddIndex": 3,
+      "why": "Three are Romance languages; English is Germanic, though it borrowed many Latin words.",
+      "sectionId": "language",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Peter Heather",
+        "Kyle Harper",
+        "Bryan Ward-Perkins",
+        "Virgil"
+      ],
+      "oddIndex": 3,
+      "why": "Three are modern historians of the fall; Virgil was a Roman poet.",
+      "sectionId": "model-or-warning",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Kaiser",
+        "Tsar",
+        "Caesar",
+        "Pharaoh"
+      ],
+      "oddIndex": 3,
+      "why": "Three come from the name Caesar; pharaoh is Egyptian.",
+      "sectionId": "after-the-fall",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Aeneid",
+        "Metamorphoses",
+        "Cicero's letters",
+        "Divine Comedy"
+      ],
+      "oddIndex": 3,
+      "why": "Three are Roman works; the Divine Comedy is by Dante, inspired by Virgil.",
+      "sectionId": "ideas",
+      "reviewFlags": []
+    }
+  ],
+  "whoAmI": [
+    {
+      "name": "Heirs of Rome",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Charlemagne",
+          "options": [
+            "Charlemagne",
+            "Justinian",
+            "Constantine",
+            "Gibbon"
+          ],
+          "clues": [
+            "I was king of the Franks.",
+            "I ruled much of western Europe.",
+            "I was crowned on Christmas Day.",
+            "In AD 800 the pope crowned me emperor of the Romans."
+          ],
+          "sectionId": "after-the-fall",
+          "reviewFlags": []
+        },
+        {
+          "name": "Isaac Newton",
+          "options": [
+            "Isaac Newton",
+            "Edward Gibbon",
+            "Dante",
+            "Charlemagne"
+          ],
+          "clues": [
+            "I was an English scientist.",
+            "I explained gravity.",
+            "I wrote in the language of science of my day.",
+            "My Principia of 1687 was written in Latin."
+          ],
+          "sectionId": "language",
+          "reviewFlags": []
+        },
+        {
+          "name": "Edward Gibbon",
+          "options": [
+            "Edward Gibbon",
+            "Kyle Harper",
+            "Tacitus",
+            "Dante"
+          ],
+          "clues": [
+            "I was an English historian.",
+            "I published my work between 1776 and 1789.",
+            "I blamed lost civic virtue and the rise of Christianity.",
+            "I wrote The History of the Decline and Fall of the Roman Empire."
+          ],
+          "sectionId": "ideas",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Historians of the Fall",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Kyle Harper",
+          "options": [
+            "Kyle Harper",
+            "Peter Heather",
+            "Bryan Ward-Perkins",
+            "Edward Gibbon"
+          ],
+          "clues": [
+            "I am an American historian.",
+            "My book appeared in 2017.",
+            "It is called The Fate of Rome.",
+            "I point to climate change and epidemics."
+          ],
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        },
+        {
+          "name": "Peter Heather",
+          "options": [
+            "Peter Heather",
+            "Kyle Harper",
+            "Edward Gibbon",
+            "Bryan Ward-Perkins"
+          ],
+          "clues": [
+            "I am a modern historian.",
+            "I teach at King's College London.",
+            "I study the end of the Western Empire.",
+            "I stress the pressure of the Huns and Germanic peoples."
+          ],
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        },
+        {
+          "name": "Bryan Ward-Perkins",
+          "options": [
+            "Bryan Ward-Perkins",
+            "Peter Heather",
+            "Kyle Harper",
+            "Gibbon"
+          ],
+          "clues": [
+            "I work at Oxford.",
+            "I use archaeology.",
+            "I study pottery, buildings and coins.",
+            "I showed how sharply living standards fell after the fall of the West."
+          ],
+          "sectionId": "model-or-warning",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "London",
+      "wikipediaTitle": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "why": "Roman Londinium.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: London",
+      "reviewFlags": []
+    },
+    {
+      "name": "Paris",
+      "wikipediaTitle": "Paris",
+      "lat": 48.857,
+      "lon": 2.352,
+      "why": "Roman Lutetia.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: Paris",
+      "reviewFlags": []
+    },
+    {
+      "name": "Cologne",
+      "wikipediaTitle": "Cologne",
+      "lat": 50.938,
+      "lon": 6.96,
+      "why": "Roman Colonia, a \"colony\".",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: Cologne",
+      "reviewFlags": []
+    },
+    {
+      "name": "Vienna",
+      "wikipediaTitle": "Vienna",
+      "lat": 48.208,
+      "lon": 16.373,
+      "why": "Roman Vindobona, a fort on the Danube.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: Vienna",
+      "reviewFlags": []
+    },
+    {
+      "name": "Budapest",
+      "wikipediaTitle": "Budapest",
+      "lat": 47.498,
+      "lon": 19.04,
+      "why": "Roman Aquincum.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: Budapest",
+      "reviewFlags": []
+    },
+    {
+      "name": "Sofia",
+      "wikipediaTitle": "Sofia",
+      "lat": 42.698,
+      "lon": 23.322,
+      "why": "Roman Serdica.",
+      "sectionId": "cities-engineering",
+      "coordinates": "Wikipedia: Sofia",
+      "reviewFlags": []
+    },
+    {
+      "name": "Istanbul",
+      "wikipediaTitle": "Istanbul",
+      "lat": 41.008,
+      "lon": 28.978,
+      "why": "Constantinople, capital of the eastern empire until 1453.",
+      "sectionId": "after-the-fall",
+      "coordinates": "Wikipedia: Istanbul",
+      "reviewFlags": []
+    }
+  ]
+}

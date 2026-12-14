@@ -1,0 +1,111 @@
+{
+  "batchName": "Rome's Legacy (AD 476 to today) - latin_batch1",
+  "chapterName": "Rome's Legacy (AD 476 to today)",
+  "difficulty": 2,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "Какво означава Homo sapiens?",
+      "options": [
+        "Силен човек",
+        "Римски човек",
+        "Първи човек",
+        "Разумен човек"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#language",
+      "explanation": "Това е латинското име на нашия вид.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво означава SPQR – Senatus Populusque Romanus?",
+      "options": [
+        "Пътищата на Рим",
+        "Боговете на Рим",
+        "Армията на Рим",
+        "Сенатът и народът на Рим"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#symbols",
+      "explanation": "Появявало се на римските знамена и сгради.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво означава res publica?",
+      "options": [
+        "Общото дело: републиката",
+        "Земята на царя",
+        "Храмът",
+        "Армията"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#law-government",
+      "explanation": "Идеята за държава, която принадлежи на гражданите си.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво означавало латинското colonia, от което идва името Кьолн?",
+      "options": [
+        "Цвят",
+        "Колона",
+        "Яка",
+        "Колония – селище на римски граждани"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#cities-engineering",
+      "explanation": "Кьолн започнал като римска колония на Рейн.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво означава Pontifex Maximus?",
+      "options": [
+        "Първи гражданин",
+        "Най-великият пълководец",
+        "Най-великият строител на мостове – върховният жрец",
+        "Цар на царете"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#religion",
+      "explanation": "Папата и днес използва древната титла.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво описвала думата „упадък“ на Гибън?",
+      "options": [
+        "Римски танц",
+        "Бавното отслабване на Рим преди падането му",
+        "Път",
+        "Данък"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#ideas",
+      "explanation": "Историята му се казвала „Упадък и гибел на Римската империя“.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

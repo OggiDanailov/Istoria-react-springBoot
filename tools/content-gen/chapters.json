@@ -824,6 +824,27 @@
       "locked": true
     },
     {
+      "id": "roman-art",
+      "folder": "Rome/Culture/2.Art_and_Architecture",
+      "chapterName": "Empire: Roman Art and Architecture (c. 500 BC-AD 476)",
+      "period": "c. 500 BC-AD 476",
+      "sources": [
+        "Roman art",
+        "Ancient Roman architecture",
+        "Roman sculpture"
+      ],
+      "counts": {
+        "easy": 20,
+        "medium": 20,
+        "hard": 10
+      },
+      "short": "Art and Architecture",
+      "era": "middle-empire",
+      "mapArea": "wide",
+      "maxNames": 8,
+      "locked": true
+    },
+    {
       "id": "severans-and-crisis",
       "folder": "Rome/Empire/6.Severans_and_Crisis",
       "chapterName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284)",
@@ -940,25 +961,28 @@
       "locked": true
     },
     {
-      "id": "roman-art",
-      "folder": "Rome/Culture/2.Art_and_Architecture",
-      "chapterName": "Empire: Roman Art and Architecture (c. 500 BC-AD 476)",
-      "period": "c. 500 BC-AD 476",
+      "id": "rome-legacy",
+      "folder": "Rome/Culture/7.Legacy",
+      "chapterName": "Rome's Legacy (AD 476 to today)",
+      "period": "AD 476-2000",
       "sources": [
-        "Roman art",
-        "Ancient Roman architecture",
-        "Roman sculpture"
+        "Legacy of the Roman Empire",
+        "Byzantine Empire",
+        "Romance languages",
+        "Roman concrete",
+        "Fall of the Western Roman Empire"
       ],
       "counts": {
         "easy": 20,
-        "medium": 20,
-        "hard": 10
+        "medium": 15,
+        "hard": 8
       },
-      "short": "Art and Architecture",
+      "short": "Rome's Legacy",
       "era": "late-empire",
       "mapArea": "wide",
       "maxNames": 8,
-      "locked": true
+      "locked": true,
+      "written": "by hand"
     }
   ]
 }

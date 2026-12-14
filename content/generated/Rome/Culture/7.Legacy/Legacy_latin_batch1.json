@@ -1,0 +1,111 @@
+{
+  "batchName": "Rome's Legacy (AD 476 to today) - latin_batch1",
+  "chapterName": "Rome's Legacy (AD 476 to today)",
+  "difficulty": 2,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "What does Homo sapiens mean?",
+      "options": [
+        "Strong man",
+        "Roman man",
+        "First man",
+        "Wise man"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#language",
+      "explanation": "It is the Latin name of our species.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does SPQR, Senatus Populusque Romanus, mean?",
+      "options": [
+        "The roads of Rome",
+        "The gods of Rome",
+        "The army of Rome",
+        "The Senate and People of Rome"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#symbols",
+      "explanation": "It appeared on Roman standards and buildings.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does res publica mean?",
+      "options": [
+        "The public thing: the republic",
+        "The king's land",
+        "The temple",
+        "The army"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#law-government",
+      "explanation": "The idea of a state belonging to its citizens.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What did the Latin colonia, the origin of Cologne's name, mean?",
+      "options": [
+        "A colour",
+        "A column",
+        "A collar",
+        "A colony, a settlement of Roman citizens"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#cities-engineering",
+      "explanation": "Cologne began as a Roman colony on the Rhine.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does Pontifex Maximus mean?",
+      "options": [
+        "First citizen",
+        "Greatest general",
+        "Greatest bridge-builder: the chief priest",
+        "King of kings"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#religion",
+      "explanation": "The pope still uses the ancient title.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What did Gibbon's word \"decline\" describe?",
+      "options": [
+        "A Roman dance",
+        "Rome's slow weakening before its fall",
+        "A road",
+        "A tax"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#ideas",
+      "explanation": "His history was called The Decline and Fall of the Roman Empire.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}
