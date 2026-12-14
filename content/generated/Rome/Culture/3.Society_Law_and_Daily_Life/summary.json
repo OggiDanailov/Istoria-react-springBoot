@@ -1,0 +1,272 @@
+{
+  "title": "A Day in Rome",
+  "steps": [
+    {
+      "tick": "I",
+      "when": "Dawn · the first hour",
+      "title": "The morning greeting",
+      "text": "Romans counted twelve hours from sunrise to sunset, so an hour was longer in summer than in winter. At the first hour, clients queued at a rich patron's door for the morning greeting, the salutatio. Freed slaves were automatically clients of their former masters.",
+      "scene": {
+        "setting": "house",
+        "sky": "dawn",
+        "hour": 0.4,
+        "figures": [
+          {
+            "look": "poor",
+            "label": "Client",
+            "x": 0.16
+          },
+          {
+            "look": "plebeian",
+            "label": "Client",
+            "x": 0.3
+          },
+          {
+            "look": "freedman",
+            "label": "Freed slave",
+            "x": 0.44,
+            "hat": "pileus"
+          },
+          {
+            "look": "senator",
+            "label": "Patron",
+            "x": 0.72
+          }
+        ],
+        "notes": [
+          {
+            "text": "salutatio",
+            "x": 0.25,
+            "y": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "tick": "II",
+      "when": "Morning · the second hour",
+      "title": "Shops and work",
+      "text": "Small shops opened onto the street: bakers, fullers who cleaned clothes, shoemakers. Many shopkeepers were freed slaves, and women worked too, in shops and markets. Most people had no running water, so they, or their slaves, fetched it from the street fountains.",
+      "scene": {
+        "setting": "street",
+        "sky": "day",
+        "hour": 1.5,
+        "signs": [
+          "PISTOR",
+          "FVLLO",
+          "SVTOR"
+        ],
+        "figures": [
+          {
+            "look": "freedman",
+            "label": "Baker, a freed slave",
+            "x": 0.17,
+            "hat": "pileus",
+            "carry": "bread"
+          },
+          {
+            "look": "slavewoman",
+            "label": "Slave",
+            "x": 0.5,
+            "carry": "jar"
+          },
+          {
+            "look": "matron",
+            "label": "Customer",
+            "x": 0.83
+          }
+        ]
+      }
+    },
+    {
+      "tick": "III",
+      "when": "Morning · the third hour",
+      "title": "School",
+      "text": "There was no public school system. Children whose families could pay learned reading, writing and arithmetic from a primary teacher, the litterator, from about the age of seven. Many teachers were Greek slaves or freedmen, and most poor children worked instead.",
+      "scene": {
+        "setting": "school",
+        "sky": "day",
+        "hour": 2.5,
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Teacher",
+            "x": 0.5
+          },
+          {
+            "look": "child",
+            "label": "Pupil",
+            "x": 0.64,
+            "scale": 0.7,
+            "carry": "tablet"
+          },
+          {
+            "look": "child",
+            "label": "",
+            "x": 0.76,
+            "scale": 0.7,
+            "carry": "tablet"
+          },
+          {
+            "look": "child",
+            "label": "Pupil",
+            "x": 0.88,
+            "scale": 0.7,
+            "carry": "tablet"
+          }
+        ]
+      }
+    },
+    {
+      "tick": "VI",
+      "when": "Midday · the sixth hour",
+      "title": "A quick lunch",
+      "text": "The sixth hour was midday; the Spanish word siesta comes from it. Since most apartments had no proper kitchen, many people ate at street-food counters, the thermopolia: bread, cheese, olives, a hot stew and wine mixed with water.",
+      "scene": {
+        "setting": "counter",
+        "sky": "noon",
+        "hour": 6,
+        "figures": [
+          {
+            "look": "poor",
+            "label": "Builder",
+            "x": 0.09
+          },
+          {
+            "look": "plebeian",
+            "label": "Porter",
+            "x": 0.22,
+            "carry": "bowl"
+          },
+          {
+            "look": "woman",
+            "label": "Owner",
+            "x": 0.62
+          }
+        ],
+        "notes": [
+          {
+            "text": "thermopolium",
+            "x": 0.2,
+            "y": 0.09
+          }
+        ]
+      }
+    },
+    {
+      "tick": "VIII",
+      "when": "Afternoon · the eighth hour",
+      "title": "The baths",
+      "text": "After work, Romans of every class went to the public baths, which cost very little, to wash, exercise and meet their friends. Water from the aqueducts filled hot, warm and cold pools. Women usually bathed at other hours or in separate halls.",
+      "scene": {
+        "setting": "baths",
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Senator",
+            "x": 0.15
+          },
+          {
+            "look": "plebeian",
+            "label": "Shopkeeper",
+            "x": 0.4
+          },
+          {
+            "look": "poor",
+            "label": "Labourer",
+            "x": 0.63
+          },
+          {
+            "look": "slave",
+            "label": "Slave",
+            "x": 0.86
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Ludi",
+      "when": "A festival day",
+      "title": "Bread and circuses",
+      "text": "On festival days, perhaps 150,000 people packed the Circus Maximus to watch chariot races between four teams: the Reds, Whites, Greens and Blues. Others went to the theatre or to gladiator fights. The poet Juvenal mocked a people who wanted only \"bread and circuses\".",
+      "scene": {
+        "setting": "circus",
+        "notes": [
+          {
+            "text": "Circus Maximus",
+            "x": 0.5,
+            "y": 0.06
+          }
+        ]
+      }
+    },
+    {
+      "tick": "IX",
+      "when": "Evening · the ninth hour",
+      "title": "Dinner, rich and poor",
+      "text": "The main meal, the cena, began around the ninth hour, in mid-afternoon. In a rich house diners lay on couches in the triclinium while slaves served course after course. In an apartment block a poor family ate porridge, bread and vegetables cooked over a small brazier, a constant fire risk.",
+      "scene": {
+        "setting": "dinner",
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Host",
+            "x": 0.42,
+            "lie": true,
+            "y": 0.64,
+            "scale": 0.85
+          },
+          {
+            "look": "slave",
+            "label": "Slave",
+            "x": 0.5,
+            "carry": "tray",
+            "scale": 0.85
+          },
+          {
+            "look": "poorwoman",
+            "label": "Mother",
+            "x": 0.64,
+            "scale": 0.85
+          },
+          {
+            "look": "poorchild",
+            "label": "",
+            "x": 0.92,
+            "scale": 0.62,
+            "carry": "bowl"
+          }
+        ],
+        "notes": [
+          {
+            "text": "triclinium",
+            "x": 0.28,
+            "y": 0.07
+          },
+          {
+            "text": "insula",
+            "x": 0.78,
+            "y": 0.07
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Nox",
+      "when": "Night",
+      "title": "Rome after dark",
+      "text": "The streets had no lights. Julius Caesar banned most carts from Rome's streets by day, so deliveries rumbled through at night, and the poet Juvenal complained that no one could sleep. From AD 6 the vigiles, Augustus's fire brigade, patrolled the dark streets watching for fires.",
+      "scene": {
+        "setting": "night",
+        "sky": "night",
+        "figures": [
+          {
+            "look": "vigil",
+            "label": "Watchman",
+            "x": 0.88
+          }
+        ]
+      }
+    }
+  ]
+}

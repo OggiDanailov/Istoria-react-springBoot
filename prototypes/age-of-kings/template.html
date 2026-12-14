@@ -2070,13 +2070,138 @@ const SM_LOOKS = {
   patrician: { robe: '#f4efe2', hair: '#4a2f1e' }, senator: { robe: '#f4efe2', hair: '#cfc9bd', beard: true },
   plebeian: { robe: '#b39468', hair: '#3a2414' }, poor: { robe: '#8f7a5c', hair: '#2e2016' },
   tribune: { robe: '#b39468', hair: '#3a2414', item: 'scroll' }, consul: { robe: '#f4efe2', hair: '#4a2f1e', item: 'sceptre' }, plebconsul: { robe: '#e9dcc0', hair: '#3a2414', item: 'sceptre' },
+  // daily life
+  matron: { robe: '#b86a58', hair: '#3a2414', female: true, crown: 'veil' }, woman: { robe: '#a68e6a', hair: '#3a2414', female: true }, poorwoman: { robe: '#8f7a5c', hair: '#2e2016', female: true },
+  slave: { robe: '#9b8b70', hair: '#2e2016' }, slavewoman: { robe: '#9b8b70', hair: '#2e2016', female: true },
+  freedman: { robe: '#d8c9a6', hair: '#5a3a22' }, child: { robe: '#f4efe2', hair: '#4a2f1e' }, poorchild: { robe: '#8f7a5c', hair: '#3a2414' },
+  teacher: { robe: '#c9b48e', hair: '#9a948a', beard: true, item: 'scroll' }, vigil: { robe: '#8a5a3a', hair: '#2e2016', item: 'flame' },
 }
-function drawScene(cv, sc, W, H, t) {
-  const k = Math.min(3, window.devicePixelRatio || 2); cv.width = W * k; cv.height = H * k
-  const c = cv.getContext('2d'); c.scale(k, k)
-  const bg = c.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#f6ecd2'); bg.addColorStop(1, '#e8dab8'); c.fillStyle = bg; c.fillRect(0, 0, W, H)
-  c.fillStyle = '#dccba4'; c.fillRect(0, H * 0.78, W, H * 0.22)   // the floor of the Forum
-  c.strokeStyle = 'rgba(120,95,60,.25)'; for (let x = 0; x < W; x += 24) { c.beginPath(); c.moveTo(x, H * 0.78); c.lineTo(x - 18, H); c.stroke() }
+const SM_SKY = { dawn: ['#f2c49a', '#f6e4c6'], day: ['#bcd6e4', '#f1e6cc'], noon: ['#a9cfe6', '#eef0dc'], evening: ['#e39a62', '#f1d3a2'], night: ['#151a33', '#33354f'] }
+const smLine = (c, x1, y1, x2, y2, col, w) => { c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke() }
+const smRect = (c, x, y, w, h, col, r = 0) => { c.fillStyle = col; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill() }
+// the background (and, with front = true, what stands in front of the people) of a daily-life scene
+function drawSetting(c, sc, W, H, T, front) {
+  const y0 = H * 0.78, S = sc.setting, rnd = (k => () => (k = (k * 16807) % 2147483647) / 2147483647)(11)
+  if (front) {
+    if (S === 'counter') {   // the L-shaped counter of a street-food bar, with jars sunk into its top
+      const x = W * 0.3, w = W * 0.62, y = H * 0.6
+      smRect(c, x, y, w, y0 - y + H * 0.04, '#efe6d2', 3); c.fillStyle = '#b8322a'; c.fillRect(x, y + 6, w, 4)
+      c.fillStyle = '#c98a2a'; for (let k = 0; k < 4; k++) { c.beginPath(); c.ellipse(x + w * (0.15 + k * 0.23), y + (y0 - y) * 0.6, w * 0.06, (y0 - y) * 0.18, 0, 0, Math.PI * 2); c.fill() }   // painted panels
+      c.fillStyle = '#5a3a22'; for (let k = 0; k < 3; k++) { c.beginPath(); c.ellipse(x + w * (0.2 + k * 0.3), y + 1, w * 0.07, 3.5, 0, 0, Math.PI * 2); c.fill() }
+      c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 2; for (let k = 0; k < 2; k++) { const sx = x + w * (0.2 + k * 0.3), ph = T * 1.4 + k; c.globalAlpha = 0.5 + 0.3 * Math.sin(ph); c.beginPath(); c.moveTo(sx, y - 2); c.bezierCurveTo(sx - 6, y - 12, sx + 6, y - 20 - 4 * Math.sin(ph), sx, y - 32); c.stroke() } c.globalAlpha = 1
+    }
+    if (S === 'baths') {   // the pool in front of the bathers
+      const y = H * 0.62; smRect(c, 0, y, W, H * 0.26, '#6fa8c0'); c.fillStyle = '#d9ccae'; c.fillRect(0, y - 4, W, 5)
+      c.strokeStyle = 'rgba(255,255,255,.55)'; c.lineWidth = 1.5
+      for (let r = 0; r < 4; r++) { c.beginPath(); for (let x = 0; x <= W; x += 6) c.lineTo(x, y + 12 + r * 13 + Math.sin(x / 18 + T * 2 + r) * 2.2); c.stroke() }
+      c.strokeStyle = 'rgba(255,255,255,.5)'; c.lineWidth = 3; for (let k = 0; k < 5; k++) { const sx = W * (0.1 + k * 0.2), ph = T * 0.9 + k * 1.7, h = (ph % 3) / 3; c.globalAlpha = 0.6 * (1 - h); c.beginPath(); c.moveTo(sx, y - h * 40); c.quadraticCurveTo(sx + 8, y - 12 - h * 40, sx, y - 24 - h * 40); c.stroke() } c.globalAlpha = 1
+    }
+    return
+  }
+  // the sky, with the sun (or moon) where it stands at this hour; Romans counted twelve hours from sunrise to sunset
+  if (sc.sky) {
+    const g = c.createLinearGradient(0, 0, 0, y0); g.addColorStop(0, SM_SKY[sc.sky][0]); g.addColorStop(1, SM_SKY[sc.sky][1]); c.fillStyle = g; c.fillRect(0, 0, W, y0)
+    if (sc.sky === 'night') { c.fillStyle = '#fffbe8'; for (let k = 0; k < 40; k++) { const x = rnd() * W, y = rnd() * y0 * 0.7; c.globalAlpha = 0.4 + 0.6 * Math.abs(Math.sin(T * 1.5 + k)); c.fillRect(x, y, 1.4, 1.4) } c.globalAlpha = 1; c.fillStyle = '#f4efd6'; c.beginPath(); c.arc(W * 0.82, H * 0.14, 11, 0, Math.PI * 2); c.fill(); c.fillStyle = SM_SKY.night[0]; c.beginPath(); c.arc(W * 0.82 + 5, H * 0.13, 10, 0, Math.PI * 2); c.fill() }
+    else if (sc.hour != null) { const h = sc.hour / 12, x = W * (0.06 + 0.88 * h), y = y0 * (0.8 - 0.68 * Math.sin(Math.PI * h)); const sg = c.createRadialGradient(x, y, 2, x, y, 26); sg.addColorStop(0, 'rgba(255,236,170,1)'); sg.addColorStop(0.45, 'rgba(255,214,120,.9)'); sg.addColorStop(1, 'rgba(255,214,120,0)'); c.fillStyle = sg; c.beginPath(); c.arc(x, y, 26, 0, Math.PI * 2); c.fill() }
+  }
+  if (S === 'circus') {   // the Circus Maximus seen from above: stands, sand, the central barrier and four teams racing
+    smRect(c, 0, 0, W, H, '#cdb98f')
+    const cx = W / 2, cy = H * 0.52, rx = W * 0.43, ry = H * 0.3
+    c.fillStyle = '#9a8566'; c.beginPath(); c.ellipse(cx, cy, rx + 26, ry + 24, 0, 0, Math.PI * 2); c.fill()
+    for (let k = 0; k < 260; k++) { const a = rnd() * Math.PI * 2, d = 1.04 + rnd() * 0.12; c.fillStyle = ['#e9dfc8', '#b8322a', '#2f5f9a', '#3f8f3f', '#d9c27a', '#6a4a2a'][k % 6]; c.fillRect(cx + Math.cos(a) * (rx + 8) * d, cy + Math.sin(a) * (ry + 8) * d, 2.2, 2.2) }   // the crowd
+    c.fillStyle = '#e8d6a8'; c.beginPath(); c.ellipse(cx, cy, rx, ry, 0, 0, Math.PI * 2); c.fill()
+    smRect(c, cx - rx * 0.62, cy - 4, rx * 1.24, 8, '#b8a684', 3); c.fillStyle = '#8a7a5c'; c.beginPath(); c.moveTo(cx - 3, cy - 2); c.lineTo(cx, cy - 26); c.lineTo(cx + 3, cy - 2); c.fill()   // the barrier and its obelisk
+    const TEAM = ['#c0392b', '#f4f1ea', '#3f8f3f', '#2f5f9a']
+    TEAM.forEach((col, k) => {
+      const a = T * (0.5 + k * 0.04) + k * 1.4, r = 0.72 + k * 0.07, x = cx + Math.cos(a) * rx * r, y = cy + Math.sin(a) * ry * r, dir = a + Math.PI / 2
+      c.save(); c.translate(x, y); c.rotate(dir)
+      c.fillStyle = '#6a4a2a'; for (const dy of [-4, -1.3, 1.3, 4]) { c.beginPath(); c.ellipse(9, dy, 6, 1.4, 0, 0, Math.PI * 2); c.fill() }   // four horses
+      c.fillStyle = col; c.strokeStyle = '#3a2a1a'; c.lineWidth = 1; c.beginPath(); c.roundRect(-5, -4, 7, 8, 2); c.fill(); c.stroke()
+      c.restore()
+    })
+    return
+  }
+  // the ground
+  c.fillStyle = S === 'night' ? '#4a4652' : '#dccba4'; c.fillRect(0, y0, W, H - y0)
+  c.strokeStyle = S === 'night' ? 'rgba(0,0,0,.25)' : 'rgba(120,95,60,.25)'; for (let x = 0; x < W; x += 24) { c.beginPath(); c.moveTo(x, y0); c.lineTo(x - 18, H); c.stroke() }
+  if (S === 'house') {   // a rich man's front door
+    const x = W * 0.5, top = H * 0.2
+    smRect(c, x, top, W - x, y0 - top, '#ead9b6'); c.fillStyle = '#9e3a2e'; c.fillRect(x, y0 - H * 0.14, W - x, H * 0.14)
+    c.fillStyle = '#a8442e'; c.beginPath(); c.moveTo(x - 10, top + 2); c.lineTo(W + 10, top + 2); c.lineTo(W, top - 12); c.lineTo(x, top - 12); c.fill()
+    const dx = W * 0.72, dw = W * 0.17; smRect(c, dx - dw / 2, H * 0.34, dw, y0 - H * 0.34, '#5a3a22', 2); c.strokeStyle = '#3a2414'; c.lineWidth = 1.2; c.strokeRect(dx - dw / 2 + 3, H * 0.36, dw / 2 - 4, y0 - H * 0.38); c.strokeRect(dx + 1, H * 0.36, dw / 2 - 4, y0 - H * 0.38)
+    for (const px of [dx - dw / 2 - 9, dx + dw / 2 + 3]) { smRect(c, px, H * 0.3, 6, y0 - H * 0.3, '#f4efe2'); smRect(c, px - 2, H * 0.29, 10, 4, '#d9ccae') }
+  }
+  if (S === 'street') {   // a row of shops, each with its sign in Latin
+    const signs = sc.signs ?? ['PISTOR', 'FVLLO', 'SVTOR'], n = signs.length, w = W / n
+    signs.forEach((sg, k) => {
+      const x = k * w; smRect(c, x + 2, H * 0.18, w - 4, y0 - H * 0.18, k % 2 ? '#e3cfa6' : '#ead9b6')
+      smRect(c, x + w * 0.14, H * 0.38, w * 0.72, y0 - H * 0.38, '#4a3426', 2)
+      if (k === 0) { c.fillStyle = '#c98a3a'; for (let j = 0; j < 5; j++) { c.beginPath(); c.arc(x + w * (0.26 + j * 0.12), H * 0.56, 5.5, 0, Math.PI * 2); c.fill() } }   // loaves on the shelf
+      if (k === 1) { for (let j = 0; j < 3; j++) smRect(c, x + w * (0.24 + j * 0.18), H * 0.44, w * 0.12, H * 0.2, ['#b8322a', '#e9dfc8', '#2f5f9a'][j], 2) }   // cloth hung to dry
+      if (k === 2) { c.fillStyle = '#6a4a2a'; for (let j = 0; j < 4; j++) smRect(c, x + w * (0.24 + j * 0.13), H * 0.58, w * 0.09, 5, '#6a4a2a', 2) }   // sandals
+      const fl = Math.sin(T * 2 + k) * 1.5; c.fillStyle = '#b8322a'; c.beginPath(); c.moveTo(x + w * 0.08, H * 0.32); c.lineTo(x + w * 0.92, H * 0.32); c.lineTo(x + w * 0.96, H * 0.4 + fl); c.lineTo(x + w * 0.04, H * 0.4 + fl); c.fill()   // the awning
+      c.fillStyle = '#f4efe2'; for (let j = 0; j < 4; j++) { const a = x + w * (0.08 + j * 0.24); c.beginPath(); c.moveTo(a, H * 0.32); c.lineTo(a + w * 0.1, H * 0.32); c.lineTo(a + w * 0.11, H * 0.4 + fl); c.lineTo(a + w * 0.01, H * 0.4 + fl); c.fill() }
+      smRect(c, x + w * 0.2, H * 0.21, w * 0.6, H * 0.08, '#f4efe2', 2); c.fillStyle = '#8e2b22'; c.font = `800 ${Math.min(11, w / 7)}px Georgia, serif`; c.textAlign = 'center'; c.fillText(sg, x + w / 2, H * 0.27)
+    })
+  }
+  if (S === 'school') {   // a lesson under an awning, at the edge of the Forum
+    for (const px of [0.06, 0.94]) smRect(c, W * px - 4, H * 0.24, 8, y0 - H * 0.24, '#f4efe2')
+    c.fillStyle = '#c98a3a'; c.beginPath(); c.moveTo(W * 0.02, H * 0.24); c.lineTo(W * 0.98, H * 0.24); c.lineTo(W * 0.98, H * 0.3); c.lineTo(W * 0.02, H * 0.3); c.fill()
+    smRect(c, W * 0.12, H * 0.34, W * 0.3, H * 0.2, '#3d3226', 3); c.fillStyle = '#efe6d2'; c.font = '700 14px Georgia, serif'; c.textAlign = 'center'; c.fillText('A B C', W * 0.27, H * 0.43); c.font = '700 11px Georgia, serif'; c.fillText('I II III IV', W * 0.27, H * 0.5)
+    smRect(c, W * 0.45, H * 0.66, W * 0.5, 6, '#8a6a44', 2); for (const px of [0.48, 0.9]) smRect(c, W * px, H * 0.66, 4, y0 - H * 0.66, '#6a4a2a')
+  }
+  if (S === 'counter') {   // a street-food bar: shelves of wine jars on the back wall
+    smRect(c, 0, H * 0.16, W, y0 - H * 0.16, '#e3cfa6'); smRect(c, 0, H * 0.16, W, H * 0.06, '#9e3a2e')
+    for (const sy of [0.36, 0.52]) { smRect(c, W * 0.34, H * sy, W * 0.58, 4, '#6a4a2a'); for (let k = 0; k < 6; k++) { const ax = W * (0.38 + k * 0.095), ay = H * sy; c.fillStyle = '#b06a3a'; c.beginPath(); c.moveTo(ax - 4, ay); c.quadraticCurveTo(ax - 7, ay - 14, ax - 2, ay - 20); c.lineTo(ax + 2, ay - 20); c.quadraticCurveTo(ax + 7, ay - 14, ax + 4, ay); c.fill() } }
+  }
+  if (S === 'baths') {   // the arched hall of the public baths
+    smRect(c, 0, H * 0.12, W, y0 - H * 0.12, '#e8dcc0')
+    for (let k = 0; k < 3; k++) { const ax = W * (0.18 + k * 0.32), aw = W * 0.2; c.fillStyle = '#b9c9cf'; c.beginPath(); c.moveTo(ax - aw / 2, H * 0.62); c.lineTo(ax - aw / 2, H * 0.32); c.arc(ax, H * 0.32, aw / 2, Math.PI, 0); c.lineTo(ax + aw / 2, H * 0.62); c.fill() }
+    c.fillStyle = '#9e3a2e'; c.fillRect(0, H * 0.12, W, H * 0.04)
+  }
+  if (S === 'dinner') {   // two rooms side by side: a rich dining room and one room in an apartment block
+    const m = W * 0.56
+    smRect(c, 0, H * 0.1, m, y0 - H * 0.1, '#9e3a2e'); c.fillStyle = '#1b1715'; c.fillRect(0, H * 0.1, m, H * 0.05); c.fillStyle = '#e0b84a'; for (let x = 6; x < m; x += 16) c.fillRect(x, H * 0.165, 8, 3)
+    const ly = H * 0.62; c.fillStyle = '#e0b84a'; c.beginPath(); c.arc(m * 0.5, H * 0.26, 3, 0, Math.PI * 2); c.fill(); c.globalAlpha = 0.25 + 0.1 * Math.sin(T * 6); c.beginPath(); c.arc(m * 0.5, H * 0.26, 14, 0, Math.PI * 2); c.fill(); c.globalAlpha = 1   // an oil lamp
+    smRect(c, m * 0.05, ly, m * 0.9, H * 0.07, '#f2e6c4', 4); smRect(c, m * 0.05, ly + H * 0.07, m * 0.9, H * 0.04, '#6a4a2a', 2); for (const px of [0.08, 0.9]) smRect(c, m * px, ly + H * 0.1, 5, y0 - ly - H * 0.1, '#6a4a2a')   // the couch
+    smRect(c, m * 0.3, H * 0.74, m * 0.4, 5, '#5a3a22', 2); c.fillStyle = '#c98a3a'; c.beginPath(); c.arc(m * 0.42, H * 0.72, 5, 0, Math.PI * 2); c.fill(); c.fillStyle = '#6b2f6b'; for (const [dx, dy] of [[0, 0], [3, -2], [-3, -2], [0, -4]]) { c.beginPath(); c.arc(m * 0.58 + dx, H * 0.725 + dy, 2, 0, Math.PI * 2); c.fill() }   // the table with bread and grapes
+    smRect(c, m, H * 0.1, W - m, y0 - H * 0.1, '#cdbd9c'); smRect(c, m - 3, H * 0.1, 6, y0 - H * 0.1, '#6a5a44')
+    smRect(c, m + (W - m) * 0.55, H * 0.2, (W - m) * 0.3, H * 0.16, SM_SKY.evening[0], 2); c.strokeStyle = '#6a4a2a'; c.lineWidth = 2; c.strokeRect(m + (W - m) * 0.55, H * 0.2, (W - m) * 0.3, H * 0.16)
+    c.strokeStyle = 'rgba(90,70,50,.35)'; c.lineWidth = 1; c.beginPath(); c.moveTo(m + 20, H * 0.15); c.lineTo(m + 28, H * 0.24); c.lineTo(m + 24, H * 0.3); c.stroke()   // a crack in the plaster
+    const bx = m + (W - m) * 0.5, by = y0 - 4; smRect(c, bx - 12, by - 10, 24, 10, '#5a4a3a', 2)   // a small brazier with a pot of porridge
+    const fl = Math.sin(T * 9) * 1.5; c.fillStyle = '#f08a24'; c.beginPath(); c.moveTo(bx - 8, by - 10); c.quadraticCurveTo(bx - 4 + fl, by - 22, bx, by - 26); c.quadraticCurveTo(bx + 4 + fl, by - 20, bx + 8, by - 10); c.fill()
+    c.fillStyle = '#3a3a3a'; c.beginPath(); c.ellipse(bx, by - 22, 10, 6, 0, 0, Math.PI); c.fill()
+  }
+  if (S === 'night') {   // dark houses, lamp-lit windows and a cart rumbling through
+    c.fillStyle = '#26263a'; let x = 0; while (x < W) { const w = 40 + rnd() * 50, h = H * (0.3 + rnd() * 0.25); c.fillRect(x, y0 - h, w - 2, h); for (let k = 0; k < 2; k++) if (rnd() < 0.6) { c.fillStyle = `rgba(240, 190, 90, ${0.6 + 0.3 * Math.sin(T * 3 + x)})`; c.fillRect(x + 8 + k * 16, y0 - h + 14, 7, 9); c.fillStyle = '#26263a' } x += w }
+    const cxp = ((T * 40 + W * 0.45) % (W + 200)) - 100, cy = y0 + H * 0.02
+    c.fillStyle = '#6a4a2a'; smRect(c, cxp - 34, cy - 24, 40, 16, '#7a5636', 2); c.fillStyle = '#c9a24a'; c.fillRect(cxp - 30, cy - 30, 30, 6)   // the cart and its load
+    for (const wx of [cxp - 26, cxp - 4]) { c.strokeStyle = '#3a2414'; c.lineWidth = 2; c.beginPath(); c.arc(wx, cy - 6, 7, 0, Math.PI * 2); c.stroke(); for (let k = 0; k < 4; k++) { const a = T * 4 + k * Math.PI / 4; smLine(c, wx - Math.cos(a) * 7, cy - 6 - Math.sin(a) * 7, wx + Math.cos(a) * 7, cy - 6 + Math.sin(a) * 7, '#3a2414', 1) } }
+    smLine(c, cxp + 6, cy - 16, cxp + 22, cy - 14, '#5a3a22', 2)
+    c.fillStyle = '#5a4636'; c.beginPath(); c.ellipse(cxp + 34, cy - 16, 12, 6, 0, 0, Math.PI * 2); c.fill(); c.beginPath(); c.ellipse(cxp + 47, cy - 22, 4, 6, 0.6, 0, Math.PI * 2); c.fill()   // the mule
+    for (let k = 0; k < 4; k++) smLine(c, cxp + 26 + k * 5, cy - 12, cxp + 26 + k * 5 + Math.sin(T * 8 + k * 1.6) * 2.5, cy - 1, '#5a4636', 2)
+  }
+}
+// what a figure carries or wears beyond its look: drawn in the figure's own units (feet at 0,0, right hand near 13,-24)
+function drawCarry(c, f) {
+  if (f.hat === 'pileus') { c.fillStyle = '#d9cfb6'; c.beginPath(); c.moveTo(-8, -50); c.quadraticCurveTo(0, -68, 8, -50); c.closePath(); c.fill() }   // the felt cap of a freed slave
+  if (f.carry === 'jar') { c.fillStyle = '#b06a3a'; c.beginPath(); c.moveTo(-5, -55); c.quadraticCurveTo(-11, -66, -4, -76); c.lineTo(4, -76); c.quadraticCurveTo(11, -66, 5, -55); c.fill(); line2(c, -8, -32, -4, -55) }
+  if (f.carry === 'bread') { c.fillStyle = '#c98a3a'; c.beginPath(); c.arc(15, -24, 6, 0, Math.PI * 2); c.fill(); c.strokeStyle = '#8a5a2a'; c.lineWidth = 1; for (let k = 0; k < 4; k++) { c.beginPath(); c.moveTo(15, -24); c.lineTo(15 + Math.cos(k * 1.57) * 6, -24 + Math.sin(k * 1.57) * 6); c.stroke() } }
+  if (f.carry === 'tablet') { c.fillStyle = '#7a5636'; c.fillRect(10, -30, 10, 13); c.fillStyle = '#3d3226'; c.fillRect(11.5, -28.5, 7, 10) }
+  if (f.carry === 'tray') { c.fillStyle = '#c9a24a'; c.fillRect(6, -29, 20, 3); c.fillStyle = '#b8322a'; c.beginPath(); c.arc(12, -32, 3, 0, Math.PI * 2); c.fill(); c.fillStyle = '#6b2f6b'; c.beginPath(); c.arc(19, -32, 3, 0, Math.PI * 2); c.fill() }
+  if (f.carry === 'bowl') { c.fillStyle = '#8a6a44'; c.beginPath(); c.ellipse(14, -24, 6, 3.5, 0, 0, Math.PI); c.fill() }
+}
+const line2 = (c, x1, y1, x2, y2) => smLine(c, x1, y1, x2, y2, '#e0b088', 4)
+function drawScene(cv, sc, W, H, t, T = 0) {
+  const k = Math.min(3, window.devicePixelRatio || 2); if (cv.width !== W * k || cv.height !== H * k) { cv.width = W * k; cv.height = H * k }
+  const c = cv.getContext('2d'); c.setTransform(k, 0, 0, k, 0, 0)
+  c.fillStyle = '#f3e8cc'; c.fillRect(0, 0, W, H)   // each frame starts clean
+  if (sc.setting) drawSetting(c, sc, W, H, T, false)
+  else {
+    const bg = c.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#f6ecd2'); bg.addColorStop(1, '#e8dab8'); c.fillStyle = bg; c.fillRect(0, 0, W, H)
+    c.fillStyle = '#dccba4'; c.fillRect(0, H * 0.78, W, H * 0.22)   // the floor of the Forum
+    c.strokeStyle = 'rgba(120,95,60,.25)'; for (let x = 0; x < W; x += 24) { c.beginPath(); c.moveTo(x, H * 0.78); c.lineTo(x - 18, H); c.stroke() }
+  }
   c.textAlign = 'center'
   for (const [n, tb] of (sc.tablets ?? []).entries()) {   // stone tablets (bills, laws) above the figures
     const w = Math.min(88, (W - 30) / sc.tablets.length - 10), x = W / 2 + (n - (sc.tablets.length - 1) / 2) * (w + 10), y = 14
@@ -2087,17 +2212,24 @@ function drawScene(cv, sc, W, H, t) {
   const xs = figs.map((f, n) => f.x != null ? f.x * W : W * (n + 0.5) / figs.length)
   const gap = n => Math.min(n > 0 ? xs[n] - xs[n - 1] : W, n < xs.length - 1 ? xs[n + 1] - xs[n] : W, W / 2)   // room between a figure and its neighbours
   figs.forEach((f, n) => {
-    const x = xs[n], y = H * 0.82, s = (f.scale ?? 1) * Math.min(H / (sc.tablets ? 125 : 105), gap(n) / 40, 2.4)
-    c.save(); c.translate(x, y); c.scale(s, s); HoldTheLine.gods.draw(c, 'jupiter', 0, { look: SM_LOOKS[f.look] ?? SM_LOOKS.patrician, halo: false, tag: false }); c.restore()
+    const x = xs[n], y = f.y != null ? f.y * H : H * 0.82, s = (f.scale ?? 1) * (sc.setting ? Math.min(H / 150, W / 130) : Math.min(H / (sc.tablets ? 125 : 105), gap(n) / 40, 2.4))   // in a daily-life scene everyone is drawn to the same size
+    c.save(); c.translate(x, y); if (f.lie) c.rotate(-Math.PI / 2 + 0.3); if (f.flip) c.scale(-1, 1); c.scale(s, s)   // lying on a dining couch, head to the left
+    HoldTheLine.gods.draw(c, 'jupiter', T, { look: SM_LOOKS[f.look] ?? SM_LOOKS.patrician, halo: false, tag: false }); drawCarry(c, f); c.restore()
     if (!f.label) return
-    c.fillStyle = f.look?.startsWith('pleb') || f.look === 'tribune' || f.look === 'poor' ? '#6a4a2a' : '#8e2b22'; c.font = '800 9.5px system-ui, sans-serif'
-    const room = gap(n) - 6, words = f.label.split(' ')   // a label too wide for its place goes on two lines
-    if (c.measureText(f.label).width <= room || words.length < 2) c.fillText(f.label, x, H * 0.93, room)
-    else { const h = Math.ceil(words.length / 2); c.fillText(words.slice(0, h).join(' '), x, H * 0.9, room); c.fillText(words.slice(h).join(' '), x, H * 0.96, room) }
+    const dark = sc.sky === 'night'
+    c.fillStyle = dark ? '#f4efe2' : /^(pleb|poor|tribune|slave|freedman|woman|teacher|vigil)/.test(f.look ?? '') ? '#6a4a2a' : '#8e2b22'; c.font = '800 9.5px system-ui, sans-serif'
+    const lx = f.lie ? x - 26 * s : x, ly = H * 0.93, room = (f.lie ? W / 3 : gap(n)) - 6, words = f.label.split(' ')   // a label too wide for its place goes on two lines
+    if (c.measureText(f.label).width <= room || words.length < 2) c.fillText(f.label, lx, ly, room)
+    else { const h = Math.ceil(words.length / 2); c.fillText(words.slice(0, h).join(' '), lx, ly - H * 0.03, room); c.fillText(words.slice(h).join(' '), lx, ly + H * 0.03, room) }
   })
+  if (sc.setting) drawSetting(c, sc, W, H, T, true)
   for (const g of sc.groups ?? []) {   // a caption over a group of figures
     c.fillStyle = 'rgba(142, 43, 34, .1)'; c.beginPath(); c.roundRect(g.from * W, H * (0.26 + top), (g.to - g.from) * W, H * 0.6 - top * H, 10); c.fill()
     c.fillStyle = '#8e2b22'; c.font = '800 10px system-ui, sans-serif'; c.fillText(g.text, (g.from + g.to) / 2 * W, H * (0.24 + top))
+  }
+  for (const n of sc.notes ?? []) {   // a short caption on the picture itself
+    c.font = '800 10px system-ui, sans-serif'; const w = c.measureText(n.text).width + 12, x = n.x * W, y = n.y * H
+    c.fillStyle = 'rgba(251, 243, 228, .92)'; c.beginPath(); c.roundRect(x - w / 2, y - 11, w, 16, 6); c.fill(); c.fillStyle = '#8e2b22'; c.fillText(n.text, x, y + 1)
   }
 }
 function mountSummary(el) {
@@ -2117,7 +2249,7 @@ function mountSummary(el) {
   const P = (la, lo) => [(lo - B.lonMin) / (B.lonMax - B.lonMin) * vb.width, (B.latMax - la) / (B.latMax - B.latMin) * vb.height]
   const NS = 'http://www.w3.org/2000/svg', layer = svg ? svg.appendChild(document.createElementNS(NS, 'g')) : null
   const COL = { rome: '#b8322a', gaul: '#2f5f9a', settler: '#c98a2a' }
-  let anim = null, frame = 0
+  let anim = null, frame = 0, sceneFrame = 0
   const along = (pts, f) => {   // a point a fraction f of the way along a path of [lat, lon] points
     const q = pts.map(p => P(...p)), seg = q.slice(1).map((b, j) => Math.hypot(b[0] - q[j][0], b[1] - q[j][1])), tot = seg.reduce((a, b) => a + b, 0) || 1
     let d = Math.max(0, Math.min(1, f)) * tot, j = 0; while (j < seg.length - 1 && d > seg[j]) { d -= seg[j]; j++ }
@@ -2181,7 +2313,15 @@ function mountSummary(el) {
     runAnim(s.scene ? null : s.anim, s.scene ? null : s.zoom)
     const scene = !!s.scene || !S.map
     stage.classList.toggle('scene', scene)
-    if (scene) { const r = (mapBox.querySelector('svg') ?? stage).getBoundingClientRect(), w = Math.round(r.width || stage.clientWidth), h = Math.round(r.height || w * 0.7); cv.style.height = h + 'px'; drawScene(cv, s.scene ?? {}, w, h, t) }
+    cancelAnimationFrame(sceneFrame)
+    if (scene) {
+      const svgBox = mapBox.querySelector('svg'), r = (svgBox ?? stage).getBoundingClientRect(), w = Math.round(r.width || stage.clientWidth)
+      const h = svgBox ? Math.round(r.height || w * 0.7) : Math.round(Math.min(w * 0.68, Math.max(220, innerHeight * 0.45)))   // a card with no map: the scene sets the height
+      cv.style.height = h + 'px'; if (!svgBox) stage.style.height = h + 'px'
+      const sc = s.scene ?? {}, t0 = performance.now()
+      if (!sc.setting) drawScene(cv, sc, w, h, t)
+      else { const loop = now => { if (!el.isConnected) return; drawScene(cv, sc, w, h, t, (now - t0) / 1000); sceneFrame = requestAnimationFrame(loop) }; sceneFrame = requestAnimationFrame(loop) }   // daily-life scenes move a little
+    }
     el.querySelector('.sm-textbox').innerHTML = `<p class="sm-when">${esc(s.when)} · ${i + 1}/${n}</p><p class="sm-title">${esc(s.title)}</p><p class="sm-text">${esc(s.text)}</p>`
   }
   const toView = () => el.scrollIntoView({ block: 'start', behavior: 'smooth' })   // the whole card on screen: picture, text and buttons together
