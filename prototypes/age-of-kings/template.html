@@ -2075,6 +2075,7 @@ const SM_LOOKS = {
   slave: { robe: '#9b8b70', hair: '#2e2016' }, slavewoman: { robe: '#9b8b70', hair: '#2e2016', female: true },
   freedman: { robe: '#d8c9a6', hair: '#5a3a22' }, child: { robe: '#f4efe2', hair: '#4a2f1e' }, poorchild: { robe: '#8f7a5c', hair: '#3a2414' },
   teacher: { robe: '#c9b48e', hair: '#9a948a', beard: true, item: 'scroll' }, vigil: { robe: '#8a5a3a', hair: '#2e2016', item: 'flame' },
+  murmillo: { robe: '#d8c9a6', hair: '#3a2414', crown: 'helmet', crest: '#b8322a', shield: '#b8322a', item: 'sword' }, retiarius: { robe: '#d8c9a6', hair: '#2e2016', item: 'trident' }, referee: { robe: '#f4efe2', hair: '#5a3a22' },
 }
 const SM_SKY = { dawn: ['#f2c49a', '#f6e4c6'], day: ['#bcd6e4', '#f1e6cc'], noon: ['#a9cfe6', '#eef0dc'], evening: ['#e39a62', '#f1d3a2'], night: ['#151a33', '#33354f'] }
 const smLine = (c, x1, y1, x2, y2, col, w) => { c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke() }
@@ -2119,6 +2120,15 @@ function drawSetting(c, sc, W, H, T, front) {
       c.fillStyle = col; c.strokeStyle = '#3a2a1a'; c.lineWidth = 1; c.beginPath(); c.roundRect(-5, -4, 7, 8, 2); c.fill(); c.stroke()
       c.restore()
     })
+    return
+  }
+  if (S === 'arena') {   // inside the Colosseum: tiers of arches and spectators, the awning above, sand below
+    smRect(c, 0, 0, W, H, '#d9c9a4')
+    for (let row = 0; row < 3; row++) { const y = H * (0.1 + row * 0.17), h = H * 0.15; smRect(c, 0, y, W, h, row % 2 ? '#cbb68c' : '#d6c398'); for (let x = 6; x < W; x += 26) { c.fillStyle = '#8a7656'; c.beginPath(); c.moveTo(x, y + h); c.lineTo(x, y + h * 0.45); c.arc(x + 8, y + h * 0.45, 8, Math.PI, 0); c.lineTo(x + 16, y + h); c.fill() } }
+    for (let k = 0; k < 340; k++) { const x = rnd() * W, y = H * (0.1 + rnd() * 0.48); c.fillStyle = ['#e9dfc8', '#b8322a', '#2f5f9a', '#6a4a2a', '#d9c27a', '#f4efe2'][k % 6]; c.globalAlpha = 0.85; c.fillRect(x, y + Math.sin(T * 4 + k) * (k % 9 === 0 ? 1.5 : 0), 2.4, 2.4) } c.globalAlpha = 1   // the crowd; a few jump up and down
+    c.fillStyle = '#c0392b'; for (let x = 0; x < W; x += 34) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x + 17, 0); c.lineTo(x + 8, H * 0.08); c.fill() }   // the great awning (velarium)
+    smRect(c, 0, H * 0.6, W, H * 0.04, '#7a6448'); smRect(c, 0, H * 0.64, W, H * 0.36, '#e6cf96')
+    c.fillStyle = 'rgba(150,120,70,.25)'; for (let k = 0; k < 60; k++) c.fillRect(rnd() * W, H * (0.66 + rnd() * 0.32), 3, 1.5)
     return
   }
   // the ground
@@ -2189,6 +2199,7 @@ function drawCarry(c, f) {
   if (f.carry === 'bread') { c.fillStyle = '#c98a3a'; c.beginPath(); c.arc(15, -24, 6, 0, Math.PI * 2); c.fill(); c.strokeStyle = '#8a5a2a'; c.lineWidth = 1; for (let k = 0; k < 4; k++) { c.beginPath(); c.moveTo(15, -24); c.lineTo(15 + Math.cos(k * 1.57) * 6, -24 + Math.sin(k * 1.57) * 6); c.stroke() } }
   if (f.carry === 'tablet') { c.fillStyle = '#7a5636'; c.fillRect(10, -30, 10, 13); c.fillStyle = '#3d3226'; c.fillRect(11.5, -28.5, 7, 10) }
   if (f.carry === 'tray') { c.fillStyle = '#c9a24a'; c.fillRect(6, -29, 20, 3); c.fillStyle = '#b8322a'; c.beginPath(); c.arc(12, -32, 3, 0, Math.PI * 2); c.fill(); c.fillStyle = '#6b2f6b'; c.beginPath(); c.arc(19, -32, 3, 0, Math.PI * 2); c.fill() }
+  if (f.carry === 'net') { c.strokeStyle = '#7a6a4a'; c.lineWidth = 0.8; c.beginPath(); c.moveTo(-12, -20); c.quadraticCurveTo(-24, -14, -20, 0); c.lineTo(-6, 0); c.quadraticCurveTo(-8, -12, -12, -20); c.stroke(); for (let k = 1; k < 4; k++) { c.beginPath(); c.moveTo(-12 - k * 2.5, -20 + k * 5); c.lineTo(-8 + k * 0.5, -20 + k * 5); c.stroke(); c.beginPath(); c.moveTo(-12 - k * 2.6, -18 + k); c.lineTo(-20 + k * 4, 0); c.stroke() } }   // a retiarius's net
   if (f.carry === 'bowl') { c.fillStyle = '#8a6a44'; c.beginPath(); c.ellipse(14, -24, 6, 3.5, 0, 0, Math.PI); c.fill() }
 }
 const line2 = (c, x1, y1, x2, y2) => smLine(c, x1, y1, x2, y2, '#e0b088', 4)
@@ -2213,7 +2224,7 @@ function drawScene(cv, sc, W, H, t, T = 0) {
   const gap = n => Math.min(n > 0 ? xs[n] - xs[n - 1] : W, n < xs.length - 1 ? xs[n + 1] - xs[n] : W, W / 2)   // room between a figure and its neighbours
   figs.forEach((f, n) => {
     const x = xs[n], y = f.y != null ? f.y * H : H * 0.82, s = (f.scale ?? 1) * (sc.setting ? Math.min(H / 150, W / 130) : Math.min(H / (sc.tablets ? 125 : 105), gap(n) / 40, 2.4))   // in a daily-life scene everyone is drawn to the same size
-    c.save(); c.translate(x, y); if (f.lie) c.rotate(-Math.PI / 2 + 0.3); if (f.flip) c.scale(-1, 1); c.scale(s, s)   // lying on a dining couch, head to the left
+    c.save(); c.translate(x + (f.bob ? Math.sin(T * 3 + (f.flip ? Math.PI : 0)) * f.bob * W / 100 : 0), y); if (f.lie) c.rotate(-Math.PI / 2 + 0.3); if (f.flip) c.scale(-1, 1); c.scale(s, s)   // lying on a dining couch, head to the left
     HoldTheLine.gods.draw(c, 'jupiter', T, { look: SM_LOOKS[f.look] ?? SM_LOOKS.patrician, halo: false, tag: false }); drawCarry(c, f); c.restore()
     if (!f.label) return
     const dark = sc.sky === 'night'

@@ -201,6 +201,44 @@
       }
     },
     {
+      "tick": "Munera",
+      "when": "A festival day",
+      "title": "Gladiators in the Colosseum",
+      "text": "Other festival days brought gladiator shows (munera). The Colosseum, opened in AD 80, seated around 50,000 people. A murmillo with a large shield and a crested helmet might face a retiarius armed only with a net and a trident. Most gladiators were slaves or prisoners, and many fights did not end in death, because trained fighters were expensive.",
+      "scene": {
+        "setting": "arena",
+        "figures": [
+          {
+            "look": "murmillo",
+            "label": "Murmillo",
+            "x": 0.33,
+            "bob": 2.5
+          },
+          {
+            "look": "referee",
+            "label": "Referee",
+            "x": 0.58,
+            "scale": 0.85
+          },
+          {
+            "look": "retiarius",
+            "label": "Retiarius",
+            "x": 0.78,
+            "flip": true,
+            "bob": 2.5,
+            "carry": "net"
+          }
+        ],
+        "notes": [
+          {
+            "text": "Colosseum",
+            "x": 0.5,
+            "y": 0.15
+          }
+        ]
+      }
+    },
+    {
       "tick": "IX",
       "when": "Evening · the ninth hour",
       "title": "Dinner, rich and poor",
