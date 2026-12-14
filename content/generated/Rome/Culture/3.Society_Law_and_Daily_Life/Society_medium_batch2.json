@@ -123,6 +123,40 @@
       "explanation": "Austrian scientists Karl Grossschmidt and Fabian Kanz studied them in 2007.",
       "sourceQuote": "",
       "reviewFlags": []
+    },
+    {
+      "question": "What was garum?",
+      "options": [
+        "A fermented fish sauce",
+        "A honey cake",
+        "A type of beer",
+        "A soldier's porridge"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#food-and-drink",
+      "explanation": "Garum was made by fermenting fish in the sun for months, like modern Thai or Vietnamese fish sauce.",
+      "sourceQuote": "The great Roman sauce was *garum*",
+      "reviewFlags": []
+    },
+    {
+      "question": "Why did many city Romans buy hot food at street counters?",
+      "options": [
+        "Cooking at home was illegal",
+        "Most apartments had no proper kitchen",
+        "Street food was free",
+        "Only slaves could cook"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#food-and-drink",
+      "explanation": "Families in the apartment blocks usually had no proper kitchen, so they used thermopolia and popinae.",
+      "sourceQuote": "most families in the apartment blocks had no proper kitchen",
+      "reviewFlags": []
     }
   ]
 }

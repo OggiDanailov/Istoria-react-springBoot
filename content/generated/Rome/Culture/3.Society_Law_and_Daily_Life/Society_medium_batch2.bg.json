@@ -123,6 +123,40 @@
       "explanation": "Австрийските учени Карл Гросшмит и Фабиан Канц ги изследваха през 2007 г.",
       "sourceQuote": "",
       "reviewFlags": []
+    },
+    {
+      "question": "Какво било garum?",
+      "options": [
+        "Ферментирал рибен сос",
+        "Медена питка",
+        "Вид бира",
+        "Войнишка каша"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#food-and-drink",
+      "explanation": "Garum се правел от риба, ферментирала на слънце с месеци – като днешния тайландски или виетнамски рибен сос.",
+      "sourceQuote": "The great Roman sauce was *garum*",
+      "reviewFlags": []
+    },
+    {
+      "question": "Защо много римляни в града купували топла храна от улични тезгяси?",
+      "options": [
+        "Готвенето у дома било забранено",
+        "Повечето жилища нямали истинска кухня",
+        "Уличната храна била безплатна",
+        "Само робите можели да готвят"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#food-and-drink",
+      "explanation": "Семействата в жилищните блокове обикновено нямали кухня, затова ползвали thermopolia и popinae.",
+      "sourceQuote": "most families in the apartment blocks had no proper kitchen",
+      "reviewFlags": []
     }
   ]
 }

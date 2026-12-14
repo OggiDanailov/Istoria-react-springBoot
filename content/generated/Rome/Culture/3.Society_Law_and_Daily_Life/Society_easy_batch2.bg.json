@@ -174,6 +174,40 @@
       "explanation": "Пепелта от Везувий затрупала и запазила улици, къщи, стенописи и дори храна.",
       "sourceQuote": "",
       "reviewFlags": []
+    },
+    {
+      "question": "Коя от тези храни римлянин НЕ би могъл да яде?",
+      "options": [
+        "Леща",
+        "Смокини",
+        "Домати",
+        "Маслини"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 1,
+      "textReference": "#food-and-drink",
+      "explanation": "Доматите са от Америка и стигат до Европа едва след 1492 г.",
+      "sourceQuote": "Tomatoes, potatoes, maize (corn), chilli and bell peppers, from the Americas",
+      "reviewFlags": []
+    },
+    {
+      "question": "С какво римляните подслаждали храната?",
+      "options": [
+        "Захар",
+        "Мед",
+        "Кленов сироп",
+        "Шоколад"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#food-and-drink",
+      "explanation": "Захарта била позната само като рядко лекарство от Индия, затова подслаждали с мед.",
+      "sourceQuote": "Sweetness came from honey",
+      "reviewFlags": []
     }
   ]
 }

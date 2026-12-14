@@ -140,6 +140,25 @@
       "explanation": "The French historian wrote a classic study of gladiators in the Latin West.",
       "sourceQuote": "",
       "reviewFlags": []
+    },
+    {
+      "question": "What is Monte Testaccio in Rome made of?",
+      "options": [
+        "Rubble from the fire of AD 64",
+        "Broken amphorae that carried olive oil",
+        "Earth from the Colosseum foundations",
+        "Bones from the arena",
+        "Ash from Vesuvius",
+        "Stone from the Servian Wall"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 3,
+      "textReference": "#food-and-drink",
+      "explanation": "About 50 million broken amphorae, mostly from oil shipped from southern Spain.",
+      "sourceQuote": "an artificial hill made of about 50 million broken jars",
+      "reviewFlags": []
     }
   ]
 }

@@ -75,6 +75,34 @@ Rome minted its own coins from the 3rd century BC. The most important were these
 
 Under Augustus a legionary soldier earned 225 *denarii* a year, while a senator needed property worth at least a million sesterces. Comparing these sums with modern money is very difficult, because prices, wages and living standards were so different.
 
+## Food and Drink {#food-and-drink}
+
+For most Romans, food meant grain. The poor lived on bread and on *puls*, a thick porridge of wheat or barley, eaten with beans, lentils, chickpeas, cabbage, onions, garlic, olives and a little cheese. Olive oil was used for cooking, for lamps and even for washing, and wine, usually mixed with water, was the everyday drink. Meat was a treat for most people; pork was the favourite, and fish, eggs and chicken were common in towns near the sea. Since most families in the apartment blocks had no proper kitchen, many bought hot food and wine at street counters (*thermopolia*) or cheap eating houses (*popinae*), much like today's street-food stalls. Dozens of these counters have been found at Pompeii; one, uncovered in 2019–2020, still has painted animals on its counter and traces of duck, pork, goat, fish and snails in its jars.
+
+Romans ate a light breakfast (*ientaculum*), often just bread, a quick lunch (*prandium*) and the main meal, dinner (*cena*), in the late afternoon. The rich dined lying on couches around a low table, in a dining room called the *triclinium*, "three couches", and turned dinner into a show of wealth. They served dormice fattened in jars, oysters from farmed beds, peacocks and imported delicacies, and the poet Martial and the satirist Petronius mocked hosts who tried too hard: Petronius's fictional freed slave Trimalchio serves a boar stuffed with live thrushes.
+
+The great Roman sauce was *garum*, a salty liquid made by leaving fish to ferment in the sun for months, similar to the fish sauce of Thai or Vietnamese cooking today. It was made all around the Mediterranean, from Pompeii to Spain and North Africa. Sweetness came from honey, because sugar was known only as a rare medicine from India. Pepper also came from India, by ship across the Indian Ocean, and was so prized that Rome had special warehouses for it. Soldiers and the poor drank *posca*, water mixed with sour wine or vinegar. Beer was seen as a drink of barbarians, and milk was mostly used for cheese.
+
+Many foods now seen as typically Italian did not exist in Roman Italy. Some came from the Americas only after Christopher Columbus's voyage of 1492; others reached Europe from Asia or Africa in the Middle Ages.
+
+| On a Roman table | Not yet in Roman Europe |
+|---|---|
+| Wheat, barley, spelt and millet, as bread and porridge | Tomatoes, potatoes, maize (corn), chilli and bell peppers, from the Americas |
+| Broad beans, lentils, chickpeas and peas | Common beans (kidney and haricot beans), courgettes (zucchini) and pumpkins, also from the Americas |
+| Cabbage, lettuce, leeks, onions, garlic, asparagus and cucumbers | Aubergines (eggplants) and spinach, brought by Arab traders in the Middle Ages |
+| Carrots, but white or purple ones | Orange carrots, bred in the Netherlands around the 17th century |
+| Apples, pears, figs, grapes, plums and pomegranates | Oranges and, for most people, lemons; Romans knew only the citron |
+| Cherries, peaches and apricots, brought from the east | Bananas, pineapples and chocolate |
+| Honey | Sugar for cooking, coffee and tea |
+| Olive oil, wine, cheese and eggs | Turkey, a bird from the Americas |
+| Flat sheets of dough called *laganum* | Dried pasta like spaghetti, which appears in medieval Sicily |
+
+So a Roman "pizza" would have been flatbread with olive oil, herbs and perhaps cheese, but never tomato. The Roman writer Pliny the Elder even dates the arrival of the cherry: he says the general Lucullus brought cherry trees to Italy from the Black Sea in the 70s BC, although botanists think wild cherries grew in Italy earlier.
+
+We know all this from many kinds of evidence. Cato the Elder's handbook on farming (2nd century BC) includes recipes for bread and cheesecake and lists the rations he gave his slaves: bread, wine, olives and fish sauce. A Roman cookbook named after Apicius, a famous gourmet, was put together around the 4th century AD and still survives. At Pompeii archaeologists found 81 loaves of bread, burnt to charcoal, still in the oven of a bakery. At Herculaneum a team of the Herculaneum Conservation Project, led by the British historian Andrew Wallace-Hadrill, dug out an ancient sewer, and the archaeologist Erica Rowan studied what people had eaten: fish, sea urchins, figs, nuts and more. In Rome itself, Monte Testaccio is an artificial hill made of about 50 million broken jars (*amphorae*), most of which once carried olive oil from southern Spain. It has been excavated for decades by the Spanish historians José María Blázquez and José Remesal Rodríguez of the University of Barcelona.
+
+Food historians from many countries have pieced together the Roman diet. The French scholar Jacques André wrote the classic study of Roman food (1961). The Italian Massimo Montanari shows how Roman eating habits, built on bread, wine and oil, shaped Mediterranean cooking for centuries. The British historian Andrew Dalby has translated and explained ancient cookbooks, and the Italian Ilaria Gozzini Giacosa tested Roman recipes in a modern kitchen.
+
 ## Bread and Circuses {#games-and-leisure}
 
 The satirical poet Juvenal, writing around AD 100, complained that the Roman people, who had once handed out commands and armies, now longed for only two things: "bread and circuses" (*panem et circenses*). The phrase is still used today for governments that keep people quiet with handouts and entertainment.
