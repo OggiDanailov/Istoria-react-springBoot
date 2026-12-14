@@ -400,6 +400,8 @@ button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .cmap .town { fill: #1b1715; } .cmap .rome { fill: #8e2b22; stroke: #fbf3e4; stroke-width: 1.4; }
 .cmap .route { fill: none; stroke: #8e2b22; stroke-width: 1.6; stroke-dasharray: 4 3; }
 .cmap .route-head { fill: #8e2b22; }
+.cmap .road { fill: none; stroke: #7a4a22; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.cmap .road.later { stroke-width: 1.8; stroke-dasharray: 5 3; opacity: .8; }
 .cmap .battle { stroke: #8e2b22; stroke-width: 2.4; stroke-linecap: round; }
 .cmap .lake { fill: #5b93b8; stroke: #fbf3e4; stroke-width: .8; }
 .cmap .unit { stroke: #fbf3e4; stroke-width: 1; }
@@ -2402,6 +2404,8 @@ function chronicleMap(m) {
     }
     art += `<path class="river" d="${path(TIBER)}"/>`
     for (const r of m.rivers ?? []) { art += `<path class="river" d="${path(r.pts)}"/>`; if (r.name) { const [x, y] = P(...r.pts[Math.floor(r.pts.length / 2)]); art += `<text class="river-name" x="${(x + 5).toFixed(1)}" y="${y.toFixed(1)}">${esc(r.name)}</text>` } }
+    // roads: a solid paved line; later extensions dashed
+    for (const r of m.roads ?? []) art += `<path class="road${r.later ? ' later' : ''}" d="${path(r.pts)}"/>`
     // routes: a dashed line with an arrowhead at the end
     for (const r of m.routes ?? []) {
       const pts = r.pts.map(([la, lo]) => P(la, lo)), [x1, y1] = pts.at(-2), [x2, y2] = pts.at(-1), a = Math.atan2(y2 - y1, x2 - x1)
