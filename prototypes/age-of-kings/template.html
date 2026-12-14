@@ -2075,6 +2075,10 @@ const SM_LOOKS = {
   slave: { robe: '#9b8b70', hair: '#2e2016' }, slavewoman: { robe: '#9b8b70', hair: '#2e2016', female: true },
   freedman: { robe: '#d8c9a6', hair: '#5a3a22' }, child: { robe: '#f4efe2', hair: '#4a2f1e' }, poorchild: { robe: '#8f7a5c', hair: '#3a2414' },
   teacher: { robe: '#c9b48e', hair: '#9a948a', beard: true, item: 'scroll' }, vigil: { robe: '#8a5a3a', hair: '#2e2016', item: 'flame' },
+  janus: { robe: '#e9dcc0', hair: '#9a948a', beard: true }, quirinus: { robe: '#b39468', hair: '#3a2414', beard: true, item: 'spear' }, lar: { robe: '#f4efe2', hair: '#4a2f1e' },
+  cybele: { robe: '#6b4a8a', hair: '#3a2414', female: true, crown: 'diadem' }, isis: { robe: '#f4efe2', hair: '#1f1a1a', female: true }, mithras: { robe: '#b8322a', hair: '#3a2414' },
+  caesar: { robe: '#f4efe2', hair: '#6a5a4a', crown: 'wreath' }, augustus: { robe: '#f4efe2', hair: '#4a2f1e', crown: 'wreath', item: 'sceptre' },
+  vestal: { robe: '#f7f3ea', hair: '#3a2414', female: true, crown: 'veil', item: 'flame' }, emperor: { robe: '#6b2f6b', hair: '#4a2f1e', crown: 'diadem' },
   murmillo: { robe: '#d8c9a6', hair: '#3a2414', crown: 'helmet', crest: '#b8322a', shield: '#b8322a', item: 'sword' }, retiarius: { robe: '#d8c9a6', hair: '#2e2016', item: 'trident' }, referee: { robe: '#f4efe2', hair: '#5a3a22' },
 }
 const SM_SKY = { dawn: ['#f2c49a', '#f6e4c6'], day: ['#bcd6e4', '#f1e6cc'], noon: ['#a9cfe6', '#eef0dc'], evening: ['#e39a62', '#f1d3a2'], night: ['#151a33', '#33354f'] }
@@ -2200,6 +2204,9 @@ function drawCarry(c, f) {
   if (f.carry === 'tablet') { c.fillStyle = '#7a5636'; c.fillRect(10, -30, 10, 13); c.fillStyle = '#3d3226'; c.fillRect(11.5, -28.5, 7, 10) }
   if (f.carry === 'tray') { c.fillStyle = '#c9a24a'; c.fillRect(6, -29, 20, 3); c.fillStyle = '#b8322a'; c.beginPath(); c.arc(12, -32, 3, 0, Math.PI * 2); c.fill(); c.fillStyle = '#6b2f6b'; c.beginPath(); c.arc(19, -32, 3, 0, Math.PI * 2); c.fill() }
   if (f.carry === 'net') { c.strokeStyle = '#7a6a4a'; c.lineWidth = 0.8; c.beginPath(); c.moveTo(-12, -20); c.quadraticCurveTo(-24, -14, -20, 0); c.lineTo(-6, 0); c.quadraticCurveTo(-8, -12, -12, -20); c.stroke(); for (let k = 1; k < 4; k++) { c.beginPath(); c.moveTo(-12 - k * 2.5, -20 + k * 5); c.lineTo(-8 + k * 0.5, -20 + k * 5); c.stroke(); c.beginPath(); c.moveTo(-12 - k * 2.6, -18 + k); c.lineTo(-20 + k * 4, 0); c.stroke() } }   // a retiarius's net
+  if (f.hat === 'phrygian') { c.fillStyle = '#b8322a'; c.beginPath(); c.moveTo(-8.5, -48); c.quadraticCurveTo(-6, -62, 4, -60); c.quadraticCurveTo(9, -58, 7, -53); c.quadraticCurveTo(4, -56, 2, -55); c.lineTo(8.5, -48); c.closePath(); c.fill() }   // the curved cap of Mithras
+  if (f.carry === 'janus') { c.fillStyle = '#c48e66'; c.beginPath(); c.arc(-8, -45, 6, 0, Math.PI * 2); c.fill(); c.fillStyle = '#9a948a'; c.beginPath(); c.moveTo(-13.5, -45); c.quadraticCurveTo(-8, -33, -3, -44); c.fill(); c.fillStyle = '#2a211c'; c.fillRect(-11, -47, 1.8, 1.8) }   // his second face, looking back
+  if (f.carry === 'labarum') { smLine(c, 15, 0, 15, -62, '#6b4a2b', 2); c.fillStyle = '#6b2f6b'; c.fillRect(7, -60, 16, 14); c.strokeStyle = '#e0b84a'; c.lineWidth = 1.6; c.beginPath(); c.moveTo(11, -57); c.lineTo(19, -49); c.moveTo(19, -57); c.lineTo(11, -49); c.moveTo(15, -59); c.lineTo(15, -47); c.stroke(); c.beginPath(); c.arc(16.5, -56.5, 2, -Math.PI / 2, Math.PI / 2); c.stroke() }   // the Chi-Rho standard of Constantine
   if (f.carry === 'bowl') { c.fillStyle = '#8a6a44'; c.beginPath(); c.ellipse(14, -24, 6, 3.5, 0, 0, Math.PI); c.fill() }
 }
 const line2 = (c, x1, y1, x2, y2) => smLine(c, x1, y1, x2, y2, '#e0b088', 4)
@@ -2213,6 +2220,11 @@ function drawScene(cv, sc, W, H, t, T = 0) {
     c.fillStyle = '#dccba4'; c.fillRect(0, H * 0.78, W, H * 0.22)   // the floor of the Forum
     c.strokeStyle = 'rgba(120,95,60,.25)'; for (let x = 0; x < W; x += 24) { c.beginPath(); c.moveTo(x, H * 0.78); c.lineTo(x - 18, H); c.stroke() }
   }
+  if (sc.comet) {   // a comet with a long tail, high in the sky
+    const x = W * 0.8, y = H * 0.14, g = c.createLinearGradient(x, y, x - W * 0.35, y + H * 0.1); g.addColorStop(0, 'rgba(255,240,190,.95)'); g.addColorStop(1, 'rgba(255,240,190,0)')
+    c.strokeStyle = g; c.lineWidth = 5; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, y); c.lineTo(x - W * 0.35, y + H * 0.1); c.stroke()
+    c.fillStyle = '#fff6d8'; c.globalAlpha = 0.8 + 0.2 * Math.sin(T * 4); c.beginPath(); c.arc(x, y, 4.5, 0, Math.PI * 2); c.fill(); c.globalAlpha = 1
+  }
   c.textAlign = 'center'
   for (const [n, tb] of (sc.tablets ?? []).entries()) {   // stone tablets (bills, laws) above the figures
     const w = Math.min(88, (W - 30) / sc.tablets.length - 10), x = W / 2 + (n - (sc.tablets.length - 1) / 2) * (w + 10), y = 14
@@ -2225,10 +2237,12 @@ function drawScene(cv, sc, W, H, t, T = 0) {
   figs.forEach((f, n) => {
     const x = xs[n], y = f.y != null ? f.y * H : H * 0.82, s = (f.scale ?? 1) * (sc.setting ? Math.min(H / 150, W / 130) : Math.min(H / (sc.tablets ? 125 : 105), gap(n) / 40, 2.4))   // in a daily-life scene everyone is drawn to the same size
     c.save(); c.translate(x + (f.bob ? Math.sin(T * 3 + (f.flip ? Math.PI : 0)) * f.bob * W / 100 : 0), y); if (f.lie) c.rotate(-Math.PI / 2 + 0.3); if (f.flip) c.scale(-1, 1); c.scale(s, s)   // lying on a dining couch, head to the left
-    HoldTheLine.gods.draw(c, 'jupiter', T, { look: SM_LOOKS[f.look] ?? SM_LOOKS.patrician, halo: false, tag: false }); drawCarry(c, f); c.restore()
+    if (f.god) HoldTheLine.gods.draw(c, f.god, T, { greek: !!f.greek, halo: f.halo ?? true, tag: false })   // a god of the game: red border for Roman, blue for Greek
+    else HoldTheLine.gods.draw(c, 'jupiter', T, { look: SM_LOOKS[f.look] ?? SM_LOOKS.patrician, halo: f.halo ?? false, tag: false })
+    drawCarry(c, f); c.restore()
     if (!f.label) return
     const dark = sc.sky === 'night'
-    c.fillStyle = dark ? '#f4efe2' : /^(pleb|poor|tribune|slave|freedman|woman|teacher|vigil)/.test(f.look ?? '') ? '#6a4a2a' : '#8e2b22'; c.font = '800 9.5px system-ui, sans-serif'
+    c.fillStyle = f.greek ? '#2f5f9a' : dark ? '#f4efe2' : /^(pleb|poor|tribune|slave|freedman|woman|teacher|vigil)/.test(f.look ?? '') ? '#6a4a2a' : '#8e2b22'; c.font = '800 9.5px system-ui, sans-serif'
     const lx = f.lie ? x - 26 * s : x, ly = H * 0.93, room = (f.lie ? W / 3 : gap(n)) - 6, words = f.label.split(' ')   // a label too wide for its place goes on two lines
     if (c.measureText(f.label).width <= room || words.length < 2) c.fillText(f.label, lx, ly, room)
     else { const h = Math.ceil(words.length / 2); c.fillText(words.slice(0, h).join(' '), lx, ly - H * 0.03, room); c.fillText(words.slice(h).join(' '), lx, ly + H * 0.03, room) }
@@ -2330,8 +2344,7 @@ function mountSummary(el) {
       const h = svgBox ? Math.round(r.height || w * 0.7) : Math.round(Math.min(w * 0.68, Math.max(220, innerHeight * 0.45)))   // a card with no map: the scene sets the height
       cv.style.height = h + 'px'; if (!svgBox) stage.style.height = h + 'px'
       const sc = s.scene ?? {}, t0 = performance.now()
-      if (!sc.setting) drawScene(cv, sc, w, h, t)
-      else { const loop = now => { if (!el.isConnected) return; drawScene(cv, sc, w, h, t, (now - t0) / 1000); sceneFrame = requestAnimationFrame(loop) }; sceneFrame = requestAnimationFrame(loop) }   // daily-life scenes move a little
+      { const loop = now => { if (!el.isConnected) return; drawScene(cv, sc, w, h, t, (now - t0) / 1000); sceneFrame = requestAnimationFrame(loop) }; sceneFrame = requestAnimationFrame(loop) }   // scenes move a little: flames, water, comets
     }
     el.querySelector('.sm-textbox').innerHTML = `<p class="sm-when">${esc(s.when)} · ${i + 1}/${n}</p><p class="sm-title">${esc(s.title)}</p><p class="sm-text">${esc(s.text)}</p>`
   }

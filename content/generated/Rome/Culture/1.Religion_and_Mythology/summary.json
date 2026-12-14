@@ -1,0 +1,329 @@
+{
+  "title": "Who's who among the gods",
+  "steps": [
+    {
+      "tick": "Who?",
+      "when": "Three kinds of gods",
+      "title": "Roman, Greek or foreign?",
+      "text": "Rome's gods came from three places: its own ancient gods, the gods of the Greeks, and gods from further east. In this card, Roman gods wear a red border and Greek gods a blue one.",
+      "scene": {
+        "figures": [
+          {
+            "god": "juno",
+            "label": "Juno",
+            "x": 0.17,
+            "greek": false,
+            "scale": 0.85
+          },
+          {
+            "god": "juno",
+            "label": "Hera",
+            "x": 0.5,
+            "greek": true,
+            "scale": 0.85
+          },
+          {
+            "look": "isis",
+            "label": "Isis",
+            "x": 0.83,
+            "halo": true,
+            "scale": 0.85
+          }
+        ],
+        "groups": [
+          {
+            "from": 0.02,
+            "to": 0.32,
+            "text": "Roman"
+          },
+          {
+            "from": 0.35,
+            "to": 0.65,
+            "text": "Greek"
+          },
+          {
+            "from": 0.68,
+            "to": 0.98,
+            "text": "From the east"
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Triad",
+      "when": "The oldest gods",
+      "title": "The Capitoline Triad",
+      "text": "At first Rome honoured Jupiter, Mars and Quirinus. Later the Capitoline Triad took its place: Jupiter, his wife Juno and his daughter Minerva. They were Rome's own gods, though the unusual grouping of one god with two goddesses may come from the Etruscans.",
+      "scene": {
+        "figures": [
+          {
+            "god": "juno",
+            "label": "Juno",
+            "x": 0.2,
+            "greek": false
+          },
+          {
+            "god": "jupiter",
+            "label": "Jupiter",
+            "x": 0.5,
+            "greek": false
+          },
+          {
+            "god": "minerva",
+            "label": "Minerva",
+            "x": 0.8,
+            "greek": false
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Twins",
+      "when": "Matched with Greece",
+      "title": "Roman gods, Greek stories",
+      "text": "Through Greek settlers in southern Italy, Romans matched each of their great gods with a Greek one and took over that god's myths: Jupiter inherited the stories of Zeus, and Venus those of Aphrodite. The gods were Roman; many of the stories were Greek.",
+      "scene": {
+        "figures": [
+          {
+            "god": "jupiter",
+            "label": "Jupiter",
+            "x": 0.09,
+            "greek": false
+          },
+          {
+            "god": "jupiter",
+            "label": "Zeus",
+            "x": 0.25,
+            "greek": true
+          },
+          {
+            "god": "venus",
+            "label": "Venus",
+            "x": 0.42,
+            "greek": false
+          },
+          {
+            "god": "venus",
+            "label": "Aphrodite",
+            "x": 0.58,
+            "greek": true
+          },
+          {
+            "god": "neptune",
+            "label": "Neptune",
+            "x": 0.75,
+            "greek": false
+          },
+          {
+            "god": "neptune",
+            "label": "Poseidon",
+            "x": 0.91,
+            "greek": true
+          }
+        ],
+        "groups": [
+          {
+            "from": 0.01,
+            "to": 0.33,
+            "text": "="
+          },
+          {
+            "from": 0.34,
+            "to": 0.66,
+            "text": "="
+          },
+          {
+            "from": 0.67,
+            "to": 0.99,
+            "text": "="
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Mars",
+      "when": "Not quite the same",
+      "title": "Mars and Ares",
+      "text": "A pair was never quite the same god. Mars, father of Romulus and guardian of the fields as well as god of war, was one of the most honoured gods in Rome, while the Greeks thought Ares brutal and liked him little.",
+      "scene": {
+        "figures": [
+          {
+            "god": "mars",
+            "label": "Mars",
+            "x": 0.3,
+            "greek": false
+          },
+          {
+            "god": "mars",
+            "label": "Ares",
+            "x": 0.7,
+            "greek": true
+          }
+        ],
+        "groups": [
+          {
+            "from": 0.08,
+            "to": 0.48,
+            "text": "Honoured"
+          },
+          {
+            "from": 0.52,
+            "to": 0.92,
+            "text": "Disliked"
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Apollo",
+      "when": "Taken from Greece",
+      "title": "Apollo kept his Greek name",
+      "text": "Apollo, god of light, music and prophecy, is the one great god who kept his Greek name: Rome took him straight from the Greeks. His twin sister Diana, by contrast, was an old Italian goddess of hunting, matched with the Greek Artemis.",
+      "scene": {
+        "figures": [
+          {
+            "god": "apollo",
+            "label": "Apollo",
+            "x": 0.3,
+            "greek": true
+          },
+          {
+            "god": "diana",
+            "label": "Diana",
+            "x": 0.7,
+            "greek": false
+          }
+        ],
+        "notes": [
+          {
+            "text": "Apollo = Apollo",
+            "x": 0.3,
+            "y": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Rome",
+      "when": "Only in Rome",
+      "title": "Gods with no Greek twin",
+      "text": "Some gods were purely Roman: Janus, the two-faced god of doorways and beginnings, who gave his name to January; Quirinus, patron of the citizens, later identified with Romulus; and the Lares, guardian spirits honoured at a shrine in every home.",
+      "scene": {
+        "figures": [
+          {
+            "look": "janus",
+            "label": "Janus",
+            "x": 0.18,
+            "carry": "janus",
+            "halo": true
+          },
+          {
+            "look": "quirinus",
+            "label": "Quirinus",
+            "x": 0.48,
+            "halo": true
+          },
+          {
+            "look": "lar",
+            "label": "Lares",
+            "x": 0.74,
+            "scale": 0.7,
+            "carry": "bowl",
+            "halo": true
+          },
+          {
+            "look": "lar",
+            "label": "",
+            "x": 0.9,
+            "scale": 0.7,
+            "carry": "bowl",
+            "flip": true,
+            "halo": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "East",
+      "when": "From further away",
+      "title": "Foreign gods",
+      "text": "Rome rarely stamped out other peoples' gods; it invited them in. In 206 BC, during the war with Hannibal, it brought the Great Mother, Cybele, from Asia Minor. Isis came from Egypt, and Mithras, a god of Persian origin, became a favourite of soldiers.",
+      "scene": {
+        "figures": [
+          {
+            "look": "cybele",
+            "label": "Cybele (Asia Minor)",
+            "x": 0.18,
+            "halo": true
+          },
+          {
+            "look": "isis",
+            "label": "Isis (Egypt)",
+            "x": 0.5,
+            "halo": true
+          },
+          {
+            "look": "mithras",
+            "label": "Mithras (Persia)",
+            "x": 0.82,
+            "hat": "phrygian",
+            "halo": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Divus",
+      "when": "Men become gods",
+      "title": "Emperors as gods",
+      "text": "Julius Caesar said Venus was his ancestress, and a comet seen after his murder was taken as proof that he had joined the gods. After Augustus, the Senate could vote a dead emperor a god (divus), and honouring him became a test of loyalty.",
+      "scene": {
+        "comet": true,
+        "figures": [
+          {
+            "god": "venus",
+            "label": "Venus",
+            "x": 0.2,
+            "greek": false
+          },
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.5
+          },
+          {
+            "look": "augustus",
+            "label": "Augustus",
+            "x": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "tick": "391",
+      "when": "AD 313–391",
+      "title": "The old gods fall silent",
+      "text": "Constantine granted Christians freedom of worship in 313. In 380, under Theodosius, Christianity became the official religion, and in 391 he ended state support for all other cults and put out the Vestals' sacred fire. Yet the old gods live on in our myths, planets and months.",
+      "scene": {
+        "figures": [
+          {
+            "look": "emperor",
+            "label": "Constantine",
+            "x": 0.2,
+            "carry": "labarum"
+          },
+          {
+            "look": "vestal",
+            "label": "Vestal",
+            "x": 0.5
+          },
+          {
+            "look": "emperor",
+            "label": "Theodosius",
+            "x": 0.8
+          }
+        ]
+      }
+    }
+  ]
+}
