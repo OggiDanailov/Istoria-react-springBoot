@@ -6,6 +6,8 @@ In the mid-fourth century BC, Rome's territory reached south as far as the River
 
 The Samnites spoke Oscan, an Italian language shared with several neighbours. The Campanians who farmed the plain below were descended from Samnite migrants. By now, though, they had their own identity and their own rich cities, chief among them Capua, just north of Naples.
 
+Most of what Roman writers say about the Samnites comes from their enemies. The Italian archaeologist and historian Gianluca Tagliamonte, author of a standard modern history of them, *I Sanniti* (1996), combines those texts with inscriptions in Oscan, coins and the excavations of Samnite sanctuaries and hill forts. The picture that emerges is of a people with their own gods, assemblies and rich craftsmanship, not merely Rome's wild mountain enemy.
+
 In 354 BC, according to the Roman historian Livy (*Titus Livius*) and the Greek historian Diodorus, Rome and the Samnites signed a treaty, but neither records its terms. Modern historians suspect it made the Liris a dividing line, with Rome's sphere to the north and the Samnites' to the south. That line would collapse into three wars, fought between 343 and 290 BC, that decided who would dominate Italy.
 
 ## How the First Samnite War Began (343 BC) {#first-war-outbreak}
@@ -28,11 +30,11 @@ In 341 BC the Samnites asked for peace and the old treaty was renewed. Rome left
 
 ## Can We Trust Livy's First Samnite War? {#doubting-livy}
 
-Modern historians treat Livy's account of the first war cautiously. His Campanian ambassadors give a speech closely modelled on a scene in Thucydides, the Greek historian of the Peloponnesian War, where envoys from Corcyra beg Athens for help. The defiant Samnite assembly is also unlikely to rest on any genuine record.
+Modern historians treat Livy's account of the first war cautiously. His Campanian ambassadors give a speech closely modelled on a scene in Thucydides, the Greek historian of the Peloponnesian War (431–404 BC), the long war between Athens and Sparta, where envoys from Corcyra, today's Corfu, beg Athens for help. The defiant Samnite assembly is also unlikely to rest on any genuine record.
 
-The fiercest debate concerns Capua's surrender. Scholars such as Salmon and Forsythe think it was invented, projected back from Capua's real surrender in 211 BC, when Rome punished it for siding with Carthage, the North African trading power. The tale would clear Rome of treaty-breaking and blame scheming Campanians. Others, such as Cornell and Oakley, accept it, noting that voluntary submission was common diplomacy then.
+The fiercest debate concerns Capua's surrender. Scholars such as the Canadian historian E. T. Salmon, author of the classic *Samnium and the Samnites* (1967), and the American Gary Forsythe think it was invented, projected back from Capua's real surrender in 211 BC, when Rome punished it for siding with Carthage, the North African trading power. The tale would clear Rome of treaty-breaking and blame scheming Campanians. Others, such as Tim Cornell and Stephen Oakley, the British scholar who wrote the most detailed modern commentary on Livy's account of these wars, accept it, noting that voluntary submission was common diplomacy then.
 
-The battles are doubted too. Decius' hilltop rescue closely resembles a famous episode of 258 BC and may be borrowed from it. Some historians once rejected the whole war, since Diodorus never mentions it. Most now accept it: no Roman would invent a story so embarrassing to Rome.
+The battles are doubted too. Decius' hilltop rescue closely resembles a famous episode of 258 BC and may be borrowed from it. Some historians, above all the great 19th-century German scholar Theodor Mommsen, once rejected the whole war, since Diodorus never mentions it. Most now accept it: no Roman would invent a story so embarrassing to Rome.
 
 ## The Great Samnite War Begins (326 BC) {#second-war-outbreak}
 
