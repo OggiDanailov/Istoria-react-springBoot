@@ -90,6 +90,7 @@ Many foods now seen as typically Italian did not exist in Roman Italy. Some came
 | Wheat, barley, spelt and millet, as bread and porridge | Tomatoes, potatoes, maize (corn), chilli and bell peppers, from the Americas |
 | Broad beans, lentils, chickpeas and peas | Most of the beans we eat today (kidney, haricot, pinto and green beans), courgettes (zucchini) and pumpkins, also from the Americas |
 | Cabbage, lettuce, leeks, onions, garlic, asparagus and cucumbers | Aubergines (eggplants) and spinach, brought by Arab traders in the Middle Ages |
+| Rice only as a costly import from the east, used as medicine | Rice as an everyday food: Arabs began growing it in Spain in the Middle Ages, and Italy's rice fields, home of risotto, date from the 15th century |
 | Carrots, but white or purple ones | Orange carrots, bred in the Netherlands around the 17th century |
 | Apples, pears, figs, grapes, plums and pomegranates | Oranges and, for most people, lemons; Romans knew only the citron |
 | Cherries, peaches and apricots, brought from the east | Bananas, pineapples and chocolate |
