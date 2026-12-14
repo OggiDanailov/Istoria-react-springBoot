@@ -1,10 +1,10 @@
-# Society, Law and Daily Life (c. 450 BC-AD 235)
+# Society and Daily Life (c. 450 BC-AD 235)
 
 ## A Pause in the Story {#a-pause}
 
 So far this book has followed kings, consuls and wars. This chapter pauses the story to ask a different question: what was it like to be a Roman? Who counted as a citizen, how did families work, what did the law say, where did people live, how did they earn a living and how did they enjoy themselves?
 
-The answers changed over the centuries, so this chapter looks at the whole period from the Twelve Tables, around 450 BC, to the early 3rd century AD. Most of our detailed evidence for daily life comes from the later part of that period, when Rome was a great empire. Where things were very different in the early Republic, the text says so.
+The answers changed over the centuries, so this chapter looks at the whole period from the Twelve Tables, around 450 BC, to the early 3rd century AD. Most of our detailed evidence for daily life comes from the later part of that period, when Rome was a great empire. Where things were very different in the early Republic, the text says so. How Romans governed themselves, and the law they created, have a chapter of their own, Law and Government, at the start of the Late Republic.
 
 It is also worth remembering whose lives we know best. Most Roman writers were wealthy men, and they wrote about people like themselves. To hear the others, the poor, women, slaves and soldiers, historians turn to archaeology, inscriptions and a few lucky finds, described at the end of this chapter.
 
@@ -39,39 +39,6 @@ Roman society ran on personal ties. A powerful man, the patron (*patronus*), pro
 Every morning, a great man's clients came to his house to greet him, a ritual called the *salutatio*. The more clients filled his hall, the more important he looked. Freed slaves automatically became clients of their former owners, and whole towns and provinces could have a Roman patron in the Senate.
 
 The system had no exact modern equivalent, but it is often compared with the networks of favours and loyalty in modern politics. It helps explain why Roman elections, though open to many citizens, were usually won by the same powerful families.
-
-## How the Republic Worked {#how-rome-was-governed}
-
-The previous chapter ended with a table of the Republic's offices. Seen as a whole, the system rested on three parts, which the Greek historian Polybius, who lived in Rome in the 2nd century BC, admired as a balanced "mixed constitution":
-
-| Part | Who | What it did |
-|---|---|---|
-| The officials (*magistratus*) | consuls, praetors and others, elected for a year | commanded the armies, judged cases, ran the state |
-| The Senate (*senatus*) | about 300, later 600, former officials, for life | advised the officials, managed finances and foreign policy |
-| The people's assemblies (*comitia*) | the adult male citizens | elected the officials, passed laws, decided on war and peace |
-
-In theory the people were sovereign; in practice the rich had the most weight in the assemblies, and the Senate, full of experienced former officials, guided policy. The founders of the United States studied this system closely when they wrote their own constitution with its separate branches of government.
-
-Under the emperors, from 27 BC onward, the offices and the Senate continued, but real power passed to one man. Elections moved from the people to the Senate, and the assemblies faded away.
-
-## Roman Law {#roman-law}
-
-Rome's most lasting gift may be its law. It began with the Twelve Tables of around 450 BC, a short list of rules, and grew over a thousand years into the most detailed legal system of the ancient world.
-
-| When | What happened |
-|---|---|
-| c. 450 BC | The Twelve Tables write down Rome's basic rules |
-| from 367 BC | Each year the praetor publishes an edict saying how he will apply the law; the edicts slowly add new rules |
-| 2nd century BC onward | Legal experts, the jurists (*iuris prudentes*), give opinions and write commentaries |
-| c. AD 160 | The jurist Gaius writes the *Institutes*, a textbook of Roman law that survives today |
-| AD 212 | Caracalla extends citizenship, and with it Roman law, to almost the whole empire |
-| AD 529–534 | The emperor Justinian, ruling from Constantinople, has all of Roman law collected in one great code, later called the *Corpus Iuris Civilis* |
-
-Roman law separated private law, which covered disputes between people such as contracts, property and inheritance, from public law, which concerned the state. Many of its ideas are still with us: that a person is innocent until proven guilty, that a contract binds both sides, and that a judge should weigh evidence rather than trust oaths or omens.
-
-Trials took place in the open, often in the Forum. Speakers known as advocates argued the case, and for a long time they were forbidden to take a fee, though gifts and favours made up for it. The greatest of them, Cicero, the orator and statesman of the 1st century BC, made his name in the courts.
-
-After the fall of the West, Justinian's code was rediscovered in Italy around 1070 and taught at the new University of Bologna. From there it shaped the law of most of continental Europe, through the French Napoleonic Code of 1804, and of Latin America. Lawyers in these countries still speak of the "civil law" tradition, after the *ius civile*, the law of Roman citizens.
 
 ## Life in the City {#city-life}
 

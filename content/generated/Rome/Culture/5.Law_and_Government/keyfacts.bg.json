@@ -1,0 +1,99 @@
+{
+  "people": [
+    {
+      "name": "Полибий",
+      "text": "Гръцки историк, описал „смесеното управление“ на Рим.",
+      "sec": "constitution"
+    },
+    {
+      "name": "Цицерон",
+      "text": "Оратор и държавник; обвинил Верес през 70 г. пр.н.е.; писал за естественото право.",
+      "sec": "courts"
+    },
+    {
+      "name": "Август",
+      "text": "Първият император; управлявал като „първи гражданин“ зад старите длъжности.",
+      "sec": "principate"
+    },
+    {
+      "name": "Гай",
+      "text": "Юрист, написал Институциите около 160 г. сл.н.е., преоткрити през 1816 г.",
+      "sec": "roman-law"
+    },
+    {
+      "name": "Юстиниан",
+      "text": "Император, събрал цялото римско право през 529–534 г. сл.н.е.",
+      "sec": "justinian"
+    }
+  ],
+  "dates": [
+    {
+      "when": "ок. 450 г. пр.н.е.",
+      "text": "Дванадесетте таблици.",
+      "sec": "roman-law"
+    },
+    {
+      "when": "149 г. пр.н.е.",
+      "text": "Създадени са постоянни съдилища.",
+      "sec": "courts"
+    },
+    {
+      "when": "27 г. пр.н.е.",
+      "text": "Август създава Принципата.",
+      "sec": "principate"
+    },
+    {
+      "when": "529–534 г. сл.н.е.",
+      "text": "Кодексът на Юстиниан.",
+      "sec": "justinian"
+    }
+  ],
+  "terms": [
+    {
+      "latin": "mos maiorum",
+      "sec": "constitution",
+      "bulgarian": "обичаят на предците"
+    },
+    {
+      "latin": "cursus honorum",
+      "sec": "constitution",
+      "bulgarian": "стълбата на обществените длъжности"
+    },
+    {
+      "latin": "veto",
+      "sec": "checks-and-balances",
+      "bulgarian": "„забранявам“"
+    },
+    {
+      "latin": "provocatio",
+      "sec": "checks-and-balances",
+      "bulgarian": "обжалване на гражданина пред народа"
+    },
+    {
+      "latin": "toga candida",
+      "sec": "elections",
+      "bulgarian": "избелената тога на кандидата"
+    },
+    {
+      "latin": "ambitus",
+      "sec": "elections",
+      "bulgarian": "предизборен подкуп"
+    },
+    {
+      "latin": "princeps",
+      "sec": "principate",
+      "bulgarian": "„първи гражданин“"
+    },
+    {
+      "latin": "ius civile / ius gentium",
+      "sec": "roman-law",
+      "bulgarian": "правото на гражданите / правото на народите"
+    },
+    {
+      "latin": "quaestiones perpetuae",
+      "sec": "courts",
+      "bulgarian": "постоянни съдилища със заседатели"
+    }
+  ],
+  "description": "Key facts for Law and Government (c. 509 BC-AD 534): written by hand from the chapter text. Every entry links to the section that explains it."
+}

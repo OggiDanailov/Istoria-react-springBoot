@@ -1,0 +1,145 @@
+{
+  "batchName": "Law and Government (c. 509 BC-AD 534) - medium_batch1",
+  "chapterName": "Law and Government (c. 509 BC-AD 534)",
+  "difficulty": 2,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "What was the mos maiorum?",
+      "options": [
+        "The custom of the ancestors, guiding the Republic",
+        "A written constitution",
+        "The army's oath",
+        "A temple of Jupiter"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#constitution",
+      "explanation": "The Republic ran on laws, precedents and custom, not one written text.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What was provocatio?",
+      "options": [
+        "A religious festival",
+        "A tax",
+        "A citizen's appeal to the people against a magistrate's sentence",
+        "A declaration of war"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#checks-and-balances",
+      "explanation": "It protected citizens from death or flogging without appeal.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What was collegiality?",
+      "options": [
+        "Senators lived together",
+        "Voting by groups",
+        "Officials studied in colleges",
+        "Every office was shared by two or more people"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#checks-and-balances",
+      "explanation": "Two consuls, several praetors and ten tribunes could check each other.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does the election handbook said to be by Quintus Cicero advise?",
+      "options": [
+        "Promise everything, flatter everyone and remind voters of rivals' scandals",
+        "Wear black",
+        "Never speak to voters",
+        "Refuse all gifts"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#elections",
+      "explanation": "Historians debate who really wrote it.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Why, according to most historians, did the Republic break down?",
+      "options": [
+        "A plague killed the Senate",
+        "Foreign invaders destroyed it",
+        "Its institutions could not cope with men commanding huge armies and provinces",
+        "The people voted to abolish it"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#breakdown",
+      "explanation": "A system built for a small city-state struggled to govern an empire.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What is the Dominate?",
+      "options": [
+        "A law code",
+        "The first Republic",
+        "The era from Diocletian when the emperor ruled openly as absolute monarch",
+        "The rule of the Senate"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#principate",
+      "explanation": "It began in the late 3rd century AD.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What was the ius gentium?",
+      "options": [
+        "Military law",
+        "The \"law of nations\", rules Romans believed all peoples shared",
+        "The law of Roman citizens only",
+        "Religious law"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#roman-law",
+      "explanation": "Romans applied it in dealings with foreigners.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Which idea of Cicero later shaped the concept of human rights?",
+      "options": [
+        "A natural law above the laws of any one state",
+        "Voting by groups",
+        "Rule by a single king",
+        "Free grain for all"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#roman-law",
+      "explanation": "He spoke of a law built into the nature of humanity.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

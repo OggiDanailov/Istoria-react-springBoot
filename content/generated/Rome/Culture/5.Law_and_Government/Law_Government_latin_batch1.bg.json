@@ -1,0 +1,111 @@
+{
+  "batchName": "Law and Government (c. 509 BC-AD 534) - latin_batch1",
+  "chapterName": "Law and Government (c. 509 BC-AD 534)",
+  "difficulty": 2,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "Какво означава cursus honorum?",
+      "options": [
+        "Надбягването на конете",
+        "Пътят на почестите",
+        "Домът на Сената",
+        "Пътят към Рим"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#constitution",
+      "explanation": "Стълбата на длъжностите от квестор до консул.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво означава magistratus?",
+      "options": [
+        "Войник",
+        "Избрано длъжностно лице",
+        "Учител",
+        "Само съдия"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#constitution",
+      "explanation": "Магистратите управлявали държавата.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво означава princeps?",
+      "options": [
+        "Първи гражданин",
+        "Цар на царете",
+        "Жрец",
+        "Командир"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#principate",
+      "explanation": "Скромната титла на Август прикривала истинската му власт.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво била toga candida?",
+      "options": [
+        "Пурпурната тога на царя",
+        "Войнишко наметало",
+        "Избелената тога на кандидата",
+        "Траурна тога"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#elections",
+      "explanation": "От нея идва думата „кандидат“.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво означава iuris prudentes?",
+      "options": [
+        "Бирници",
+        "Жреци на Юпитер",
+        "Познавачи на правото – юристите",
+        "Съдии на игрите"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#roman-law",
+      "explanation": "Юристите давали мнения и пишели коментари.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кои били honestiores?",
+      "options": [
+        "Честните търговци",
+        "Робите",
+        "Жреците",
+        "„По-почтените“, които получавали по-леки наказания"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#courts",
+      "explanation": "„По-скромните“ (humiliores) понасяли по-сурови наказания.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

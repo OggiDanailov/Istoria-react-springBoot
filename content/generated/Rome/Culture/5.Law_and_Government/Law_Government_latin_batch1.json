@@ -1,0 +1,111 @@
+{
+  "batchName": "Law and Government (c. 509 BC-AD 534) - latin_batch1",
+  "chapterName": "Law and Government (c. 509 BC-AD 534)",
+  "difficulty": 2,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "What does cursus honorum mean?",
+      "options": [
+        "The race of horses",
+        "The course of honours",
+        "The house of the Senate",
+        "The road to Rome"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#constitution",
+      "explanation": "The ladder of offices from quaestor to consul.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does magistratus mean?",
+      "options": [
+        "A soldier",
+        "An elected official",
+        "A teacher",
+        "A judge only"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#constitution",
+      "explanation": "The magistrates ran the state.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does princeps mean?",
+      "options": [
+        "First citizen",
+        "King of kings",
+        "Priest",
+        "Commander"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#principate",
+      "explanation": "Augustus's modest title hid his real power.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What was the toga candida?",
+      "options": [
+        "The purple toga of a king",
+        "A soldier's cloak",
+        "The whitened toga of an office-seeker",
+        "A mourning toga"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#elections",
+      "explanation": "From it comes the word \"candidate\".",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does iuris prudentes mean?",
+      "options": [
+        "Tax collectors",
+        "Priests of Jupiter",
+        "Experts in law: the jurists",
+        "Judges of games"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#roman-law",
+      "explanation": "The jurists gave opinions and wrote commentaries.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Who were the honestiores?",
+      "options": [
+        "Honest merchants",
+        "Slaves",
+        "Priests",
+        "The \"more honourable\", who got milder punishments"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#courts",
+      "explanation": "The \"more humble\" (humiliores) faced harsher punishments.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "chapterName": "Society, Law and Daily Life (c. 450 BC-AD 235)",
+  "chapterName": "Society and Daily Life (c. 450 BC-AD 235)",
   "model": "written by hand",
   "briefing": {
     "title": "Rome, from the inside",
@@ -14,43 +14,11 @@
       "blurb": "From the Twelve Tables to Justinian.",
       "events": [
         {
-          "label": "The Twelve Tables are written",
-          "when": "c. 450 BC",
-          "year": -450,
-          "fact": "Rome's basic rules were written down for all to see.",
-          "sectionId": "roman-law",
-          "reviewFlags": []
-        },
-        {
-          "label": "The praetor begins issuing edicts",
-          "when": "from 367 BC",
-          "year": -367,
-          "fact": "Each year the praetor said how he would apply the law, slowly adding new rules.",
-          "sectionId": "roman-law",
-          "reviewFlags": []
-        },
-        {
-          "label": "Gaius writes his Institutes",
-          "when": "c. AD 160",
-          "year": 160,
-          "fact": "A textbook of Roman law that survives to this day.",
-          "sectionId": "roman-law",
-          "reviewFlags": []
-        },
-        {
           "label": "Caracalla gives citizenship to almost all",
           "when": "AD 212",
           "year": 212,
           "fact": "Almost every free person in the empire became a Roman citizen.",
           "sectionId": "who-was-who",
-          "reviewFlags": []
-        },
-        {
-          "label": "Justinian's great law code",
-          "when": "AD 529–534",
-          "year": 530,
-          "fact": "All of Roman law was collected in one code, later the basis of European civil law.",
-          "sectionId": "roman-law",
           "reviewFlags": []
         }
       ]
@@ -196,12 +164,6 @@
       "blurb": "Match each Roman idea to its echo in today's world.",
       "pairs": [
         {
-          "name": "Ius civile",
-          "match": "The \"civil law\" of continental Europe and Latin America",
-          "sectionId": "roman-law",
-          "reviewFlags": []
-        },
-        {
           "name": "Panem et circenses",
           "match": "Keeping people quiet with handouts and entertainment",
           "sectionId": "games-and-leisure",
@@ -211,12 +173,6 @@
           "name": "The four racing teams",
           "match": "Passionate fans, like modern football clubs",
           "sectionId": "games-and-leisure",
-          "reviewFlags": []
-        },
-        {
-          "name": "The mixed constitution",
-          "match": "Separate branches of government in the US constitution",
-          "sectionId": "how-rome-was-governed",
           "reviewFlags": []
         },
         {
@@ -444,23 +400,6 @@
           ],
           "sectionId": "how-we-know",
           "reviewFlags": []
-        },
-        {
-          "name": "Cicero",
-          "options": [
-            "Cicero",
-            "Juvenal",
-            "Polybius",
-            "Justinian"
-          ],
-          "clues": [
-            "I lived in the 1st century BC.",
-            "I was a statesman and an orator.",
-            "Advocates like me were not supposed to take a fee.",
-            "I made my name in the courts of Rome."
-          ],
-          "sectionId": "roman-law",
-          "reviewFlags": []
         }
       ]
     },
@@ -468,40 +407,6 @@
       "name": "Law and Learning",
       "blurb": "Lawmakers and scholars, ancient and modern.",
       "people": [
-        {
-          "name": "Gaius",
-          "options": [
-            "Gaius",
-            "Justinian",
-            "Caracalla",
-            "William Harris"
-          ],
-          "clues": [
-            "I lived in the 2nd century AD.",
-            "I was a jurist, an expert in law.",
-            "My book still survives today.",
-            "Around AD 160 I wrote the Institutes, a textbook of Roman law."
-          ],
-          "sectionId": "roman-law",
-          "reviewFlags": []
-        },
-        {
-          "name": "Justinian",
-          "options": [
-            "Justinian",
-            "Caracalla",
-            "Augustus",
-            "Gaius"
-          ],
-          "clues": [
-            "I ruled from Constantinople.",
-            "I lived long after the fall of the West.",
-            "My lawyers worked from AD 529 to 534.",
-            "I had all of Roman law collected in one great code."
-          ],
-          "sectionId": "roman-law",
-          "reviewFlags": []
-        },
         {
           "name": "Caracalla",
           "options": [
@@ -588,26 +493,6 @@
       "why": "A fort near Hadrian's Wall where hundreds of wooden writing tablets were found.",
       "sectionId": "how-we-know",
       "coordinates": "Wikipedia: Vindolanda",
-      "reviewFlags": []
-    },
-    {
-      "name": "Constantinople",
-      "wikipediaTitle": "Constantinople",
-      "lat": 41.0082,
-      "lon": 28.9784,
-      "why": "From here Justinian had all of Roman law collected in AD 529–534.",
-      "sectionId": "roman-law",
-      "coordinates": "Wikipedia: Constantinople",
-      "reviewFlags": []
-    },
-    {
-      "name": "Bologna",
-      "wikipediaTitle": "Bologna",
-      "lat": 44.4949,
-      "lon": 11.3426,
-      "why": "Where Justinian's code was taught again from the late 11th century.",
-      "sectionId": "roman-law",
-      "coordinates": "Wikipedia: Bologna",
       "reviewFlags": []
     }
   ]

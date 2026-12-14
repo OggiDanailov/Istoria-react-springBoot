@@ -1,0 +1,564 @@
+{
+  "chapterName": "Law and Government (c. 509 BC-AD 534)",
+  "model": "written by hand",
+  "briefing": {
+    "title": "How Rome was governed",
+    "paragraphs": [
+      "Before the Republic's last century, see how it worked: offices, checks and balances, elections, courts, and the law that outlived Rome.",
+      "There is no battle here: pass the test to open the next chapter."
+    ]
+  },
+  "timelines": [
+    {
+      "name": "Roman Law",
+      "blurb": "From the Twelve Tables to Justinian.",
+      "events": [
+        {
+          "label": "The Twelve Tables are written",
+          "when": "c. 450 BC",
+          "year": -450,
+          "fact": "Rome's basic rules were written down.",
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        },
+        {
+          "label": "Permanent jury courts are set up",
+          "when": "149 BC",
+          "year": -149,
+          "fact": "Each court tried a particular crime, such as extortion.",
+          "sectionId": "courts",
+          "reviewFlags": []
+        },
+        {
+          "label": "Cicero prosecutes Verres",
+          "when": "70 BC",
+          "year": -70,
+          "fact": "A governor of Sicily who had plundered his province.",
+          "sectionId": "courts",
+          "reviewFlags": []
+        },
+        {
+          "label": "Gaius writes his Institutes",
+          "when": "c. AD 160",
+          "year": 160,
+          "fact": "A textbook of Roman law that survives today.",
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        },
+        {
+          "label": "Citizenship for almost all free people",
+          "when": "AD 212",
+          "year": 212,
+          "fact": "Caracalla extended citizenship, and Roman law, across the empire.",
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        },
+        {
+          "label": "Justinian's code is completed",
+          "when": "AD 529–534",
+          "year": 530,
+          "fact": "All of Roman law collected in one great work.",
+          "sectionId": "justinian",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "From Republic to Emperors",
+      "blurb": "How government changed.",
+      "events": [
+        {
+          "label": "The Republic begins",
+          "when": "509 BC",
+          "year": -509,
+          "fact": "Two consuls replace the king.",
+          "sectionId": "constitution",
+          "reviewFlags": []
+        },
+        {
+          "label": "Augustus founds the Principate",
+          "when": "27 BC",
+          "year": -27,
+          "fact": "He keeps the old offices but holds the real power.",
+          "sectionId": "principate",
+          "reviewFlags": []
+        },
+        {
+          "label": "Diocletian rules as an absolute monarch",
+          "when": "from AD 284",
+          "year": 284,
+          "fact": "Historians call this era the Dominate.",
+          "sectionId": "principate",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Law After Rome",
+      "blurb": "Roman law's second life.",
+      "events": [
+        {
+          "label": "The Digest is studied at Bologna",
+          "when": "late 11th century",
+          "year": 1088,
+          "fact": "Irnerius makes it the basis of legal education.",
+          "sectionId": "justinian",
+          "reviewFlags": []
+        },
+        {
+          "label": "The Napoleonic Code",
+          "when": "1804",
+          "year": 1804,
+          "fact": "French law shaped by Roman law.",
+          "sectionId": "justinian",
+          "reviewFlags": []
+        },
+        {
+          "label": "Gaius's Institutes are rediscovered",
+          "when": "1816",
+          "year": 1816,
+          "fact": "Found in Verona under a later text on reused parchment.",
+          "sectionId": "how-we-know",
+          "reviewFlags": []
+        },
+        {
+          "label": "The German Civil Code",
+          "when": "1900",
+          "year": 1900,
+          "fact": "Another great code built on Roman law.",
+          "sectionId": "justinian",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "name": "The Ladder of Offices",
+      "blurb": "Match each office to its job.",
+      "pairs": [
+        {
+          "name": "Quaestor",
+          "match": "Public money and army pay",
+          "sectionId": "constitution",
+          "reviewFlags": []
+        },
+        {
+          "name": "Aedile",
+          "match": "Streets, markets and public games",
+          "sectionId": "constitution",
+          "reviewFlags": []
+        },
+        {
+          "name": "Praetor",
+          "match": "Justice; could command an army",
+          "sectionId": "constitution",
+          "reviewFlags": []
+        },
+        {
+          "name": "Consul",
+          "match": "Head of state commanding the armies",
+          "sectionId": "constitution",
+          "reviewFlags": []
+        },
+        {
+          "name": "Censor",
+          "match": "The census and the list of senators",
+          "sectionId": "constitution",
+          "reviewFlags": []
+        },
+        {
+          "name": "Tribune of the plebs",
+          "match": "Protected ordinary citizens",
+          "sectionId": "constitution",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Words We Kept",
+      "blurb": "Match each Latin word to its meaning.",
+      "pairs": [
+        {
+          "name": "veto",
+          "match": "\"I forbid\"",
+          "sectionId": "checks-and-balances",
+          "reviewFlags": []
+        },
+        {
+          "name": "toga candida",
+          "match": "The whitened toga, origin of \"candidate\"",
+          "sectionId": "elections",
+          "reviewFlags": []
+        },
+        {
+          "name": "alibi",
+          "match": "\"Elsewhere\"",
+          "sectionId": "justinian",
+          "reviewFlags": []
+        },
+        {
+          "name": "princeps",
+          "match": "\"First citizen\", the title Augustus used",
+          "sectionId": "principate",
+          "reviewFlags": []
+        },
+        {
+          "name": "ius gentium",
+          "match": "The \"law of nations\", shared by all peoples",
+          "sectionId": "roman-law",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Justinian's Code",
+      "blurb": "Match each part to what it held.",
+      "pairs": [
+        {
+          "name": "Code",
+          "match": "Imperial laws",
+          "sectionId": "justinian",
+          "reviewFlags": []
+        },
+        {
+          "name": "Digest",
+          "match": "The jurists' writings",
+          "sectionId": "justinian",
+          "reviewFlags": []
+        },
+        {
+          "name": "Institutes",
+          "match": "A textbook for students",
+          "sectionId": "justinian",
+          "reviewFlags": []
+        },
+        {
+          "name": "Novels",
+          "match": "Justinian's new laws",
+          "sectionId": "justinian",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "trueFalseDecks": [
+    {
+      "name": "How the Republic Worked",
+      "blurb": "Offices, checks and elections.",
+      "cards": [
+        {
+          "claim": "The Republic had one written constitution.",
+          "answer": false,
+          "why": "It ran on laws, precedents and the custom of the ancestors.",
+          "sectionId": "constitution",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Every major office was shared by at least two people.",
+          "answer": true,
+          "why": "This was called collegiality.",
+          "sectionId": "checks-and-balances",
+          "reviewFlags": []
+        },
+        {
+          "claim": "A dictator could rule for as long as he wished.",
+          "answer": false,
+          "why": "A dictator ruled for at most six months.",
+          "sectionId": "checks-and-balances",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The word \"candidate\" comes from the whitened toga of Roman office-seekers.",
+          "answer": true,
+          "why": "It was called the toga candida.",
+          "sectionId": "elections",
+          "reviewFlags": []
+        },
+        {
+          "claim": "In the assemblies, every citizen's vote counted equally.",
+          "answer": false,
+          "why": "Voting was by groups, so the rich counted for more.",
+          "sectionId": "elections",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Augustus abolished the Senate.",
+          "answer": false,
+          "why": "He kept the Senate and the old offices but held the real power.",
+          "sectionId": "principate",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Law and Courts",
+      "blurb": "From Cicero to Justinian.",
+      "cards": [
+        {
+          "claim": "Roman advocates were for a long time forbidden to take a fee.",
+          "answer": true,
+          "why": "Gifts and favours made up for it.",
+          "sectionId": "courts",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Roman justice treated all free people equally.",
+          "answer": false,
+          "why": "From the 2nd century AD the \"more humble\" faced harsher punishments.",
+          "sectionId": "courts",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The apostle Paul appealed to Caesar as a Roman citizen.",
+          "answer": true,
+          "why": "He was sent to Rome for trial.",
+          "sectionId": "courts",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Roman law shaped the legal systems of most of continental Europe.",
+          "answer": true,
+          "why": "This is the \"civil law\" tradition.",
+          "sectionId": "justinian",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Gaius's Institutes have always been known in full.",
+          "answer": false,
+          "why": "They were rediscovered only in 1816, in Verona.",
+          "sectionId": "how-we-know",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "oddOneOut": [
+    {
+      "items": [
+        "Quaestor",
+        "Praetor",
+        "Consul",
+        "Druid"
+      ],
+      "oddIndex": 3,
+      "why": "Three were Roman offices; druids were Celtic priests.",
+      "sectionId": "constitution",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Collegiality",
+        "Annual terms",
+        "The veto",
+        "Life kingship"
+      ],
+      "oddIndex": 3,
+      "why": "Three were the Republic's checks on power; life kingship was what they were meant to prevent.",
+      "sectionId": "checks-and-balances",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Code",
+        "Digest",
+        "Institutes",
+        "Twelve Tables"
+      ],
+      "oddIndex": 3,
+      "why": "Three are parts of Justinian's code; the Twelve Tables came a thousand years earlier.",
+      "sectionId": "justinian",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Gaius",
+        "Papinian",
+        "Ulpian",
+        "Verres"
+      ],
+      "oddIndex": 3,
+      "why": "Three were great jurists; Verres was a corrupt governor Cicero prosecuted.",
+      "sectionId": "roman-law",
+      "reviewFlags": []
+    }
+  ],
+  "whoAmI": [
+    {
+      "name": "Voices of the Law",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Cicero",
+          "options": [
+            "Cicero",
+            "Verres",
+            "Gaius",
+            "Polybius"
+          ],
+          "clues": [
+            "I lived in the 1st century BC.",
+            "I was an orator and a statesman.",
+            "I spoke of a natural law above the laws of any state.",
+            "In 70 BC I prosecuted Verres, governor of Sicily."
+          ],
+          "sectionId": "courts",
+          "reviewFlags": []
+        },
+        {
+          "name": "Gaius",
+          "options": [
+            "Gaius",
+            "Justinian",
+            "Ulpian",
+            "Irnerius"
+          ],
+          "clues": [
+            "I was a jurist in the 2nd century AD.",
+            "I wrote a textbook of Roman law.",
+            "My book was lost for centuries under another text.",
+            "It was rediscovered in Verona in 1816."
+          ],
+          "sectionId": "how-we-know",
+          "reviewFlags": []
+        },
+        {
+          "name": "Justinian",
+          "options": [
+            "Justinian",
+            "Augustus",
+            "Caracalla",
+            "Diocletian"
+          ],
+          "clues": [
+            "I ruled from Constantinople.",
+            "I lived after the fall of the West.",
+            "My lawyers produced the Code, the Digest and the Institutes.",
+            "I had all of Roman law collected in AD 529–534."
+          ],
+          "sectionId": "justinian",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Rulers and Observers",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Polybius",
+          "options": [
+            "Polybius",
+            "Cicero",
+            "Livy",
+            "Madison"
+          ],
+          "clues": [
+            "I was a Greek who lived in Rome.",
+            "I wrote in the 2nd century BC.",
+            "I explained why Rome had grown so strong.",
+            "I called its government a balanced \"mixed constitution\"."
+          ],
+          "sectionId": "constitution",
+          "reviewFlags": []
+        },
+        {
+          "name": "Augustus",
+          "options": [
+            "Augustus",
+            "Diocletian",
+            "Justinian",
+            "Cicero"
+          ],
+          "clues": [
+            "I was Rome's first emperor.",
+            "I kept the Senate and the consuls.",
+            "Historians call my system the Principate.",
+            "I called myself simply \"first citizen\", princeps."
+          ],
+          "sectionId": "principate",
+          "reviewFlags": []
+        },
+        {
+          "name": "Paul",
+          "options": [
+            "Paul",
+            "Verres",
+            "Cicero",
+            "Gaius"
+          ],
+          "clues": [
+            "I was arrested in Judaea.",
+            "I was a Roman citizen.",
+            "I was sent to Rome for trial.",
+            "I declared: \"I appeal to Caesar\"."
+          ],
+          "sectionId": "courts",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Rome",
+      "wikipediaTitle": "Rome",
+      "lat": 41.893,
+      "lon": 12.483,
+      "why": "Where the Senate met and trials were held in the Forum.",
+      "sectionId": "courts",
+      "coordinates": "Wikipedia: Rome",
+      "reviewFlags": []
+    },
+    {
+      "name": "Constantinople",
+      "wikipediaTitle": "Constantinople",
+      "lat": 41.008,
+      "lon": 28.978,
+      "why": "From here Justinian had Roman law collected.",
+      "sectionId": "justinian",
+      "coordinates": "Wikipedia: Constantinople",
+      "reviewFlags": []
+    },
+    {
+      "name": "Bologna",
+      "wikipediaTitle": "Bologna",
+      "lat": 44.495,
+      "lon": 11.343,
+      "why": "Its university revived the study of Justinian's Digest.",
+      "sectionId": "justinian",
+      "coordinates": "Wikipedia: Bologna",
+      "reviewFlags": []
+    },
+    {
+      "name": "Verona",
+      "wikipediaTitle": "Verona",
+      "lat": 45.438,
+      "lon": 10.993,
+      "why": "Where Gaius's Institutes were rediscovered in 1816.",
+      "sectionId": "how-we-know",
+      "coordinates": "Wikipedia: Verona",
+      "reviewFlags": []
+    },
+    {
+      "name": "Pompeii",
+      "wikipediaTitle": "Pompeii",
+      "lat": 40.75,
+      "lon": 14.487,
+      "why": "Hundreds of election slogans survive on its walls.",
+      "sectionId": "elections",
+      "coordinates": "Wikipedia: Pompeii",
+      "reviewFlags": []
+    },
+    {
+      "name": "Sicily",
+      "wikipediaTitle": "Sicily",
+      "lat": 37.6,
+      "lon": 14.0,
+      "why": "The province plundered by Verres, whom Cicero prosecuted.",
+      "sectionId": "courts",
+      "coordinates": "Wikipedia: Sicily",
+      "reviewFlags": []
+    }
+  ]
+}

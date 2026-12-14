@@ -1,0 +1,128 @@
+{
+  "batchName": "Law and Government (c. 509 BC-AD 534) - medium_batch2",
+  "chapterName": "Law and Government (c. 509 BC-AD 534)",
+  "difficulty": 2,
+  "batchOrder": 2,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "What were the quaestiones perpetuae?",
+      "options": [
+        "Questions in the Senate",
+        "Temples of justice",
+        "Tax offices",
+        "Permanent jury courts, from 149 BC"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#courts",
+      "explanation": "Each court tried a particular crime, such as extortion or bribery.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "How did Roman law treat the honestiores and humiliores from the 2nd century AD?",
+      "options": [
+        "Only honestiores could be tried",
+        "Both were treated equally",
+        "The humiliores were exempt from law",
+        "The \"more humble\" faced harsher punishments"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#courts",
+      "explanation": "Justice was not equal for all free people.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does \"I appeal to Caesar\" show about Roman citizenship?",
+      "options": [
+        "A citizen had the right to a proper trial, even far from Rome",
+        "Only Caesar could be judged",
+        "Citizens paid no taxes",
+        "Citizens could command armies"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#courts",
+      "explanation": "The apostle Paul used this right and was sent to Rome.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What were the four parts of Justinian's code?",
+      "options": [
+        "Code, Digest, Institutes and Novels",
+        "Twelve Tables, Edict, Gospel and Annals",
+        "Senate, Consuls, Tribunes and People",
+        "Iliad, Odyssey, Aeneid and Annals"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#justinian",
+      "explanation": "Together they were later called the Corpus Iuris Civilis.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "How did Roman law return to western Europe?",
+      "options": [
+        "A manuscript of the Digest was rediscovered and taught at Bologna",
+        "Charlemagne copied it",
+        "It never left",
+        "The Pope wrote it again"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#justinian",
+      "explanation": "Teachers like Irnerius made it the basis of legal education.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Where and when were Gaius's Institutes rediscovered?",
+      "options": [
+        "In Rome, in 1500",
+        "In Egypt, in 1900",
+        "In Pompeii, in 1748",
+        "In Verona, in 1816"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#how-we-know",
+      "explanation": "They were hidden under a later text on reused parchment.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Which sources show Roman politics \"from the inside\"?",
+      "options": [
+        "Egyptian papyri only",
+        "Celtic coins",
+        "Cicero's speeches and letters",
+        "The Twelve Tables"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#how-we-know",
+      "explanation": "Polybius and Livy also describe how the Republic worked.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

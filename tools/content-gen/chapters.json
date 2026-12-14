@@ -160,11 +160,10 @@
     {
       "id": "society-and-daily-life",
       "folder": "Rome/Culture/3.Society_Law_and_Daily_Life",
-      "chapterName": "Society, Law and Daily Life (c. 450 BC-AD 235)",
+      "chapterName": "Society and Daily Life (c. 450 BC-AD 235)",
       "period": "c. 450 BC-AD 235",
       "sources": [
         "Social class in ancient Rome",
-        "Roman law",
         "Roman citizenship",
         "Pater familias",
         "Patronage in ancient Rome",
@@ -430,6 +429,31 @@
         "level": "land",
         "intro": "Run Tiberius Gracchus’s land commission for eight seasons: reclaim land from the rich, pay to equip it and settle landless families, before the Senate’s anger boils over."
       }
+    },
+    {
+      "id": "law-and-government",
+      "folder": "Rome/Culture/5.Law_and_Government",
+      "chapterName": "Law and Government (c. 509 BC-AD 534)",
+      "period": "c. 509 BC-AD 534",
+      "sources": [
+        "Constitution of the Roman Republic",
+        "Cursus honorum",
+        "Elections in the Roman Republic",
+        "Principate",
+        "Roman law",
+        "Corpus Juris Civilis"
+      ],
+      "counts": {
+        "easy": 20,
+        "medium": 15,
+        "hard": 8
+      },
+      "short": "Law and Government",
+      "era": "late-republic",
+      "mapArea": "wide",
+      "maxNames": 8,
+      "locked": true,
+      "written": "by hand"
     },
     {
       "id": "marius",

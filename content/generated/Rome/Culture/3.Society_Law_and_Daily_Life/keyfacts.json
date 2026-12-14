@@ -2,29 +2,9 @@
   "description": "Key facts for the Society, Law and Daily Life chapter: written by hand from the chapter text. Every entry links to the section that explains it.",
   "people": [
     {
-      "name": "Polybius",
-      "text": "Greek historian in Rome who praised the Republic's balanced 'mixed constitution'.",
-      "sec": "how-rome-was-governed"
-    },
-    {
-      "name": "Cicero",
-      "text": "Orator and statesman of the 1st century BC who made his name in the courts.",
-      "sec": "roman-law"
-    },
-    {
-      "name": "Gaius",
-      "text": "Jurist who wrote the Institutes, a textbook of Roman law, around AD 160.",
-      "sec": "roman-law"
-    },
-    {
       "name": "Caracalla",
       "text": "Emperor who gave citizenship to almost every free person in the empire in AD 212.",
       "sec": "who-was-who"
-    },
-    {
-      "name": "Justinian",
-      "text": "Emperor in Constantinople who had all of Roman law collected in AD 529–534.",
-      "sec": "roman-law"
     },
     {
       "name": "Juvenal",
@@ -43,11 +23,6 @@
     }
   ],
   "dates": [
-    {
-      "when": "c. 450 BC",
-      "text": "The Twelve Tables write down Rome's basic rules.",
-      "sec": "roman-law"
-    },
     {
       "when": "312 BC",
       "text": "The first aqueduct, the Aqua Appia.",
@@ -72,11 +47,6 @@
       "when": "AD 212",
       "text": "Caracalla gives citizenship to almost all free people.",
       "sec": "who-was-who"
-    },
-    {
-      "when": "AD 529–534",
-      "text": "Justinian's code collects all of Roman law.",
-      "sec": "roman-law"
     }
   ],
   "terms": [
@@ -114,11 +84,6 @@
       "latin": "salutatio",
       "english": "the clients' morning greeting at their patron's house",
       "sec": "patrons-and-clients"
-    },
-    {
-      "latin": "ius civile",
-      "english": "the law of Roman citizens; origin of \"civil law\"",
-      "sec": "roman-law"
     },
     {
       "latin": "domus / insula",
