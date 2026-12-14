@@ -1,0 +1,79 @@
+{
+  "people": [
+    {
+      "name": "Arminius",
+      "text": "Вождът на херуските, унищожил три легиона през 9 г. сл.н.е.",
+      "sec": "germanic-peoples"
+    },
+    {
+      "name": "Тацит",
+      "text": "Римски историк, написал „Германия“ през 98 г. сл.н.е.",
+      "sec": "germanic-peoples"
+    },
+    {
+      "name": "Шапур I",
+      "text": "Сасанидски цар, пленил император Валериан през 260 г. сл.н.е.",
+      "sec": "parthia-and-persia"
+    },
+    {
+      "name": "Децебал",
+      "text": "Дакийски цар, победен от Траян.",
+      "sec": "dacians"
+    },
+    {
+      "name": "Зенобия",
+      "text": "Царица на Палмира, управлявала за кратко голяма част от римския Изток.",
+      "sec": "africa-arabia"
+    },
+    {
+      "name": "Атила",
+      "text": "Цар на хуните; империята му рухнала след смъртта му през 453 г.",
+      "sec": "steppe"
+    }
+  ],
+  "dates": [
+    {
+      "when": "9 г. сл.н.е.",
+      "text": "Тевтобургската гора.",
+      "sec": "germanic-peoples"
+    },
+    {
+      "when": "106 г. сл.н.е.",
+      "text": "Траян завладява Дакия и присъединява Набатейското царство.",
+      "sec": "dacians"
+    },
+    {
+      "when": "224 г. сл.н.е.",
+      "text": "Сасанидите заменят партите.",
+      "sec": "parthia-and-persia"
+    },
+    {
+      "when": "ок. 370 г. сл.н.е.",
+      "text": "Хуните пристигат в Европа.",
+      "sec": "steppe"
+    }
+  ],
+  "terms": [
+    {
+      "latin": "Germania",
+      "sec": "germanic-peoples",
+      "bulgarian": "книгата на Тацит за германите; също земята източно от Рейн"
+    },
+    {
+      "latin": "Hibernia",
+      "sec": "britain",
+      "bulgarian": "Ирландия"
+    },
+    {
+      "latin": "limes",
+      "sec": "frontiers",
+      "bulgarian": "укрепената граница на империята"
+    },
+    {
+      "latin": "Daqin",
+      "sec": "india-china",
+      "bulgarian": "китайското име на Римската империя"
+    }
+  ],
+  "description": "Key facts for Rome's Neighbours II: The Empire's World (c. 27 BC-AD 476): written by hand from the chapter text. Every entry links to the section that explains it."
+}

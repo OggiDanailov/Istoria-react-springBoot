@@ -1,0 +1,560 @@
+{
+  "chapterName": "Rome's Neighbours II: The Empire's World (c. 27 BC-AD 476)",
+  "model": "written by hand",
+  "briefing": {
+    "title": "Beyond the frontiers",
+    "paragraphs": [
+      "Before the emperors, meet the empire's neighbours: Germanic peoples, Parthians and Persians, Dacians, Britons, the kingdoms of Africa and Arabia, the steppe horsemen, and distant India and China.",
+      "There is no battle here: pass the test to open the next chapter."
+    ]
+  },
+  "timelines": [
+    {
+      "name": "Enemies and Rivals",
+      "blurb": "Wars on the frontiers.",
+      "events": [
+        {
+          "label": "Parthians destroy a Roman army at Carrhae",
+          "when": "53 BC",
+          "year": -53,
+          "fact": "Armoured horsemen and mounted archers defeated Crassus.",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "label": "Teutoburg Forest",
+          "when": "AD 9",
+          "year": 9,
+          "fact": "Arminius destroyed three Roman legions.",
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "label": "Claudius invades Britain",
+          "when": "AD 43",
+          "year": 43,
+          "fact": "The south and centre became a Roman province.",
+          "sectionId": "britain",
+          "reviewFlags": []
+        },
+        {
+          "label": "Trajan conquers Dacia",
+          "when": "AD 106",
+          "year": 106,
+          "fact": "Its gold paid for building in Rome; Trajan's Column tells the story.",
+          "sectionId": "dacians",
+          "reviewFlags": []
+        },
+        {
+          "label": "Hadrian's Wall is begun",
+          "when": "c. AD 122",
+          "year": 122,
+          "fact": "117 km across northern England.",
+          "sectionId": "britain",
+          "reviewFlags": []
+        },
+        {
+          "label": "Shapur I captures the emperor Valerian",
+          "when": "AD 260",
+          "year": 260,
+          "fact": "The only emperor ever taken prisoner by a foreign enemy.",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "New Powers",
+      "blurb": "Who rose beyond the frontiers.",
+      "events": [
+        {
+          "label": "Peace between Augustus and Kush",
+          "when": "c. 20 BC",
+          "year": -20,
+          "fact": "After a border war on the Nile.",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "label": "Tacitus writes the Germania",
+          "when": "AD 98",
+          "year": 98,
+          "fact": "A portrait of the Germans and a lesson for Rome.",
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "label": "A Roman embassy reaches Han China (Chinese record)",
+          "when": "AD 166",
+          "year": 166,
+          "fact": "Said to come from \"Andun\", probably Marcus Aurelius.",
+          "sectionId": "india-china",
+          "reviewFlags": []
+        },
+        {
+          "label": "The Sasanians overthrow the Parthians",
+          "when": "AD 224",
+          "year": 224,
+          "fact": "Ardashir founds a new Persian empire.",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "label": "The Huns arrive",
+          "when": "c. AD 370",
+          "year": 370,
+          "fact": "They drove the Goths before them.",
+          "sectionId": "steppe",
+          "reviewFlags": []
+        },
+        {
+          "label": "Attila dies",
+          "when": "AD 453",
+          "year": 453,
+          "fact": "His empire collapsed soon after.",
+          "sectionId": "steppe",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "name": "Peoples and Places",
+      "blurb": "Match each neighbour to its land.",
+      "pairs": [
+        {
+          "name": "Dacians",
+          "match": "Today's Romania, north of the lower Danube",
+          "sectionId": "dacians",
+          "reviewFlags": []
+        },
+        {
+          "name": "Parthians",
+          "match": "Today's Iran and Mesopotamia",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Nabataeans",
+          "match": "Arabia, with their capital Petra",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Kush",
+          "match": "Up the Nile, in today's Sudan",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Aksum",
+          "match": "Today's Ethiopia and Eritrea",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Caledonians",
+          "match": "Northern Britain, beyond the wall",
+          "sectionId": "britain",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Leaders and Rulers",
+      "blurb": "Match each ruler to what they did.",
+      "pairs": [
+        {
+          "name": "Arminius",
+          "match": "Destroyed three legions in the Teutoburg Forest",
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "name": "Shapur I",
+          "match": "Captured the emperor Valerian",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Decebalus",
+          "match": "King of the Dacians, defeated by Trajan",
+          "sectionId": "dacians",
+          "reviewFlags": []
+        },
+        {
+          "name": "Zenobia",
+          "match": "Queen of Palmyra who ruled much of the East",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Attila",
+          "match": "King of the Huns, died 453",
+          "sectionId": "steppe",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Goods and Trade",
+      "blurb": "Match each product to where it came from.",
+      "pairs": [
+        {
+          "name": "Silk",
+          "match": "Han China, along the Silk Road",
+          "sectionId": "india-china",
+          "reviewFlags": []
+        },
+        {
+          "name": "Pepper",
+          "match": "India, by sea with the monsoon winds",
+          "sectionId": "india-china",
+          "reviewFlags": []
+        },
+        {
+          "name": "Incense",
+          "match": "Arabia, through the Nabataeans",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Gold",
+          "match": "The mines of Dacia",
+          "sectionId": "dacians",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "trueFalseDecks": [
+    {
+      "name": "Neighbours of the Empire",
+      "blurb": "Rivals and partners.",
+      "cards": [
+        {
+          "claim": "The Germanic peoples were one united nation.",
+          "answer": false,
+          "why": "They were many peoples with related languages, led by chiefs.",
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Tacitus praised the Germans partly to criticise Rome.",
+          "answer": true,
+          "why": "His Germania is as much a moral lesson as a description.",
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Parthia was the only state that could match Rome as an equal.",
+          "answer": true,
+          "why": "It ruled from Mesopotamia to Afghanistan.",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "claim": "A Persian king captured a Roman emperor.",
+          "answer": true,
+          "why": "Shapur I captured Valerian in AD 260.",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Rome conquered all of Britain, including Ireland.",
+          "answer": false,
+          "why": "The far north and Ireland were never conquered.",
+          "sectionId": "britain",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Trajan's Column tells the story of the Dacian wars.",
+          "answer": true,
+          "why": "In a spiral of carved scenes.",
+          "sectionId": "dacians",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Trade and the Wider World",
+      "blurb": "From Africa to China.",
+      "cards": [
+        {
+          "claim": "Roman coins have been found in southern India.",
+          "answer": true,
+          "why": "Hoards of gold and silver coins show the sea trade.",
+          "sectionId": "india-china",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Romans and Chinese knew each other well and visited often.",
+          "answer": false,
+          "why": "They knew of each other, but only through distant trade and rare reports.",
+          "sectionId": "india-china",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The kingdom of Aksum became Christian in the 4th century.",
+          "answer": true,
+          "why": "It grew rich from Red Sea trade.",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Roman frontiers were sealed walls that nobody crossed.",
+          "answer": false,
+          "why": "Traders, soldiers, refugees and ideas crossed in both directions.",
+          "sectionId": "frontiers",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The Huns built an empire from the Rhine to the Caucasus.",
+          "answer": true,
+          "why": "Under Attila, in the 440s and early 450s.",
+          "sectionId": "steppe",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "oddOneOut": [
+    {
+      "items": [
+        "Franks",
+        "Alamanni",
+        "Goths",
+        "Parthians"
+      ],
+      "oddIndex": 3,
+      "why": "Three were Germanic confederations; the Parthians ruled an empire in Iran.",
+      "sectionId": "germanic-peoples",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Petra",
+        "Meroë",
+        "Aksum",
+        "Carrhae"
+      ],
+      "oddIndex": 3,
+      "why": "Three were capitals of African or Arabian kingdoms; Carrhae was a battlefield.",
+      "sectionId": "africa-arabia",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Sarmatians",
+        "Alans",
+        "Huns",
+        "Picts"
+      ],
+      "oddIndex": 3,
+      "why": "Three were peoples of the steppe; the Picts lived in northern Britain.",
+      "sectionId": "steppe",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Silk",
+        "Pepper",
+        "Pearls",
+        "Bronze swords"
+      ],
+      "oddIndex": 3,
+      "why": "Three were luxuries Rome imported from India and China.",
+      "sectionId": "india-china",
+      "reviewFlags": []
+    }
+  ],
+  "whoAmI": [
+    {
+      "name": "Enemies of Rome",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Arminius",
+          "options": [
+            "Arminius",
+            "Decebalus",
+            "Attila",
+            "Shapur I"
+          ],
+          "clues": [
+            "I once served in the Roman army.",
+            "I was a chief of the Cherusci.",
+            "I trapped the Romans in a German forest.",
+            "In AD 9 I destroyed three Roman legions."
+          ],
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "name": "Shapur I",
+          "options": [
+            "Shapur I",
+            "Ardashir",
+            "Decebalus",
+            "Attila"
+          ],
+          "clues": [
+            "I was a king of the Sasanian dynasty.",
+            "My people revived the old Persian religion.",
+            "I celebrated my victory in carvings on a rock.",
+            "In AD 260 I captured the Roman emperor Valerian."
+          ],
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Decebalus",
+          "options": [
+            "Decebalus",
+            "Burebista",
+            "Arminius",
+            "Attila"
+          ],
+          "clues": [
+            "I was king of the Dacians.",
+            "My land was rich in gold.",
+            "My mountain fortresses stood in today's Romania.",
+            "I was defeated by the emperor Trajan."
+          ],
+          "sectionId": "dacians",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Writers and Queens",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Tacitus",
+          "options": [
+            "Tacitus",
+            "Polybius",
+            "Livy",
+            "Pliny"
+          ],
+          "clues": [
+            "I was a Roman historian.",
+            "I wrote in AD 98.",
+            "I praised a simple people to criticise Rome.",
+            "I wrote the Germania."
+          ],
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "name": "Zenobia",
+          "options": [
+            "Zenobia",
+            "Boudica",
+            "Cleopatra",
+            "Candace"
+          ],
+          "clues": [
+            "I lived in the 3rd century AD.",
+            "My city stood in the Syrian desert.",
+            "My city was Palmyra.",
+            "For a time I ruled much of the Roman East."
+          ],
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Boudica",
+          "options": [
+            "Boudica",
+            "Zenobia",
+            "Cleopatra",
+            "Candace"
+          ],
+          "clues": [
+            "I was a queen in Britain.",
+            "Rome had invaded my island under Claudius.",
+            "I led a great rising.",
+            "My revolt came in AD 60–61."
+          ],
+          "sectionId": "britain",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Petra",
+      "wikipediaTitle": "Petra",
+      "lat": 30.329,
+      "lon": 35.444,
+      "why": "Rose-red capital of the Nabataeans, annexed by Trajan in AD 106.",
+      "sectionId": "africa-arabia",
+      "coordinates": "Wikipedia: Petra",
+      "reviewFlags": []
+    },
+    {
+      "name": "Palmyra",
+      "wikipediaTitle": "Palmyra",
+      "lat": 34.551,
+      "lon": 38.269,
+      "why": "Desert city whose queen Zenobia ruled much of the East.",
+      "sectionId": "africa-arabia",
+      "coordinates": "Wikipedia: Palmyra",
+      "reviewFlags": []
+    },
+    {
+      "name": "Ctesiphon",
+      "wikipediaTitle": "Ctesiphon",
+      "lat": 33.094,
+      "lon": 44.581,
+      "why": "Capital of the Parthian and Sasanian kings, near today's Baghdad.",
+      "sectionId": "parthia-and-persia",
+      "coordinates": "Wikipedia: Ctesiphon",
+      "reviewFlags": []
+    },
+    {
+      "name": "Sarmizegetusa",
+      "wikipediaTitle": "Sarmizegetusa Regia",
+      "lat": 45.623,
+      "lon": 23.309,
+      "why": "Mountain capital of the Dacian kings.",
+      "sectionId": "dacians",
+      "coordinates": "Wikipedia: Sarmizegetusa Regia",
+      "reviewFlags": []
+    },
+    {
+      "name": "Hadrian's Wall",
+      "wikipediaTitle": "Hadrian's Wall",
+      "lat": 55.0,
+      "lon": -2.4,
+      "why": "Rome's frontier across northern Britain.",
+      "sectionId": "britain",
+      "coordinates": "Wikipedia: Hadrian's Wall",
+      "reviewFlags": []
+    },
+    {
+      "name": "Leptis Magna",
+      "wikipediaTitle": "Leptis Magna",
+      "lat": 32.638,
+      "lon": 14.29,
+      "why": "Birthplace of the emperor Septimius Severus.",
+      "sectionId": "africa-arabia",
+      "coordinates": "Wikipedia: Leptis Magna",
+      "reviewFlags": []
+    },
+    {
+      "name": "Teutoburg Forest",
+      "wikipediaTitle": "Teutoburg Forest",
+      "lat": 52.0,
+      "lon": 8.5,
+      "why": "Where Arminius destroyed three legions in AD 9.",
+      "sectionId": "germanic-peoples",
+      "coordinates": "Wikipedia: Teutoburg Forest",
+      "reviewFlags": []
+    }
+  ]
+}

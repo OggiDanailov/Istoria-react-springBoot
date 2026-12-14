@@ -652,6 +652,32 @@
       "locked": true
     },
     {
+      "id": "neighbours-empire",
+      "folder": "Rome/Culture/6.Neighbours_of_the_Empire",
+      "chapterName": "Rome's Neighbours II: The Empire's World (c. 27 BC-AD 476)",
+      "period": "c. 27 BC-AD 476",
+      "sources": [
+        "Germanic peoples",
+        "Parthian Empire",
+        "Sasanian Empire",
+        "Dacia",
+        "Kingdom of Kush",
+        "Huns",
+        "Sino-Roman relations"
+      ],
+      "counts": {
+        "easy": 20,
+        "medium": 15,
+        "hard": 8
+      },
+      "short": "Rome's Neighbours II",
+      "era": "early-empire",
+      "mapArea": "wide",
+      "maxNames": 8,
+      "locked": true,
+      "written": "by hand"
+    },
+    {
       "id": "augustus",
       "folder": "Rome/Empire/1.Augustus",
       "chapterName": "Empire: Augustus and the Principate (27 BC-AD 14)",

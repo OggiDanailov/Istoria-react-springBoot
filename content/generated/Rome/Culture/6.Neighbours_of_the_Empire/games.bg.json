@@ -1,0 +1,560 @@
+{
+  "chapterName": "Rome's Neighbours II: The Empire's World (c. 27 BC-AD 476)",
+  "model": "written by hand",
+  "briefing": {
+    "title": "Отвъд границите",
+    "paragraphs": [
+      "Преди императорите се запознайте със съседите на империята: германски народи, парти и перси, даки, британци, царствата на Африка и Арабия, степните конници и далечните Индия и Китай.",
+      "Тук няма битка: издържете теста, за да отворите следващата глава."
+    ]
+  },
+  "timelines": [
+    {
+      "name": "Врагове и съперници",
+      "blurb": "Войни по границите.",
+      "events": [
+        {
+          "label": "Партите унищожават римска армия при Каре",
+          "when": "53 г. пр.н.е.",
+          "year": -53,
+          "fact": "Бронирани конници и конни стрелци разбили Крас.",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "label": "Тевтобургската гора",
+          "when": "9 г. сл.н.е.",
+          "year": 9,
+          "fact": "Арминий унищожил три римски легиона.",
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "label": "Клавдий нахлува в Британия",
+          "when": "43 г. сл.н.е.",
+          "year": 43,
+          "fact": "Югът и централната част станали римска провинция.",
+          "sectionId": "britain",
+          "reviewFlags": []
+        },
+        {
+          "label": "Траян завладява Дакия",
+          "when": "106 г. сл.н.е.",
+          "year": 106,
+          "fact": "Златото ѝ платило строежи в Рим; Колоната на Траян разказва историята.",
+          "sectionId": "dacians",
+          "reviewFlags": []
+        },
+        {
+          "label": "Започнат е Адриановият вал",
+          "when": "ок. 122 г. сл.н.е.",
+          "year": 122,
+          "fact": "117 км през Северна Англия.",
+          "sectionId": "britain",
+          "reviewFlags": []
+        },
+        {
+          "label": "Шапур I пленява император Валериан",
+          "when": "260 г. сл.н.е.",
+          "year": 260,
+          "fact": "Единственият император, пленен някога от чужд враг.",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Нови сили",
+      "blurb": "Кой се издигнал отвъд границите.",
+      "events": [
+        {
+          "label": "Мир между Август и Куш",
+          "when": "ок. 20 г. пр.н.е.",
+          "year": -20,
+          "fact": "След погранична война по Нил.",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "label": "Тацит пише „Германия“",
+          "when": "98 г. сл.н.е.",
+          "year": 98,
+          "fact": "Портрет на германите и урок за Рим.",
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "label": "Римско посолство стига до Китай (по китайски сведения)",
+          "when": "166 г. сл.н.е.",
+          "year": 166,
+          "fact": "Уж от „Андун“, вероятно Марк Аврелий.",
+          "sectionId": "india-china",
+          "reviewFlags": []
+        },
+        {
+          "label": "Сасанидите свалят партите",
+          "when": "224 г. сл.н.е.",
+          "year": 224,
+          "fact": "Ардашир основава нова персийска империя.",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "label": "Пристигат хуните",
+          "when": "ок. 370 г. сл.н.е.",
+          "year": 370,
+          "fact": "Те погнали готите пред себе си.",
+          "sectionId": "steppe",
+          "reviewFlags": []
+        },
+        {
+          "label": "Атила умира",
+          "when": "453 г. сл.н.е.",
+          "year": 453,
+          "fact": "Империята му рухнала скоро след това.",
+          "sectionId": "steppe",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "name": "Народи и места",
+      "blurb": "Свържете всеки съсед с неговата земя.",
+      "pairs": [
+        {
+          "name": "Даки",
+          "match": "Днешна Румъния, северно от долен Дунав",
+          "sectionId": "dacians",
+          "reviewFlags": []
+        },
+        {
+          "name": "Парти",
+          "match": "Днешен Иран и Месопотамия",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Набатейци",
+          "match": "Арабия, със столица Петра",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Куш",
+          "match": "Нагоре по Нил, в днешен Судан",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Аксум",
+          "match": "Днешна Етиопия и Еритрея",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Каледонци",
+          "match": "Северна Британия, отвъд вала",
+          "sectionId": "britain",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Водачи и владетели",
+      "blurb": "Свържете всеки владетел с делото му.",
+      "pairs": [
+        {
+          "name": "Arminius",
+          "match": "Унищожил три легиона в Тевтобургската гора",
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "name": "Шапур I",
+          "match": "Пленил император Валериан",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Децебал",
+          "match": "Цар на даките, победен от Траян",
+          "sectionId": "dacians",
+          "reviewFlags": []
+        },
+        {
+          "name": "Зенобия",
+          "match": "Царица на Палмира, управлявала голяма част от Изтока",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Атила",
+          "match": "Цар на хуните, починал през 453 г.",
+          "sectionId": "steppe",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Стоки и търговия",
+      "blurb": "Свържете всяка стока с мястото, откъдето идвала.",
+      "pairs": [
+        {
+          "name": "Коприна",
+          "match": "Китай на династията Хан, по Пътя на коприната",
+          "sectionId": "india-china",
+          "reviewFlags": []
+        },
+        {
+          "name": "Пипер",
+          "match": "Индия, по море с мусонните ветрове",
+          "sectionId": "india-china",
+          "reviewFlags": []
+        },
+        {
+          "name": "Тамян",
+          "match": "Арабия, чрез набатейците",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Злато",
+          "match": "Мините на Дакия",
+          "sectionId": "dacians",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "trueFalseDecks": [
+    {
+      "name": "Съседите на Империята",
+      "blurb": "Съперници и партньори.",
+      "cards": [
+        {
+          "claim": "Германските народи били един обединен народ.",
+          "answer": false,
+          "why": "Били много народи със сродни езици, водени от вождове.",
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Тацит възхвалявал германите отчасти за да критикува Рим.",
+          "answer": true,
+          "why": "„Германия“ е колкото морален урок, толкова и описание.",
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Партия била единствената държава, която можела да се мери с Рим като равна.",
+          "answer": true,
+          "why": "Управлявала от Месопотамия до Афганистан.",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Персийски цар пленил римски император.",
+          "answer": true,
+          "why": "Шапур I пленил Валериан през 260 г. сл.н.е.",
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Рим завладял цяла Британия, включително Ирландия.",
+          "answer": false,
+          "why": "Далечният север и Ирландия никога не били завладени.",
+          "sectionId": "britain",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Колоната на Траян разказва историята на Дакийските войни.",
+          "answer": true,
+          "why": "В спирала от изсечени сцени.",
+          "sectionId": "dacians",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Търговия и по-широкият свят",
+      "blurb": "От Африка до Китай.",
+      "cards": [
+        {
+          "claim": "В Южна Индия са открити римски монети.",
+          "answer": true,
+          "why": "Съкровища от златни и сребърни монети показват морската търговия.",
+          "sectionId": "india-china",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Римляните и китайците се познавали добре и често се посещавали.",
+          "answer": false,
+          "why": "Знаели един за друг, но само чрез далечна търговия и редки сведения.",
+          "sectionId": "india-china",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Царство Аксум приело християнството през IV век.",
+          "answer": true,
+          "why": "Забогатяло от търговията по Червено море.",
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Римските граници били затворени стени, през които никой не минавал.",
+          "answer": false,
+          "why": "Търговци, войници, бежанци и идеи преминавали и в двете посоки.",
+          "sectionId": "frontiers",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Хуните изградили империя от Рейн до Кавказ.",
+          "answer": true,
+          "why": "При Атила, през 40-те и началото на 50-те години на V век.",
+          "sectionId": "steppe",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "oddOneOut": [
+    {
+      "items": [
+        "Франки",
+        "Алемани",
+        "Готи",
+        "Парти"
+      ],
+      "oddIndex": 3,
+      "why": "Три били германски съюзи; партите управлявали империя в Иран.",
+      "sectionId": "germanic-peoples",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Петра",
+        "Мерое",
+        "Аксум",
+        "Каре"
+      ],
+      "oddIndex": 3,
+      "why": "Три били столици на африкански или арабски царства; Каре било бойно поле.",
+      "sectionId": "africa-arabia",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Сармати",
+        "Алани",
+        "Хуни",
+        "Пикти"
+      ],
+      "oddIndex": 3,
+      "why": "Три били степни народи; пиктите живеели в Северна Британия.",
+      "sectionId": "steppe",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Коприна",
+        "Пипер",
+        "Перли",
+        "Бронзови мечове"
+      ],
+      "oddIndex": 3,
+      "why": "Три били луксозни стоки, внасяни от Индия и Китай.",
+      "sectionId": "india-china",
+      "reviewFlags": []
+    }
+  ],
+  "whoAmI": [
+    {
+      "name": "Врагове на Рим",
+      "blurb": "Кой говори?",
+      "people": [
+        {
+          "name": "Arminius",
+          "options": [
+            "Арминий",
+            "Децебал",
+            "Атила",
+            "Шапур I"
+          ],
+          "clues": [
+            "Някога служих в римската армия.",
+            "Бях вожд на херуските.",
+            "Хванах римляните в капан в една германска гора.",
+            "През 9 г. сл.н.е. унищожих три римски легиона."
+          ],
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "name": "Шапур I",
+          "options": [
+            "Шапур I",
+            "Ардашир",
+            "Децебал",
+            "Атила"
+          ],
+          "clues": [
+            "Бях цар от династията на Сасанидите.",
+            "Народът ми възроди старата персийска религия.",
+            "Отпразнувах победата си с релефи в скала.",
+            "През 260 г. сл.н.е. плених римския император Валериан."
+          ],
+          "sectionId": "parthia-and-persia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Децебал",
+          "options": [
+            "Децебал",
+            "Буребиста",
+            "Арминий",
+            "Атила"
+          ],
+          "clues": [
+            "Бях цар на даките.",
+            "Земята ми беше богата на злато.",
+            "Планинските ми крепости бяха в днешна Румъния.",
+            "Бях победен от император Траян."
+          ],
+          "sectionId": "dacians",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Писатели и царици",
+      "blurb": "Кой говори?",
+      "people": [
+        {
+          "name": "Tacitus",
+          "options": [
+            "Тацит",
+            "Полибий",
+            "Ливий",
+            "Плиний"
+          ],
+          "clues": [
+            "Бях римски историк.",
+            "Писах през 98 г. сл.н.е.",
+            "Възхвалявах един прост народ, за да критикувам Рим.",
+            "Написах „Германия“."
+          ],
+          "sectionId": "germanic-peoples",
+          "reviewFlags": []
+        },
+        {
+          "name": "Зенобия",
+          "options": [
+            "Зенобия",
+            "Боудика",
+            "Клеопатра",
+            "Кандаке"
+          ],
+          "clues": [
+            "Живях през III в. сл.н.е.",
+            "Градът ми беше в сирийската пустиня.",
+            "Градът ми беше Палмира.",
+            "За известно време управлявах голяма част от римския Изток."
+          ],
+          "sectionId": "africa-arabia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Боудика",
+          "options": [
+            "Боудика",
+            "Зенобия",
+            "Клеопатра",
+            "Кандаке"
+          ],
+          "clues": [
+            "Бях царица в Британия.",
+            "Рим беше нахлул на острова ми при Клавдий.",
+            "Поведох голямо въстание.",
+            "Въстанието ми беше през 60–61 г. сл.н.е."
+          ],
+          "sectionId": "britain",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Петра",
+      "wikipediaTitle": "Petra",
+      "lat": 30.329,
+      "lon": 35.444,
+      "why": "Розовочервената столица на набатейците, присъединена от Траян през 106 г. сл.н.е.",
+      "sectionId": "africa-arabia",
+      "coordinates": "Wikipedia: Petra",
+      "reviewFlags": []
+    },
+    {
+      "name": "Палмира",
+      "wikipediaTitle": "Palmyra",
+      "lat": 34.551,
+      "lon": 38.269,
+      "why": "Пустинният град, чиято царица Зенобия управлявала голяма част от Изтока.",
+      "sectionId": "africa-arabia",
+      "coordinates": "Wikipedia: Palmyra",
+      "reviewFlags": []
+    },
+    {
+      "name": "Ктезифон",
+      "wikipediaTitle": "Ctesiphon",
+      "lat": 33.094,
+      "lon": 44.581,
+      "why": "Столица на партските и сасанидските царе, край днешен Багдад.",
+      "sectionId": "parthia-and-persia",
+      "coordinates": "Wikipedia: Ctesiphon",
+      "reviewFlags": []
+    },
+    {
+      "name": "Сармизегетуза",
+      "wikipediaTitle": "Sarmizegetusa Regia",
+      "lat": 45.623,
+      "lon": 23.309,
+      "why": "Планинската столица на дакийските царе.",
+      "sectionId": "dacians",
+      "coordinates": "Wikipedia: Sarmizegetusa Regia",
+      "reviewFlags": []
+    },
+    {
+      "name": "Адриановият вал",
+      "wikipediaTitle": "Hadrian's Wall",
+      "lat": 55.0,
+      "lon": -2.4,
+      "why": "Римската граница през Северна Британия.",
+      "sectionId": "britain",
+      "coordinates": "Wikipedia: Hadrian's Wall",
+      "reviewFlags": []
+    },
+    {
+      "name": "Лептис Магна",
+      "wikipediaTitle": "Leptis Magna",
+      "lat": 32.638,
+      "lon": 14.29,
+      "why": "Родното място на император Септимий Север.",
+      "sectionId": "africa-arabia",
+      "coordinates": "Wikipedia: Leptis Magna",
+      "reviewFlags": []
+    },
+    {
+      "name": "Тевтобургската гора",
+      "wikipediaTitle": "Teutoburg Forest",
+      "lat": 52.0,
+      "lon": 8.5,
+      "why": "Където Арминий унищожил три легиона през 9 г. сл.н.е.",
+      "sectionId": "germanic-peoples",
+      "coordinates": "Wikipedia: Teutoburg Forest",
+      "reviewFlags": []
+    }
+  ]
+}
