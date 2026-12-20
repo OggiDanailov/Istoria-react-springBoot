@@ -2234,8 +2234,9 @@ function drawScene(cv, sc, W, H, t, T = 0) {
   const figs = sc.figures ?? [], top = sc.tablets ? 0.2 : 0
   const xs = figs.map((f, n) => f.x != null ? f.x * W : W * (n + 0.5) / figs.length)
   const gap = n => Math.min(n > 0 ? xs[n] - xs[n - 1] : W, n < xs.length - 1 ? xs[n + 1] - xs[n] : W, W / 2)   // room between a figure and its neighbours
+  const minGap = Math.min(...figs.map((f, n) => gap(n) / (f.scale ?? 1)), W / 2)   // one size for everyone in the scene
   figs.forEach((f, n) => {
-    const x = xs[n], y = f.y != null ? f.y * H : H * 0.82, s = (f.scale ?? 1) * (sc.setting ? Math.min(H / 150, W / 130) : Math.min(H / (sc.tablets ? 125 : 105), gap(n) / 40, 2.4))   // in a daily-life scene everyone is drawn to the same size
+    const x = xs[n], y = f.y != null ? f.y * H : H * 0.82, s = (f.scale ?? 1) * (sc.setting ? Math.min(H / 150, W / 130) : Math.min(H / (sc.tablets ? 125 : 105), minGap / 40, 2.4))   // in a daily-life scene everyone is drawn to the same size
     c.save(); c.translate(x + (f.bob ? Math.sin(T * 3 + (f.flip ? Math.PI : 0)) * f.bob * W / 100 : 0), y); if (f.lie) c.rotate(-Math.PI / 2 + 0.3); if (f.flip) c.scale(-1, 1); c.scale(s, s)   // lying on a dining couch, head to the left
     if (f.god) HoldTheLine.gods.draw(c, f.god, T, { greek: !!f.greek, halo: f.halo ?? true, tag: false })   // a god of the game: red border for Roman, blue for Greek
     else HoldTheLine.gods.draw(c, 'jupiter', T, { look: SM_LOOKS[f.look] ?? SM_LOOKS.patrician, halo: f.halo ?? false, tag: false })

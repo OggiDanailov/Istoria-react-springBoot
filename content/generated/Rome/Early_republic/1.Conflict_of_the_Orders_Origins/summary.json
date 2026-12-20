@@ -1,0 +1,534 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-orders",
+    "sec": "summary",
+    "bounds": {
+      "latMin": 41.877,
+      "latMax": 41.953,
+      "lonMin": 12.458,
+      "lonMax": 12.558
+    },
+    "hills": [
+      {
+        "name": "Sacred Mount",
+        "latin": "Mons Sacer",
+        "lat": 41.9425,
+        "lon": 12.5336,
+        "r": 0.0022,
+        "side": "l"
+      },
+      {
+        "name": "Aventine",
+        "latin": "Mons Aventinus",
+        "lat": 41.8834,
+        "lon": 12.4805,
+        "r": 0.0024,
+        "side": "r"
+      }
+    ],
+    "places": [
+      {
+        "name": "Forum",
+        "latin": "Forum Romanum",
+        "lat": 41.8925,
+        "lon": 12.4857,
+        "kind": "area",
+        "side": "r",
+        "dy": 0
+      }
+    ],
+    "rivers": [
+      {
+        "name": "Tiber",
+        "pts": [
+          [
+            41.953,
+            12.489
+          ],
+          [
+            41.945,
+            12.496
+          ],
+          [
+            41.937,
+            12.497
+          ],
+          [
+            41.93,
+            12.489
+          ],
+          [
+            41.924,
+            12.478
+          ],
+          [
+            41.918,
+            12.4715
+          ],
+          [
+            41.912,
+            12.4745
+          ],
+          [
+            41.906,
+            12.4715
+          ],
+          [
+            41.9035,
+            12.4672
+          ],
+          [
+            41.9,
+            12.4668
+          ],
+          [
+            41.897,
+            12.4695
+          ],
+          [
+            41.8945,
+            12.4735
+          ],
+          [
+            41.892,
+            12.4765
+          ],
+          [
+            41.8906,
+            12.4778
+          ],
+          [
+            41.8885,
+            12.4779
+          ],
+          [
+            41.886,
+            12.4768
+          ],
+          [
+            41.883,
+            12.475
+          ],
+          [
+            41.877,
+            12.4726
+          ]
+        ]
+      },
+      {
+        "name": "Anio",
+        "small": true,
+        "pts": [
+          [
+            41.946,
+            12.558
+          ],
+          [
+            41.944,
+            12.546
+          ],
+          [
+            41.9455,
+            12.536
+          ],
+          [
+            41.9435,
+            12.524
+          ],
+          [
+            41.94,
+            12.512
+          ],
+          [
+            41.937,
+            12.497
+          ]
+        ]
+      }
+    ],
+    "riverWidth": 5,
+    "title": "",
+    "caption": ""
+  },
+  "steps": [
+    {
+      "tick": "509",
+      "when": "After 509 BC",
+      "title": "Two orders of citizens",
+      "text": "With the kings gone, power passed to two consuls and the Senate, all patricians, a few dozen aristocratic families who also controlled the unwritten law. The plebeians, the great majority, farmed, traded and filled the army. Below both stood the slaves.",
+      "scene": {
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Consul",
+            "x": 0.1
+          },
+          {
+            "look": "senator",
+            "label": "Senator",
+            "x": 0.24
+          },
+          {
+            "look": "plebeian",
+            "label": "Farmer",
+            "x": 0.44
+          },
+          {
+            "look": "woman",
+            "label": "Trader",
+            "x": 0.58
+          },
+          {
+            "look": "plebeian",
+            "label": "Soldier",
+            "x": 0.72
+          },
+          {
+            "look": "slave",
+            "label": "Slave",
+            "x": 0.9
+          }
+        ],
+        "groups": [
+          {
+            "from": 0.02,
+            "to": 0.32,
+            "text": "Patricians"
+          },
+          {
+            "from": 0.35,
+            "to": 0.8,
+            "text": "Plebeians"
+          }
+        ]
+      }
+    },
+    {
+      "tick": "495",
+      "when": "495 BC",
+      "title": "The debt crisis",
+      "text": "A soldier away at war could lose his farm and fall into debt. A debtor who could not pay could be chained, beaten or even enslaved, a bondage called nexum. Livy tells of a ragged old soldier whose story set the Forum alight.",
+      "scene": {
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Creditor",
+            "x": 0.14
+          },
+          {
+            "look": "poor",
+            "label": "Old soldier",
+            "x": 0.4
+          },
+          {
+            "look": "plebeian",
+            "label": "Crowd",
+            "x": 0.62
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.74
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.86
+          }
+        ],
+        "notes": [
+          {
+            "text": "nexum",
+            "x": 0.27,
+            "y": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "tick": "494",
+      "when": "494 BC",
+      "title": "The first walkout",
+      "text": "Called up for war, the plebeian soldiers refused to march. They left the city together and camped on the Sacred Mount, about 5 km away. Shops closed, trade stopped, and Rome faced its enemies with no army: the first secession, like a modern general strike.",
+      "zoom": [
+        {
+          "t": 0,
+          "scale": 1
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "settler",
+          "n": 24,
+          "path": [
+            [
+              41.8925,
+              12.4857
+            ],
+            [
+              41.9425,
+              12.5336
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 3.6,
+          "spread": 7,
+          "stagger": 1.4,
+          "keep": true,
+          "size": 1.1
+        }
+      ]
+    },
+    {
+      "tick": "Belly",
+      "when": "494 BC",
+      "title": "The fable of the belly",
+      "text": "The Senate sent Menenius Agrippa, a former consul the plebs trusted. He told them how the limbs once refused to feed the lazy belly, and the whole body wasted away. Rome, too, needed all its parts. The plebs agreed to talk, but they wanted more than a story.",
+      "scene": {
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Menenius Agrippa",
+            "x": 0.18
+          },
+          {
+            "look": "plebeian",
+            "label": "Plebs",
+            "x": 0.55
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.68
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.8
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.92
+          }
+        ],
+        "notes": [
+          {
+            "text": "belly and limbs",
+            "x": 0.18,
+            "y": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "tick": "493",
+      "when": "493 BC",
+      "title": "Tribunes of the plebs",
+      "text": "The prize was a new official chosen from the plebs: the tribune. Untouchable by a sacred oath, a tribune could step between a citizen and a consul and block the act with one word, veto, \"I forbid\". By 457 BC there were ten of them.",
+      "scene": {
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Consul",
+            "x": 0.18
+          },
+          {
+            "look": "tribune",
+            "label": "Tribune",
+            "x": 0.5
+          },
+          {
+            "look": "poor",
+            "label": "Citizen",
+            "x": 0.82
+          }
+        ],
+        "notes": [
+          {
+            "text": "Veto! \"I forbid\"",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "tick": "471",
+      "when": "471 BC",
+      "title": "A parliament of the plebs",
+      "text": "The plebs met in their own assembly, the Plebeian Council, to elect tribunes and pass plebiscites. In 471 BC they began to vote by tribe, district by district, out of reach of patrician patrons: the moment, historians say, that the plebs became politically independent.",
+      "scene": {
+        "tablets": [
+          "Tribe I",
+          "Tribe II",
+          "Tribe III",
+          "…"
+        ],
+        "figures": [
+          {
+            "look": "tribune",
+            "label": "Tribune",
+            "x": 0.12
+          },
+          {
+            "look": "plebeian",
+            "label": "Voters",
+            "x": 0.36
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.5
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.64
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.78
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.92
+          }
+        ]
+      }
+    },
+    {
+      "tick": "450",
+      "when": "451–449 BC",
+      "title": "The Twelve Tables",
+      "text": "The plebs demanded written law. For a year Rome elected no consuls and no tribunes; a board of ten men, the decemvirs, ran the state and wrote down the laws. Published on twelve tables in 449 BC, they were harsh but clear, and every citizen could now know the rules.",
+      "scene": {
+        "tablets": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII"
+        ],
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Decemvir",
+            "x": 0.14
+          },
+          {
+            "look": "patrician",
+            "label": "",
+            "x": 0.28
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.42
+          },
+          {
+            "look": "plebeian",
+            "label": "Plebeians reading",
+            "x": 0.7
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.86
+          }
+        ]
+      }
+    },
+    {
+      "tick": "449",
+      "when": "449 BC",
+      "title": "The second walkout",
+      "text": "The second board of ten refused to step down. When Appius Claudius tried to seize the plebeian girl Verginia, her father killed her rather than see her enslaved. The people gathered on the Aventine, then walked out to the Sacred Mount again, and the decemvirs fell; the tribunes were restored.",
+      "zoom": [
+        {
+          "t": 0,
+          "scale": 1
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "settler",
+          "n": 20,
+          "path": [
+            [
+              41.8925,
+              12.4857
+            ],
+            [
+              41.8834,
+              12.4805
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.6,
+          "spread": 6,
+          "stagger": 0.6,
+          "keep": true,
+          "size": 1.1
+        },
+        {
+          "type": "march",
+          "side": "settler",
+          "n": 24,
+          "path": [
+            [
+              41.8834,
+              12.4805
+            ],
+            [
+              41.9425,
+              12.5336
+            ]
+          ],
+          "t0": 2.2,
+          "t1": 5.2,
+          "spread": 7,
+          "stagger": 1.4,
+          "keep": true,
+          "size": 1.1
+        }
+      ]
+    },
+    {
+      "tick": "?",
+      "when": "What really happened?",
+      "title": "A story told 400 years later",
+      "text": "No one wrote about these events at the time: Livy lived more than four centuries later. The lists of consuls even name plebeian families when the office was supposedly closed to them, and one scholar argues there was no conflict at all. The outline is probably true; many details are not.",
+      "scene": {
+        "tablets": [
+          "Fasti: consul lists",
+          "Livy, 400 years on"
+        ],
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Historian",
+            "x": 0.3
+          },
+          {
+            "look": "plebconsul",
+            "label": "A plebeian consul?",
+            "x": 0.7
+          }
+        ]
+      }
+    }
+  ]
+}
