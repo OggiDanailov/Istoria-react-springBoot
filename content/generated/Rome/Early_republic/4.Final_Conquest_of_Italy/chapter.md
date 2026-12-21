@@ -14,7 +14,7 @@ In 282 BC, a battle at Populonia, an Etruscan town on the coast, ended the last 
 
 While Rome was winning wars abroad, it was also settling a long quarrel at home. For two centuries, Roman society had been split between the patricians (*patricii*), a small hereditary elite, and the plebeians (*plebs*), the mass of ordinary citizens. Historians call this struggle the Conflict of the Orders.
 
-The plebeians had a powerful weapon: the secession (*secessio*). They would simply walk out of the city in protest, leaving Rome without workers or soldiers. According to tradition, around 287 BC they did this one more time, gathering on the Janiculum, a hill across the River Tiber.
+The plebeians had a powerful weapon: the secession (*secessio*). They would simply walk out of the city in protest, leaving Rome without workers or soldiers. As we saw in the chapter on patricians and plebeians, they had done it before: in 494 BC over crushing debts, which won them their tribunes, and in 449 BC against the tyranny of the decemvirs. According to tradition, around 287 BC they did it one more time, gathering on the Janiculum, a hill across the River Tiber. Once again the trigger seems to have been hardship: many plebeians were deep in debt, and the wars against the Samnites had won Rome large areas of land that ordinary citizens wanted their share of. Why exactly they walked out is still debated, as the next section explains.
 
 To end the crisis, Rome appointed Quintus Hortensius as dictator. In Rome this was a temporary emergency office, not a tyrant, and Hortensius was himself a plebeian. His law, the *lex Hortensia*, made every decision (*plebiscitum*) of the Plebeian Council (*concilium plebis*) binding on all citizens, patricians included.
 
