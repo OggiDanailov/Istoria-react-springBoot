@@ -78,7 +78,7 @@ Pyrrhus then marched quickly north into Latium, Rome's home region, hoping to li
 
 The Romans refused to talk peace. In 279 BC they met Pyrrhus again at Asculum, in south-eastern Italy, and once more they lost. Yet Pyrrhus's own army had suffered terribly. According to ancient tradition, he exclaimed after the battle: "Another such victory and we are lost!"
 
-That remark gave the English language a lasting phrase. A "Pyrrhic victory" is a win that costs the victor so much that it is almost a defeat.
+That remark gave many languages a lasting phrase: a "Pyrrhic victory" in English, *victoire à la Pyrrhus* in French, *Pyrrhussieg* in German, *vittoria di Pirro* in Italian, *victoria pírrica* in Spanish, and *pirova pobeda* in Bulgarian and Russian. It means a win that costs the victor so much that it is almost a defeat.
 
 For the moment, though, Pyrrhus had driven the Romans out of southern Italy. Rather than press on against Rome, he turned his attention to a new prize across the water: the island of Sicily.
 
