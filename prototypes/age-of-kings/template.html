@@ -2474,7 +2474,7 @@ function empireMap(year, since, { all = false, zoom = false } = {}) {
   return { svg: `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${LANG === 'bg' ? 'Карта на римската територия' : 'Map of Roman territory'}">${art}</svg>`, fresh: held.filter(isNew) }
 }
 const freshText = fresh => fresh.length ? `${LANG === 'bg' ? 'Спечелено в тази глава' : 'Won in this chapter'}: ${fresh.map(r => `<b>${esc(regionName(r))}</b> (${yearText(r.from)})`).join(', ')}` : (LANG === 'bg' ? 'В тази глава няма спечелени земи.' : 'No land won in this chapter.')
-const worldKey = () => `<div class="world-key"><span><i style="background:#d58c84"></i>${LANG === 'bg' ? 'вече римска' : 'already Roman'}</span><span><i style="background:#e0a63a"></i>${LANG === 'bg' ? 'спечелена в тази глава' : 'won in this chapter'}</span></div>`
+const worldKey = (won = true) => `<div class="world-key"><span><i style="background:#d58c84"></i>${LANG === 'bg' ? 'вече римска' : 'already Roman'}</span>${won ? `<span><i style="background:#e0a63a"></i>${LANG === 'bg' ? 'спечелена в тази глава' : 'won in this chapter'}</span>` : ''}</div>`   // the yellow key only when something yellow is on the map
 // at the end of each chapter's chronicle: Rome after this chapter
 function empireEnd() {
   const i = CHAPTERS.indexOf(CH), y = chapterYear(CH)
@@ -2482,7 +2482,7 @@ function empireEnd() {
   let since = -9999; for (let j = i - 1; j >= 0; j--) { const py = chapterYear(CHAPTERS[j]); if (py != null) { since = py; break } }
   const m = empireMap(y, since, { zoom: true })
   return `<section class="empire-end"><h3>${LANG === 'bg' ? 'Рим след тази глава' : 'Rome after this chapter'}</h3>
-    <figure class="cmap" tabindex="0">${m.svg}<figcaption>${worldKey()}${freshText(m.fresh)} <span class="tap">${LANG === 'bg' ? 'Натиснете картата, за да я увеличите.' : 'Tap the map to enlarge it.'}</span></figcaption></figure>
+    <figure class="cmap" tabindex="0">${m.svg}<figcaption>${worldKey(m.fresh.length > 0)}${freshText(m.fresh)} <span class="tap">${LANG === 'bg' ? 'Натиснете картата, за да я увеличите.' : 'Tap the map to enlarge it.'}</span></figcaption></figure>
     <p><button class="ghost" data-world>${LANG === 'bg' ? 'Отвори картата на римския свят' : 'Open the Roman World map'}</button></p></section>`
 }
 document.addEventListener('click', e => { if (e.target.closest('[data-world]')) { closeSheet(); go({ screen: 'world' }) } })
@@ -2497,7 +2497,7 @@ function renderWorld() {
     <header class="top"><div class="brand"><small>${LANG === 'bg' ? 'Древен Рим' : 'Ancient Rome'}</small><h1>${LANG === 'bg' ? 'Римският свят' : 'The Roman World'}</h1></div>
       <button class="ghost" id="up">${LANG === 'bg' ? 'Всички епохи' : 'All eras'}</button></header>
     <figure class="cmap world">${m.svg}</figure>
-    <div class="world-panel">${worldKey()}
+    <div class="world-panel">${worldKey(m.fresh.length > 0)}
     <div class="world-step">
       <div class="row"><b>${esc(s.c.short)} · ${yearText(s.y)}</b><button class="ghost" id="world-play">${worldTimer ? (LANG === 'bg' ? 'Пауза' : 'Pause') : (LANG === 'bg' ? '▶ Пусни' : '▶ Play')}</button></div>
       <input type="range" id="world-step" min="0" max="${steps.length - 1}" value="${g.step}" aria-label="${LANG === 'bg' ? 'Глава' : 'Chapter'}">

@@ -1,7 +1,7 @@
 {
   "description": "Rome's territory over time, for the Roman World map. Drawn by hand from Wikipedia's maps: each outline is rough inland and is clipped to the real coastline when drawn, so only land borders matter. 'from' is the year it became Roman (negative = BC); 'to' (optional) the year it was lost. Points are [lat, lon]. 'at' is where the name goes.",
   "until": -27,
-  "skip": ["roman-religion", "roman-art"],
+  "skip": ["roman-religion", "society-and-daily-life", "neighbours-republic", "law-and-government", "neighbours-empire", "roman-art", "rome-legacy"],
   "bounds": { "latMin": 27.5, "latMax": 52.5, "lonMin": -10.5, "lonMax": 41.5 },
   "regions": [
     { "id": "rome", "small": true, "name": "Rome", "bg": "Рим", "from": -509, "at": [41.9, 12.5], "pts": [[42.15, 12.25], [42.15, 12.85], [41.75, 12.95], [41.6, 12.5], [41.75, 12.2]] },

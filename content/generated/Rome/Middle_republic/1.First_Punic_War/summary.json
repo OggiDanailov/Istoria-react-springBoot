@@ -1,0 +1,798 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-punic1",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 35.7,
+      "latMax": 38.9,
+      "lonMin": 9.4,
+      "lonMax": 16.3
+    },
+    "regions": [
+      {
+        "name": "Carthaginian Sicily",
+        "color": "#7d9cc4",
+        "label": [
+          37.68,
+          13.0
+        ],
+        "parts": [
+          [
+            [
+              38.3,
+              12.2
+            ],
+            [
+              38.3,
+              13.45
+            ],
+            [
+              37.6,
+              13.65
+            ],
+            [
+              37.2,
+              13.6
+            ],
+            [
+              37.5,
+              12.5
+            ],
+            [
+              37.8,
+              12.2
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Roman province",
+        "color": "#d58c84",
+        "label": [
+          37.45,
+          14.6
+        ],
+        "parts": [
+          [
+            [
+              38.45,
+              12.2
+            ],
+            [
+              38.45,
+              15.75
+            ],
+            [
+              37.4,
+              15.5
+            ],
+            [
+              36.55,
+              15.2
+            ],
+            [
+              36.55,
+              14.2
+            ],
+            [
+              37.1,
+              13.1
+            ],
+            [
+              37.6,
+              12.2
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Carthaginian Africa",
+        "color": "#7d9cc4",
+        "label": [
+          35.95,
+          9.95
+        ],
+        "parts": [
+          [
+            [
+              37.4,
+              9.4
+            ],
+            [
+              37.3,
+              11.3
+            ],
+            [
+              36.4,
+              10.9
+            ],
+            [
+              35.7,
+              11.0
+            ],
+            [
+              35.7,
+              9.4
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Messana",
+        "lat": 38.19,
+        "lon": 15.55,
+        "side": "l",
+        "dy": 11
+      },
+      {
+        "name": "Mylae",
+        "lat": 38.22,
+        "lon": 15.24,
+        "kind": "battle",
+        "side": "l",
+        "dy": -7
+      },
+      {
+        "name": "Syracuse",
+        "lat": 37.075,
+        "lon": 15.286,
+        "side": "r"
+      },
+      {
+        "name": "Akragas",
+        "lat": 37.31,
+        "lon": 13.58,
+        "side": "l",
+        "dy": 7
+      },
+      {
+        "name": "Panormus",
+        "lat": 38.12,
+        "lon": 13.36,
+        "side": "r",
+        "dy": -6
+      },
+      {
+        "name": "Drepana",
+        "lat": 38.02,
+        "lon": 12.51,
+        "kind": "battle",
+        "side": "r",
+        "dy": -6
+      },
+      {
+        "name": "Lilybaeum",
+        "lat": 37.8,
+        "lon": 12.44,
+        "side": "l",
+        "dy": 8
+      },
+      {
+        "name": "Aegates",
+        "lat": 37.97,
+        "lon": 12.2,
+        "kind": "battle",
+        "side": "l"
+      },
+      {
+        "name": "Ecnomus",
+        "lat": 37.1,
+        "lon": 13.94,
+        "kind": "battle",
+        "side": "r",
+        "dy": 9
+      },
+      {
+        "name": "Carthage",
+        "lat": 36.853,
+        "lon": 10.323,
+        "side": "r",
+        "dy": 6
+      },
+      {
+        "name": "Tunis",
+        "lat": 36.8,
+        "lon": 10.18,
+        "side": "l",
+        "dy": 8
+      }
+    ]
+  },
+  "steps": [
+    {
+      "tick": "264",
+      "when": "264 BC",
+      "title": "Rome crosses to Sicily",
+      "text": "Carthage held the west of Sicily. When the Mamertines of Messana begged for help, Rome sent two legions across the narrow strait, its first army ever to leave Italy, and the old friendship with Carthage turned into war.",
+      "show": [
+        0,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.0,
+            15.0
+          ],
+          "scale": 2.4
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 6,
+          "path": [
+            [
+              38.19,
+              15.55
+            ],
+            [
+              38.0,
+              14.8
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 1.8,
+          "spread": 3,
+          "fade": true,
+          "size": 0.9
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              38.3,
+              16.1
+            ],
+            [
+              38.11,
+              15.65
+            ],
+            [
+              38.19,
+              15.55
+            ]
+          ],
+          "t0": 1.0,
+          "t1": 3.4,
+          "spread": 3,
+          "keep": true,
+          "size": 0.9
+        }
+      ]
+    },
+    {
+      "tick": "262",
+      "when": "262–261 BC",
+      "title": "The siege of Akragas",
+      "text": "About 40,000 Romans besieged Akragas, Carthage's main base on the south coast. A Carthaginian relief army with 60 war elephants was beaten, the city fell and 25,000 of its people were sold as slaves. But Carthage still ruled the sea.",
+      "show": [
+        0,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            37.5,
+            13.9
+          ],
+          "scale": 2.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              38.19,
+              15.55
+            ],
+            [
+              37.6,
+              14.6
+            ],
+            [
+              37.31,
+              13.58
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.8,
+          "spread": 3,
+          "fade": true,
+          "size": 0.9
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 16,
+          "at": [
+            37.31,
+            13.58
+          ],
+          "r": 7,
+          "close": 0.4,
+          "t0": 1.8,
+          "t1": 5.0,
+          "stagger": 0.3,
+          "size": 0.9
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 12,
+          "path": [
+            [
+              37.45,
+              12.9
+            ],
+            [
+              37.35,
+              13.4
+            ]
+          ],
+          "t0": 2.5,
+          "t1": 4.0,
+          "spread": 3,
+          "fade": true,
+          "size": 0.9
+        }
+      ]
+    },
+    {
+      "tick": "260",
+      "when": "260 BC",
+      "title": "A navy and the \"raven\"",
+      "text": "Rome had almost no navy, so it copied a wrecked Carthaginian warship and built 120 in a few months. Its secret weapon was the corvus, a spiked boarding bridge. Off Mylae, Duilius grappled and captured some 50 enemy ships: Rome's first victory at sea.",
+      "show": [
+        0,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.15,
+            14.6
+          ],
+          "scale": 2.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              38.19,
+              15.55
+            ],
+            [
+              38.32,
+              15.35
+            ],
+            [
+              38.22,
+              15.24
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.2,
+          "spread": 3,
+          "keep": true,
+          "size": 0.8
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 16,
+          "path": [
+            [
+              38.12,
+              13.36
+            ],
+            [
+              38.3,
+              14.3
+            ],
+            [
+              38.22,
+              15.24
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.6,
+          "spread": 3,
+          "fade": true,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "tick": "256",
+      "when": "256 BC",
+      "title": "Ecnomus and the invasion of Africa",
+      "text": "Some 680 warships met off Cape Ecnomus, perhaps the largest sea battle in history by the number of men. Rome won, and the consul Regulus landed in Africa, took Tunis, just 16 km from Carthage, and offered peace on terms so harsh that Carthage fought on.",
+      "show": [
+        0,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            37.0,
+            12.4
+          ],
+          "scale": 1.4
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 22,
+          "path": [
+            [
+              38.19,
+              15.55
+            ],
+            [
+              37.5,
+              15.4
+            ],
+            [
+              36.75,
+              15.0
+            ],
+            [
+              37.1,
+              13.94
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.0,
+          "spread": 4,
+          "keep": false,
+          "fade": false,
+          "size": 0.8
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 18,
+          "path": [
+            [
+              36.853,
+              10.323
+            ],
+            [
+              37.2,
+              11.8
+            ],
+            [
+              37.1,
+              13.94
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.0,
+          "spread": 4,
+          "fade": true,
+          "size": 0.8
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              37.1,
+              13.94
+            ],
+            [
+              37.0,
+              11.0
+            ],
+            [
+              36.8,
+              10.18
+            ]
+          ],
+          "t0": 2.4,
+          "t1": 4.6,
+          "spread": 3,
+          "keep": true,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "tick": "255",
+      "when": "255 BC",
+      "title": "Defeat and a storm",
+      "text": "Carthage hired a Spartan commander to retrain its army, crushed Regulus and took him prisoner. The fleet sent to rescue the survivors won a sea battle, but on the way home a storm sank 384 of its 464 ships, drowning about 100,000 men.",
+      "show": [
+        0,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            36.8,
+            12.6
+          ],
+          "scale": 1.5
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 18,
+          "path": [
+            [
+              36.853,
+              10.323
+            ],
+            [
+              36.8,
+              10.18
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.4,
+          "spread": 3,
+          "keep": true,
+          "size": 0.9
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 10,
+          "path": [
+            [
+              36.8,
+              10.18
+            ],
+            [
+              36.9,
+              10.0
+            ]
+          ],
+          "t0": 0.6,
+          "t1": 1.6,
+          "spread": 3,
+          "fade": true,
+          "size": 0.9
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 24,
+          "path": [
+            [
+              37.0,
+              11.0
+            ],
+            [
+              36.8,
+              12.5
+            ],
+            [
+              36.87,
+              14.45
+            ]
+          ],
+          "t0": 2.0,
+          "t1": 5.0,
+          "spread": 6,
+          "fade": true,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "tick": "249",
+      "when": "254–247 BC",
+      "title": "Stalemate in the west",
+      "text": "Rome took Panormus and pushed Carthage back to two strongholds on Sicily's western tip, Lilybaeum and Drepana. But a night attack on Drepana in 249 BC ended in Carthage's greatest naval victory, and from Mount Eryx Hamilcar Barca tied the legions down in a guerrilla war.",
+      "show": [
+        0,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            37.95,
+            12.9
+          ],
+          "scale": 2.4
+        }
+      ],
+      "anim": [
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 14,
+          "at": [
+            37.8,
+            12.44
+          ],
+          "r": 6,
+          "close": 0.3,
+          "t0": 0.2,
+          "t1": 4.0,
+          "stagger": 0.3,
+          "size": 0.8
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              37.75,
+              12.3
+            ],
+            [
+              37.9,
+              12.35
+            ],
+            [
+              38.02,
+              12.51
+            ]
+          ],
+          "t0": 1.5,
+          "t1": 3.0,
+          "spread": 2,
+          "fade": true,
+          "size": 0.8
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 10,
+          "path": [
+            [
+              38.02,
+              12.51
+            ]
+          ],
+          "t0": 0.4,
+          "t1": 0.5,
+          "spread": 4,
+          "keep": true,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "tick": "241",
+      "when": "10 March 241 BC",
+      "title": "The Aegates Islands",
+      "text": "Nearly bankrupt, Rome built 200 new ships with money lent by its richest citizens. Off the Aegates Islands, its well-drilled crews rammed a Carthaginian fleet loaded with grain, sinking 50 ships and capturing 70. Carthage could fight no longer.",
+      "show": [
+        0,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            37.6,
+            11.6
+          ],
+          "scale": 1.8
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 20,
+          "path": [
+            [
+              36.853,
+              10.323
+            ],
+            [
+              37.5,
+              11.4
+            ],
+            [
+              37.97,
+              12.2
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.6,
+          "spread": 4,
+          "fade": true,
+          "size": 0.8
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 18,
+          "path": [
+            [
+              37.8,
+              12.44
+            ],
+            [
+              37.85,
+              12.1
+            ],
+            [
+              37.97,
+              12.2
+            ]
+          ],
+          "t0": 1.4,
+          "t1": 2.8,
+          "spread": 3,
+          "keep": true,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "tick": "Peace",
+      "when": "241 BC",
+      "title": "Rome's first province",
+      "text": "Carthage left Sicily, freed its prisoners and paid 3,200 talents of silver. Sicily became Rome's first province, an overseas land with a Roman governor, and a vital source of grain. Rome had built over 1,000 galleys and become a sea power.",
+      "show": [
+        1,
+        2
+      ],
+      "focus": 1,
+      "zoom": [
+        {
+          "t": 0,
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "tick": "?",
+      "when": "How do we know?",
+      "title": "Polybius and the seabed",
+      "text": "Almost everything comes from Polybius, a Greek who wrote a century later; Carthage's own records were destroyed. Since 2010 divers off western Sicily have found more than two dozen bronze rams from the Aegates battle, which support his account.",
+      "scene": {
+        "tablets": [
+          "Polybius",
+          "Bronze rams"
+        ],
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Polybius",
+            "x": 0.3
+          },
+          {
+            "look": "plebeian",
+            "label": "Diver today",
+            "x": 0.7
+          }
+        ]
+      }
+    }
+  ]
+}
