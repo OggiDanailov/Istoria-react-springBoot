@@ -18,11 +18,13 @@ The war that ended this friendship lasted 23 years, from 264 to 241 BC. It was t
 
 ## Messana: The Spark of War {#messana}
 
-The war began over Messana, today's Messina, a city on Sicily's north-eastern tip facing Italy. In 289 BC Italian mercenaries called the Mamertines had seized it. By 265 BC they were hard-pressed by Syracuse, the strongest Greek city on Sicily, and begged both Rome and Carthage for help. Carthage acted first and put a garrison in the city.
+The war began over Messana, today's Messina, a city on Sicily's north-eastern tip, just a few kilometres across the strait from Italy. Its story starts with mercenaries, professional soldiers who fought for whoever paid them. Agathocles, the ruler of Syracuse, the strongest Greek city on Sicily, had hired a band of them from Campania, the region around Naples. They spoke Oscan, a language related to Latin, and called themselves Mamertines, "sons of Mamers", their name for the war god Mars. When Agathocles died in 289 BC, they were sent away. On their way home they were welcomed into Messana as guests; then, the ancient writers say, they turned on their hosts, killed or drove out the men, took their wives, houses and land, and kept the city for themselves.
 
-According to Polybius, the Greek historian who is our main source, Rome debated long and hard. Helping meant risking war with Carthage, and many Romans disliked aiding soldiers who had stolen a city. Others saw the gains of a foothold on Sicily. The Senate (*senatus*) was deadlocked, so the question went to the popular assembly (*comitia*). One of the two consuls (*consules*), the magistrates elected each year to lead Rome's armies, urged war and promised rich plunder (*praeda*). The people voted yes.
+For twenty years the Mamertines used Messana as a base to raid the rest of Sicily, until Hiero, the new ruler of Syracuse, defeated them around 265 BC. Desperate, they begged for help, some from Carthage and some from Rome. Carthage acted first and put a garrison in the city.
 
-In 264 BC two legions (*legiones*), Roman army units of about 4,500 men each, crossed the strait. The Mamertines had already expelled the Carthaginians. In 263 BC, facing 40,000 Romans, the king of Syracuse switched sides and agreed to feed Rome's army.
+According to Polybius, the Greek historian who is our main source, Rome debated long and hard. Helping meant risking war with Carthage, and many Romans disliked aiding soldiers who had stolen a city: only six years earlier, Rome had beheaded in the Forum its own Campanian soldiers, who had seized Rhegium, just across the strait, in exactly the same way. Others saw the gains of a foothold on Sicily. The Senate (*senatus*) was deadlocked, so the question went to the popular assembly (*comitia*). One of the two consuls (*consules*), the magistrates elected each year to lead Rome's armies, urged war and promised rich plunder (*praeda*). The people voted yes.
+
+In 264 BC two legions (*legiones*), Roman army units of about 4,500 men each, crossed the strait. The Mamertines had already expelled the Carthaginians. In 263 BC, facing 40,000 Romans, Hiero, now king of Syracuse, switched sides and agreed to feed Rome's army.
 
 ## The Siege of Akragas {#siege-of-akragas}
 
