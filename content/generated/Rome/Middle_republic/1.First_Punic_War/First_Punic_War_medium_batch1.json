@@ -185,6 +185,23 @@
       "explanation": "The question went to the popular assembly, which voted yes. One consul had urged war and promised rich plunder.",
       "sourceQuote": "The Senate (*senatus*) was deadlocked, so the question went to the popular assembly (*comitia*).",
       "reviewFlags": []
+    },
+    {
+      "question": "Which language family did Punic, the language of Carthage, belong to?",
+      "options": [
+        "Semitic, like Hebrew",
+        "Greek",
+        "Celtic",
+        "Latin"
+      ],
+      "explanation": "Punic was a form of Phoenician, a Semitic language closely related to Hebrew.",
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#rome-and-carthage",
+      "sourceQuote": "It is a Semitic language, a close relative of Hebrew",
+      "reviewFlags": []
     }
   ]
 }
