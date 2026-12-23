@@ -20,11 +20,11 @@ Rome learned much from them. The Romans themselves credited the Etruscans with t
 
 ## The Greeks of Italy {#magna-graecia}
 
-From the 8th century BC, Greeks crossed the sea and founded colonies along the coasts of southern Italy and Sicily, so many that the region was later called Great Greece (*Magna Graecia*). Cumae, near Naples, was one of the oldest; others included Naples itself (*Neapolis*, "new city"), Tarentum, Croton and, greatest of all, Syracuse in Sicily.
+From the 8th century BC, Greeks crossed the sea and founded colonies along the coasts of southern Italy and Sicily, so many that the region was later called Great Greece (*Magna Graecia*). Cumae, on the coast just west of Naples, was the oldest Greek city on the Italian mainland, founded around 740 BC by settlers from the Greek island of Euboea; others included Naples itself (*Neapolis*, "new city"), Tarentum, Croton and, greatest of all, Syracuse in Sicily.
 
 These cities were among the richest and most cultured in the Greek world. The philosopher Pythagoras taught at Croton, and Archimedes, the greatest mathematician and engineer of antiquity, lived in Syracuse until he was killed when the Romans took the city in 212 BC.
 
-Through these cities the Greek world reached Rome. The Etruscans and then the Romans took their alphabet from the Greeks of Cumae; Romans adopted Greek gods, myths, art and later literature and philosophy. When Rome conquered the Greeks of Italy in the 3rd century BC, it also absorbed their culture.
+Through these cities the Greek world reached Rome. Writing is the best example. The Etruscans, Rome's neighbours to the north, learned the alphabet from the Greeks of Cumae and adapted it to their own language, and the Romans in turn took it from the Etruscans. The letters you are reading now descend from it; the Cyrillic alphabet of Bulgarian and Russian comes more directly from the Greek alphabet itself. Romans also adopted Greek gods, myths, art and later literature and philosophy. When Rome conquered the Greeks of Italy in the 3rd century BC, it also absorbed their culture.
 
 ## The Hellenistic Kingdoms {#hellenistic-kingdoms}
 
