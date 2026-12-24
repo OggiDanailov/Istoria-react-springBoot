@@ -184,6 +184,40 @@
       "explanation": "Сципион пратил отряд през плитката лагуна, докато стените били атакувани. Казал на войниците си, че Нептун му е обещал помощ.",
       "sourceQuote": "A lagoon guarded the city's northern side, but at low tide it could be waded.",
       "reviewFlags": []
+    },
+    {
+      "question": "Защо Рим пращал армии в Испания, докато Ханибал бил в Италия?",
+      "options": [
+        "За да пререже базата на Ханибал от сребро и войници",
+        "За да избяга от Ханибал",
+        "За да търгува за жито",
+        "За да основе нова столица"
+      ],
+      "explanation": "Испания плащала и снабдявала армията на Ханибал и била пътят за подкрепленията му.",
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#command-in-spain",
+      "sourceQuote": "Because Spain was Hannibal's base",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво напомня изразът „Hannibal ad portas“?",
+      "options": [
+        "Похода на Ханибал близо до Рим през 211 г. пр.н.е.",
+        "Преминаването на Ханибал през Алпите",
+        "Влизането на Ханибал в Картаген",
+        "Ханибал при Кана"
+      ],
+      "explanation": "Той стигнал близо до Рим, за да отвлече армиите му от Капуа; викът „Ханибал пред портите!“ плашел римляните поколения наред.",
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#hannibal-in-italy-after-cannae",
+      "sourceQuote": "\"Hannibal at the gates!\" (*Hannibal ad portas*)",
+      "reviewFlags": []
     }
   ]
 }
