@@ -18,7 +18,7 @@ He was killed fighting local tribes around 228 BC, reportedly before the eyes of
 
 ## Saguntum and the Road to War {#saguntum}
 
-Some time after the Ebro Treaty, Rome made a separate agreement with Saguntum, a city on Spain's east coast lying well south of the river. To Carthage, this looked like Roman meddling in its own sphere.
+Some time after the Ebro Treaty, Rome made a separate agreement with Saguntum, today's Sagunto, a town on Spain's east coast about 30 km (20 miles) north of Valencia, lying well south of the river. Parts of its ancient walls still stand on the castle hill above the modern town. To Carthage, this looked like Roman meddling in its own sphere.
 
 Hannibal spent his first two years in command conquering the tribes south of the Ebro, until only Saguntum stood apart. According to one ancient account, he tried to goad the Saguntines into striking first. When that failed, he besieged the city in 219 BC. It held out for eight months, yet Rome sent no help. When it fell, Hannibal sold its people as slaves and shared the loot with his soldiers and the citizens of Carthage.
 
