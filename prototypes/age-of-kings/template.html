@@ -348,6 +348,7 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .allia .al-key { flex-wrap: wrap; justify-content: flex-end; row-gap: 2px; }
 .allia .al-key i { margin-left: 6px; }
 .allia .pn-stage canvas { height: 230px; cursor: default; }
+.ship .pn-stage canvas { height: auto; cursor: default; } .ship .sh-key { margin: 0; padding-left: 22px; font-size: 14px; line-height: 1.4; } .ship .sh-key li::marker { color: #8e2b22; font-weight: 800; } .ship .sh-note { margin: 0; font-size: 13px; color: #6a5a44; }
 .al-cap { margin: 0; min-height: 3.2em; font-size: 14.5px; line-height: 1.4; }
 .al-cap b { color: #8e2b22; margin-right: 4px; font-variant-numeric: tabular-nums; }
 .kg-steps { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 3px; }
@@ -951,6 +952,7 @@ function openSheet(title, html, focusId) {
   body.scrollTop = 0
   body.querySelectorAll('[data-pantheon]').forEach(mountPantheonCard)
   body.querySelectorAll('[data-kings]').forEach(mountKingsCard)
+  body.querySelectorAll('[data-ship]').forEach(mountShipCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
   body.querySelectorAll('.ctable-wrap').forEach(w => w.classList.toggle('wide', w.scrollWidth > w.clientWidth + 1 || w.querySelectorAll('th').length >= 4 && w.clientWidth < 420))   // swipe hint where the table is wider than the screen
@@ -1010,6 +1012,7 @@ const CHRONICLE_EXTRAS = {
   'claudius-and-nero:boudica-revolt': '<div class="pantheon allia" data-replay="boudica"></div>',
   'four-emperors-and-flavians:siege-of-jerusalem': '<div class="pantheon allia" data-replay="jerusalem"></div>',
   'five-good-emperors:dacian-wars': '<div class="pantheon allia" data-replay="dacia"></div>',
+  'first-punic-war:rome-builds-a-fleet': '<div class="pantheon ship" data-ship></div>',
   'first-punic-war:siege-of-akragas': '<div class="pantheon allia" data-replay="agrigentum"></div>',
   'first-punic-war:corvus-and-mylae': '<div class="pantheon allia" data-replay="mylae"></div>',
   'first-punic-war:battle-of-the-aegates': '<div class="pantheon allia" data-replay="aegates"></div>',
@@ -1930,6 +1933,81 @@ const KINGS = [
     bg: { name: 'Тарквиний Горди', years: '535–509 г. пр.н.е.', from: 'етруск', nick: 'Тиранинът', facts: ['Завзел властта, като убил Сервий Тулий.', 'Довършил големия храм на Юпитер на Капитолия.', 'Прогонен през 509 г. пр.н.е.: Рим станал република.'] } },
 ]
 const KING_SHORT = { en: ['Romulus', 'Numa', 'Tullus', 'Ancus', 'Priscus', 'Servius', 'Tarquin'], bg: ['Ромул', 'Нума', 'Тул', 'Анк', 'Приск', 'Сервий', 'Горди'] }   // the strip's labels: the two Tarquins apart
+// a Roman quinquereme in side view: oars rowing, the ram, the marines, and a corvus that can be dropped onto an enemy deck
+function mountShipCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const parts = [
+    t('Bronze ram (rostrum), up to 270 kg, for smashing enemy hulls', 'Бронзов таран (rostrum), до 270 кг, за пробиване на вражеските корпуси'),
+    t('Three banks of oars and about 280 rowers', 'Три реда весла и около 280 гребци'),
+    t('Marines: usually 40, up to 120 before battle', 'Морски пехотинци: обикновено 40, до 120 преди битка'),
+    t('The corvus ("raven"): a boarding bridge about 11 m long with an iron spike', 'Корвусът („гарван“): мост за абордаж, дълъг около 11 м, с железен шип'),
+    t('About 45 m long, with 20 deck crew', 'Дълъг около 45 м, с 20 души палубен екипаж'),
+  ]
+  el.innerHTML = `<div class="pn-head"><b>${t('A Roman quinquereme', 'Римска квинквирема')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A Roman warship rowing, with its boarding bridge', 'Римски боен кораб, който гребе, с моста си за абордаж')}"></canvas></div>
+    <ol class="sh-key">${parts.map(p => `<li>${esc(p)}</li>`).join('')}</ol>
+    <div class="pn-nav"><button class="ghost pn-play" data-sh="corvus">${t('Drop the corvus', 'Спусни корвуса')}</button></div>
+    <p class="sh-note">${esc(t('How do we know? No wreck of a quinquereme has ever been found. This drawing follows Polybius, warships on reliefs and coins, real bronze rams found off Israel and at the Aegates Islands, and Olympias, a full-size Greek trireme rowed in 1987. How the rowers sat is still debated: most scholars think three banks, with two men on each upper oar and one on the lowest.',
+      'Откъде знаем? Досега не е открита нито една потънала квинквирема. Рисунката следва Полибий, бойните кораби по релефи и монети, истински бронзови тарани, открити край Израел и при Егатските острови, и „Олимпиас“ – гръцка трирема в реален размер, която гребе през 1987 г. Как точно са седели гребците, още се спори: повечето учени смятат, че е имало три реда, с по двама души на горните весла и един на най-долното.'))}</p>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-sh]')
+  let target = 0, p = 0, last = performance.now(), frame = 0   // p runs 0 -> 1: the enemy ship comes alongside, the bridge falls, the marines cross
+  btn.addEventListener('click', () => { target = target ? 0 : 1; btn.textContent = target ? t('Raise the corvus', 'Вдигни корвуса') : t('Drop the corvus', 'Спусни корвуса') })
+  const VW = 640, VH = 300
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = cv.clientWidth || 320, h = Math.round(w * 0.47), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const T = now / 1000
+    const dt = Math.min(0.1, (now - last) / 1000); last = now
+    p = target ? Math.min(1, p + dt / 4) : Math.max(0, p - dt / 1.5)
+    const enemy = Math.min(1, p / 0.3), fall = Math.max(0, Math.min(1, (p - 0.3) / 0.25)), cross = Math.max(0, (p - 0.6) / 0.4)
+    const sky = c.createLinearGradient(0, 0, 0, VH); sky.addColorStop(0, '#cfe3ee'); sky.addColorStop(0.62, '#eef2e6'); sky.addColorStop(0.63, '#4f7f9a'); sky.addColorStop(1, '#2f5f7d'); c.fillStyle = sky; c.fillRect(0, 0, VW, VH)
+    const WL = 200   // the waterline
+    // the enemy ship, coming alongside from the right
+    if (enemy > 0) {
+      const ex = 660 - enemy * 110
+      c.fillStyle = '#3d4f63'; c.beginPath(); c.moveTo(ex, 150); c.lineTo(ex + 160, 150); c.lineTo(ex + 160, WL + 8); c.lineTo(ex + 10, WL + 8); c.closePath(); c.fill()
+      c.fillStyle = '#2f5f9a'; c.fillRect(ex, 148, 160, 5)
+      for (let j = 0; j < 4; j++) { const mx = ex + 30 + j * 26; c.fillStyle = '#2f5f9a'; c.beginPath(); c.arc(mx, 132, 6, 0, Math.PI * 2); c.fill(); c.fillStyle = '#e0b088'; c.beginPath(); c.arc(mx, 124, 4, 0, Math.PI * 2); c.fill() }
+    }
+    const stroke = T * Math.PI * 1.1, banks = [[158, 66], [170, 56], [182, 46]]   // three banks of oars: their ports and lengths
+    // the hull, the outrigger box for the top oars, the painted eye, the curling stern and the ram
+    c.fillStyle = '#7a4f2c'; c.beginPath(); c.moveTo(62, 150); c.lineTo(520, 150); c.quadraticCurveTo(545, 160, 548, WL); c.lineTo(80, WL + 10); c.quadraticCurveTo(52, 185, 62, 150); c.fill()
+    c.fillStyle = '#5a3a22'; c.fillRect(88, 150, 392, 14)
+    c.fillStyle = '#b8322a'; c.fillRect(62, 146, 462, 5)
+    for (const [y] of banks) { c.fillStyle = '#2a1d12'; for (let x = 96; x <= 470; x += 15) { c.beginPath(); c.arc(x, y, 1.8, 0, Math.PI * 2); c.fill() } }
+    c.fillStyle = '#f4efe2'; c.beginPath(); c.ellipse(522, 176, 9, 5, 0, 0, Math.PI * 2); c.fill(); c.fillStyle = '#1b1715'; c.beginPath(); c.arc(524, 176, 2.6, 0, Math.PI * 2); c.fill()
+    c.strokeStyle = '#7a4f2c'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.moveTo(66, 152); c.quadraticCurveTo(30, 130, 42, 92); c.quadraticCurveTo(50, 72, 66, 84); c.stroke()   // the stern ornament (aplustre)
+    c.beginPath(); c.moveTo(520, 150); c.quadraticCurveTo(536, 132, 532, 116); c.stroke()   // the stem post
+    c.fillStyle = '#c08a3e'; c.beginPath(); c.moveTo(544, WL - 12); c.lineTo(592, WL - 4); c.lineTo(592, WL + 6); c.lineTo(544, WL + 12); c.closePath(); c.fill()
+    c.strokeStyle = '#8a5a22'; c.lineWidth = 1.5; for (const dy of [-4, 2, 8]) { c.beginPath(); c.moveTo(552, WL + dy - 3); c.lineTo(590, WL + dy * 0.4 - 1); c.stroke() }
+    // oars: three banks, rowing together; the lower part of each stroke is under water
+    for (const [y, len] of banks) for (let x = 96; x <= 470; x += 15) {
+      const a = 0.35 + 0.32 * Math.sin(stroke + (182 - y) * 0.02), ex = x - Math.sin(a) * len, ey = y + Math.cos(a) * len
+      c.strokeStyle = '#6b4a2b'; c.lineWidth = 2; c.beginPath(); c.moveTo(x, y); c.lineTo(ex, ey); c.stroke()
+      if (Math.cos(stroke) > 0.6 && ey > WL) { c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 1.2; c.beginPath(); c.arc(ex, WL + 2, 4, Math.PI, 0); c.stroke() }
+    }
+    // the sea in front of the lower hull, gently moving
+    c.fillStyle = 'rgba(47, 95, 125, .55)'; c.beginPath(); c.moveTo(0, WL + 4); for (let x = 0; x <= VW; x += 8) c.lineTo(x, WL + 4 + Math.sin(x / 22 + T * 2) * 2.5); c.lineTo(VW, VH); c.lineTo(0, VH); c.fill()
+    // marines on deck; once the bridge is down, some run across
+    const marine = (x, y) => { c.fillStyle = '#b8322a'; c.beginPath(); c.arc(x - 5, y + 9, 6, 0, Math.PI * 2); c.fill(); c.fillStyle = '#d9ccb0'; c.fillRect(x - 3, y + 2, 7, 13); c.fillStyle = '#e0b088'; c.beginPath(); c.arc(x, y - 3, 4.2, 0, Math.PI * 2); c.fill(); c.fillStyle = '#c9a24a'; c.beginPath(); c.arc(x, y - 4.5, 4.6, Math.PI, 0); c.fill(); c.fillStyle = '#b8322a'; c.fillRect(x - 1, y - 12, 2, 5) }
+    for (let j = 0; j < 8; j++) { const mx = 200 + j * 26, run = j >= 4 ? cross : 0; const tx = mx + run * (566 + (j - 4) * 22 - mx); marine(tx, 130 - (run > 0 && run < 1 ? Math.sin(run * Math.PI) * 10 : 0)) }
+    // the corvus: a pole near the bow and the bridge hinged at its foot, raised or lowered onto the enemy deck
+    const px = 478, py = 148
+    c.strokeStyle = '#5a3a22'; c.lineWidth = 4; c.beginPath(); c.moveTo(px, py); c.lineTo(px, 60); c.stroke()
+    const ang = -1.25 + fall * 1.3, bx = px + Math.cos(ang) * 120, by = py + Math.sin(ang) * 120
+    c.strokeStyle = '#8a6a44'; c.lineWidth = 7; c.beginPath(); c.moveTo(px, py); c.lineTo(bx, by); c.stroke()
+    c.strokeStyle = '#3a2a1a'; c.lineWidth = 1; c.beginPath(); c.moveTo(px, 62); c.lineTo(bx, by); c.stroke()   // the rope over the pole
+    c.fillStyle = '#5a5a5a'; c.beginPath(); c.moveTo(bx - 4, by); c.lineTo(bx + 4, by); c.lineTo(bx + Math.cos(ang + 1.57) * 12, by + Math.sin(ang + 1.57) * 12); c.fill()   // the spike, the raven's beak
+    // numbered markers, explained in the list below the picture
+    const tag = (n, x, y) => { c.fillStyle = '#8e2b22'; c.beginPath(); c.arc(x, y, 10, 0, Math.PI * 2); c.fill(); c.fillStyle = '#fff'; c.font = '800 12px system-ui, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(n, x, y + 0.5) }
+    tag(1, 572, WL + 30); tag(2, 250, 232); tag(3, 192, 104); tag(4, px - 18, 50); tag(5, 300, 40)
+    c.strokeStyle = 'rgba(142,43,34,.5)'; c.lineWidth = 1; c.setLineDash([3, 3]); c.beginPath(); c.moveTo(62, 40); c.lineTo(290, 40); c.moveTo(310, 40); c.lineTo(548, 40); c.stroke(); c.setLineDash([])
+    frame = requestAnimationFrame(draw)
+  }
+  frame = requestAnimationFrame(draw)
+}
 function mountKingsCard(el) {
   if (!HoldTheLine.gods) return
   const L = LANG === 'bg' ? 'bg' : 'en', t = (en, bg) => LANG === 'bg' ? bg : en, n = KINGS.length
