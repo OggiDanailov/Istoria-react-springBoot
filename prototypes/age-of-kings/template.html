@@ -58,6 +58,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 
 .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.top-btns { display: flex; gap: 6px; flex-shrink: 0; } .lang-mini { min-width: 44px; padding-left: 10px; padding-right: 10px; }
 .brand { display: flex; flex-direction: column; min-width: 0; }
 .brand small { text-transform: uppercase; letter-spacing: .14em; font-size: 11px; color: var(--ink-soft); font-weight: 700; }
 .brand h1 { font-size: 26px; line-height: 1.1; }
@@ -2882,13 +2883,14 @@ function renderHome() {
   }
   app.innerHTML = `
     <header class="top"><div class="brand"><small>${esc(ERAS.find(e => e.id === CH.era).name)} · ${esc(CH.period)}</small><h1>${esc(CH.short)}</h1></div>
-      <button class="ghost" id="up">${eraChapters(ERAS.find(e => e.id === CH.era)).length > 1 ? 'Chapters' : 'All eras'}</button></header>
+      <span class="top-btns"><button class="ghost lang-mini" id="lang" aria-label="${LANG === 'bg' ? 'Switch to English' : 'Превключи на български'}">${LANG === 'bg' ? 'EN' : 'БГ'}</button><button class="ghost" id="up">${eraChapters(ERAS.find(e => e.id === CH.era)).length > 1 ? 'Chapters' : 'All eras'}</button></span></header>
     ${reviewCardHtml()}
     ${testCardHtml()}
     ${openAll && testComplete(t) && levelOf(chapterIndex) ? reviewBattleHtml(levelOf(chapterIndex)) : ''}
     ${SECTIONS.map(([type, label]) => GAMES[type].sets.length ? `<p class="section-label">${label}</p>${list(type)}` : '').join('')}
     <p class="footnote">Generated from Wikipedia and fact-checked by AI. Early Roman dates are the traditional ones; historians doubt many of them.</p>`
   app.querySelector('#up').addEventListener('click', leaveChapter)
+  app.querySelector('#lang').addEventListener('click', () => setLang(LANG === 'bg' ? 'en' : 'bg'))   // switch language without leaving the chapter
   app.querySelector('#test-go')?.addEventListener('click', continueTest)
   app.querySelector('#chronicle')?.addEventListener('click', () => openChronicle())
   app.querySelectorAll('.to-battle').forEach(b => b.addEventListener('click', () => { window.scrollTo(0, 0); go({ screen: 'battle' }) }))
