@@ -24,9 +24,9 @@ Tiberius Gracchus, the elder of the two reforming Gracchus brothers, began his m
 
 In 137 BC he went to Spain as a quaestor (*quaestor*), a junior officer in charge of an army's finances. Rome was fighting Numantia, a fiercely independent hill town in north-central Spain. The campaign was a disaster. After losing several skirmishes, the Roman army fled in a confused night retreat and found itself surrounded.
 
-The commanding consul sent Tiberius to negotiate, because the Numantines trusted his family name: his father had governed the region decades earlier. Tiberius saved the army, and even persuaded the enemy to hand back his captured account books.
+The commanding consul, Gaius Hostilius Mancinus, sent Tiberius to negotiate, because the Numantines trusted his family name: his father had governed the region decades earlier. Tiberius saved the army, and even persuaded the enemy to hand back his captured account books.
 
-But Rome refused to accept the treaty, calling it humiliating. The consul was stripped of his citizenship and handed over to the Numantines naked and bound. A proposal to send Tiberius in chains with him was defeated, but his promising career now badly needed rescuing.
+But the Senate refused to accept the treaty, calling it humiliating. A treaty was sworn before the gods, so to break it without offending them Rome used an old custom: it handed the man who had made the promise over to the enemy, as if to say that the broken word was his, not Rome's. Mancinus was stripped of his citizenship and left naked and bound before the gates of Numantia; the Numantines refused to take him, and in the end he went home. Some senators wanted Tiberius and the other officers handed over with him. That proposal was defeated, probably thanks to his brother-in-law Scipio Aemilianus, but Tiberius felt that the Senate had betrayed the word he had given, and his promising career now badly needed rescuing.
 
 ## The Land Law of 133 BC {#the-land-law}
 
