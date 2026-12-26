@@ -1,0 +1,643 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-social",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 30.0,
+      "latMax": 46.0,
+      "lonMin": 7.0,
+      "lonMax": 36.0
+    },
+    "regions": [
+      {
+        "name": "",
+        "color": "#e0a63a",
+        "label": [
+          41.5,
+          15.0
+        ],
+        "parts": [
+          [
+            [
+              43.4,
+              13.0
+            ],
+            [
+              43.4,
+              13.75
+            ],
+            [
+              42.6,
+              14.15
+            ],
+            [
+              42.1,
+              14.75
+            ],
+            [
+              41.9,
+              15.4
+            ],
+            [
+              41.6,
+              15.95
+            ],
+            [
+              41.2,
+              16.35
+            ],
+            [
+              40.6,
+              16.7
+            ],
+            [
+              39.95,
+              16.6
+            ],
+            [
+              39.95,
+              15.6
+            ],
+            [
+              40.3,
+              15.2
+            ],
+            [
+              40.6,
+              14.9
+            ],
+            [
+              41.1,
+              14.6
+            ],
+            [
+              41.5,
+              14.0
+            ],
+            [
+              41.9,
+              13.4
+            ],
+            [
+              42.4,
+              13.0
+            ],
+            [
+              43.0,
+              12.95
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Cyrenaica",
+        "color": "#e0a63a",
+        "label": [
+          32.0,
+          22.0
+        ],
+        "parts": [
+          [
+            [
+              33.3,
+              19.6
+            ],
+            [
+              33.3,
+              23.4
+            ],
+            [
+              31.6,
+              25.1
+            ],
+            [
+              30.4,
+              24.0
+            ],
+            [
+              30.7,
+              19.9
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Asia",
+        "color": "#d58c84",
+        "label": [
+          38.4,
+          28.6
+        ],
+        "parts": [
+          [
+            [
+              40.4,
+              26.2
+            ],
+            [
+              40.3,
+              30.0
+            ],
+            [
+              38.5,
+              30.6
+            ],
+            [
+              37.0,
+              29.6
+            ],
+            [
+              36.6,
+              28.0
+            ],
+            [
+              37.8,
+              27.0
+            ],
+            [
+              39.4,
+              26.2
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "r",
+        "dy": -8
+      },
+      {
+        "name": "Asculum",
+        "lat": 42.854,
+        "lon": 13.575,
+        "kind": "battle",
+        "side": "r"
+      },
+      {
+        "name": "Athens",
+        "lat": 37.98,
+        "lon": 23.73,
+        "kind": "battle",
+        "side": "r"
+      },
+      {
+        "name": "Brundisium",
+        "lat": 40.633,
+        "lon": 17.94,
+        "side": "l",
+        "dy": 8
+      }
+    ],
+    "peoples": []
+  },
+  "steps": [
+    {
+      "tick": "Why",
+      "when": "Before 91 BC",
+      "title": "Soldiers without a vote",
+      "text": "Rome's Italian allies supplied more soldiers than Rome itself, but they had no vote and no say. Only the Latins had special rights; the other peoples of Italy, with their own languages and customs, were treated as subjects.",
+      "scene": {
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Roman",
+            "x": 0.15
+          },
+          {
+            "look": "plebeian",
+            "label": "Latin",
+            "x": 0.42
+          },
+          {
+            "look": "poor",
+            "label": "Italian ally",
+            "x": 0.7
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.84
+          }
+        ]
+      }
+    },
+    {
+      "tick": "96",
+      "when": "96 BC",
+      "title": "A kingdom by will",
+      "text": "Ptolemy Apion, the last Greek king of Cyrenaica in today's eastern Libya, left his kingdom to Rome. The Senate took the royal lands but left the cities free; the region became a province only in 74 BC.",
+      "show": [
+        1
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            34.2,
+            20.0
+          ],
+          "scale": 1.35
+        }
+      ]
+    },
+    {
+      "tick": "91",
+      "when": "91–90 BC",
+      "title": "Italy rises",
+      "text": "When the tribune Drusus, who had promised the allies citizenship, was murdered, the allies rose. It began at Asculum, where every Roman in the town was killed. The rebels founded their own state, Italia, with its capital at Corfinium.",
+      "show": [
+        0
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.8,
+            14.0
+          ],
+          "scale": 3.2
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 18,
+          "path": [
+            [
+              41.5,
+              14.9
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 0.3,
+          "spread": 9,
+          "stagger": 2.5,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "89",
+      "when": "90–88 BC",
+      "title": "Winning by giving way",
+      "text": "Rome fought hard, with Marius and Sulla among its generals, but it won mainly by giving in: laws of 90 and 89 BC offered citizenship to the loyal and to those who laid down their arms. The rebellion drained away.",
+      "scene": {
+        "tablets": [
+          "lex Iulia",
+          "Citizenship"
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Roman",
+            "x": 0.3
+          },
+          {
+            "look": "plebeian",
+            "label": "New citizen",
+            "x": 0.7,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "88",
+      "when": "89–88 BC",
+      "title": "Massacre in Asia",
+      "text": "With Rome busy in Italy, Mithridates VI of Pontus overran the province of Asia and had the Romans and Italians living there killed on a single day, some 80,000 according to Valerius Maximus.",
+      "show": [
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            39.0,
+            29.5
+          ],
+          "scale": 2.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 16,
+          "path": [
+            [
+              41.0,
+              35.5
+            ],
+            [
+              40.4,
+              32.0
+            ],
+            [
+              39.2,
+              28.5
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 3.2,
+          "spread": 2.5,
+          "stagger": 0.8,
+          "keep": true,
+          "size": 0.7
+        }
+      ]
+    },
+    {
+      "tick": "88",
+      "when": "88 BC",
+      "title": "The first march on Rome",
+      "text": "The command against Mithridates went to the consul Sulla, then was taken from him and given to Marius. Sulla marched his legions on Rome, the first Roman general ever to do so, and his soldiers followed him rather than the state.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.4,
+            13.4
+          ],
+          "scale": 4.5
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              40.93,
+              14.53
+            ],
+            [
+              41.4,
+              13.6
+            ],
+            [
+              41.85,
+              12.6
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 3.0,
+          "spread": 1.4,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 12,
+          "at": [
+            41.893,
+            12.483
+          ],
+          "r": 1.6,
+          "close": 0.5,
+          "t0": 2.8,
+          "t1": 4.2,
+          "stagger": 0.2,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "86",
+      "when": "87–85 BC",
+      "title": "Two Romes",
+      "text": "While Sulla fought in Greece, sacking Athens and beating Mithridates' armies, Cinna and Marius seized Rome and killed their enemies. Marius died in 86 BC, early in his seventh consulship. Sulla made a quick peace with the king to hurry home.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            39.5,
+            19.0
+          ],
+          "scale": 1.9
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              40.63,
+              17.94
+            ],
+            [
+              39.6,
+              19.9
+            ],
+            [
+              38.7,
+              21.3
+            ],
+            [
+              38.0,
+              23.5
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.8,
+          "spread": 1.4,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 12,
+          "at": [
+            37.98,
+            23.73
+          ],
+          "r": 1.3,
+          "close": 0.5,
+          "t0": 2.6,
+          "t1": 4.0,
+          "stagger": 0.2,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "82",
+      "when": "83–82 BC",
+      "title": "Civil war",
+      "text": "Sulla landed at Brundisium with his veterans and fought his way to Rome. At the Colline Gate in 82 BC he destroyed a Samnite and Lucanian army; the next day thousands of prisoners were butchered within earshot of the Senate.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.4,
+            15.4
+          ],
+          "scale": 2.9
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              40.63,
+              17.94
+            ],
+            [
+              41.1,
+              16.0
+            ],
+            [
+              41.5,
+              14.2
+            ],
+            [
+              41.9,
+              12.7
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 3.2,
+          "spread": 1.6,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "gaul",
+          "n": 12,
+          "at": [
+            41.893,
+            12.483
+          ],
+          "r": 1.5,
+          "close": 0.5,
+          "t0": 3.0,
+          "t1": 4.6,
+          "stagger": 0.2,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "Dict.",
+      "when": "82–80 BC",
+      "title": "Dictator without limits",
+      "text": "Sulla made himself dictator with no time limit. His proscriptions listed men who could be killed by anyone for a reward, their property sold to his friends. Thousands died.",
+      "scene": {
+        "notes": [
+          {
+            "text": "proscriptio",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Sulla",
+            "x": 0.22,
+            "scale": 1.1
+          },
+          {
+            "look": "senator",
+            "label": "Proscribed",
+            "x": 0.62
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.76
+          },
+          {
+            "look": "patrician",
+            "label": "",
+            "x": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "tick": "78",
+      "when": "81–78 BC",
+      "title": "The Senate restored, for a while",
+      "text": "Sulla gave the Senate back its power, stripped the tribunes of theirs and fixed the ladder of offices. Then he laid down his power, retired to the Bay of Naples and died in 78 BC. Within ten years most of his system had crumbled.",
+      "scene": {
+        "tablets": [
+          "Senate 600",
+          "Tribunes silenced"
+        ],
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.2
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.34
+          },
+          {
+            "look": "tribune",
+            "label": "Tribune",
+            "x": 0.62
+          },
+          {
+            "look": "consul",
+            "label": "Sulla",
+            "x": 0.86,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "?",
+      "when": "What changed",
+      "title": "\"If Sulla could...\"",
+      "text": "Italy became one Roman country, but the Republic paid a terrible price: armies had marched on Rome and political murder had become legal. Sulla's laws fell, but his example lived on, and later generals asked: \"Sulla could do it, why can't I?\"",
+      "scene": {
+        "tablets": [
+          "One Italy",
+          "Army against Rome",
+          "Legal murder"
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Sulla",
+            "x": 0.25
+          },
+          {
+            "look": "patrician",
+            "label": "Pompey",
+            "x": 0.6
+          },
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.82
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -14,6 +14,10 @@ That bargain made the allies indispensable. By 218 BC, Rome's armies held three 
 
 Tension grew after 133 BC, when Roman reformers began handing out public land to poor citizens. Much of that land had been claimed by Rome centuries earlier but left in allied hands. Italian communities now complained that Roman officials were seizing property their treaties guaranteed. Several proposals to offer the allies Roman citizenship (*civitas*) failed. Even that offer was complicated, because a person could hold only one citizenship. Becoming Roman meant giving up one's own community.
 
+## A Kingdom Left to Rome: Cyrenaica, 96 BC {#cyrenaica}
+
+Shortly before the storm broke in Italy, Rome gained a new territory without fighting. Cyrenaica, today's eastern Libya, was a land of rich Greek cities, the greatest of them Cyrene (Κυρήνη, *Kyrḗnē*), founded by Greek settlers around 630 BC. After Alexander the Great it belonged to the Ptolemies, the Greek kings of Egypt. Its last king, Ptolemy Apion, a son of the Ptolemy VIII who had once proposed to Cornelia, the mother of the Gracchi, died without heirs in 96 BC and left his kingdom to Rome in his will, as Attalus III of Pergamon had done in 133 BC. The Senate took over the royal estates but declared the Greek cities free, and for twenty years, busy with wars in Italy and the East, it did not govern the region. Only in 74 BC did Rome send a governor and make Cyrenaica a regular province.
+
 ## The Revolt Begins, 91 BC {#outbreak-at-asculum}
 
 The crisis came to a head in 91 BC. Drusus, a reforming tribune of the plebs (*tribunus plebis*), an official elected to champion ordinary citizens, pushed a complicated package of laws. At some point it included citizenship for the allies. His measures collapsed, and Drusus was murdered by an unknown assassin.
@@ -84,7 +88,7 @@ Cinna planned to stop Sulla before he could reach Italy by meeting him across th
 
 Victorious, Sulla revived the office of dictator, unused for more than a century. This time the office came with no time limit and almost unlimited power. It also carried immunity for everything he had done or would do.
 
-His most infamous weapon was the proscription (*proscriptio*), a public list of men condemned to death without trial. The first list held about 80 names, and hundreds more followed. Anyone could kill a listed man and claim a reward. His property went to the state, and his sons and grandsons were barred from office. Ancient writers say some 1,500 nobles died, and perhaps 9,000 people in all. Many were killed simply for their estates, which were auctioned cheaply to Sulla's friends.
+His most infamous weapon was the proscription (*proscriptio*), a public list of men condemned to death without trial. The first list held about 80 names, and hundreds more followed. Anyone could kill a listed man and claim a reward. His property went to the state, and his sons and grandsons were barred from office. The Greek historian Appian says about 40 senators and 1,600 equestrians were proscribed at first, with more added later; the Roman writer Valerius Maximus puts the total at 4,700. Many were killed simply for their estates, which were auctioned cheaply to Sulla's friends.
 
 Sulla then rebuilt the state in the Senate's favour. Tribunes lost the power to propose laws, and former tribunes could hold no further office. The Senate grew from 300 to 600 members, and senators alone staffed the jury courts. He tightened the treason law (*maiestas*) to keep provincial governors in line.
 
@@ -92,11 +96,21 @@ Then, around the start of 80 BC, he laid down the dictatorship. He dismissed his
 
 ## Death and Legacy {#death-and-legacy}
 
-After a final consulship in 80 BC, Sulla retired to his villa near Puteoli, a port on the Bay of Naples. There he wrote his memoirs and kept company with actors and musicians. He died in 78 BC. According to ancient writers, he burst a blood vessel while shouting for a corrupt local official to be strangled. Rome gave him a funeral grander than any for generations. His self-written epitaph boasted that no friend had ever served him, and no enemy wronged him, without being repaid in full.
+After a final consulship in 80 BC, Sulla retired to his villa near Puteoli, a port on the Bay of Naples. There he wrote his memoirs and kept company with actors and musicians. He died in 78 BC. According to Plutarch, he burst a blood vessel while shouting for a corrupt local official to be strangled. Rome gave him a funeral grander than any for generations. His self-written epitaph boasted that no friend had ever served him, and no enemy wronged him, without being repaid in full.
 
-His reforms crumbled quickly. Within a decade, the tribunes had regained their powers. His example outlasted his laws. He had shown that a general with a loyal army could seize Rome, and a later general reportedly asked, "If Sulla could, why can't I?"
 
-Many historians trace this danger back to the Social War. It brought large armies back onto Italian soil for the first time in a century and taught soldiers to fight fellow Italians. It also blurred the line between Roman and enemy. The American historian Harriet Flower, in *Roman Republics* (2010), calls Rome's victory "a Pyrrhic one at best," since it produced both Sulla and an army willing to march on Rome.
+## What This Chapter Changed {#what-changed}
+
+The thirteen years from 91 to 78 BC changed Rome more than almost any period before them:
+
+- **Italy became Roman.** The allies lost the war but won what most of them had fought for: by 87 BC almost every free man in Italy south of the river Po could become a Roman citizen. Census figures preserved in summaries of Livy's lost books show the number of citizens rising from about 394,000 men in 115 BC to some 910,000 in 70/69 BC. Over the next century Latin gradually replaced Oscan, Etruscan, Umbrian and the other languages of Italy, and Italy became a single Roman country.
+- **The army turned on Rome.** In 88 BC, for the first time, a Roman consul led Roman legions against Rome itself, and his soldiers followed him rather than the state. Once broken, the taboo was broken again and again: by Cinna and Marius in 87 BC, by Sulla in 83–82 BC, and later by Caesar.
+- **Killing became legal.** Sulla's proscriptions turned political murder into an official procedure, with lists, rewards and confiscated property. Forty years later Mark Antony, Octavian and Lepidus would copy them, and Cicero would be among their victims.
+- **A dictator without limits.** The old dictatorship had lasted six months at most; Sulla's had no time limit. Caesar would go one step further and become dictator for life.
+- **The restored Republic did not last.** Sulla rebuilt the Senate's power and fixed the ladder of offices described in the chapter on Law and Government, but his settlement soon crumbled. In 70 BC the consuls Pompey and Crassus, both former officers of Sulla, gave the tribunes back their powers.
+- **His example outlived his laws.** Sulla had shown that a general with a loyal army could take Rome, destroy his enemies and rewrite the rules. In the civil war of 49 BC, Cicero reports, Pompey kept saying: "Sulla could do it, why can't I?"
+
+For the American historian Harriet Flower, in *Roman Republics* (2010), this is where the old Republic ended. The Social War brought large armies back onto Italian soil for the first time in a century, taught soldiers to fight fellow Italians and blurred the line between Roman and enemy. She calls Rome's victory "a Pyrrhic one at best", since it produced both Sulla and an army willing to march on Rome, and she sees the system Sulla built not as the old Republic restored but as a new and fragile one, which lasted barely a generation.
 
 ---
 Based on Wikipedia:
