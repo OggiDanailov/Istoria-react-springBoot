@@ -22,19 +22,19 @@ The runaways beat a small force from Capua, plundered the countryside and retrea
 
 By spring 72 BC, Spartacus' slave army was heading north towards Cisalpine Gaul, the Roman province in Italy's far north below the Alps. The alarmed Senate sent both consuls (*consules*), the Republic's two highest elected officials, each at the head of trained legions.
 
-At first the Romans did well. One consul caught a breakaway band of about 30,000 rebels near Mount Garganus in south-eastern Italy, led by one of the Gallic gladiators who had escaped with Spartacus. Two-thirds of them died, including their leader.
+At first the Romans did well. One consul caught a breakaway band of about 30,000 rebels near Mount Garganus in south-eastern Italy, led by Crixus, one of the Gallic gladiators who had escaped with Spartacus. Two-thirds of them died, including their leader.
 
-After that, our two main ancient accounts tell different stories. One historian says Spartacus beat both consular armies in turn, then forced 300 Roman prisoners to fight each other to the death as gladiators to avenge his fallen comrade. Burning his baggage and killing his pack animals to move faster, he marched north with some 120,000 followers and beat the consuls again. Then, this writer claims, he thought about attacking Rome but decided his army was not ready, and turned back south to raid and trade plunder for bronze and iron to make weapons.
+After that, our two main ancient accounts tell different stories. The Greek historian Appian, in his *Civil Wars*, says Spartacus beat both consular armies in turn, then forced 300 Roman prisoners to fight each other to the death as gladiators to avenge his fallen comrade. Burning his baggage and killing his pack animals to move faster, he marched north with some 120,000 followers and beat the consuls again. Then, Appian claims, he thought about attacking Rome but decided his army was not ready, and turned back south to raid and trade plunder for bronze and iron to make weapons.
 
-The other account, by a Greek biographer, says Spartacus defeated one consul and then a governor's army of 10,000 near Mutina, modern Modena. He adds that the Senate then recalled both consuls.
+The other account, by Plutarch in his *Life of Crassus*, says Spartacus defeated one consul and then an army of 10,000 led by Gaius Cassius Longinus, the governor of Cisalpine Gaul, near Mutina, modern Modena. He adds that the Senate then recalled both consuls.
 
 ## What Did Spartacus Want? {#spartacus-aims}
 
 Because the revolt failed, no rebel ever wrote down what Spartacus and his followers hoped to achieve. Everything we know comes from Roman and Greek writers, and they disagree.
 
-One ancient biographer believed Spartacus simply wanted to cross the Alps and send his men home to their own lands. Two other ancient historians wrote that he meant to march on Rome itself. Modern historians suspect that this may reflect Roman fears more than rebel plans. And if Spartacus really aimed for the Alps, nobody explains why he turned back south after reaching northern Italy.
+Plutarch believed Spartacus simply wanted to cross the Alps and send his men home to their own lands. Appian and the Roman historian Florus wrote that he meant to march on Rome itself. Neither could know what Spartacus planned, and their claim may say more about Roman fears than about rebel plans. And if Spartacus really aimed for the Alps, nobody explains why he turned back south after reaching northern Italy.
 
-Many popular modern tellings describe a split between Spartacus, who wanted freedom beyond the mountains, and a Gallic leader who preferred to stay and plunder Italy. The ancient sources do not contradict this, but there is no direct evidence for it either.
+Many popular modern tellings describe a split between Spartacus, who wanted freedom beyond the mountains, and the Gallic leader Crixus, who preferred to stay and plunder Italy. The ancient sources do not contradict this, but there is no direct evidence for it either.
 
 Films and novels often show the rebels as freedom fighters out to abolish slavery. No ancient writer says this was their goal, and nothing the leaders did seems aimed at ending slavery as such. It is not even certain that Spartacus was the single commander. Other chiefs are named, and they may have been his equals, leading their own bands alongside his.
 
@@ -42,7 +42,7 @@ Films and novels often show the rebels as freedom fighters out to abolish slaver
 
 By 71 BC the Senate turned in desperation to Crassus, the immensely rich politician who now took on the slave army. He had commanded troops for the dictator who seized Rome in a civil war in 82 BC. Crassus received eight legions (*legiones*), perhaps 32,000 to 48,000 trained soldiers.
 
-He ruled them with terror. He revived decimation (*decimatio*), an ancient punishment in which one soldier in every ten was chosen by lot and executed. Accounts differ on scale. One writer says 50 men of a single unit died after an officer disobeyed orders and lost a battle; another suggests up to 4,000 may have been killed. Either way, his men learned that Crassus was more dangerous to them than the enemy.
+He ruled them with terror. He revived decimation (*decimatio*), an ancient punishment in which one soldier in every ten was chosen by lot and executed. Accounts differ on scale. Plutarch says 50 men of a single unit died after an officer disobeyed orders and lost a battle; Appian suggests that Crassus may have decimated his whole army, which would mean up to 4,000 executions. Either way, his men learned that Crassus was more dangerous to them than the enemy.
 
 The tide turned. Crassus won several battles and drove the rebels south to the narrow strait facing Sicily. According to tradition, Spartacus paid pirates from Cilicia, on the southern coast of modern Turkey, to ferry 2,000 men to the island to start a new slave rising there. The pirates took the money and sailed away. Crassus then built fortifications right across the peninsula near Rhegium, the city at Italy's toe, trapping the rebels and cutting off their supplies.
 
@@ -54,7 +54,7 @@ Spartacus turned and threw his whole army at the legions in a final battle by th
 
 About 6,000 captured survivors were crucified along the Appian Way (*Via Appia*), the great road from Rome to Capua. Pompey's troops caught and killed 5,000 fugitives, and he then told the Senate that while Crassus had beaten the slaves, he himself had ended the war. Crassus never forgave him.
 
-Both generals camped their armies outside Rome and stood for the consulship. Pompey was legally too young, but both were elected for 70 BC, helped by the unspoken threat of their soldiers. Some historians think that, out of fear, Romans afterwards began treating their slaves less harshly.
+Both generals camped their armies outside Rome and stood for the consulship. Pompey was legally too young, but both were elected for 70 BC, helped by the unspoken threat of their soldiers. It was the last great slave war in Roman history: never again did Rome's slaves rise in such numbers.
 
 ## Pompey, the Teenage Butcher {#young-pompey}
 
@@ -66,7 +66,7 @@ Normally a Roman climbed a fixed ladder of elected offices (*cursus honorum*) be
 
 ## Clearing the Seas of Pirates {#war-on-the-pirates}
 
-By the 60s BC, pirate fleets roamed the whole Mediterranean, many of them based in Cilicia, on the southern coast of modern Turkey. They sometimes allied with Rome's enemies, and some historians argue they were closer to an organised hostile power than to mere outlaws. In 68 BC they raided Ostia, Rome's own port, and kidnapped two senators.
+By the 60s BC, pirate fleets roamed the whole Mediterranean, many of them based in Cilicia, on the southern coast of modern Turkey. Rome's enemies used them: Plutarch says Mithridates encouraged the pirates as allies against Rome. In 68 BC they raided Ostia, Rome's own port, and, according to Plutarch, kidnapped two Roman praetors.
 
 In 67 BC a tribune of the plebs (*tribunus plebis*), an official elected to defend ordinary citizens, proposed the Gabinian Law (*lex Gabinia*) at Pompey's urging. It gave Pompey sweeping command for three years over every province within about 75 km (50 miles) of the Mediterranean, with the right to appoint deputies and spend huge sums. The Senate feared giving one man such power, but the people voted it through.
 
@@ -76,11 +76,11 @@ Most pirates surrendered without a fight, trusting his reputation for mercy. Pom
 
 ## Lucullus and the War with Mithridates {#lucullus-and-mithridates}
 
-Mithridates, king of Pontus, a realm on the southern shore of the Black Sea, was Rome's most stubborn enemy in the East. Rome had already fought him twice. In 88 BC he had ordered the massacre of Roman and Italian settlers across Asia Minor, modern Turkey; ancient writers claim some 80,000 died.
+Mithridates, king of Pontus, a realm on the southern shore of the Black Sea, was Rome's most stubborn enemy in the East. Rome had already fought him twice. In 88 BC, as the previous chapter told, he had ordered the massacre of the Romans and Italians living in Asia Minor, modern Turkey.
 
 The third and longest war, lasting from 73 to 63 BC, began when the king of Bithynia, in north-western Asia Minor, left his kingdom to Rome at his death. Mithridates invaded at once. Rome sent the consul Lucullus, a skilled general and lover of Greek culture.
 
-Lucullus trapped the king's huge army as it besieged the city of Cyzicus, and famine, disease and Roman attacks destroyed it. Ancient writers say only 20,000 of perhaps 300,000 men survived. Lucullus then invaded Pontus, routed Mithridates at Cabira, and chased him into Armenia, ruled by the king's son-in-law. In 69 BC Lucullus crushed the Armenian army outside its new capital, Tigranocerta, despite being outnumbered more than two to one.
+Lucullus trapped the king's huge army as it besieged the city of Cyzicus, and famine, disease and Roman attacks destroyed it. With its camp followers the king's host may have numbered 300,000 people, and only a fraction escaped. Lucullus then invaded Pontus, routed Mithridates at Cabira, and chased him into Armenia, ruled by the king's son-in-law. In 69 BC Lucullus crushed the Armenian army outside its new capital, Tigranocerta, despite being outnumbered more than two to one.
 
 But his weary soldiers grumbled that only their general was getting rich. They mutinied and refused to march against Mithridates, who recovered his kingdom. Rome decided Lucullus had to be replaced.
 
