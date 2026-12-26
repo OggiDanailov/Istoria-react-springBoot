@@ -21,7 +21,7 @@ An ambitious Roman climbed a ladder of offices called the *cursus honorum*, "the
 | Step | Office | Elected each year | Minimum age | Duties |
 |---|---|---|---|---|
 | 1 | quaestor | 20 | 30 | public money, the treasury and army pay |
-| 2 | aedile (optional) | 4 | 36 | streets, markets, public games |
+| 2 | aedile (optional) | 4 | 36 | looked after the city: clean and repaired streets, water supply and public buildings; inspected markets, checked weights and prices and fined cheating traders; watched over the grain supply; organised the public games, often paying extra from their own pocket to win votes |
 | 3 | praetor | 8 | 39 | justice; could command an army |
 | 4 | consul | 2 | 42 | the two heads of state, commanding the armies |
 | crowning post | censor | 2, every five years | former consuls | the census and the list of senators |
