@@ -2,7 +2,7 @@
 
 ## Why Rome's Law and Government Matter {#why-it-matters}
 
-Rome's armies conquered the Mediterranean, but its laws and institutions conquered the future. The words we use for politics, *republic*, *senate*, *citizen*, *veto*, *candidate*, are Roman. The idea that power should be divided, limited in time and checked by others shaped the constitutions of modern democracies. And Roman law, collected under the emperor Justinian, is the foundation of the legal systems of most of continental Europe and Latin America.
+Rome's armies conquered the Mediterranean, but its laws and institutions conquered the future. The words we use for politics, *republic*, *senate*, *citizen*, *veto*, *candidate*, are Roman. The idea that power should be divided, limited in time and checked by others shaped the constitutions of modern democracies. And Roman law, collected under the emperor Justinian (ruled 527–565), is the foundation of the legal systems of most of continental Europe and Latin America.
 
 This chapter pauses the story at the start of the Republic's final century. It explains how the Roman Republic was governed, how elections and courts worked, why the system finally broke down, how the emperors ruled behind its old forms, and how Roman law grew from a few rules on bronze tablets into a legal system still studied in universities today.
 
@@ -60,7 +60,7 @@ The next chapters tell what followed: tribunes killed in the streets, generals m
 
 Augustus, Rome's first emperor, did not abolish the Republic's institutions. He kept the Senate, the consuls and the elections, and called himself simply the "first citizen" (*princeps*); historians call his system the Principate. Behind this front he held the real powers: command of the armies, the power of a tribune and control of the richest provinces.
 
-Under later emperors a large professional administration grew up: governors, tax officials and secretaries, many of them freedmen or men of the equestrian class, the wealthy order just below the senators. Elections moved from the people to the Senate, and the assemblies faded away. From the late 3rd century, under Diocletian, the emperor ruled openly as an absolute monarch, an era historians call the Dominate.
+Under later emperors a large professional administration grew up: governors, tax officials and secretaries, many of them freedmen or men of the equestrian class, the wealthy order just below the senators. Elections moved from the people to the Senate, and the assemblies faded away. From the late 3rd century, starting with the emperor Diocletian (ruled 284–305), emperors ruled openly as absolute monarchs, an era historians call the Dominate.
 
 ## Roman Law {#roman-law}
 
@@ -73,7 +73,7 @@ Rome's most lasting gift may be its law. It began with the Twelve Tables of arou
 | 2nd century BC onward | Legal experts, the jurists (*iuris prudentes*), give opinions and write commentaries |
 | c. AD 160 | The jurist Gaius writes the *Institutes*, a textbook of Roman law that survives today |
 | around AD 200 | The great jurists Papinian, Ulpian and Paul write the works later quoted in Justinian's code |
-| AD 212 | Caracalla extends citizenship, and with it Roman law, to almost the whole empire |
+| AD 212 | The emperor Caracalla (ruled 211–217) grants citizenship, and with it Roman law, to almost all free people of the empire |
 | AD 529–534 | The emperor Justinian has all of Roman law collected in one great code, later called the *Corpus Iuris Civilis* |
 
 Romans distinguished the law of their own citizens (*ius civile*) from the "law of nations" (*ius gentium*), the rules they applied in dealings with foreigners, which they believed all peoples shared. Philosophers such as Cicero went further and spoke of a natural law, built into the nature of humanity, above the laws of any one state, an idea that later shaped the concept of human rights.
