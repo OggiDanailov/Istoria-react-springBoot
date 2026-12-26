@@ -170,6 +170,192 @@
       ]
     },
     {
+      "id": "mithridates",
+      "sec": "mithridates",
+      "title": "Pontus and Mithridates, 89–88 BC",
+      "caption": "The kingdom of Pontus (green) on the southern shore of the Black Sea; Mithridates also conquered the Crimea, on the northern shore, beyond the map. The Roman province of Asia (red), which he overran in 89–88 BC, and the disputed kingdoms of Bithynia and Cappadocia.",
+      "bounds": {
+        "latMin": 36.3,
+        "latMax": 43.6,
+        "lonMin": 25.0,
+        "lonMax": 41.5
+      },
+      "regions": [
+        {
+          "name": "Pontus",
+          "color": "#8fb3a0",
+          "label": [
+            40.9,
+            37.8
+          ],
+          "parts": [
+            [
+              [
+                42.3,
+                33.4
+              ],
+              [
+                42.3,
+                36.0
+              ],
+              [
+                41.6,
+                38.0
+              ],
+              [
+                41.4,
+                41.6
+              ],
+              [
+                40.2,
+                40.6
+              ],
+              [
+                40.2,
+                36.5
+              ],
+              [
+                40.7,
+                34.4
+              ],
+              [
+                41.4,
+                33.4
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Bithynia",
+          "color": "#9fb4c9",
+          "label": [
+            41.0,
+            30.6
+          ],
+          "parts": [
+            [
+              [
+                41.4,
+                29.0
+              ],
+              [
+                41.4,
+                32.6
+              ],
+              [
+                40.5,
+                32.4
+              ],
+              [
+                40.3,
+                29.0
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Cappadocia",
+          "color": "#c9a98a",
+          "label": [
+            39.1,
+            36.4
+          ],
+          "parts": [
+            [
+              [
+                40.4,
+                34.6
+              ],
+              [
+                40.2,
+                38.6
+              ],
+              [
+                38.1,
+                38.4
+              ],
+              [
+                37.9,
+                34.2
+              ],
+              [
+                39.1,
+                34.4
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Asia",
+          "color": "#d58c84",
+          "label": [
+            37.9,
+            28.9
+          ],
+          "parts": [
+            [
+              [
+                40.4,
+                26.2
+              ],
+              [
+                40.3,
+                30.0
+              ],
+              [
+                38.5,
+                30.6
+              ],
+              [
+                37.0,
+                29.6
+              ],
+              [
+                36.6,
+                28.0
+              ],
+              [
+                37.8,
+                27.0
+              ],
+              [
+                39.4,
+                26.2
+              ]
+            ]
+          ]
+        }
+      ],
+      "places": [
+        {
+          "name": "Sinope",
+          "lat": 42.03,
+          "lon": 35.15,
+          "side": "r",
+          "note": "capital of Pontus"
+        },
+        {
+          "name": "Pergamon",
+          "lat": 39.13,
+          "lon": 27.18,
+          "side": "l"
+        },
+        {
+          "name": "Ephesus",
+          "lat": 37.94,
+          "lon": 27.34,
+          "side": "l"
+        }
+      ],
+      "peoples": [
+        {
+          "name": "Black Sea",
+          "lat": 42.9,
+          "lon": 33.0
+        }
+      ]
+    },
+    {
       "id": "sulla-east",
       "sec": "east-and-civil-war",
       "title": "Sulla’s war in the East, 87–83 BC",

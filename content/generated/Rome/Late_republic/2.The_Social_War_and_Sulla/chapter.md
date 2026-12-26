@@ -56,9 +56,17 @@ Sulla had red-gold hair, blue eyes and a pale face blotched with red. He was cha
 
 His career began in 107 BC as a junior officer under Marius, then fighting a rebellious king in Numidia, a kingdom in North Africa. Sulla won fame by persuading a neighbouring ruler to betray the king into Roman hands. Marius took the credit, and the two men's friendship soured into rivalry. Sulla served again in the wars against Germanic invaders and later governed a province in Asia Minor, modern Turkey. There he became the first Roman official to meet an envoy of Parthia, the great power beyond the Euphrates.
 
+## A New Enemy in the East: Mithridates of Pontus {#mithridates}
+
+While Rome was fighting its allies, a dangerous enemy rose in the East. Pontus (Πόντος, *Póntos*, "the sea") was a kingdom on the southern shore of the Black Sea, in what is now north-eastern Turkey. It appeared on the map of the eastern Mediterranean in the chapter "Rome Turns East", but until now it had kept out of Rome's way. Its kings claimed descent from the kings of Persia but lived in Greek style, like many rulers of the lands Alexander the Great had conquered.
+
+From 120 BC its king was Mithridates VI Eupator (Μιθραδάτης Εὐπάτωρ, ruled 120–63 BC), a ruthless and gifted ruler. The Roman writer Pliny the Elder says he spoke the languages of all twenty-two peoples he ruled, and legend says he made himself immune to poison by taking small doses every day; doctors still call this "mithridatism". He built an empire around the Black Sea, taking the Crimea, and pushed into the neighbouring kingdoms of Cappadocia and Bithynia, which Rome treated as its clients.
+
+In 89 BC, urged on by the Roman envoy Manius Aquillius, King Nicomedes IV of Bithynia raided Pontus. Mithridates struck back. With Rome's armies tied down in Italy, he overran the province of Asia, the former kingdom of Pergamon, in a few months, and many Greeks welcomed him as a liberator from Roman tax collectors. In 88 BC, on his orders, the cities of Asia killed on a single day the Romans and Italians living among them, men, women and children: the Roman writer Valerius Maximus put the dead at 80,000, Plutarch at 150,000. Rome now faced its greatest threat in the East, and the command against Mithridates became the prize every Roman general wanted.
+
 ## The First March on Rome, 88 BC {#march-on-rome}
 
-Fresh from victory in the Social War, Sulla was elected consul for 88 BC. The Senate gave him a rich and glorious prize: command against Mithridates, king of Pontus on the Black Sea's southern shore. Mithridates had overrun Rome's province in Asia and arranged the massacre of some 80,000 Romans and Italians living there.
+Fresh from victory in the Social War, Sulla was elected consul for 88 BC. The Senate gave him a rich and glorious prize: command against Mithridates.
 
 Then a tribune proposed spreading the new Italian citizens across all thirty-five voting tribes. Sulla opposed him. The tribune struck a secret deal with Marius, who craved one more command. Marius would back the voting law, and in return the tribune would transfer the war against Mithridates to Marius. Armed gangs filled the streets, and Sulla was even forced to shelter in his rival's house.
 
