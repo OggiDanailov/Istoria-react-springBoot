@@ -92,9 +92,21 @@ Justice was not equal. From the 2nd century AD the law divided free people into 
 
 After the fall of the West, the emperor Justinian, ruling from Constantinople, ordered his lawyers to collect and organise all of Roman law. The result, completed between AD 529 and 534, had four parts: the Code of imperial laws, the Digest of the jurists' writings, the Institutes, a textbook for students, and later the Novels, Justinian's new laws.
 
-In western Europe the Digest was almost forgotten until a manuscript was rediscovered in Italy in the late 11th century. Teachers at the new University of Bologna, beginning with a scholar named Irnerius, made it the basis of legal education. From there Roman law spread across Europe and shaped the French Napoleonic Code of 1804 and the German Civil Code of 1900, which in turn were copied around the world.
+In western Europe the Digest was almost forgotten until a manuscript was rediscovered in Italy in the late 11th century. Teachers at the new University of Bologna, beginning with a scholar named Irnerius, made it the basis of legal education. From there Roman law spread across Europe and shaped the French Napoleonic Code of 1804 and the German Civil Code of 1900, which in turn were copied around the world. The Roman model travelled far beyond Europe: Japan's civil code of 1896 followed the German draft, Turkey adopted the Swiss civil code in 1926, and Louisiana in the United States and Quebec in Canada kept French-style civil law, while Scotland and South Africa mix Roman and English traditions. In many countries, Bulgaria among them, Roman law is still taught to first-year law students.
 
-Today lawyers speak of two great traditions: the "civil law" of continental Europe and Latin America, built on Roman law, and the "common law" of England and its former colonies, which grew separately but also borrowed from it. Words like *alibi* ("elsewhere"), *veto* and *de facto* still carry Latin into courtrooms.
+Many everyday rules go straight back to Roman lawyers:
+
+| Roman rule | What it means today |
+|---|---|
+| *Ei incumbit probatio qui dicit, non qui negat*, "the proof lies on the one who asserts, not on the one who denies" | the accuser must prove the case: a root of the presumption of innocence |
+| *Nemo iudex in causa sua*, "no one should be a judge in his own case" | a judge with a personal interest must step aside |
+| *Res iudicata*, "a matter already judged" | a case that has been finally decided cannot be brought again |
+| The aediles' rules for sales at the market, where sellers had to declare hidden faults in animals and slaves | the seller's guarantee against hidden defects, the reason a shop must take back a faulty new phone |
+| Servitudes (*servitutes*) | the right to cross a neighbour's land, or to draw water from his well |
+| The contracts of sale (*emptio venditio*) and lease (*locatio conductio*) | the basic rules for buying and renting, from a loaf of bread to a flat |
+| The will (*testamentum*) | how a will is written, witnessed and challenged |
+
+Today lawyers speak of two great traditions: the "civil law" of continental Europe and Latin America, built on Roman law, and the "common law" of England and its former colonies, which grew separately but also borrowed from it. Words like *alibi* ("elsewhere"), *veto*, *de facto* ("in fact"), *pro bono* ("for the public good", work done free of charge) and *quorum* ("of whom", the minimum number of members needed for a valid vote) still carry Latin into courtrooms and parliaments.
 
 ## How We Know {#how-we-know}
 
