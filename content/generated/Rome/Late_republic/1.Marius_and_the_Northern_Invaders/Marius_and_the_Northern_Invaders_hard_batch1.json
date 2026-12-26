@@ -80,8 +80,8 @@
       ],
       "difficulty": 3,
       "textReference": "#saturninus-and-the-sixth-consulship",
-      "explanation": "For the first time, the decree targeted serving officials rather than private citizens. Marius nonetheless refused to bring an army near the city.",
-      "sourceQuote": "For the first time, such a decree targeted serving officials rather than private citizens.",
+      "explanation": "The decree had been used before, against Gaius Gracchus, but in 100 BC it was for the first time aimed at officials still in office.",
+      "sourceQuote": "The Senate passed its emergency decree (senatus consultum ultimum), telling the consuls to do whatever was needed to protect the state, the same weapon once used against Gaius Gracchus, but for the first time aimed at officials still in office.",
       "reviewFlags": []
     },
     {
@@ -100,7 +100,7 @@
       "difficulty": 3,
       "textReference": "#aquae-sextiae-and-vercellae",
       "explanation": "Marius granted citizenship to about a thousand Italian allied soldiers without consulting the Senate. A biographer says he was hailed as Rome's \"third founder\", though modern historians doubt it.",
-      "sourceQuote": "Afterwards Marius granted citizenship to about a thousand Italian allied soldiers without asking the Senate.",
+      "sourceQuote": "He even granted citizenship to about a thousand Italian allied soldiers on his own authority, without asking the Senate, a sign of how much a victorious general could now do alone.",
       "reviewFlags": []
     },
     {
@@ -176,28 +176,28 @@
       "difficulty": 3,
       "textReference": "#cimbri-and-arausio",
       "explanation": "The Tigurini, a Celtic tribe allied to the Cimbri, destroyed a Roman army in 107 BC. Two years later came the catastrophe at Arausio.",
-      "sourceQuote": "In 107 BC their allies the Tigurini, a Celtic tribe, destroyed another army and killed a consul.",
+      "sourceQuote": "From 113 BC the migrants destroyed one Roman army after another: at Noreia in the Alps, in modern Austria; in Gaul in 109 BC; and again in 107 BC, when their allies the Tigurini, a Celtic tribe, killed a consul.",
       "reviewFlags": []
     },
     {
-      "question": "Which actions did Marius take during the Battle of the Muthul? (select all that apply)",
+      "question": "Which were consequences of Marius's victories over the Cimbri and Teutones? (select all that apply)",
       "options": [
-        "Gathered several scattered detachments",
-        "Withdrew to the river to secure the water",
-        "Led a column of about 2,000 men through the enemy",
-        "Stormed a desert fortress after a forty-day siege",
-        "Captured Jugurtha's royal standard",
-        "Helped seize a hill held by Numidian infantry"
+        "Marius became the most powerful man in Rome",
+        "He granted citizenship to about a thousand Italian soldiers on his own authority",
+        "The fear of northern invaders lingered, and Caesar later recalled it",
+        "The Senate abolished the consulship",
+        "Rome annexed the Jutland peninsula",
+        "All Italian allies received citizenship at once"
       ],
       "correctAnswers": [
         0,
-        2,
-        5
+        1,
+        2
       ],
       "difficulty": 3,
-      "textReference": "#metellus-and-the-muthul",
-      "explanation": "Marius gathered scattered units, led about 2,000 men through the enemy to Metellus, and helped seize a hill before striking the cavalry from behind. The forty-day siege of a desert fortress came later, under Metellus.",
-      "sourceQuote": "He gathered several scattered detachments and led a column of about 2,000 men through the enemy to link up with Metellus.",
+      "textReference": "#aquae-sextiae-and-vercellae",
+      "explanation": "Italy was safe and Marius, re-elected again and again, became the most powerful man in Rome. He even granted citizenship without asking the Senate, and fifty years later Caesar recalled the Cimbri and Teutones to justify conquering Gaul.",
+      "sourceQuote": "He was now the most powerful man in Rome: a general re-elected again and again, at the head of an army that looked to him.",
       "reviewFlags": []
     }
   ]

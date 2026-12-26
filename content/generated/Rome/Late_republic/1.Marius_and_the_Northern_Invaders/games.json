@@ -25,7 +25,7 @@
           "label": "Battle of the Muthul River",
           "when": "109 BC",
           "year": -109,
-          "fact": "Marius led about 2,000 men through the Numidians and probably saved Metellus's army.",
+          "fact": "Marius rallied the scattered units, but Jugurtha escaped and turned to guerrilla war.",
           "sectionId": "metellus-and-the-muthul",
           "reviewFlags": []
         },
@@ -41,7 +41,7 @@
           "label": "Marius crushes the Cimbri at Vercellae",
           "when": "101 BC",
           "year": -101,
-          "fact": "On the Raudine Plain, Sulla's cavalry, the Roman infantry and Marius's flank attack destroyed the Cimbri.",
+          "fact": "In northern Italy Marius and his colleague destroyed the Cimbri, with Sulla leading the cavalry.",
           "sectionId": "aquae-sextiae-and-vercellae",
           "reviewFlags": []
         }
@@ -146,7 +146,7 @@
           "reviewFlags": []
         },
         {
-          "label": "Ambush near Serif beaten off",
+          "label": "Surprise attack by Jugurtha beaten off",
           "when": "106 BC",
           "year": -106,
           "fact": "The Romans held two hills until nightfall, then routed Jugurtha and the Mauretanian king with a dawn attack.",
@@ -279,9 +279,9 @@
           "reviewFlags": []
         },
         {
-          "claim": "At the Muthul River, Marius led a column of about 2,000 men through the enemy to link up with Metellus.",
-          "answer": true,
-          "why": "Marius gathered scattered detachments, broke through to Metellus and probably saved the army from destruction.",
+          "claim": "The Roman victory at the Muthul River ended the war against Jugurtha.",
+          "answer": false,
+          "why": "It settled nothing: Jugurtha escaped and switched to guerrilla warfare, and the war dragged on.",
           "sectionId": "metellus-and-the-muthul",
           "reviewFlags": []
         },
@@ -329,7 +329,7 @@
         {
           "claim": "At Arausio the two Roman commanders worked closely together from a single camp.",
           "answer": false,
-          "why": "They loathed each other and camped on opposite banks of the Rhône. One attacked alone, and both armies were destroyed.",
+          "why": "The aristocrat Caepio would not take orders from a \"new man\". They fought separately, and both armies were destroyed.",
           "sectionId": "cimbri-and-arausio",
           "reviewFlags": []
         },
@@ -483,7 +483,7 @@
             "Marius"
           ],
           "clues": [
-            "I stormed a desert fortress after a forty-day siege.",
+            "I retrained a slack army in Africa and chose my officers for ability.",
             "I retrained a slack army and chose my officers for ability rather than rank.",
             "Allegedly, I sneered that my ambitious officer should wait and run for consul alongside my son.",
             "I was the honest aristocrat the Senate sent in 109 BC to take over the war against Jugurtha."
@@ -624,7 +624,7 @@
       "wikipediaTitle": "Vercelli",
       "lat": 45.32555556,
       "lon": 8.42305556,
-      "why": "In 101 BC Marius and his colleague annihilated the Cimbri here on the Raudine Plain.",
+      "why": "In 101 BC Marius and his colleague annihilated the Cimbri here, in northern Italy.",
       "sectionId": "aquae-sextiae-and-vercellae",
       "coordinates": "Wikipedia: Vercelli",
       "reviewFlags": []

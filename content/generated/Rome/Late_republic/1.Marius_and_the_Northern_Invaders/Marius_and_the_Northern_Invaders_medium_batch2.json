@@ -22,7 +22,7 @@
       "difficulty": 2,
       "textReference": "#saturninus-and-the-sixth-consulship",
       "explanation": "Saturninus pushed cheaper grain, farmland for veterans including Italian allies, and exile for Metellus. Marius helped pass the land law and drive Metellus out before growing uneasy.",
-      "sourceQuote": "His partner was Saturninus, a radical tribune serving his second term, who pushed laws offering cheaper state grain, farmland for veterans, including Italian allies, and exile for Marius's old enemy Metellus, his former commander in Africa.",
+      "sourceQuote": "Saturninus proposed laws giving land in the provinces to Marius's veterans, Italian allies among them, and selling state grain to the people cheaply; Marius supplied the votes of his veterans, who crowded into the assembly.",
       "reviewFlags": []
     },
     {
@@ -32,15 +32,15 @@
         "Metellus returned from exile with an army",
         "Italian allies stormed the Senate house",
         "Saturninus seized the treasury",
-        "Saturninus and an ally had a rival consular candidate murdered"
+        "Saturninus's supporters murdered a rival candidate for consul"
       ],
       "correctAnswers": [
         4
       ],
       "difficulty": 2,
       "textReference": "#saturninus-and-the-sixth-consulship",
-      "explanation": "The murder of a rival consular candidate prompted the senatus consultum ultimum. It told magistrates to do whatever was needed to restore order.",
-      "sourceQuote": "When Saturninus and an ally had a rival candidate for consul murdered during the elections, the Senate passed its emergency decree (*senatus consultum ultimum*), telling the magistrates to do whatever was needed to restore order.",
+      "explanation": "Saturninus's supporters beat to death Gaius Memmius, a candidate for consul. The Senate then passed its emergency decree.",
+      "sourceQuote": "During the elections for the next year his supporters beat to death a rival candidate for consul, Gaius Memmius.",
       "reviewFlags": []
     },
     {
@@ -75,14 +75,14 @@
       ],
       "difficulty": 2,
       "textReference": "#capture-of-jugurtha",
-      "explanation": "After a dangerous desert march, Marius killed Capsa's adult men and enslaved the rest. Winning proved harder than he had boasted.",
-      "sourceQuote": "He made a dangerous desert march to the town of Capsa in the far south and, after it surrendered, killed its adult men and enslaved the rest.",
+      "explanation": "Marching deep into the desert to take Jugurtha's towns, Marius killed Capsa's adult men and enslaved the rest. Winning proved harder than he had boasted.",
+      "sourceQuote": "He marched deep into the desert to take Jugurtha's towns, at Capsa killing the adult men and enslaving the rest, and in 106 BC he only narrowly beat off a surprise attack by Jugurtha and his father-in-law, the king of Mauretania, a realm in what is now Morocco.",
       "reviewFlags": []
     },
     {
       "question": "What did Jugurtha do after escaping the Battle of the Muthul?",
       "options": [
-        "He dismissed his weaker troops and turned to guerrilla warfare",
+        "He turned to guerrilla warfare, avoiding battles and slipping away",
         "He sailed to Rome to bribe the Senate",
         "He surrendered to Metellus",
         "He hired Gallic mercenaries for a pitched battle",
@@ -93,8 +93,8 @@
       ],
       "difficulty": 2,
       "textReference": "#metellus-and-the-muthul",
-      "explanation": "Jugurtha dismissed his weaker troops and switched to guerrilla warfare. Metellus took town after town, but the king slipped away every time.",
-      "sourceQuote": "Jugurtha escaped, dismissed his weaker troops and switched to guerrilla warfare.",
+      "explanation": "Jugurtha switched to guerrilla warfare: he avoided battles, raided, and slipped away whenever Metellus took one of his towns.",
+      "sourceQuote": "Jugurtha switched to guerrilla warfare: he avoided battles, raided, and slipped away whenever Metellus took one of his towns.",
       "reviewFlags": []
     },
     {
@@ -152,39 +152,39 @@
       "reviewFlags": []
     },
     {
-      "question": "Why did the Cimbri annihilate a Roman army at Noreia?",
+      "question": "What political consequence did the disaster at Arausio in 105 BC have?",
       "options": [
-        "Jugurtha had paid them to attack",
-        "A Roman envoy had insulted their king",
-        "They discovered the consul had laid an ambush while they were leaving",
-        "The Romans refused them land in Italy",
-        "The Romans had seized their cattle"
+        "A proud noble was blamed: Caepio was tried and exiled, and voters turned to Marius",
+        "The Senate was dissolved for a year",
+        "Rome made peace and paid tribute to the Cimbri",
+        "All Italian allies were given citizenship",
+        "The consulship was opened to freed slaves"
       ],
       "correctAnswers": [
-        2
+        0
       ],
       "difficulty": 2,
       "textReference": "#cimbri-and-arausio",
-      "explanation": "Ordered to leave Noricum, the Cimbri began to comply until they found the consul had set an ambush. Enraged, they destroyed his army.",
-      "sourceQuote": "A Roman consul ordered them to leave and they began to comply, until they discovered he had laid an ambush.",
+      "explanation": "Once again a proud noble had failed Rome. Caepio was later put on trial and exiled, and the voters turned to the one general who had recently won a war, Marius.",
+      "sourceQuote": "Caepio was later put on trial and exiled, and the voters turned to the one general who had recently won a war.",
       "reviewFlags": []
     },
     {
-      "question": "What sparked the battle near Aquae Sextiae in which the Ambrones were crushed?",
+      "question": "Why did Rome send the praetor Marcus Antonius to Cilicia in 102 BC?",
       "options": [
-        "Ambrones stealing Roman horses",
-        "A Roman herald being killed",
-        "A night raid on the Roman supply train",
-        "A scuffle between Roman water-carriers and bathing Ambrones",
-        "A duel between rival chieftains"
+        "To fight pirates who raided trade and sold captives as slaves",
+        "To conquer the kingdom of Pontus",
+        "To defend Egypt against the Seleucids",
+        "To capture Jugurtha, who had fled there",
+        "To found a colony for Marius's veterans"
       ],
       "correctAnswers": [
-        3
+        0
       ],
       "difficulty": 2,
-      "textReference": "#aquae-sextiae-and-vercellae",
-      "explanation": "A scuffle between Roman servants fetching water and bathing Ambrones exploded into a battle. Days later the Teutones were defeated too.",
-      "sourceQuote": "Near Aquae Sextiae a scuffle between Roman servants fetching water and bathing Ambrones exploded into battle, and the Ambrones were crushed.",
+      "textReference": "#cilicia",
+      "explanation": "Cilicia, on the southern coast of modern Turkey, was a nest of pirates. Antonius won a victory, and Rome began sending governors there, the start of the province, though the pirates were crushed only by Pompey in 67 BC.",
+      "sourceQuote": "Cilicia, the rugged southern coast of modern Turkey, had become a nest of pirates.",
       "reviewFlags": []
     }
   ]

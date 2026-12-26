@@ -22,7 +22,7 @@
       "difficulty": 2,
       "textReference": "#saturninus-and-the-sixth-consulship",
       "explanation": "Сатурнин прокарва по-евтино зърно, земя за ветераните, включително италийските съюзници, и изгнание за Метел. Марий помага за приемането на поземления закон и прогонването на Метел, преди да започне да се безпокои.",
-      "sourceQuote": "His partner was Saturninus, a radical tribune serving his second term, who pushed laws offering cheaper state grain, farmland for veterans, including Italian allies, and exile for Marius's old enemy Metellus, his former commander in Africa.",
+      "sourceQuote": "Saturninus proposed laws giving land in the provinces to Marius's veterans, Italian allies among them, and selling state grain to the people cheaply; Marius supplied the votes of his veterans, who crowded into the assembly.",
       "reviewFlags": []
     },
     {
@@ -39,8 +39,8 @@
       ],
       "difficulty": 2,
       "textReference": "#saturninus-and-the-sixth-consulship",
-      "explanation": "Убийството на съперник кандидат за консул предизвиква *senatus consultum ultimum*. То нарежда на магистратите да направят всичко необходимо, за да възстановят реда.",
-      "sourceQuote": "When Saturninus and an ally had a rival candidate for consul murdered during the elections, the Senate passed its emergency decree (*senatus consultum ultimum*), telling the magistrates to do whatever was needed to restore order.",
+      "explanation": "Привържениците на Сатурнин пребили до смърт Гай Мемий, кандидат за консул. Тогава Сенатът приел извънредното си решение.",
+      "sourceQuote": "During the elections for the next year his supporters beat to death a rival candidate for consul, Gaius Memmius.",
       "reviewFlags": []
     },
     {
@@ -75,26 +75,26 @@
       ],
       "difficulty": 2,
       "textReference": "#capture-of-jugurtha",
-      "explanation": "След опасен поход през пустинята Марий избива възрастните мъже на Капса, а останалите продава в робство. Победата се оказва по-трудна, отколкото се е хвалил.",
-      "sourceQuote": "He made a dangerous desert march to the town of Capsa in the far south and, after it surrendered, killed its adult men and enslaved the rest.",
+      "explanation": "Навлизайки дълбоко в пустинята, за да превземе градовете на Югурта, Марий избил възрастните мъже на Капса и продал останалите в робство. Победата се оказала по-трудна, отколкото се хвалел.",
+      "sourceQuote": "He marched deep into the desert to take Jugurtha's towns, at Capsa killing the adult men and enslaving the rest, and in 106 BC he only narrowly beat off a surprise attack by Jugurtha and his father-in-law, the king of Mauretania, a realm in what is now Morocco.",
       "reviewFlags": []
     },
     {
       "question": "Какво прави Югурта, след като се измъква от битката при Мутул?",
       "options": [
-        "Разпуска по-слабите си войски и преминава към партизанска война",
-        "Отплава за Рим, за да подкупи Сената",
-        "Предава се на Метел",
-        "Наема галски наемници за открита битка",
-        "Бяга в Египет"
+        "Преминал към партизанска война – избягвал битките и се изплъзвал",
+        "Отплавал за Рим, за да подкупи Сената",
+        "Предал се на Метел",
+        "Наел галски наемници за открита битка",
+        "Избягал в Египет"
       ],
       "correctAnswers": [
         0
       ],
       "difficulty": 2,
       "textReference": "#metellus-and-the-muthul",
-      "explanation": "Югурта разпуска по-слабите си войски и преминава към партизанска война. Метел превзема град след град, но царят всеки път се изплъзва.",
-      "sourceQuote": "Jugurtha escaped, dismissed his weaker troops and switched to guerrilla warfare.",
+      "explanation": "Югурта преминал към партизанска война: избягвал битките, нападал внезапно и се изплъзвал всеки път, когато Метел превземел някой от градовете му.",
+      "sourceQuote": "Jugurtha switched to guerrilla warfare: he avoided battles, raided, and slipped away whenever Metellus took one of his towns.",
       "reviewFlags": []
     },
     {
@@ -152,39 +152,39 @@
       "reviewFlags": []
     },
     {
-      "question": "Защо кимврите унищожават римска армия при Норея?",
+      "question": "Каква политическа последица имала катастрофата при Араузио през 105 г. пр.н.е.?",
       "options": [
-        "Югурта им е платил да нападнат",
-        "Римски пратеник е обидил царя им",
-        "Откриват, че консулът им е устроил засада, докато се изтеглят",
-        "Римляните им отказват земя в Италия",
-        "Римляните са заграбили добитъка им"
+        "Обвинен бил горд благородник: Цепион бил съден и изгонен, а избирателите се обърнали към Марий",
+        "Сенатът бил разпуснат за една година",
+        "Рим сключил мир и плащал данък на кимврите",
+        "Всички италийски съюзници получили гражданство",
+        "Консулството било отворено за освободени роби"
       ],
       "correctAnswers": [
-        2
+        0
       ],
       "difficulty": 2,
       "textReference": "#cimbri-and-arausio",
-      "explanation": "Получили заповед да напуснат Норик, кимврите започват да се подчиняват, докато не откриват, че консулът им е устроил засада. Разярени, те унищожават армията му.",
-      "sourceQuote": "A Roman consul ordered them to leave and they began to comply, until they discovered he had laid an ambush.",
+      "explanation": "За пореден път горд благородник бил провалил Рим. По-късно Цепион бил съден и изпратен в изгнание, а избирателите се обърнали към единствения пълководец, който скоро бил спечелил война – Марий.",
+      "sourceQuote": "Caepio was later put on trial and exiled, and the voters turned to the one general who had recently won a war.",
       "reviewFlags": []
     },
     {
-      "question": "Какво разпалва битката край Акве Секстие, в която са разбити амброните?",
+      "question": "Защо Рим изпратил претора Марк Антоний в Киликия през 102 г. пр.н.е.?",
       "options": [
-        "Амброни крадат римски коне",
-        "Убит е римски вестител",
-        "Нощно нападение срещу римския обоз",
-        "Сбиване между римски водоносци и къпещи се амброни",
-        "Двубой между съперничещи вождове"
+        "За да се бие с пирати, които нападали търговията и продавали пленници в робство",
+        "За да завладее царство Понт",
+        "За да защити Египет от Селевкидите",
+        "За да залови Югурта, който избягал там",
+        "За да основе колония за ветераните на Марий"
       ],
       "correctAnswers": [
-        3
+        0
       ],
       "difficulty": 2,
-      "textReference": "#aquae-sextiae-and-vercellae",
-      "explanation": "Сбиване между римски слуги, отишли за вода, и къпещи се амброни прераства в битка. Дни по-късно са разбити и тевтоните.",
-      "sourceQuote": "Near Aquae Sextiae a scuffle between Roman servants fetching water and bathing Ambrones exploded into battle, and the Ambrones were crushed.",
+      "textReference": "#cilicia",
+      "explanation": "Киликия, на южното крайбрежие на днешна Турция, била гнездо на пирати. Антоний спечелил победа и Рим започнал да праща управители там – началото на провинцията, макар пиратите да били смазани едва от Помпей през 67 г. пр.н.е.",
+      "sourceQuote": "Cilicia, the rugged southern coast of modern Turkey, had become a nest of pirates.",
       "reviewFlags": []
     }
   ]

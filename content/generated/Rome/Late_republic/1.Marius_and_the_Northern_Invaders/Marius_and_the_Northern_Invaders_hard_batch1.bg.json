@@ -80,8 +80,8 @@
       ],
       "difficulty": 3,
       "textReference": "#saturninus-and-the-sixth-consulship",
-      "explanation": "За първи път решението било насочено срещу действащи магистрати, а не срещу частни граждани. Въпреки това Марий отказал да доближи армия до града.",
-      "sourceQuote": "For the first time, such a decree targeted serving officials rather than private citizens.",
+      "explanation": "Решението било използвано и преди, срещу Гай Гракх, но през 100 г. пр.н.е. за пръв път било насочено срещу длъжностни лица, които все още заемали поста си.",
+      "sourceQuote": "The Senate passed its emergency decree (senatus consultum ultimum), telling the consuls to do whatever was needed to protect the state, the same weapon once used against Gaius Gracchus, but for the first time aimed at officials still in office.",
       "reviewFlags": []
     },
     {
@@ -100,7 +100,7 @@
       "difficulty": 3,
       "textReference": "#aquae-sextiae-and-vercellae",
       "explanation": "Марий дал гражданство на около хиляда войници от италийските съюзници, без да се допита до Сената. Според един биограф го приветствали като „трети основател“ на Рим, но съвременните историци се съмняват в това.",
-      "sourceQuote": "Afterwards Marius granted citizenship to about a thousand Italian allied soldiers without asking the Senate.",
+      "sourceQuote": "He even granted citizenship to about a thousand Italian allied soldiers on his own authority, without asking the Senate, a sign of how much a victorious general could now do alone.",
       "reviewFlags": []
     },
     {
@@ -176,28 +176,28 @@
       "difficulty": 3,
       "textReference": "#cimbri-and-arausio",
       "explanation": "Тигурините, келтско племе, съюзник на кимврите, унищожили римска армия през 107 г. пр.н.е. Две години по-късно дошла катастрофата при Араузио.",
-      "sourceQuote": "In 107 BC their allies the Tigurini, a Celtic tribe, destroyed another army and killed a consul.",
+      "sourceQuote": "From 113 BC the migrants destroyed one Roman army after another: at Noreia in the Alps, in modern Austria; in Gaul in 109 BC; and again in 107 BC, when their allies the Tigurini, a Celtic tribe, killed a consul.",
       "reviewFlags": []
     },
     {
-      "question": "Какво направил Марий по време на битката при Мутул? (изберете всички верни)",
+      "question": "Кои били последиците от победите на Марий над кимврите и тевтоните? (изберете всички верни)",
       "options": [
-        "Събрал няколко разпръснати отряда",
-        "Оттеглил се към реката, за да осигури водата",
-        "Повел колона от около 2000 души през врага",
-        "Превзел пустинна крепост след четиридесетдневна обсада",
-        "Пленил царското знаме на Югурта",
-        "Помогнал да бъде превзет хълм, държан от нумидийска пехота"
+        "Марий станал най-могъщият човек в Рим",
+        "Той дал гражданство на около хиляда италийски войници по собствено решение",
+        "Страхът от северни нашественици се запазил и Цезар по-късно го припомнял",
+        "Сенатът премахнал консулството",
+        "Рим анексирал полуостров Ютландия",
+        "Всички италийски съюзници веднага получили гражданство"
       ],
       "correctAnswers": [
         0,
-        2,
-        5
+        1,
+        2
       ],
       "difficulty": 3,
-      "textReference": "#metellus-and-the-muthul",
-      "explanation": "Марий събрал разпръснатите части, повел около 2000 души през врага към Метел и помогнал да бъде превзет хълм, преди да удари конницата в гръб. Четиридесетдневната обсада на пустинна крепост станала по-късно, при Метел.",
-      "sourceQuote": "He gathered several scattered detachments and led a column of about 2,000 men through the enemy to link up with Metellus.",
+      "textReference": "#aquae-sextiae-and-vercellae",
+      "explanation": "Италия била в безопасност, а Марий, преизбиран отново и отново, станал най-могъщият човек в Рим. Той дори давал гражданство, без да пита Сената, а петдесет години по-късно Цезар припомнял кимврите и тевтоните, за да оправдае завладяването на Галия.",
+      "sourceQuote": "He was now the most powerful man in Rome: a general re-elected again and again, at the head of an army that looked to him.",
       "reviewFlags": []
     }
   ]
