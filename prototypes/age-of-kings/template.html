@@ -2599,7 +2599,7 @@ function stopWorld(redraw) { clearInterval(worldTimer); worldTimer = null; if (r
 // edge) or a city map (hills, river, landmarks). Tap to enlarge.
 function chronicleMap(m) {
   if (m.draw === 'temple' && HoldTheLine.gods) return `<figure class="cmap temple"><canvas data-temple aria-label="${esc(m.title)}"></canvas>
-    <figcaption><b>${esc(m.title)}.</b> ${esc(m.caption)}</figcaption></figure>`
+    <figcaption><b>${esc(m.title)}${/[.!?]$/.test(m.title) ? '' : '.'}</b> ${esc(m.caption)}</figcaption></figure>`
   const b = m.bounds ?? { latMin: 0, latMax: 1, lonMin: 0, lonMax: 1 }, kx = Math.cos((b.latMin + b.latMax) / 2 * Math.PI / 180)
   const W = 300, H = Math.round(W * (b.latMax - b.latMin) / ((b.lonMax - b.lonMin) * kx))
   const P = (lat, lon) => [(lon - b.lonMin) / (b.lonMax - b.lonMin) * W, (b.latMax - lat) / (b.latMax - b.latMin) * H]
@@ -2626,7 +2626,7 @@ function chronicleMap(m) {
     art += `<rect class="unit enemy" x="${300 - 10 - 9}" y="${H - 15}" width="9" height="7" rx="1"/><text class="key" x="${300 - 23}" y="${H - 8.5}" text-anchor="end">${esc(m.key?.enemy ?? 'Enemy')}</text>`
     return `<figure class="cmap" tabindex="0" aria-label="Map: ${esc(m.title)}. Tap to enlarge.">
     <svg viewBox="0 0 300 ${H}" role="img" aria-label="${esc(m.title)}">${art}</svg>
-    <figcaption><b>${esc(m.title)}.</b> ${esc(m.caption)} <span class="tap">Tap the map to enlarge it.</span></figcaption>
+    <figcaption><b>${esc(m.title)}${/[.!?]$/.test(m.title) ? '' : '.'}</b> ${esc(m.caption)} <span class="tap">Tap the map to enlarge it.</span></figcaption>
   </figure>`
   }
   if (m.hills) {
@@ -2678,7 +2678,7 @@ function chronicleMap(m) {
   }
   return `<figure class="cmap${m.regions ? ' regions' : ''}" tabindex="0" aria-label="Map: ${esc(m.title)}. Tap to enlarge.">
     <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(m.title)}">${art}</svg>
-    <figcaption><b>${esc(m.title)}.</b> ${esc(m.caption)} <span class="tap">Tap the map to enlarge it.</span></figcaption>
+    <figcaption><b>${esc(m.title)}${/[.!?]$/.test(m.title) ? '' : '.'}</b> ${esc(m.caption)} <span class="tap">Tap the map to enlarge it.</span></figcaption>
   </figure>`
 }
 // Review mode: everything the chapter test can ask, with the answers, game by game
