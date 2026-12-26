@@ -144,7 +144,12 @@ Today lawyers speak of two great traditions: the "civil law" of continental Euro
 
 Our knowledge of Roman government comes above all from Polybius's description of the constitution, from Livy, and from Cicero's speeches and letters, which show politics from the inside. Laws were inscribed on bronze tablets, and some survive, such as a tablet setting out the powers of the emperor Vespasian.
 
-For Roman law, our main source is Justinian's code itself. The only earlier textbook to survive almost complete, the *Institutes* of Gaius, was found only in 1816, in the library of Verona Cathedral, hidden under a later text on a reused parchment. Inscriptions, papyri from Egypt and the Vindolanda tablets show how the law worked in practice, in contracts, wills and disputes between ordinary people.
+For Roman law, our main source is Justinian's code itself. The only earlier textbook to survive almost complete, the *Institutes* of Gaius, was found only in 1816, in the library of Verona Cathedral, hidden under a later text on a reused parchment. Inscriptions and everyday documents show how the law worked in practice, in contracts, wills and disputes between ordinary people. Most writing materials rotted away, so these survive only where the ground kept them unusually dry or unusually wet:
+
+- **Papyri from Egypt.** Papyrus, the paper the Egyptians made from reeds, decayed almost everywhere else but survived in Egypt's dry sand. From 1896 the British scholars Bernard Grenfell and Arthur Hunt dug up hundreds of thousands of fragments at Oxyrhynchus, the rubbish dumps of a Roman town on the Nile: leases, loans, marriage contracts, wills, census returns and complaints to officials, mostly in Greek, the everyday language of Roman Egypt.
+- **The Vindolanda tablets.** Vindolanda was a Roman fort in northern England, just south of Hadrian's Wall. Since 1973 archaeologists led by Robin Birley have found more than a thousand thin wooden tablets written in ink around AD 90–120 and preserved in waterlogged soil: letters, accounts, a birthday invitation from one officer's wife to another, and the petition of a trader who protests that he, an innocent "man from overseas", was beaten with rods.
+- **The wax tablets of Herculaneum**, the town buried by Vesuvius in AD 79, preserve the lawsuit of a young woman, Petronia Iusta, who argued in court that she had been born free and not as a slave.
+- **The archive of Babatha**, a Jewish woman whose documents were found in a cave near the Dead Sea in 1961 by the Israeli archaeologist Yigael Yadin, shows her going to Roman courts in the AD 120s over her son's guardians and her late husband's property.
 
 ---
 Based on Wikipedia:
