@@ -1,5 +1,11 @@
 # Late Republic: Marius and the Northern Invaders (121-100 BCE)
 
+## From the Gracchi to Marius {#from-the-gracchi-to-marius}
+
+The story of the Gracchi ended in 121 BC with Gaius Gracchus dead and the Senate victorious. But killing the reformers did not solve the problems they had tried to fix. Small farmers were still losing their land, and since only men who owned property could serve in the legions, Rome was running short of soldiers. The Italian allies still had no vote. And the consulship, the top office, was still shared among a small circle of old families, the "nobles" (*nobiles*), who saw it almost as their birthright.
+
+In the twenty years this chapter covers, from 121 to 100 BC, two crises showed how badly these nobles could govern. In north Africa, a foreign prince, Jugurtha, bribed Roman senators and generals so openly that Romans began to say their city was for sale; even Lucius Opimius, the consul who had crushed Gaius Gracchus, was later convicted of taking his money. In the north, migrating peoples from beyond the Alps, the Cimbri and the Teutones, destroyed one Roman army after another. Angry voters turned to a man from outside the circle of noble families, a soldier with no famous ancestors. His name was Gaius Marius, and he would also become the uncle by marriage of the young Julius Caesar.
+
 ## Gaius Marius: The Outsider from Arpinum {#marius-origins}
 
 Gaius Marius, the outsider who would be elected to Rome's highest office more often than any man before him, was born around 157 BC near Arpinum, a hill town south-east of Rome. His hometown had only gained full Roman citizenship in 188 BC. One ancient biographer claimed his father was a humble labourer, but modern historians reject this. The family was locally prominent and wealthy, probably from large landholdings, and could afford to launch two sons into politics.
