@@ -54,7 +54,7 @@ A Greek colony (*apoikia*, "a home away from home") was very different from the 
 | Syracuse (Siracusa) | Corinth | 733 BC | The greatest Greek city of the west; it called Pyrrhus to Sicily |
 | Akragas (Agrigento) | Gela, itself founded by settlers from Rhodes and Crete | 580 BC | The "Valley of the Temples" |
 
-By Rome's time Magna Graecia had passed its peak. Its cities had often fought one another, and from the late 5th century BC Italian peoples from the mountains, the Lucanians and the Bruttians, captured several of them; Greek Poseidonia became a Lucanian town, later known by its Latin name, Paestum. The surviving cities, led by Tarentum, hired generals from Greece to defend them. Before Pyrrhus came the Spartan king Archidamus, who died fighting in Italy in 338 BC, and King Alexander of Epirus, an uncle of Alexander the Great. Pyrrhus was the last and most famous of these hired champions.
+By Rome's time Magna Graecia had passed its peak. Its cities had often fought one another, and from the late 5th century BC Italian peoples from the mountains, the Lucanians and the Bruttians, captured several of them; Greek Poseidonia became a Lucanian town, later known by its Latin name, Paestum. The surviving cities, led by Tarentum, hired generals from Greece to defend them. Before Pyrrhus came the Spartan king Archidamus, who died fighting in Italy in 338 BC, and King Alexander of Epirus, an uncle of Alexander the Great (ruled 336–323 BC). Pyrrhus was the last and most famous of these hired champions.
 
 For the Romans, these cities were a window onto Greek culture. Greek gods, art, theatre and, later, philosophy reached Rome largely through the south. Even today a few villages in Calabria and in Salento, the heel of Italy, speak dialects of Greek, known as Griko; scholars still debate whether they descend from ancient Magna Graecia or from Greek-speaking settlers of the Byzantine era, many centuries later.
 
@@ -68,7 +68,7 @@ One ally was Thurii, a Greek city on the Gulf of Taranto. When Thurii came under
 
 Tarentum struck first. It attacked a Roman fleet sailing in its waters, which an earlier treaty had forbidden. It then marched on Thurii and threw out the city's pro-Roman government.
 
-Rome sent an ultimatum, which the Tarentines rejected in early 281 BC, and war followed. Tarentum knew its own army could not match Rome's in open battle. So it looked abroad for a champion and found one in Pyrrhus, king of Epirus, a Greek kingdom in what is now north-western Greece and Albania. Pyrrhus landed at Tarentum with his troops in the winter of 281/280 BC. It was the first major clash between Rome and one of the great Greek kingdoms that had arisen after Alexander the Great.
+Rome sent an ultimatum, which the Tarentines rejected in early 281 BC, and war followed. Tarentum knew its own army could not match Rome's in open battle. So it looked abroad for a champion and found one in Pyrrhus (ruled 297–272 BC), king of Epirus, a Greek kingdom in what is now north-western Greece and Albania. Pyrrhus landed at Tarentum with his troops in the winter of 281/280 BC. It was the first major clash between Rome and one of the great Greek kingdoms that had arisen after Alexander the Great.
 
 ## Heraclea, Asculum and the Pyrrhic Victory {#heraclea-and-asculum}
 

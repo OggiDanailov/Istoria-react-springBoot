@@ -4,7 +4,7 @@
 
 By 264 BC Rome controlled most of Italy. The next chapters follow it overseas, into wars with Carthage, the Greek kingdoms of the east and the peoples of Spain and Gaul. Before that, this chapter pauses to meet them. Who were they, how did they live, and what did Rome take from them?
 
-The Mediterranean of the 3rd century BC was a crowded and sophisticated world. Rome was a newcomer among much older civilisations: the Etruscans, whose cities were flourishing when Rome was a village; the Greeks, who had spread their cities, alphabet and ideas from Spain to the Black Sea; the great kingdoms carved out of Alexander the Great's empire; and Carthage, the richest city of the western Mediterranean.
+The Mediterranean of the 3rd century BC was a crowded and sophisticated world. Rome was a newcomer among much older civilisations: the Etruscans, whose cities were flourishing when Rome was a village; the Greeks, who had spread their cities, alphabet and ideas from Spain to the Black Sea; the great kingdoms carved out of the empire of Alexander the Great (ruled 336–323 BC); and Carthage, the richest city of the western Mediterranean.
 
 One warning before we start. Almost everything we read about these peoples was written by Greeks and Romans, often their enemies. Their own books are mostly lost. Where archaeology tells a different story from the Roman writers, this chapter says so.
 
@@ -79,7 +79,7 @@ Beyond Italy and the great kingdoms lay many other peoples whom Rome would meet 
 | People | Where | What they meant for Rome |
 |---|---|---|
 | Iberians and Celtiberians | Spain | fierce defenders of their hill towns, who resisted Rome for two centuries |
-| Numidians | North Africa, west of Carthage | horsemen whose king Masinissa became Rome's ally against Carthage |
+| Numidians | North Africa, west of Carthage | horsemen whose king Masinissa (ruled about 202–148 BC) became Rome's ally against Carthage |
 | Illyrians | the eastern coast of the Adriatic | their pirates drew Rome across the sea for the first time, in 229 BC |
 | Thracians | today's Bulgaria and northern Greece | famed horsemen and soldiers |
 | Parthians | today's Iran | from the 3rd century BC they built an empire that became Rome's great rival in the east |

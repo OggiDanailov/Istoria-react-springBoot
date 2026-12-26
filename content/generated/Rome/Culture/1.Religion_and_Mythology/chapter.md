@@ -57,7 +57,7 @@ Romulus was credited with Rome's first temple to Jupiter and its first victory p
 
 ## Numa, the Priest-King {#numa-pompilius}
 
-Romans believed that most of their religious institutions went back to Numa, the peaceful second king of Rome. He was a Sabine, from a hill people living north-east of Rome. Legend says he dealt directly with the gods and took advice from Egeria, a nymph of springs and prophecy who was his divine companion.
+Romans believed that most of their religious institutions went back to Numa, the peaceful second king of Rome, who by tradition ruled from 715 to 673 BC. He was a Sabine, from a hill people living north-east of Rome. Legend says he dealt directly with the gods and took advice from Egeria, a nymph of springs and prophecy who was his divine companion.
 
 Tradition credits Numa with an astonishing list of foundations: Rome's first calendar, the worship of Jupiter, Mars and Quirinus, and several priesthoods. These included the Vestals and the flamens (*flamines*), priests each devoted to a single god. Jupiter's own flamen was bound by such strict rules of ritual purity that he could barely pursue a political or military career.
 

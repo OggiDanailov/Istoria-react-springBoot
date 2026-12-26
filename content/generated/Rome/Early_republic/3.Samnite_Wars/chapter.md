@@ -82,7 +82,7 @@ By 290 BC Rome had become the great power of Italy. Its territory now stretched 
 
 The secret was the alliance system. Allied peoples, the *socii* ("allies"), kept their own governments, but every treaty required them to send soldiers for Rome's wars at their own expense. In return they shared the spoils (*praeda*), which could be considerable, and enjoyed Roman protection. Rome also backed allied ruling families when trouble brewed at home.
 
-The result was an enormous pool of soldiers. Allied troops already mattered at Sentinum, and later they often outnumbered the Romans. At the battle of Telamon against the Gauls in 225 BC, the Greek historian Polybius counted about 41,000 Romans alongside 210,000 allies. No other Mediterranean state could match such numbers, and this machine carried Rome to victory over Pyrrhus, a Greek king who invaded Italy, and over Carthage.
+The result was an enormous pool of soldiers. Allied troops already mattered at Sentinum, and later they often outnumbered the Romans. At the battle of Telamon against the Gauls in 225 BC, the Greek historian Polybius counted about 41,000 Romans alongside 210,000 allies. No other Mediterranean state could match such numbers, and this machine carried Rome to victory over Pyrrhus, a Greek king who invaded Italy (he ruled Epirus from 297 to 272 BC), and over Carthage.
 
 ---
 Based on Wikipedia:

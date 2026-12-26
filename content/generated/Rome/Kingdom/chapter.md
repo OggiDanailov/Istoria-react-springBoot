@@ -46,15 +46,15 @@ The reality may have been rougher. Arnaldo Momigliano, an Italian-born historian
 
 Tradition names seven kings (*septem reges*) who ruled Rome for about 250 years. There is no need to remember them in order: few people do, and many of the stories about them are legends. What matters is how much Rome changed under them. Here they are at a glance, as the Romans remembered them:
 
-| | King | Remembered for |
-|---|---|---|
-| 1 | Romulus | founding the city and the Senate |
-| 2 | Numa Pompilius | peace and religion |
-| 3 | Tullus Hostilius | war with Rome's neighbours |
-| 4 | Ancus Marcius | reaching the sea at Ostia |
-| 5 | Tarquinius Priscus | the first Etruscan king; great buildings |
-| 6 | Servius Tullius | the first census |
-| 7 | Tarquinius Superbus, "the Proud" | tyranny; the last king |
+| | King | Traditional dates (BC) | Remembered for |
+|---|---|---|---|
+| 1 | Romulus | 753–716 | founding the city and the Senate |
+| 2 | Numa Pompilius | 715–673 | peace and religion |
+| 3 | Tullus Hostilius | 673–642 | war with Rome's neighbours |
+| 4 | Ancus Marcius | 642–617 | reaching the sea at Ostia |
+| 5 | Tarquinius Priscus | 616–579 | the first Etruscan king; great buildings |
+| 6 | Servius Tullius | 578–535 | the first census |
+| 7 | Tarquinius Superbus, "the Proud" | 535–509 | tyranny; the last king |
 
 The first four kings, Latins and Sabines in the stories, turned a refuge for newcomers into a community. Numa, remembered as wise and peaceful, gave Rome its religion: the Vestal Virgins who guarded the sacred fire, the chief priest (*Pontifex Maximus*, a title the popes still use), and a calendar of twelve months. His warlike successor destroyed Alba Longa, the town of Romulus's birth, and moved its people to Rome. Ancus Marcius pushed Rome's land to the coast and founded Ostia (from *ostium*, "river mouth") at the mouth of the Tiber, where salt was gathered and ships could land. Conquered Latins were settled on the Aventine Hill, which tradition saw as the origin of the plebeians (*plebs*), Rome's common people.
 

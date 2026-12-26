@@ -2,7 +2,7 @@
 
 ## Why Rome Went East {#rome-looks-east}
 
-In 204 BC the king of Egypt died and left his throne to a six-year-old boy. Two ambitious neighbours saw their chance. Philip V, king of Macedon, the warrior kingdom on Greece's northern border, and Antiochus III, ruler of the Seleucid Empire, the vast realm governed from Syria, made a secret pact to carve up Egypt's overseas possessions.
+In 204 BC the king of Egypt, Ptolemy IV (ruled 221–204 BC), died and left his throne to a six-year-old boy. Two ambitious neighbours saw their chance. Philip V (ruled 221–179 BC), king of Macedon, the warrior kingdom on Greece's northern border, and Antiochus III (ruled 222–187 BC), ruler of the Seleucid Empire, the vast realm governed from Syria, made a secret pact to carve up Egypt's overseas possessions.
 
 Philip moved fast. He seized Greek cities along the Dardanelles, the narrow strait between Europe and Asia, and in Asia Minor (modern Turkey). This alarmed two smaller powers: Rhodes, a rich island trading state, and Pergamon, a kingdom in western Asia Minor. Although they were holding their own, they feared Philip enough to appeal to Rome, which had just beaten Carthage in the Second Punic War. Athens soon joined them after Macedonian troops helped raid its territory.
 
@@ -48,7 +48,7 @@ In the war that followed, known as the Roman–Seleucid War (192–188 BC), Anti
 
 Rome and its allies then won command of the sea in two major naval battles. One of Antiochus's fleets, stopped by the Rhodians, was led by the old Carthaginian general who had once invaded Italy and now served at the king's court. In 190 BC a new consul, accompanied by his famous brother, the general who had defeated Carthage, crossed into Asia Minor. Antiochus offered to pay half of Rome's war costs; the Romans demanded everything, and he broke off talks.
 
-Around December 190 BC the armies met near Magnesia in western Asia Minor. The king of Pergamon led a cavalry charge that smashed one wing, and Antiochus's own elephants threw his infantry into disorder. Ancient writers gave him 72,000 men against 30,000 Romans and allies; one modern study argues both sides had about 50,000.
+Around December 190 BC the armies met near Magnesia in western Asia Minor. The king of Pergamon, Eumenes II (ruled 197–159 BC), led a cavalry charge that smashed one wing, and Antiochus's own elephants threw his infantry into disorder. Ancient writers gave him 72,000 men against 30,000 Romans and allies; one modern study argues both sides had about 50,000.
 
 ## The Peace of Apamea {#peace-of-apamea}
 
@@ -60,7 +60,7 @@ In practice Rome enforced only the clauses on land and money; the last payment a
 
 ## Perseus and the Road to War {#perseus-road-to-war}
 
-In 179 BC Philip V of Macedon died and was succeeded by his ambitious son Perseus. The new king built alliances by marriage, taking a Seleucid princess as his wife and engaging his daughter to the king of Bithynia, a rival of Pergamon. His agents courted Greeks who did not want to live at Rome's mercy, and he drove out a Thracian king who was Rome's ally.
+In 179 BC Philip V of Macedon died and was succeeded by his ambitious son Perseus (ruled 179–168 BC). The new king built alliances by marriage, taking a Seleucid princess as his wife and engaging his daughter to the king of Bithynia, a rival of Pergamon. His agents courted Greeks who did not want to live at Rome's mercy, and he drove out a Thracian king who was Rome's ally.
 
 The king of Pergamon, Rome's closest friend in the region, travelled to Rome and accused Perseus before the Senate of preparing for war ever since he took the throne, warning that he might even invade Italy. Soon afterwards that king was nearly murdered on a visit to Delphi, the great shrine of Apollo, and the plot was blamed on Perseus. Rome declared him a public enemy (*hostis*), and war began in 171 BC.
 
