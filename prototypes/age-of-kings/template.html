@@ -349,7 +349,7 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .allia .al-key { flex-wrap: wrap; justify-content: flex-end; row-gap: 2px; }
 .allia .al-key i { margin-left: 6px; }
 .allia .pn-stage canvas { height: 230px; cursor: default; }
-.ship .pn-stage canvas { height: auto; cursor: default; } .ship .sh-key { margin: 0; padding-left: 22px; font-size: 14px; line-height: 1.4; } .ship .sh-key li::marker { color: #8e2b22; font-weight: 800; } .ship .sh-note { margin: 0; font-size: 13px; color: #6a5a44; }
+.ship .pn-stage canvas { height: auto; cursor: default; } .ship .sh-key { margin: 0; padding-left: 22px; font-size: 14px; line-height: 1.4; } .ship .sh-key li::marker { color: #8e2b22; font-weight: 800; } .ship .sh-note { margin: 0; font-size: 13px; color: #6a5a44; } .ship .sh-step { margin: 0; min-height: 1.3em; font-weight: 800; color: #8e2b22; font-size: 14px; }
 .al-cap { margin: 0; min-height: 3.2em; font-size: 14.5px; line-height: 1.4; }
 .al-cap b { color: #8e2b22; margin-right: 4px; font-variant-numeric: tabular-nums; }
 .kg-steps { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 3px; }
@@ -955,6 +955,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-pantheon]').forEach(mountPantheonCard)
   body.querySelectorAll('[data-kings]').forEach(mountKingsCard)
   body.querySelectorAll('[data-ship]').forEach(mountShipCard)
+  body.querySelectorAll('[data-carthage]').forEach(mountCarthageCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
   body.querySelectorAll('.ctable-wrap').forEach(w => w.classList.toggle('wide', w.scrollWidth > w.clientWidth + 1 || w.querySelectorAll('th').length >= 4 && w.clientWidth < 420))   // swipe hint where the table is wider than the screen
@@ -1015,6 +1016,7 @@ const CHRONICLE_EXTRAS = {
   'four-emperors-and-flavians:siege-of-jerusalem': '<div class="pantheon allia" data-replay="jerusalem"></div>',
   'five-good-emperors:dacian-wars': '<div class="pantheon allia" data-replay="dacia"></div>',
   'first-punic-war:rome-builds-a-fleet': '<div class="pantheon ship" data-ship></div>',
+  'carthage-and-corinth:the-ultimatum': '<div class="pantheon ship" data-carthage></div>',
   'first-punic-war:siege-of-akragas': '<div class="pantheon allia" data-replay="agrigentum"></div>',
   'first-punic-war:corvus-and-mylae': '<div class="pantheon allia" data-replay="mylae"></div>',
   'first-punic-war:battle-of-the-aegates': '<div class="pantheon allia" data-replay="aegates"></div>',
@@ -2009,6 +2011,82 @@ function mountShipCard(el) {
     frame = requestAnimationFrame(draw)
   }
   frame = requestAnimationFrame(draw)
+}
+// a plan of Carthage at the time of the last siege (149-146 BC), with the siege played out on it
+function mountCarthageCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const parts = [
+    t('The triple land wall across the isthmus: the main wall was 9 m thick and up to 20 m high, with barracks, stables for 300 elephants and 4,000 horses inside it', 'Тройната сухопътна стена през провлака: главната стена била дебела 9 м и висока до 20 м, а в нея имало казарми и конюшни за 300 слона и 4000 коня'),
+    t('Megara, a suburb of gardens, orchards and country houses inside the walls', 'Мегара – предградие с градини, овощия и вили вътре в стените'),
+    t('The Byrsa, the citadel hill, crowned by the Temple of Eshmoun; on its slopes stood houses up to six storeys high', 'Бирса – хълмът на крепостта, увенчан от храма на Ешмун; по склоновете му се издигали къщи до шест етажа'),
+    t('The circular naval harbour, with the admiral\'s headquarters on its island and sheds for about 170–220 warships', 'Кръглото военно пристанище с щаба на адмирала на острова в средата и навеси за около 170–220 бойни кораба'),
+    t('The rectangular merchant harbour, linked to the sea by a channel', 'Правоъгълното търговско пристанище, свързано с морето чрез канал'),
+    t('The tophet, the sacred precinct where urns with the remains of children were buried', 'Тофетът – свещеният участък, където били погребвани урни с останки от деца'),
+  ]
+  const steps = [
+    t('The Romans camp on the isthmus, facing the triple wall.', 'Римляните разполагат лагера си на провлака, срещу тройната стена.'),
+    t('Scipio builds a huge stone mole to block the harbour entrance.', 'Сципион строи огромен каменен вълнолом, за да затвори входа на пристанището.'),
+    t('The Carthaginians secretly dig a new channel and sail out with a new fleet.', 'Картагенците тайно прокопават нов канал и излизат с нов флот.'),
+    t('Spring 146 BC: the Romans break in by the harbours.', 'Пролетта на 146 г. пр.н.е.: римляните пробиват при пристанищата.'),
+    t('Six days of street fighting and fire climb towards the Byrsa.', 'Шест дни улични боеве и пожари се изкачват към Бирса.'),
+    t('The last defenders burn the Temple of Eshmoun around themselves.', 'Последните защитници подпалват храма на Ешмун около себе си.'),
+  ]
+  el.innerHTML = `<div class="pn-head"><b>${t('The city of Carthage, 149–146 BC', 'Градът Картаген, 149–146 г. пр.н.е.')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A plan of Carthage with its walls, harbours and citadel', 'План на Картаген със стените, пристанищата и крепостта')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <ol class="sh-key">${parts.map(p => `<li>${esc(p)}</li>`).join('')}</ol>
+    <div class="pn-nav"><button class="ghost pn-play" data-ct="play">▶ ${t('The siege of 146 BC', 'Обсадата от 146 г. пр.н.е.')}</button></div>
+    <p class="sh-note">${esc(t('How do we know? The Greek historian Appian described the city, drawing on Polybius, who watched the siege at Scipio\'s side. Since 1972 an international rescue campaign led by UNESCO has excavated it: French archaeologists under Serge Lancel uncovered houses on the Byrsa, the British team of Henry Hurst the ship sheds of the naval harbour, the German Friedrich Rakob the city\'s streets, and the American Lawrence Stager the tophet. The plan is simplified and not to scale.',
+      'Откъде знаем? Гръцкият историк Апиан описал града, като се опирал на Полибий, който наблюдавал обсадата до Сципион. От 1972 г. международна спасителна кампания под ръководството на ЮНЕСКО го разкопава: френски археолози под ръководството на Серж Лансел откриват къщи на Бирса, британският екип на Хенри Хърст – навесите за кораби във военното пристанище, германецът Фридрих Ракоб – улиците на града, а американецът Лорънс Стейгър – тофета. Планът е опростен и не е в мащаб.'))}</p>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-ct]'), stepEl = el.querySelector('.sh-step')
+  let playing = false, t0 = 0
+  const STEP = 2.6, N = steps.length
+  btn.addEventListener('click', () => { playing = true; t0 = performance.now(); btn.disabled = true })
+  const VW = 640, VH = 420
+  const land = [[60, 140], [140, 120], [260, 62], [400, 44], [520, 74], [584, 140], [566, 232], [528, 300], [478, 362], [404, 392], [330, 382], [250, 334], [140, 302], [60, 292]]
+  const houses = []; { let k = 7; const rnd = () => (k = (k * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 90; i++) { const a = rnd() * Math.PI * 2, r = 40 + rnd() * 70; houses.push([420 + Math.cos(a) * r, 262 + Math.sin(a) * r * 0.75]) } }
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const T = now / 1000, e = playing ? (now - t0) / 1000 : -1, step = playing ? Math.min(N - 1, Math.floor(e / STEP)) : -1, f = playing ? Math.min(1, (e - step * STEP) / STEP) : 0
+    if (playing && e > N * STEP + 2) { playing = false; btn.disabled = false }
+    stepEl.textContent = step >= 0 ? `${step + 1}/${N} · ${steps[step]}` : ''
+    c.fillStyle = '#a9c9d9'; c.fillRect(0, 0, VW, VH)
+    c.fillStyle = '#e8dcbc'; c.fillRect(0, 0, 70, VH)   // the mainland to the west
+    c.fillStyle = '#9fc0d2'; c.beginPath(); c.ellipse(120, 405, 170, 60, 0, 0, Math.PI * 2); c.fill(); c.beginPath(); c.ellipse(120, 40, 110, 46, 0, 0, Math.PI * 2); c.fill()   // the Lake of Tunis and the northern lagoon
+    c.fillStyle = '#e8dcbc'; c.strokeStyle = '#6b5a44'; c.lineWidth = 3; c.beginPath(); land.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); c.fill(); c.stroke()   // the peninsula and its sea wall
+    c.fillStyle = '#5a7a3a'; for (let i = 0; i < 60; i++) { const x = 170 + (i * 37) % 340, y = 92 + ((i * 53) % 90); if (y < 190 && x < 530) { c.globalAlpha = 0.55; c.beginPath(); c.arc(x, y, 4, 0, Math.PI * 2); c.fill() } } c.globalAlpha = 1   // Megara's gardens
+    c.fillStyle = '#c9b48e'; for (const [x, y] of houses) c.fillRect(x - 4, y - 3, 8, 6)   // the houses around the Byrsa
+    c.fillStyle = '#cdb68c'; c.beginPath(); c.ellipse(420, 262, 38, 28, 0, 0, Math.PI * 2); c.fill(); c.strokeStyle = '#8a7656'; c.lineWidth = 2; c.stroke()   // the Byrsa hill
+    const temple = (x, y) => { c.fillStyle = '#f4efe2'; c.fillRect(x - 12, y - 6, 24, 10); c.beginPath(); c.moveTo(x - 14, y - 6); c.lineTo(x, y - 14); c.lineTo(x + 14, y - 6); c.fill(); c.strokeStyle = '#8a7656'; c.lineWidth = 1; for (let i = -9; i <= 9; i += 4.5) { c.beginPath(); c.moveTo(x + i, y - 6); c.lineTo(x + i, y + 4); c.stroke() } }
+    temple(420, 258)
+    // the land wall: three lines with towers across the isthmus
+    for (let j = 0; j < 3; j++) { const x = 122 + j * 9; c.strokeStyle = j === 2 ? '#4a3a2a' : '#7a6a54'; c.lineWidth = j === 2 ? 5 : 3; c.beginPath(); c.moveTo(x, 118 + j * 2); c.lineTo(x + 18, 300 - j * 2); c.stroke(); if (j === 2) for (let y = 130; y < 296; y += 20) { c.fillStyle = '#4a3a2a'; c.fillRect(x + (y - 118) * 18 / 182 - 4, y - 4, 8, 8) } }
+    // the harbours: the merchant harbour, a channel to the sea, and the circular naval harbour with its island and ship sheds
+    c.fillStyle = '#9fc0d2'; c.fillRect(456, 336, 52, 22); c.fillRect(496, 352, 10, 34)
+    c.beginPath(); c.arc(470, 310, 22, 0, Math.PI * 2); c.fill(); c.fillRect(466, 326, 8, 12)
+    c.strokeStyle = '#8a7656'; c.lineWidth = 1; for (let a = 0; a < Math.PI * 2; a += Math.PI / 18) { c.beginPath(); c.moveTo(470 + Math.cos(a) * 15, 310 + Math.sin(a) * 15); c.lineTo(470 + Math.cos(a) * 22, 310 + Math.sin(a) * 22); c.stroke() }
+    c.fillStyle = '#e8dcbc'; c.beginPath(); c.arc(470, 310, 8, 0, Math.PI * 2); c.fill(); c.fillStyle = '#8e2b22'; c.fillRect(468, 306, 4, 6)
+    c.fillStyle = '#b9a07a'; c.beginPath(); c.arc(430, 346, 9, 0, Math.PI * 2); c.fill(); c.fillStyle = '#6a5a44'; for (let i = 0; i < 6; i++) c.fillRect(424 + (i % 3) * 5, 342 + Math.floor(i / 3) * 5, 2, 2)   // the tophet
+    // the siege, played step by step
+    const R = '#b8322a'
+    if (step >= 0) { c.fillStyle = 'rgba(184,50,42,.85)'; c.fillRect(74, 170, 34, 56); c.fillStyle = '#fff'; c.font = '800 10px system-ui'; c.textAlign = 'center'; c.fillText('SPQR', 91, 202) }   // the Roman camp
+    if (step >= 1) { const g = step === 1 ? f : 1; c.strokeStyle = '#6a5a44'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.moveTo(520, 404); c.lineTo(520 + 70 * g, 404 - 44 * g); c.stroke() }   // Scipio's mole
+    if (step >= 2) { const g = step === 2 ? f : 1; c.strokeStyle = '#9fc0d2'; c.lineWidth = 7; c.beginPath(); c.moveTo(490, 300); c.lineTo(490 + 70 * g, 300 - 22 * g); c.stroke(); if (step === 2) { c.fillStyle = '#2f5f9a'; for (let i = 0; i < 5; i++) { const x = 500 + 80 * f + i * 9, y = 296 - 26 * f - (i % 2) * 6; c.beginPath(); c.ellipse(x, y, 5, 2, -0.3, 0, Math.PI * 2); c.fill() } } }   // the new channel and the new fleet
+    if (step >= 3) { const g = step === 3 ? f : 1; c.fillStyle = R; for (let i = 0; i < 14; i++) { const x = 560 - 70 * g + (i % 5) * 6, y = 368 - 10 * g + Math.floor(i / 5) * 6; c.beginPath(); c.arc(x, y, 3, 0, Math.PI * 2); c.fill() } }
+    if (step >= 4) { const g = step === 4 ? f : 1; c.fillStyle = R; for (let i = 0; i < 14; i++) { const x = 490 - 60 * g + (i % 5) * 6, y = 358 - 70 * g + Math.floor(i / 5) * 6; c.beginPath(); c.arc(x, y, 3, 0, Math.PI * 2); c.fill() }
+      for (const [x, y] of houses) { if (Math.hypot(x - 470, y - 350) < 40 + 120 * g) { c.globalAlpha = 0.5 + 0.5 * Math.abs(Math.sin(T * 6 + x)); c.fillStyle = (x + y) % 2 > 1 ? '#f08a24' : '#e8452a'; c.beginPath(); c.arc(x, y - 3, 3.5, 0, Math.PI * 2); c.fill() } } c.globalAlpha = 1 }
+    if (step >= 5) { for (let i = 0; i < 9; i++) { const fl = Math.sin(T * 9 + i) * 2; c.fillStyle = i % 2 ? '#f08a24' : '#e8452a'; c.beginPath(); c.moveTo(404 + i * 4, 254); c.quadraticCurveTo(406 + i * 4 + fl, 236, 408 + i * 4, 226 - (i % 3) * 4); c.quadraticCurveTo(410 + i * 4 + fl, 240, 412 + i * 4, 254); c.fill() } c.fillStyle = 'rgba(60,50,40,.35)'; c.beginPath(); c.ellipse(420, 205 - (T % 2) * 6, 26, 12, 0, 0, Math.PI * 2); c.fill() }
+    // labels and numbered markers
+    c.font = '700 12px system-ui, sans-serif'; c.textAlign = 'center'; c.fillStyle = '#3a5f75'
+    c.fillText(t('Lake of Tunis', 'Тунизко езеро'), 150, 395); c.fillText(t('Mediterranean Sea', 'Средиземно море'), 560, 30)
+    const tag = (n, x, y) => { c.fillStyle = '#8e2b22'; c.beginPath(); c.arc(x, y, 10, 0, Math.PI * 2); c.fill(); c.fillStyle = '#fff'; c.font = '800 12px system-ui, sans-serif'; c.textBaseline = 'middle'; c.fillText(n, x, y + 0.5); c.textBaseline = 'alphabetic' }
+    tag(1, 152, 210); tag(2, 330, 120); tag(3, 380, 238); tag(4, 448, 294); tag(5, 488, 376); tag(6, 412, 362)
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
 }
 function mountKingsCard(el) {
   if (!HoldTheLine.gods) return

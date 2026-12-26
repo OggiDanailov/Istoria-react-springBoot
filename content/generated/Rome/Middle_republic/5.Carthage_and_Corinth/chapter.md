@@ -40,7 +40,7 @@ One officer kept saving the day. Scipio Aemilianus, adopted grandson of the gene
 
 The Romans' troubles mounted. A badly sited camp became so unhealthy it had to be moved, and Carthaginian fireships damaged the Roman fleet. A rash attack on Hasdrubal's camp at Nepheris, launched against Scipio's advice, ended in heavy losses. Scipio led 300 cavalry in disciplined charges that covered the retreat, then rode back at night to rescue trapped men. Visiting senators took note.
 
-In 148 BC a new commander did no better, failing to take several towns loyal to Carthage. Inside the city, Hasdrubal overthrew the civilian leaders and took command himself. Carthage even allied with a pretender who had seized the throne of Macedonia, the kingdom north of Greece, and was fighting Rome there.
+In 148 BC a new commander did no better, failing to take several towns loyal to Carthage. Inside the city, Hasdrubal overthrew the civilian leaders and took command himself. Carthage even allied with Andriscus, a pretender who claimed to be a son of Perseus, the last king of Macedon, and had seized the Macedonian throne in 149 BC as "Philip VI"; he was fighting Rome there, as the last chapter told.
 
 ## Scipio Takes Command {#scipio-takes-command}
 
