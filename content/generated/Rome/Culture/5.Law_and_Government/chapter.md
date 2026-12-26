@@ -16,6 +16,19 @@ The Republic had no single written constitution. It ran on laws, precedents and 
 | The Senate (*senatus*) | about 300, later 600, former officials, for life | advised the officials, controlled finances and foreign policy |
 | The people's assemblies (*comitia*) | adult male citizens | elected the officials, passed laws, decided on war and peace |
 
+"The people" did not meet in one assembly but in three, and each grouped the voters differently. In all of them votes were counted by group, not by person: each group first voted among its own members, and the majority decided how that group cast its single vote.
+
+| | Centuriate Assembly (*comitia centuriata*) | Tribal Assembly (*comitia tributa*) | Plebeian Council (*concilium plebis*) |
+|---|---|---|---|
+| Who could attend | all male citizens, patricians and plebeians | all male citizens | plebeians only, no patricians |
+| Grouped by | wealth: 193 "centuries", originally army units, the richest voting first | where you lived: 35 tribes, 4 in the city and 31 in the countryside | the same 35 tribes |
+| Called and chaired by | a consul or praetor | a consul or praetor | a tribune of the plebs |
+| Elected | consuls, praetors and censors | quaestors, aediles and military tribunes | tribunes of the plebs and plebeian aediles |
+| Other powers | declared war and made peace; judged citizens accused of crimes that carried the death penalty | passed laws; tried lesser cases | passed resolutions (*plebiscita*), binding on all citizens after 287 BC; most laws of the late Republic were made here |
+| Where it met | the Field of Mars, outside the city walls, because it had once been the army, and armed men could not gather inside Rome | the Forum or the Capitol | the Forum |
+
+On paper this looked democratic, but wealth tilted every assembly. In the Centuriate Assembly the equestrians and the richest class together held 98 of the 193 centuries, a majority, so the voting often stopped before the poor were even called. In the tribal assemblies the city's poor, however many, were crowded into just 4 of the 35 tribes, while the 31 country tribes were usually decided by the few landowners rich enough to travel to Rome to vote. A fourth, very old assembly, the Curiate Assembly (*comitia curiata*) from the age of the kings, survived only as a formality, confirming adoptions and the powers of new officials.
+
 An ambitious Roman climbed a ladder of offices called the *cursus honorum*, "the course of honours", each with a minimum age:
 
 | Step | Office | Elected each year | Minimum age | Duties |
