@@ -30,7 +30,7 @@ The other account, by Plutarch in his *Life of Crassus*, says Spartacus defeated
 
 ## What Did Spartacus Want? {#spartacus-aims}
 
-Because the revolt failed, no rebel ever wrote down what Spartacus and his followers hoped to achieve. Everything we know comes from Roman and Greek writers, and they disagree.
+By the end of 72 BC Spartacus had beaten every army Rome had sent against him and roamed Italy almost at will. But what was he fighting for? We do not know from the rebels themselves: the revolt would be crushed the following year, its leaders died, and no rebel account survives. Everything we know comes from Roman and Greek writers, and they disagree.
 
 Plutarch believed Spartacus simply wanted to cross the Alps and send his men home to their own lands. Appian and the Roman historian Florus wrote that he meant to march on Rome itself. Neither could know what Spartacus planned, and their claim may say more about Roman fears than about rebel plans. And if Spartacus really aimed for the Alps, nobody explains why he turned back south after reaching northern Italy.
 
