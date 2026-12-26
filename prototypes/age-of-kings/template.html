@@ -2035,13 +2035,17 @@ function mountCarthageCard(el) {
     <div class="pn-stage"><canvas aria-label="${t('A plan of Carthage with its walls, harbours and citadel', 'План на Картаген със стените, пристанищата и крепостта')}"></canvas></div>
     <p class="sh-step" aria-live="polite"></p>
     <ol class="sh-key">${parts.map(p => `<li>${esc(p)}</li>`).join('')}</ol>
-    <div class="pn-nav"><button class="ghost pn-play" data-ct="play">▶ ${t('The siege of 146 BC', 'Обсадата от 146 г. пр.н.е.')}</button></div>
+    <div class="pn-nav"><button class="ghost" data-ct="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-ct="play">▶ ${t('The siege of 146 BC', 'Обсадата от 146 г. пр.н.е.')}</button><button class="ghost" data-ct="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>
     <p class="sh-note">${esc(t('How do we know? The Greek historian Appian described the city, drawing on Polybius, who watched the siege at Scipio\'s side. Since 1972 an international rescue campaign led by UNESCO has excavated it: French archaeologists under Serge Lancel uncovered houses on the Byrsa, the British team of Henry Hurst the ship sheds of the naval harbour, the German Friedrich Rakob the city\'s streets, and the American Lawrence Stager the tophet. The plan is simplified and not to scale.',
       'Откъде знаем? Гръцкият историк Апиан описал града, като се опирал на Полибий, който наблюдавал обсадата до Сципион. От 1972 г. международна спасителна кампания под ръководството на ЮНЕСКО го разкопава: френски археолози под ръководството на Серж Лансел откриват къщи на Бирса, британският екип на Хенри Хърст – навесите за кораби във военното пристанище, германецът Фридрих Ракоб – улиците на града, а американецът Лорънс Стейгър – тофета. Планът е опростен и не е в мащаб.'))}</p>`
-  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-ct]'), stepEl = el.querySelector('.sh-step')
-  let playing = false, t0 = 0
-  const STEP = 2.6, N = steps.length
-  btn.addEventListener('click', () => { playing = true; t0 = performance.now(); btn.disabled = true })
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-ct="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 5, GROW = 2.2, N = steps.length   // each step stays 5 s when playing; its animation takes 2.2 s
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('The siege of 146 BC', 'Обсадата от 146 г. пр.н.е.') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) { playing = false } else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-ct="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-ct="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
   const VW = 640, VH = 420
   const land = [[60, 140], [140, 120], [260, 62], [400, 44], [520, 74], [584, 140], [566, 232], [528, 300], [478, 362], [404, 392], [330, 382], [250, 334], [140, 302], [60, 292]]
   const houses = []; { let k = 7; const rnd = () => (k = (k * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 90; i++) { const a = rnd() * Math.PI * 2, r = 40 + rnd() * 70; houses.push([420 + Math.cos(a) * r, 262 + Math.sin(a) * r * 0.75]) } }
@@ -2050,8 +2054,9 @@ function mountCarthageCard(el) {
     const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
     if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
     const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
-    const T = now / 1000, e = playing ? (now - t0) / 1000 : -1, step = playing ? Math.min(N - 1, Math.floor(e / STEP)) : -1, f = playing ? Math.min(1, (e - step * STEP) / STEP) : 0
-    if (playing && e > N * STEP + 2) { playing = false; btn.disabled = false }
+    const T = now / 1000, e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur, f = step < 0 ? 0 : Math.min(1, ((now - since) / 1000) / GROW)
     stepEl.textContent = step >= 0 ? `${step + 1}/${N} · ${steps[step]}` : ''
     c.fillStyle = '#a9c9d9'; c.fillRect(0, 0, VW, VH)
     c.fillStyle = '#e8dcbc'; c.fillRect(0, 0, 70, VH)   // the mainland to the west
