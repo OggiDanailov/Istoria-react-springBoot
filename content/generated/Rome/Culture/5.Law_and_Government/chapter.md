@@ -71,10 +71,10 @@ Rome's most lasting gift may be its law. It began with the Twelve Tables of arou
 | c. 450 BC | The Twelve Tables write down Rome's basic rules |
 | from 367 BC | Each year the praetor publishes an edict saying how he will apply the law; the edicts slowly add new rules |
 | 2nd century BC onward | Legal experts, the jurists (*iuris prudentes*), give opinions and write commentaries |
-| c. AD 160 | The jurist Gaius writes the *Institutes*, a textbook of Roman law that survives today |
-| around AD 200 | The great jurists Papinian, Ulpian and Paul write the works later quoted in Justinian's code |
+| c. AD 160 | The jurist Gaius (active about 130–180; little else is known of him) writes the *Institutes*, a textbook of Roman law that survives today |
+| around AD 200 | The great jurists Papinian (died 212), Ulpian (died about 223) and Paul (active about 200–230) write the works later quoted in Justinian's code |
 | AD 212 | The emperor Caracalla (ruled 211–217) grants citizenship, and with it Roman law, to almost all free people of the empire |
-| AD 529–534 | The emperor Justinian has all of Roman law collected in one great code, later called the *Corpus Iuris Civilis* |
+| AD 529–534 | The emperor Justinian (ruled 527–565) has all of Roman law collected in one great code, later called the *Corpus Iuris Civilis* |
 
 Romans distinguished the law of their own citizens (*ius civile*) from the "law of nations" (*ius gentium*), the rules they applied in dealings with foreigners, which they believed all peoples shared. Philosophers such as Cicero went further and spoke of a natural law, built into the nature of humanity, above the laws of any one state, an idea that later shaped the concept of human rights.
 
