@@ -82,13 +82,13 @@ Afterwards Marius granted citizenship to about a thousand Italian allied soldier
 
 ## Saturninus and the Bloody Year 100 BC {#saturninus-and-the-sixth-consulship}
 
-In 100 BC Gaius Marius, saviour of Rome from the northern tribes, held his sixth consulship. He wanted land for his veterans and proper credit for his victories. His partner was Saturninus, a radical tribune serving his second term, who pushed laws offering cheaper state grain, farmland for veterans, including Italian allies, and exile for Marius's old enemy Metellus, his former commander in Africa.
+After his victories Marius faced a problem that every successful Roman general would face from now on: his soldiers expected farms when they were discharged, and only a law could give them land. The Senate, dominated by nobles who distrusted the "new man", would not help. So Marius did what the Gracchi had done: he went to the people's assembly, through a tribune.
 
-Marius helped pass the land law and drive Metellus out, then grew uneasy with his allies' methods. When Saturninus and an ally had a rival candidate for consul murdered during the elections, the Senate passed its emergency decree (*senatus consultum ultimum*), telling the magistrates to do whatever was needed to restore order. For the first time, such a decree targeted serving officials rather than private citizens.
+That tribune was Lucius Appuleius Saturninus, a senator from a minor family and a gifted, ruthless popular politician who presented himself as the heir of the Gracchi. In 100 BC, while Marius held his sixth consulship and Saturninus his second term as tribune, the two men made a deal. Saturninus proposed laws giving land in the provinces to Marius's veterans, Italian allies among them, and selling state grain to the people cheaply; Marius supplied the votes of his veterans, who crowded into the assembly. The laws were pushed through amid fighting in the Forum. One of them required every senator to swear to obey it; Metellus, Marius's old commander and enemy, refused and went into exile.
 
-Marius rejected the idea of bringing an army near the city. Instead he rallied volunteers and veterans, cut off the water supply to the Capitoline Hill where the rebels held out, and forced their surrender. He locked them in the Senate house to await trial, but a mob climbed onto the roof, tore off the tiles and stoned the prisoners to death, possibly with Marius's tacit approval.
+Then Saturninus went too far. During the elections for the next year his supporters beat to death a rival candidate for consul, Gaius Memmius. The Senate passed its emergency decree (*senatus consultum ultimum*), telling the consuls to do whatever was needed to protect the state, the same weapon once used against Gaius Gracchus. Marius, as consul, now had to choose between his political allies and the Senate. He chose the Senate. He armed citizens and veterans, besieged Saturninus and his followers on the Capitoline Hill, cut off their water and made them surrender with a promise of a fair trial. He locked them in the Senate house, but a mob climbed onto the roof, tore off the tiles and stoned them to death.
 
-The episode won Marius little. Metellus's relatives followed him around in mourning clothes demanding the exile's recall, and Marius drifted into semi-retirement as an elder statesman.
+For Marius the result was a disaster. The ordinary people saw him as the man who had betrayed their leader, and the nobles never forgave him for having worked with Saturninus. Rome's greatest general was now trusted by no one, and he stepped back from politics for almost ten years.
 
 ## Did Marius Really Reform the Roman Army? {#marian-reforms-debate}
 
@@ -99,6 +99,18 @@ Today most specialists call this "a construct of modern scholarship". His recrui
 Other changes credited to him fare no better. Citizen cavalry still appears in later evidence, and eagle standards shared the field with wolf and ox standards for decades. If Marius redesigned the heavy javelin, archaeology suggests his design was soon dropped, and no ancient source says he introduced the larger infantry units called cohorts. Making soldiers carry their own gear, the famous "Marius's mules" (*muli Mariani*), was routine for Roman generals.
 
 Much of the old picture rests on two ancient authors, a Roman historian of the war and a later Greek biographer, both moralising critics. Some modern historians argue instead that brutal civil fighting with Italian allies, not Marius, taught Roman soldiers to turn their swords on fellow Romans.
+
+## What This Chapter Changed {#what-changed}
+
+The twenty years of Marius's rise left Rome a different place, in ways that shaped the rest of the Republic's history:
+
+- **The nobles lost their monopoly.** Jugurtha's bribes and the disasters in the north shamed the old families, and voters showed they would elect an outsider when the nobles failed.
+- **The rules bent for one man.** By law a consul had to wait ten years before standing again, yet Marius held five consulships in a row, from 104 to 100 BC, because Rome felt it needed him. Once broken, the rule was easier to break again.
+- **The people, not the Senate, chose the generals.** In 107 BC the assembly took the African command from Metellus and gave it to Marius, a decision that had always belonged to the Senate. Later generals would use the same route to win great commands.
+- **Soldiers looked to their general.** Whatever the truth about the "Marian reforms", Marius's veterans expected their commander, not the state, to get them land. This bond between a general and his soldiers would drive the civil wars of the next fifty years.
+- **Violence became part of politics.** Political murder, first seen with the Gracchi, returned in 100 BC, and the Senate's emergency decree was now used even against serving officials.
+- **The Italian allies were still waiting.** They had fought and died in all these wars but still could not vote in Rome. Within ten years their anger would explode in the Social War (91–88 BC).
+- **A rivalry was born.** Sulla, the young officer who captured Jugurtha and claimed the credit, would become Marius's bitter enemy. Their feud led to the first time a Roman army marched on Rome itself, the story of the next chapter.
 
 ---
 Based on Wikipedia:
