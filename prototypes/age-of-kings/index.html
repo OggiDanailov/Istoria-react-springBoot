@@ -366,7 +366,8 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .ctable-wrap .ctable { margin: 0; }
 .ctable-wrap.wide { background: linear-gradient(to left, rgba(142, 43, 34, .16), rgba(142, 43, 34, 0) 22px) right / 22px 100% no-repeat local, linear-gradient(to left, rgba(142, 43, 34, .16), rgba(142, 43, 34, 0) 22px) right / 22px 100% no-repeat scroll; }
 .ctable-wrap.wide .ctable { min-width: 460px; }
-.sheet-body { overflow-x: hidden; }   /* tables don't take the sheet's dark text on their own */
+.sheet-body { overflow-x: hidden; overflow-x: clip; overscroll-behavior-x: none; scrollbar-gutter: stable; }   /* never slides sideways (a trackpad's sideways swipe or a script scrolling an element into view), and the text doesn't shift when the scrollbar comes and goes */
+html, body { overscroll-behavior-x: none; }
 .ctable th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #8e2b22; border-bottom: 2px solid #d9caa8; }
 .ctable td:first-child { font-weight: 700; }
 .cmap { margin: 4px 0 12px; }
@@ -5168,7 +5169,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 25 Dec, 18:39</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 25 Dec, 19:24</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5929,7 +5930,7 @@ const Listen = {
     u.onend = u.onerror = () => { if (run !== this.run) return; this.k++; this.say() }
     speechSynthesis.speak(u)
   },
-  mark(el) { document.querySelectorAll('#sheet-body .reading').forEach(x => x.classList.remove('reading')); el.classList.add('reading'); el.scrollIntoView({ block: 'center', behavior: 'smooth' }) },
+  mark(el) { document.querySelectorAll('#sheet-body .reading').forEach(x => x.classList.remove('reading')); el.classList.add('reading'); el.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'smooth' }) },
   toggle() { if (this.paused) { speechSynthesis.resume(); this.paused = false } else { speechSynthesis.pause(); this.paused = true } this.bar() },
   next() { this.run++; speechSynthesis.cancel(); this.si++; this.section() },
   stop() {
@@ -7261,7 +7262,7 @@ function mountSummary(el) {
     }
     el.querySelector('.sm-textbox').innerHTML = `<p class="sm-when">${esc(s.when)} · ${i + 1}/${n}</p><p class="sm-title">${esc(s.title)}</p><p class="sm-text">${esc(s.text)}</p>`
   }
-  const toView = () => el.scrollIntoView({ block: 'start', behavior: 'smooth' })   // the whole card on screen: picture, text and buttons together
+  const toView = () => el.scrollIntoView({ block: 'start', inline: 'nearest', behavior: 'smooth' })   // the whole card on screen: picture, text and buttons together
   el.addEventListener('click', e => {
     const a = e.target.closest('[data-sm]')?.dataset.sm; if (!a) return
     toView()
