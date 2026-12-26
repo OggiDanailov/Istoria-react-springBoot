@@ -40,7 +40,7 @@ The Republic was designed so that no one could become a king again. Several rule
 | Appeal (*provocatio*) | a citizen could appeal to the people against a magistrate's sentence of death or flogging |
 | The dictator | in an emergency one man could rule alone, but only for six months |
 
-The American founders knew this system well. James Madison and Alexander Hamilton discussed the Roman Senate and tribunes in the Federalist Papers, and the United States copied the Roman idea of power divided among several branches that check each other. The word *senate* itself and the Capitol in Washington, named after Rome's Capitoline Hill, are reminders.
+The American founders knew this system well. James Madison, who later became the fourth president of the United States, and Alexander Hamilton, its first secretary of the treasury, discussed the Roman Senate and tribunes in the Federalist Papers: 85 newspaper essays they wrote in 1787 and 1788, with John Jay, to persuade Americans to accept their new constitution. They signed them all with a Roman pen name, "Publius", after Publius Valerius Poplicola, one of the founders of the Roman Republic. The United States copied the Roman idea of power divided among several branches that check each other. The word *senate* itself and the Capitol in Washington, named after Rome's Capitoline Hill, are reminders.
 
 ## Elections and Politics {#elections}
 
