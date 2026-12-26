@@ -1,14 +1,22 @@
 # Middle Republic: The Gracchi (133-121 BCE)
 
+## Why the Gracchi Matter {#why-the-gracchi-matter}
+
+By 133 BC Rome ruled the Mediterranean, but its victories had come at a price at home. The wealth of conquest flowed mostly to the rich, who bought up land and filled it with slaves captured in the wars. Many small farmers, the backbone of the army, lost their land while serving far away for years and drifted to Rome poor. Fewer and fewer men owned enough property to be called up as soldiers.
+
+Two brothers, Tiberius and Gaius Gracchus, tried to change this. As tribunes of the plebs they proposed to give public land to poor citizens, cheap grain to the people of Rome and, in the end, citizenship to Rome's Italian allies. Both were killed by their opponents: Tiberius in 133 BC and Gaius in 121 BC. The Greek writer Plutarch called Tiberius's death the first time since the kings were driven out that a political quarrel in Rome had ended in bloodshed.
+
+That is why they have a chapter of their own. The Greek historian Appian began his history of Rome's civil wars with Tiberius Gracchus, and many modern historians see 133 BC as the beginning of the end of the Republic. The questions the brothers raised, about land, grain, the allies and the power of the tribunes against the Senate, would divide Roman politics for a hundred years, and the violence used against them showed later generals that force could settle what votes could not.
+
 ## Born to Rome's Elite {#family-of-the-gracchi}
 
 Tiberius Gracchus and his younger brother Gaius Gracchus, the reformers remembered together as the Gracchi, did not come from the margins of Roman society. They were born at its very top. Tiberius arrived in 163 or 162 BC, and Gaius around 154 BC.
 
 Their father, also called Tiberius, had twice been consul, one of the two heads of state elected each year. He had also served as censor, the senior official who kept the list of citizens, and had celebrated two triumphs, the victory parades Rome granted successful generals. One honoured him for bringing twenty years of peace to Spain.
 
-Their mother, Cornelia, was the daughter of one of Rome's most celebrated generals. After her husband died, she devoted herself to raising and educating her children. She even turned down a marriage proposal from the king of Egypt. Her influence lasted: years later, Gaius dropped one of his own bills because Cornelia asked him to.
+Their mother, Cornelia, was the daughter of Scipio Africanus, the general who had defeated Hannibal at Zama. After her husband died, she devoted herself to raising and educating her children. She even turned down a marriage proposal from the king of Egypt, Ptolemy VIII (ruled, with interruptions, 170–116 BC). A later story tells how, when a visitor showed off her jewels, Cornelia pointed to her sons and said: "These are my jewels." Her influence lasted: years later, Gaius dropped one of his own bills because Cornelia asked him to.
 
-The family was woven into Rome's great clans. The brothers' sister married a leading general, and Tiberius married the daughter of a former consul from a rival family, perhaps as part of a plan to reconcile the two houses.
+The family was woven into Rome's great clans. The brothers' sister, Sempronia, married Scipio Aemilianus, the general who destroyed Carthage, and Tiberius married the daughter of Appius Claudius Pulcher, a former consul and leader of the Senate from a rival family, perhaps as part of a plan to reconcile the two houses.
 
 ## Tiberius at War: Carthage and Numantia {#tiberius-at-war}
 
