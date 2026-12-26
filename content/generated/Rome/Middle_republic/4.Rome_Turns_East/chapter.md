@@ -6,11 +6,13 @@ In 204 BC the king of Egypt died and left his throne to a six-year-old boy. Two 
 
 Philip moved fast. He seized Greek cities along the Dardanelles, the narrow strait between Europe and Asia, and in Asia Minor (modern Turkey). This alarmed two smaller powers: Rhodes, a rich island trading state, and Pergamon, a kingdom in western Asia Minor. Although they were holding their own, they feared Philip enough to appeal to Rome, which had just beaten Carthage in the Second Punic War. Athens soon joined them after Macedonian troops helped raid its territory.
 
+Rome already distrusted Philip. In 215 BC, while Hannibal was in Italy, Philip had made an alliance with him, and Rome, together with the Aetolian League, fought him in Greece in the First Macedonian War (214–205 BC). It ended in a draw, the Peace of Phoenice, but Romans had not forgotten that Philip had sided with Hannibal.
+
 Philip's actions hardly touched Rome directly. In 200 BC one of the consuls asked the Centuriate Assembly (*comitia centuriata*), the citizen body that alone could declare war, to vote for war. It refused almost unanimously, an unprecedented rejection blamed on exhaustion after years of fighting Carthage. At a second meeting the consul changed their minds, and that autumn a Roman army crossed the Adriatic Sea to Greece.
 
 ## Flamininus Takes Command {#flamininus-takes-command}
 
-Rome's war against Philip V, king of Macedon, began slowly. Roman troops raided Macedon's western borders and won over neighbouring peoples, while a small Roman force helped relieve Athens. Philip took revenge by burning the shrines and tombs outside the city and wrecking the sanctuaries of the Athenian countryside so thoroughly that they were never used again. One Roman commander even faced a mutiny by 2,000 veterans who simply wanted to go home.
+The Second Macedonian War (200–197 BC), Rome's war against Philip V, king of Macedon, began slowly. Roman troops raided Macedon's western borders and won over neighbouring peoples, while a small Roman force helped relieve Athens. Philip took revenge by burning the shrines and tombs outside the city and wrecking the sanctuaries of the Athenian countryside so thoroughly that they were never used again. One Roman commander even faced a mutiny by 2,000 veterans who simply wanted to go home.
 
 In 198 BC command passed to Flamininus, a consul not yet thirty who proudly called himself a lover of Greek culture. Until then Rome had only told Philip to stop attacking Greek cities. Flamininus raised the price: Philip must compensate every city he had harmed and pull his garrisons out of everywhere beyond Macedon, even Thessaly, the broad plain of north-central Greece that Macedon had held since 353 BC. Philip stormed out of the meeting.
 
@@ -42,7 +44,7 @@ The spark came from the Aetolian League, the central Greek federation that now r
 
 ## Thermopylae and Magnesia {#thermopylae-and-magnesia}
 
-Antiochus III, the Seleucid king who had landed in Greece in 192 BC, got a chilly welcome. Most Greeks found Rome's promises of freedom more convincing than his. In 191 BC a Roman consul arrived with a large army, and towns surrendered without a fight. Heavily outnumbered, Antiochus chose to make a stand at Thermopylae (Θερμοπύλαι, "the Hot Gates", after its hot springs), the narrow coastal pass in central Greece. He was crushed and fled across the Aegean to Ephesus, less than six months after landing.
+In the war that followed, known as the Roman–Seleucid War (192–188 BC), Antiochus III, who had landed in Greece in 192 BC, got a chilly welcome. Most Greeks found Rome's promises of freedom more convincing than his. In 191 BC a Roman consul arrived with a large army, and towns surrendered without a fight. Heavily outnumbered, Antiochus chose to make a stand at Thermopylae (Θερμοπύλαι, "the Hot Gates", after its hot springs), the narrow coastal pass in central Greece. He was crushed and fled across the Aegean to Ephesus, less than six months after landing.
 
 Rome and its allies then won command of the sea in two major naval battles. One of Antiochus's fleets, stopped by the Rhodians, was led by the old Carthaginian general who had once invaded Italy and now served at the king's court. In 190 BC a new consul, accompanied by his famous brother, the general who had defeated Carthage, crossed into Asia Minor. Antiochus offered to pay half of Rome's war costs; the Romans demanded everything, and he broke off talks.
 
@@ -62,7 +64,7 @@ In 179 BC Philip V of Macedon died and was succeeded by his ambitious son Perseu
 
 The king of Pergamon, Rome's closest friend in the region, travelled to Rome and accused Perseus before the Senate of preparing for war ever since he took the throne, warning that he might even invade Italy. Soon afterwards that king was nearly murdered on a visit to Delphi, the great shrine of Apollo, and the plot was blamed on Perseus. Rome declared him a public enemy (*hostis*), and war began in 171 BC.
 
-The early years went badly for Rome. Near a hill called Callinicus in Thessaly, Perseus's cavalry and light troops won a clear victory, killing 2,000 Roman infantry and 200 cavalry for small losses of their own. He then offered ever larger sums for peace, but Rome demanded total surrender. Roman commanders made matters worse by plundering friendly Greek cities, and one was fined back home. In 169 BC a consul finally forced his army over the Olympus mountains into Macedon, building bridges so his elephants could pass.
+The Third Macedonian War (171–168 BC) began badly for Rome. Near a hill called Callinicus in Thessaly, Perseus's cavalry and light troops won a clear victory, killing 2,000 Roman infantry and 200 cavalry for small losses of their own. He then offered ever larger sums for peace, but Rome demanded total surrender. Roman commanders made matters worse by plundering friendly Greek cities, and one was fined back home. In 169 BC a consul finally forced his army over the Olympus mountains into Macedon, building bridges so his elephants could pass.
 
 ## The Battle of Pydna {#pydna}
 
@@ -80,7 +82,7 @@ Perseus, the last king of Macedon, left the field at Pydna in 168 BC early. Anci
 
 In Rome, Aemilius Paullus, the victor of Pydna, celebrated a triumph (*triumphus*), the grand victory parade, with Perseus led in chains before it. The former king spent the rest of his life under guard at Alba Fucens, a town in central Italy.
 
-Rome declared the Macedonians free, then dismantled their kingdom. It was split into four republics, centred on Amphipolis, Thessalonica, Pella and Pelagonia, each paying Rome a tribute (*tributum*) half what the king had taken. The national council was abolished, the gold and silver mines were closed and marriage between the districts was banned. Royal officials were deported to Italy. In Epirus, the region of north-western Greece that had backed Perseus, Roman troops sacked seventy towns on a single day and enslaved 150,000 people.
+Rome declared the Macedonians free, then dismantled their kingdom. It was split into four republics, centred on Amphipolis, Thessalonica, Pella and Pelagonia, each paying Rome a tribute (*tributum*) half what the king had taken. The national council was abolished, the gold and silver mines were closed and marriage between the districts was banned. Royal officials were deported to Italy. In Epirus, the region of north-western Greece that had backed Perseus, Roman troops sacked seventy towns on a single day and enslaved 150,000 people. Even this did not last: in 150 BC a man claiming to be Perseus's son, Andriscus, raised Macedon in revolt, and after this Fourth Macedonian War (150–148 BC) Macedonia became a Roman province, as the next chapter tells.
 
 ---
 Based on Wikipedia:
