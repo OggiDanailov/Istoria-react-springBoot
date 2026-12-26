@@ -58,11 +58,21 @@ Both generals camped their armies outside Rome and stood for the consulship. Pom
 
 ## Pompey, the Teenage Butcher {#young-pompey}
 
-Pompey, the general who stole Crassus' glory in the Spartacus war, was born in 106 BC in Picenum, a region on Italy's Adriatic coast. In 83 BC, still in his early twenties, he raised a private legion from his father's veterans and joined the general who went on to make himself dictator of Rome.
+Pompey, the general who stole Crassus' glory in the Spartacus war, was born in 106 BC in Picenum, a region on Italy's Adriatic coast. In 83 BC, still in his early twenties, he raised a private legion from his father's veterans and joined Sulla, the general who went on to make himself dictator of Rome.
 
-Pompey won battles in Italy and then hunted down the dictator's enemies in Sicily and North Africa. His execution of a captured former consul earned him the nickname "teenage butcher" (*adulescentulus carnifex*). His own soldiers, however, hailed him as "the Great" (*Magnus*), after Alexander the Great, and he made the name officially his. He even forced the dictator to grant him a triumph (*triumphus*), Rome's grand victory parade, at an unheard-of young age.
+Pompey won battles in Italy and then hunted down the dictator's enemies in Sicily and North Africa. His execution of a captured former consul, Gnaeus Papirius Carbo, earned him the nickname "teenage butcher" (*adulescentulus carnifex*). His own soldiers, however, hailed him as "the Great" (*Magnus*), after Alexander the Great, and he made the name officially his. He even forced the dictator to grant him a triumph (*triumphus*), Rome's grand victory parade, at an unheard-of young age.
 
-Normally a Roman climbed a fixed ladder of elected offices (*cursus honorum*) before commanding armies. Pompey skipped it. In 77 BC he helped crush a rebel consul's march on Rome. He was then sent to Spain to fight a brilliant renegade Roman general who had united local tribes against Rome. That rebel beat Pompey more than once, but after five years of grinding warfare the rebellion collapsed, and Pompey returned to Italy just in time for Spartacus' final defeat in 71 BC.
+Normally a Roman climbed a fixed ladder of elected offices (*cursus honorum*) before commanding armies. Pompey skipped it. In 77 BC he helped crush the march on Rome of Marcus Aemilius Lepidus, a former consul who had tried to undo Sulla's laws. Then, though he had never held any elected office, the Senate sent him with an army to Spain.
+
+## The War Against Sertorius in Spain, 80–71 BC {#sertorius}
+
+Spain had become the last stronghold of the side that lost Sulla's civil war. Its leader was Quintus Sertorius, an able officer who had fought under Marius against the Cimbri and later sided with Marius and Cinna. Sent to govern Spain in 83 BC, he was driven out by Sulla's forces, but in 80 BC the Lusitanians, a warlike people of what is now Portugal and western Spain, invited him back to lead them against Rome's government.
+
+Sertorius did not see himself as Rome's enemy, only as the enemy of Sulla's regime. He trained the Spanish tribes in Roman ways of fighting, used their skill at ambush and hit-and-run warfare, and won over the Celtiberians of the interior as well. Plutarch says he set up a senate of Roman exiles, opened a school at Osca, today's Huesca, where the sons of Spanish chiefs learned Latin and Greek (and, conveniently, served as hostages), and kept a white fawn which, he told the tribesmen, brought him messages from the goddess Diana. Later he even made an alliance with Rome's great enemy Mithridates.
+
+For years Quintus Caecilius Metellus Pius, son of the Metellus who had fought Jugurtha, struggled against him without success. So at the end of 77 BC the Senate sent the young Pompey with 30,000 infantry and 1,000 cavalry. Sertorius was more than a match for him: in 76 BC he outwitted Pompey and destroyed part of his army at Lauron, near Valentia, and the next year Pompey was wounded in an indecisive battle on the river Sucro, saved only by the arrival of Metellus. The war became a slow grind of sieges and raids that drained both sides.
+
+It ended by treachery rather than battle. In 73 or 72 BC Sertorius's own officer Marcus Perperna, jealous of his leader, had him murdered at a banquet. Perperna was no general, and Pompey quickly defeated and executed him. Perperna offered to hand over Sertorius's letters from leading men in Rome, but Pompey burned them unread, so as not to start a new round of prosecutions and civil strife. He then reorganised Spain, winning the loyalty of many Spanish communities, which would support him for the rest of his life, and returned to Italy just in time for Spartacus' final defeat in 71 BC.
 
 ## Clearing the Seas of Pirates {#war-on-the-pirates}
 

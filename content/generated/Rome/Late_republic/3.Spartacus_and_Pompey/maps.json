@@ -112,6 +112,67 @@
       ]
     },
     {
+      "id": "sertorius",
+      "sec": "sertorius",
+      "title": "The war against Sertorius, 80–71 BC",
+      "caption": "Sertorius drew his strength from the Lusitanians in the west and the Celtiberians of the interior, with Osca as his centre. Pompey and Metellus Pius pressed in from the east and south; near Valentia, at Lauron and on the Sucro, Sertorius got the better of Pompey.",
+      "bounds": {
+        "latMin": 35.8,
+        "latMax": 43.9,
+        "lonMin": -9.8,
+        "lonMax": 3.6
+      },
+      "places": [
+        {
+          "name": "Osca",
+          "lat": 42.14,
+          "lon": -0.41,
+          "side": "r",
+          "note": "modern Huesca"
+        },
+        {
+          "name": "Valentia",
+          "lat": 39.47,
+          "lon": -0.38,
+          "side": "l"
+        },
+        {
+          "name": "Lauron",
+          "lat": 39.62,
+          "lon": -0.6,
+          "kind": "battle",
+          "side": "l",
+          "dy": -8
+        },
+        {
+          "name": "Sucro",
+          "lat": 39.17,
+          "lon": -0.33,
+          "kind": "battle",
+          "side": "r",
+          "dy": 6
+        },
+        {
+          "name": "New Carthage",
+          "lat": 37.6,
+          "lon": -0.99,
+          "side": "r"
+        }
+      ],
+      "peoples": [
+        {
+          "name": "Lusitanians",
+          "lat": 39.6,
+          "lon": -7.6
+        },
+        {
+          "name": "Celtiberians",
+          "lat": 41.3,
+          "lon": -2.8
+        }
+      ]
+    },
+    {
       "id": "pompey-east",
       "sec": "pompey-in-the-east",
       "title": "The war in the East, 73–63 BC",
