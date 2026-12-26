@@ -1,0 +1,820 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-cc",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 31.6,
+      "latMax": 46.4,
+      "lonMin": -9.5,
+      "lonMax": 25.2
+    },
+    "regions": [
+      {
+        "name": "Rome",
+        "color": "#d58c84",
+        "label": [
+          42.6,
+          13.6
+        ],
+        "parts": [
+          [
+            [
+              44.6,
+              7.5
+            ],
+            [
+              44.6,
+              13.0
+            ],
+            [
+              42.0,
+              16.5
+            ],
+            [
+              40.5,
+              18.7
+            ],
+            [
+              36.5,
+              15.6
+            ],
+            [
+              36.5,
+              12.2
+            ],
+            [
+              37.6,
+              12.2
+            ],
+            [
+              38.4,
+              12.3
+            ],
+            [
+              39.5,
+              13.0
+            ],
+            [
+              41.0,
+              11.5
+            ],
+            [
+              43.4,
+              7.5
+            ]
+          ],
+          [
+            [
+              43.1,
+              8.4
+            ],
+            [
+              43.1,
+              9.7
+            ],
+            [
+              38.8,
+              9.9
+            ],
+            [
+              38.8,
+              8.2
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Roman Spain",
+        "color": "#d58c84",
+        "label": [
+          38.4,
+          -4.2
+        ],
+        "parts": [
+          [
+            [
+              42.6,
+              3.4
+            ],
+            [
+              42.6,
+              0.5
+            ],
+            [
+              41.0,
+              -1.2
+            ],
+            [
+              39.0,
+              -3.5
+            ],
+            [
+              38.6,
+              -9.5
+            ],
+            [
+              36.0,
+              -9.5
+            ],
+            [
+              36.0,
+              -1.0
+            ],
+            [
+              38.6,
+              0.5
+            ],
+            [
+              40.5,
+              0.9
+            ],
+            [
+              41.5,
+              2.6
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Numidia",
+        "color": "#b9b46a",
+        "label": [
+          35.3,
+          5.0
+        ],
+        "parts": [
+          [
+            [
+              37.2,
+              1.0
+            ],
+            [
+              37.4,
+              8.8
+            ],
+            [
+              35.9,
+              9.1
+            ],
+            [
+              35.1,
+              10.4
+            ],
+            [
+              34.5,
+              10.2
+            ],
+            [
+              34.5,
+              1.0
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "",
+        "color": "#7d9cc4",
+        "label": [
+          35.7,
+          10.6
+        ],
+        "parts": [
+          [
+            [
+              37.5,
+              8.8
+            ],
+            [
+              37.5,
+              11.4
+            ],
+            [
+              35.6,
+              11.3
+            ],
+            [
+              35.1,
+              10.4
+            ],
+            [
+              35.9,
+              9.1
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Province of Africa",
+        "color": "#d58c84",
+        "label": [
+          35.2,
+          9.6
+        ],
+        "parts": [
+          [
+            [
+              37.5,
+              8.8
+            ],
+            [
+              37.5,
+              11.4
+            ],
+            [
+              35.6,
+              11.3
+            ],
+            [
+              35.1,
+              10.4
+            ],
+            [
+              35.9,
+              9.1
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Greek world",
+        "color": "#c9a46a",
+        "label": [
+          39.4,
+          22.0
+        ],
+        "parts": [
+          [
+            [
+              42.3,
+              19.4
+            ],
+            [
+              42.2,
+              24.6
+            ],
+            [
+              40.9,
+              24.9
+            ],
+            [
+              39.6,
+              23.2
+            ],
+            [
+              38.0,
+              24.6
+            ],
+            [
+              36.4,
+              23.2
+            ],
+            [
+              36.4,
+              21.6
+            ],
+            [
+              38.3,
+              21.0
+            ],
+            [
+              39.3,
+              20.2
+            ],
+            [
+              40.6,
+              19.4
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Province of Macedonia",
+        "color": "#d58c84",
+        "label": [
+          39.4,
+          22.0
+        ],
+        "parts": [
+          [
+            [
+              42.3,
+              19.4
+            ],
+            [
+              42.2,
+              24.6
+            ],
+            [
+              40.9,
+              24.9
+            ],
+            [
+              39.6,
+              23.2
+            ],
+            [
+              38.0,
+              24.6
+            ],
+            [
+              36.4,
+              23.2
+            ],
+            [
+              36.4,
+              21.6
+            ],
+            [
+              38.3,
+              21.0
+            ],
+            [
+              39.3,
+              20.2
+            ],
+            [
+              40.6,
+              19.4
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "r",
+        "dy": -4
+      },
+      {
+        "name": "Carthage",
+        "lat": 36.853,
+        "lon": 10.323,
+        "side": "r",
+        "dy": 8
+      },
+      {
+        "name": "Utica",
+        "lat": 37.06,
+        "lon": 10.06,
+        "side": "l",
+        "dy": -6
+      },
+      {
+        "name": "Corinth",
+        "lat": 37.91,
+        "lon": 22.88,
+        "side": "l",
+        "dy": 6
+      },
+      {
+        "name": "Numantia",
+        "lat": 41.81,
+        "lon": -2.44,
+        "kind": "battle",
+        "side": "r",
+        "dy": -6
+      }
+    ]
+  },
+  "steps": [
+    {
+      "tick": "201",
+      "when": "201–151 BC",
+      "title": "Carthage under Rome's thumb",
+      "text": "After 201 BC Carthage could not wage war without Rome's permission. For half a century the Numidian king, Rome's ally, seized its land, and Rome always backed him. When Carthage finally fought back in 151 BC, its army was destroyed, and Rome had its pretext.",
+      "show": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            36.3,
+            8.0
+          ],
+          "scale": 2.4
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "settler",
+          "n": 12,
+          "path": [
+            [
+              36.37,
+              6.61
+            ],
+            [
+              36.3,
+              8.6
+            ],
+            [
+              36.2,
+              9.4
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 3.4,
+          "spread": 3,
+          "stagger": 1.2,
+          "keep": true,
+          "size": 0.9
+        }
+      ]
+    },
+    {
+      "tick": "153",
+      "when": "About 153 BC",
+      "title": "\"Carthage must be destroyed\"",
+      "text": "Old Cato, alarmed by Carthage's new wealth, led the senators who wanted to finish it off; the famous line \"Carthago delenda est\" is a later tradition. Others argued that a strong enemy kept Rome united. Historians still debate why Rome wanted this war.",
+      "scene": {
+        "notes": [
+          {
+            "text": "Carthago delenda est",
+            "x": 0.3,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Cato",
+            "x": 0.25
+          },
+          {
+            "look": "senator",
+            "label": "Senators",
+            "x": 0.55
+          },
+          {
+            "look": "patrician",
+            "label": "",
+            "x": 0.7
+          },
+          {
+            "look": "senator",
+            "label": "Opponent",
+            "x": 0.88
+          }
+        ]
+      }
+    },
+    {
+      "tick": "149",
+      "when": "149 BC",
+      "title": "The ultimatum",
+      "text": "A Roman army landed at Utica. Carthage handed over 200,000 sets of armour and 2,000 catapults, and then came the real demand: abandon the city and move 16 km inland. The Carthaginians refused and prepared to fight behind their great walls.",
+      "show": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            37.4,
+            11.0
+          ],
+          "scale": 2.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 18,
+          "path": [
+            [
+              37.8,
+              12.44
+            ],
+            [
+              37.6,
+              11.0
+            ],
+            [
+              37.06,
+              10.06
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 2.6,
+          "spread": 3,
+          "keep": true,
+          "size": 0.8
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 8,
+          "path": [
+            [
+              36.853,
+              10.323
+            ],
+            [
+              37.06,
+              10.06
+            ]
+          ],
+          "t0": 2.6,
+          "t1": 4.2,
+          "spread": 2,
+          "fade": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "148",
+      "when": "149–148 BC",
+      "title": "Two years of Roman blunders",
+      "text": "Roman assaults on the walls failed, fireships damaged the fleet, and a rash attack at Nepheris ended in heavy losses. A young officer, Scipio Aemilianus, adoptive grandson of Scipio Africanus, saved the retreat and became the hope of Rome.",
+      "show": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            36.853,
+            10.323
+          ],
+          "scale": 5.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 16,
+          "at": [
+            36.853,
+            10.323
+          ],
+          "r": 6,
+          "close": 0.0,
+          "t0": 0.2,
+          "t1": 6.0,
+          "stagger": 0.3,
+          "size": 0.5
+        },
+        {
+          "type": "fire",
+          "at": [
+            36.95,
+            10.45
+          ],
+          "n": 6,
+          "spread": 4,
+          "t0": 1.6,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "146",
+      "when": "146 BC",
+      "title": "Carthage falls",
+      "text": "As consul, Scipio blockaded the harbour with a huge mole, broke in, and fought street by street for six days. The last defenders burned the Temple of Eshmoun around themselves; about 50,000 survivors were enslaved, and Carthage's land became the Roman province of Africa.",
+      "show": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "focus": 4,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            36.6,
+            10.2
+          ],
+          "scale": 3.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 18,
+          "at": [
+            36.853,
+            10.323
+          ],
+          "r": 5,
+          "close": 0.8,
+          "t0": 0.2,
+          "t1": 3.0,
+          "stagger": 0.3,
+          "size": 0.5
+        },
+        {
+          "type": "fire",
+          "at": [
+            36.853,
+            10.323
+          ],
+          "n": 14,
+          "spread": 5,
+          "t0": 2.6,
+          "size": 0.7
+        }
+      ]
+    },
+    {
+      "tick": "Corinth",
+      "when": "146 BC",
+      "title": "The sack of Corinth",
+      "text": "The same year Rome crushed the Achaean League. Mummius routed its army outside Corinth; the men were killed, the women and children enslaved, the city destroyed and its art shipped to Italy. Greece came under the new Roman province of Macedonia.",
+      "show": [
+        0,
+        1,
+        2,
+        4,
+        6
+      ],
+      "focus": 6,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.6,
+            22.4
+          ],
+          "scale": 2.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              40.76,
+              22.52
+            ],
+            [
+              39.6,
+              22.4
+            ],
+            [
+              38.75,
+              22.65
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.0,
+          "spread": 3,
+          "keep": true,
+          "size": 0.8
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              38.75,
+              22.65
+            ],
+            [
+              38.3,
+              22.9
+            ],
+            [
+              37.91,
+              22.88
+            ]
+          ],
+          "t0": 2.0,
+          "t1": 3.4,
+          "spread": 3,
+          "keep": true,
+          "size": 0.8
+        },
+        {
+          "type": "fire",
+          "at": [
+            37.91,
+            22.88
+          ],
+          "n": 12,
+          "spread": 5,
+          "t0": 3.4,
+          "size": 0.7
+        }
+      ]
+    },
+    {
+      "tick": "133",
+      "when": "134–133 BC",
+      "title": "Numantia",
+      "text": "In Spain the hilltop town of Numantia had defeated one Roman commander after another. Scipio Aemilianus surrounded it with a ring of seven forts and starved it out. In 133 BC most of the survivors killed themselves rather than surrender.",
+      "show": [
+        0,
+        1,
+        2,
+        4,
+        6
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.81,
+            -2.44
+          ],
+          "scale": 3.2
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              41.12,
+              1.25
+            ],
+            [
+              41.6,
+              -0.5
+            ],
+            [
+              41.81,
+              -2.44
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.2,
+          "spread": 3,
+          "fade": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 21,
+          "at": [
+            41.81,
+            -2.44
+          ],
+          "r": 6,
+          "close": 0.35,
+          "t0": 2.0,
+          "t1": 6.0,
+          "stagger": 0.2,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "?",
+      "when": "How do we know?",
+      "title": "An eyewitness, and a myth",
+      "text": "Polybius watched the fall of Carthage at Scipio's side, but much of his account is lost and he flattered his friend. The story that the Romans sowed salt on Carthage's ground is a much later invention.",
+      "scene": {
+        "tablets": [
+          "Polybius: eyewitness",
+          "Salt? A myth"
+        ],
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Polybius",
+            "x": 0.3
+          },
+          {
+            "look": "consul",
+            "label": "Scipio Aemilianus",
+            "x": 0.7
+          }
+        ]
+      }
+    }
+  ]
+}
