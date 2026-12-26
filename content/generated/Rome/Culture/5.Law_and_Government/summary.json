@@ -1,0 +1,333 @@
+{
+  "title": "The chapter in one minute",
+  "steps": [
+    {
+      "tick": "SPQR",
+      "when": "Why it matters",
+      "title": "Words we still use",
+      "text": "Republic, senate, citizen, veto, candidate: the language of politics is Roman, and so is the idea that power should be divided, limited and held for a short time.",
+      "scene": {
+        "tablets": [
+          "res publica",
+          "senatus",
+          "veto",
+          "candidatus"
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Consul",
+            "x": 0.2
+          },
+          {
+            "look": "senator",
+            "label": "Senator",
+            "x": 0.5
+          },
+          {
+            "look": "plebeian",
+            "label": "Citizen",
+            "x": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Mixed",
+      "when": "The constitution",
+      "title": "A mixed constitution",
+      "text": "There was no single written constitution, only laws and the custom of the ancestors. Polybius saw three kinds of government in one: monarchy in the consuls, aristocracy in the Senate, democracy in the people.",
+      "scene": {
+        "tablets": [
+          "monarchy",
+          "aristocracy",
+          "democracy"
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Consuls",
+            "x": 0.18
+          },
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.5
+          },
+          {
+            "look": "plebeian",
+            "label": "People",
+            "x": 0.76
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.88
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Ladder",
+      "when": "cursus honorum",
+      "title": "Climbing the ladder",
+      "text": "An ambitious Roman climbed the \"course of honours\": quaestor at 30, aedile at 36, praetor at 39, consul at 42, and perhaps censor at the top. Each step had more power, and fewer places.",
+      "scene": {
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Quaestor, 30",
+            "x": 0.1,
+            "scale": 0.75
+          },
+          {
+            "look": "patrician",
+            "label": "Aedile, 36",
+            "x": 0.3,
+            "scale": 0.85
+          },
+          {
+            "look": "patrician",
+            "label": "Praetor, 39",
+            "x": 0.5,
+            "scale": 0.95
+          },
+          {
+            "look": "consul",
+            "label": "Consul, 42",
+            "x": 0.7,
+            "scale": 1.05
+          },
+          {
+            "look": "senator",
+            "label": "Censor",
+            "x": 0.9,
+            "scale": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Checks",
+      "when": "Checks and balances",
+      "title": "No more kings",
+      "text": "Every office was shared and lasted a year. A colleague could block a colleague, a tribune could veto almost anyone, and a citizen could appeal to the people. Only in an emergency could a dictator rule alone, for six months.",
+      "scene": {
+        "notes": [
+          {
+            "text": "Veto! \"I forbid\"",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Consul",
+            "x": 0.18
+          },
+          {
+            "look": "tribune",
+            "label": "Tribune",
+            "x": 0.5
+          },
+          {
+            "look": "poor",
+            "label": "Citizen",
+            "x": 0.82
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Vote",
+      "when": "Elections",
+      "title": "The white toga",
+      "text": "Candidates wore a toga whitened with chalk, the toga candida, and greeted voters by name with the help of a slave who whispered the names. Bribery was common, and painted election slogans still cover the walls of Pompeii.",
+      "scene": {
+        "notes": [
+          {
+            "text": "toga candida",
+            "x": 0.25,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Candidate",
+            "x": 0.2
+          },
+          {
+            "look": "slave",
+            "label": "Name-whisperer",
+            "x": 0.36,
+            "scale": 0.9
+          },
+          {
+            "look": "plebeian",
+            "label": "Voters",
+            "x": 0.66
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.78
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Crisis",
+      "when": "The breakdown",
+      "title": "Too big for a city-state",
+      "text": "A system built for a small city struggled to rule an empire. Soldiers came to depend on their generals for pay and land, and loyalty shifted from the state to the general. Civil wars followed.",
+      "scene": {
+        "groups": [
+          {
+            "from": 0.02,
+            "to": 0.6,
+            "text": "loyal to their general"
+          }
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "General",
+            "x": 0.12
+          },
+          {
+            "look": "plebeian",
+            "label": "Soldiers",
+            "x": 0.28
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.4
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.52
+          },
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.8
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.92
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Princeps",
+      "when": "27 BC onwards",
+      "title": "The first citizen",
+      "text": "Augustus kept the Senate, the consuls and the elections, but held the real power: the armies, a tribune's powers and the richest provinces. From the late 3rd century, emperors ruled openly as absolute monarchs.",
+      "scene": {
+        "notes": [
+          {
+            "text": "princeps",
+            "x": 0.2,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "augustus",
+            "label": "Augustus",
+            "x": 0.2
+          },
+          {
+            "look": "senator",
+            "label": "Senators",
+            "x": 0.55
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.7
+          },
+          {
+            "look": "patrician",
+            "label": "",
+            "x": 0.85
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Law",
+      "when": "450 BC – AD 534",
+      "title": "A thousand years of law",
+      "text": "From the Twelve Tables to the praetors' edicts and the great jurists, Roman law grew for a thousand years, until the emperor Justinian had it all collected in one great code, the Corpus Iuris Civilis.",
+      "scene": {
+        "tablets": [
+          "XII Tables",
+          "Edicts",
+          "Jurists",
+          "Corpus Iuris Civilis"
+        ],
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Jurist",
+            "x": 0.3
+          },
+          {
+            "look": "emperor",
+            "label": "Justinian",
+            "x": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Today",
+      "when": "Roman law today",
+      "title": "From Bologna to the world",
+      "text": "Rediscovered in Bologna, Roman law shaped the civil law of continental Europe, Latin America and Japan, and left its mark on English common law. Rules like \"the accuser must prove the case\" still guide courts today.",
+      "scene": {
+        "tablets": [
+          "civil law",
+          "common law"
+        ],
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Professor at Bologna",
+            "x": 0.2
+          },
+          {
+            "look": "patrician",
+            "label": "Law students",
+            "x": 0.5,
+            "scale": 0.9
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.64,
+            "scale": 0.9
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.78,
+            "scale": 0.9
+          }
+        ]
+      }
+    }
+  ]
+}

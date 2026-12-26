@@ -18,15 +18,27 @@ The Republic had no single written constitution. It ran on laws, precedents and 
 
 An ambitious Roman climbed a ladder of offices called the *cursus honorum*, "the course of honours", each with a minimum age:
 
-| Step | Office | Duties |
-|---|---|---|
-| 1 | quaestor | public money, the treasury and army pay |
-| 2 | aedile (optional) | streets, markets, public games |
-| 3 | praetor | justice; could command an army |
-| 4 | consul | the two heads of state, commanding the armies |
-| crowning post | censor | the census and the list of senators |
+| Step | Office | Elected each year | Minimum age | Duties |
+|---|---|---|---|---|
+| 1 | quaestor | 20 | 30 | public money, the treasury and army pay |
+| 2 | aedile (optional) | 4 | 36 | streets, markets, public games |
+| 3 | praetor | 8 | 39 | justice; could command an army |
+| 4 | consul | 2 | 42 | the two heads of state, commanding the armies |
+| crowning post | censor | 2, every five years | former consuls | the census and the list of senators |
 
-The tribunes of the plebs stood outside this ladder: ten plebeians elected each year to protect ordinary citizens.
+The numbers and ages are those fixed by the dictator Sulla in 81 BC; earlier there were fewer officials and the ages were slightly lower. Several other posts stood beside the ladder:
+
+| Office | Who and how long | What it did |
+|---|---|---|
+| Military tribune (*tribunus militum*) | young men starting their careers, six to a legion | junior army officers; often the first step before the quaestorship |
+| The "Twenty-six Men" (*vigintisexviri*) | junior posts for young men | minor duties such as running the mint, the prisons and the roads |
+| Tribune of the plebs (*tribunus plebis*) | ten plebeians, elected each year | protected ordinary citizens, could veto almost any act and proposed laws to the Plebeian Council |
+| Dictator and master of the horse (*magister equitum*) | one man and his deputy, in an emergency, for at most six months | ruled alone until the crisis was over |
+| Interrex ("between-king") | a senator, for five days at a time | ran elections when both consuls had died or left office |
+| Proconsul and propraetor | former consuls and praetors, usually for a year or more | governed provinces and commanded armies after their year in Rome |
+| Legate (*legatus*) | senators chosen by a general or the Senate | deputy commanders and ambassadors |
+| Chief priest (*pontifex maximus*) | elected for life | head of the state religion; later a title of the emperors, and today of the popes |
+| Leader of the Senate (*princeps senatus*) | the most respected former censor | spoke first in every debate |
 
 ## Checks and Balances {#checks-and-balances}
 
@@ -58,7 +70,7 @@ The next chapters tell what followed: tribunes killed in the streets, generals m
 
 ## Government Under the Emperors {#principate}
 
-Augustus, Rome's first emperor, did not abolish the Republic's institutions. He kept the Senate, the consuls and the elections, and called himself simply the "first citizen" (*princeps*); historians call his system the Principate. Behind this front he held the real powers: command of the armies, the power of a tribune and control of the richest provinces.
+Augustus (ruled 27 BC – AD 14), Rome's first emperor, did not abolish the Republic's institutions. He kept the Senate, the consuls and the elections, and called himself simply the "first citizen" (*princeps*); historians call his system the Principate. Behind this front he held the real powers: command of the armies, the power of a tribune and control of the richest provinces.
 
 Under later emperors a large professional administration grew up: governors, tax officials and secretaries, many of them freedmen or men of the equestrian class, the wealthy order just below the senators. Elections moved from the people to the Senate, and the assemblies faded away. From the late 3rd century, starting with the emperor Diocletian (ruled 284–305), emperors ruled openly as absolute monarchs, an era historians call the Dominate.
 

@@ -956,6 +956,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-kings]').forEach(mountKingsCard)
   body.querySelectorAll('[data-ship]').forEach(mountShipCard)
   body.querySelectorAll('[data-carthage]').forEach(mountCarthageCard)
+  body.querySelectorAll('[data-power]').forEach(mountPowerCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
   body.querySelectorAll('.ctable-wrap').forEach(w => w.classList.toggle('wide', w.scrollWidth > w.clientWidth + 1 || w.querySelectorAll('th').length >= 4 && w.clientWidth < 420))   // swipe hint where the table is wider than the screen
@@ -1016,6 +1017,7 @@ const CHRONICLE_EXTRAS = {
   'four-emperors-and-flavians:siege-of-jerusalem': '<div class="pantheon allia" data-replay="jerusalem"></div>',
   'five-good-emperors:dacian-wars': '<div class="pantheon allia" data-replay="dacia"></div>',
   'first-punic-war:rome-builds-a-fleet': '<div class="pantheon ship" data-ship></div>',
+  'law-and-government:constitution': '<div class="pantheon ship" data-power></div>',
   'carthage-and-corinth:the-ultimatum': '<div class="pantheon ship" data-carthage></div>',
   'first-punic-war:siege-of-akragas': '<div class="pantheon allia" data-replay="agrigentum"></div>',
   'first-punic-war:corvus-and-mylae': '<div class="pantheon allia" data-replay="mylae"></div>',
@@ -2089,6 +2091,115 @@ function mountCarthageCard(el) {
     c.fillText(t('Lake of Tunis', 'Тунизко езеро'), 150, 395); c.fillText(t('Mediterranean Sea', 'Средиземно море'), 560, 30)
     const tag = (n, x, y) => { c.fillStyle = '#8e2b22'; c.beginPath(); c.arc(x, y, 10, 0, Math.PI * 2); c.fill(); c.fillStyle = '#fff'; c.font = '800 12px system-ui, sans-serif'; c.textBaseline = 'middle'; c.fillText(n, x, y + 0.5); c.textBaseline = 'alphabetic' }
     tag(1, 152, 210); tag(2, 330, 120); tag(3, 380, 238); tag(4, 448, 294); tag(5, 488, 376); tag(6, 412, 362)
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+// how the Republic worked: who elected whom, who advised and who could block, and at the end who could take part at all
+function mountPowerCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const steps = [
+    t('Adult male citizens met and voted in three assemblies.', 'Пълнолетните граждани мъже се събирали и гласували в три събрания.'),
+    t('The assemblies elected the officials for one year: consuls and praetors in the Centuriate Assembly, where the rich had the most votes; quaestors and aediles in the Tribal Assembly.', 'Събранията избирали длъжностните лица за една година: консулите и преторите – в Центуриатното събрание, където богатите имали най-много гласове; квесторите и едилите – в Трибутното.'),
+    t('The officials commanded the armies, judged cases and ran the state, always in pairs or groups.', 'Длъжностните лица командвали армиите, съдели и управлявали държавата – винаги по двама или повече.'),
+    t('After their year in office, former officials sat in the Senate for life.', 'След годината си на поста бившите длъжностни лица заседавали в Сената доживотно.'),
+    t('The Senate advised the officials and controlled public money and foreign policy.', 'Сенатът съветвал длъжностните лица и контролирал обществените пари и външната политика.'),
+    t('The Plebeian Council elected ten tribunes, who protected ordinary citizens and could veto almost any act.', 'Плебейският съвет избирал десет трибуни, които защитавали обикновените граждани и можели да наложат вето на почти всяко действие.'),
+    t('The assemblies passed the laws; after 287 BC the Plebeian Council\'s decisions bound everyone.', 'Събранията приемали законите; след 287 г. пр.н.е. решенията на Плебейския съвет били задължителни за всички.'),
+    t('Polybius called it a "mixed constitution": monarchy in the consuls, aristocracy in the Senate, democracy in the people.', 'Полибий го нарекъл „смесено управление“: монархия в консулите, аристокрация в Сената, демокрация в народа.'),
+    t('But who could take part? Only free adult men who were Roman citizens could vote, and the rich counted most.', 'Но кой можел да участва? Гласували само свободни пълнолетни мъже с римско гражданство, а богатите тежали най-много.'),
+  ]
+  el.innerHTML = `<div class="pn-head"><b>${t('How the Republic worked', 'Как работела Републиката')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A diagram of the Roman Republic\'s government', 'Схема на управлението на Римската република')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 6, GROW = 1.6, N = steps.length
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Show how it worked', 'Покажи как работело') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const VW = 640, VH = 460
+  const RED = '#8e2b22', INKC = '#2a211c'
+  const box = (c, x, y, w, h, title, sub, on, dim) => {
+    c.globalAlpha = dim ? 0.35 : 1
+    c.fillStyle = on ? '#f6e2c4' : '#efe6d2'; c.strokeStyle = on ? RED : '#b9a88a'; c.lineWidth = on ? 3 : 1.5
+    c.beginPath(); c.roundRect(x, y, w, h, 12); c.fill(); c.stroke()
+    c.fillStyle = INKC; c.textAlign = 'center'; c.font = '800 17px system-ui, sans-serif'; c.fillText(title, x + w / 2, y + 26)
+    c.fillStyle = '#6a5a44'; c.font = '600 12.5px system-ui, sans-serif'
+    sub.forEach((line, i) => c.fillText(line, x + w / 2, y + 46 + i * 16, w - 14))
+    c.globalAlpha = 1
+  }
+  const arrow = (c, x1, y1, x2, y2, text, col, f, lx, ly) => {
+    const x = x1 + (x2 - x1) * f, y = y1 + (y2 - y1) * f
+    c.strokeStyle = col; c.lineWidth = 3.5; c.lineCap = 'round'; c.beginPath(); c.moveTo(x1, y1); c.lineTo(x, y); c.stroke()
+    if (f > 0.95) { const a = Math.atan2(y2 - y1, x2 - x1); c.fillStyle = col; c.beginPath(); c.moveTo(x2, y2); c.lineTo(x2 - 13 * Math.cos(a - 0.45), y2 - 13 * Math.sin(a - 0.45)); c.lineTo(x2 - 13 * Math.cos(a + 0.45), y2 - 13 * Math.sin(a + 0.45)); c.fill()
+      if (text) { c.font = '800 12.5px system-ui, sans-serif'; const w = c.measureText(text).width + 12; c.fillStyle = 'rgba(251,243,228,.95)'; c.beginPath(); c.roundRect((lx ?? (x1 + x2) / 2) - w / 2, (ly ?? (y1 + y2) / 2) - 11, w, 18, 6); c.fill(); c.fillStyle = col; c.textAlign = 'center'; c.fillText(text, lx ?? (x1 + x2) / 2, (ly ?? (y1 + y2) / 2) + 2) } }
+  }
+  function diagram(c, step, f, T) {
+    const on = k => step === k
+    const M = [210, 24, 220, 96], S = [16, 176, 190, 96], TR = [434, 176, 190, 96], A = [70, 330, 420, 110], L = [512, 352, 112, 72]
+    box(c, ...M, t('Officials', 'Длъжностни лица'), [t('consuls · praetors · aediles', 'консули · претори · едили'), t('quaestors · censors', 'квестори · цензори')], on(2) || on(1) || on(7), false)
+    box(c, ...S, t('Senate', 'Сенат'), [t('300, later 600', '300, по-късно 600'), t('former officials, for life', 'бивши магистрати, доживотно')], on(3) || on(4) || on(7), step < 3)
+    box(c, ...TR, t('Tribunes', 'Трибуни'), [t('ten plebeians', 'десет плебеи'), t('protectors, veto', 'защитници, вето')], on(5) || on(7), step < 5)
+    box(c, ...A, t('Assemblies of citizens', 'Събрания на гражданите'), [], on(0) || on(1) || on(6) || on(7), false)
+    c.font = '700 12px system-ui, sans-serif'; c.fillStyle = '#6a5a44'; c.textAlign = 'center'
+    const cols = [t('Centuriate', 'Центуриатно'), t('Tribal', 'Трибутно'), t('Plebeian Council', 'Плебейски съвет')]
+    cols.forEach((s, i) => { const x = A[0] + 70 + i * 140; c.fillText(s, x, A[1] + 50) })
+    // voters: dots in the assemblies, appearing in step 0 and staying
+    const nV = step >= 0 ? (step === 0 ? Math.floor(f * 60) : 60) : 0
+    for (let i = 0; i < nV; i++) { const x = A[0] + 30 + (i % 20) * 18, y = A[1] + 64 + Math.floor(i / 20) * 13; c.fillStyle = i % 7 === 0 ? '#b8322a' : '#8a6a44'; c.beginPath(); c.arc(x, y, 4, 0, Math.PI * 2); c.fill() }
+    if (step >= 6) box(c, ...L, t('Laws', 'Закони'), [t('leges,', 'leges,'), t('plebiscita', 'plebiscita')], on(6), false)
+    const g = k => step > k ? 1 : step === k ? Math.min(1, f) : 0
+    if (step >= 1) arrow(c, 300, 330, 320, 122, t('elect for 1 year', 'избират за 1 г.'), RED, g(1), 318, 236)
+    if (step >= 3) arrow(c, 210, 84, 104, 174, t('for life', 'доживотно'), '#6a5a44', g(3), 120, 120)
+    if (step >= 4) arrow(c, 196, 196, 236, 122, t('advice, money', 'съвет, пари'), '#2f5f9a', g(4), 246, 164)
+    if (step >= 5) { arrow(c, 420, 330, 500, 274, t('elect', 'избират'), RED, g(5), 498, 312); arrow(c, 470, 176, 424, 110, '', '#b8322a', g(5))
+      if (g(5) > 0.95) { c.font = '900 20px system-ui, sans-serif'; c.fillStyle = '#b8322a'; c.textAlign = 'center'; c.fillText('VETO!', 470 + Math.sin(T * 4) * 1.5, 150) } }
+    if (step >= 6) arrow(c, 490, 380, 510, 386, '', RED, g(6))
+    if (step >= 7) { const tag = (x, y, s) => { c.font = 'italic 800 14px Georgia, serif'; const w = c.measureText(s).width + 14; c.fillStyle = '#8e2b22'; c.beginPath(); c.roundRect(x - w / 2, y - 13, w, 20, 8); c.fill(); c.fillStyle = '#fff'; c.textAlign = 'center'; c.fillText(s, x, y + 2) }
+      tag(320, 14, t('monarchy', 'монархия')); tag(111, 290, t('aristocracy', 'аристокрация')); tag(280, 450, t('democracy', 'демокрация')) }
+  }
+  function pyramid(c, f) {
+    const layers = [
+      [t('Senators', 'Сенатори'), t('a few hundred men from rich families', 'няколкостотин мъже от богати родове'), '#b8322a', '#fff'],
+      [t('Equestrians', 'Конници'), t('rich businessmen and landowners', 'богати търговци и земевладелци'), '#c98a3a', '#fff'],
+      [t('Plebeian citizens', 'Граждани плебеи'), t('could vote, but the votes of the poor counted less', 'гласували, но гласовете на бедните тежали по-малко'), '#d9c27a', INKC],
+      [t('Freed slaves', 'Освободени роби'), t('citizens, with some limits', 'граждани, с някои ограничения'), '#b9b46a', INKC],
+      [t('Allies and provincials', 'Съюзници и провинциалисти'), t('free, but no vote in Rome (Italians until 89 BC)', 'свободни, но без глас в Рим (италийците до 89 г. пр.н.е.)'), '#9fb4c9', INKC],
+      [t('Slaves', 'Роби'), t('no rights at all: property of their owners', 'никакви права: собственост на господарите си'), '#5a4a3a', '#fff'],
+    ]
+    const top = 26, H = 64, cx = 245
+    layers.forEach(([name, sub, col, ink], i) => {
+      const g = Math.max(0, Math.min(1, f * layers.length - i)); if (!g) return
+      const w1 = 40 + i * 34, w2 = 40 + (i + 1) * 34, y = top + i * H
+      c.globalAlpha = g; c.fillStyle = col; c.beginPath(); c.moveTo(cx - w1, y); c.lineTo(cx + w1, y); c.lineTo(cx + w2, y + H - 4); c.lineTo(cx - w2, y + H - 4); c.closePath(); c.fill()
+      c.fillStyle = ink; c.textAlign = 'center'; c.font = '800 15px system-ui, sans-serif'; c.fillText(name, cx, y + 26)
+      c.font = '600 11.5px system-ui, sans-serif'; c.fillText(sub, cx, y + 44, w1 * 2 + 40)
+      c.globalAlpha = 1
+    })
+    if (f > 0.6) {   // women: citizens of every rank, but never voters
+      c.globalAlpha = Math.min(1, (f - 0.6) * 3); c.strokeStyle = '#8e2b22'; c.lineWidth = 2; c.setLineDash([5, 4]); c.beginPath(); c.roundRect(494, 90, 136, 180, 12); c.stroke(); c.setLineDash([])
+      c.fillStyle = '#8e2b22'; c.textAlign = 'center'; c.font = '800 14px system-ui, sans-serif'; c.fillText(t('Women', 'Жените'), 562, 120)
+      c.fillStyle = INKC; c.font = '600 12px system-ui, sans-serif'
+      const lines = LANG === 'bg' ? ['от всички слоеве', 'можели да бъдат', 'гражданки,', 'но никога не', 'гласували и не', 'заемали длъжности'] : ['in every rank', 'could be citizens,', 'but they never', 'voted or held', 'office']
+      lines.forEach((s, i) => c.fillText(s, 562, 146 + i * 18)); c.globalAlpha = 1
+    }
+  }
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const T = now / 1000, e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const f = cur < 0 ? 1 : Math.min(1, ((now - since) / 1000) / GROW)
+    c.fillStyle = '#fbf3e4'; c.fillRect(0, 0, VW, VH)
+    if (cur === N - 1) pyramid(c, Math.min(1, ((now - since) / 1000) / 3)); else diagram(c, cur < 0 ? 7 : cur, f, T)
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur]}` : ''
     requestAnimationFrame(draw)
   }
   requestAnimationFrame(draw)
