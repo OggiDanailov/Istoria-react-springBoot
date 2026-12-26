@@ -82,6 +82,8 @@ Perseus, the last king of Macedon, left the field at Pydna in 168 BC early. Anci
 
 In Rome, Aemilius Paullus, the victor of Pydna, celebrated a triumph (*triumphus*), the grand victory parade, with Perseus led in chains before it. The former king spent the rest of his life under guard at Alba Fucens, a town in central Italy.
 
+In the same year Rome also crushed Perseus's only ally, Gentius (ruled about 181–168 BC), king of the Illyrians on the eastern coast of the Adriatic, in today's Albania and Montenegro. A Roman army took his capital, Scodra (today's Shkodër), in about thirty days, and Illyria, too, was split into three tribute-paying districts under Roman control.
+
 Rome declared the Macedonians free, then dismantled their kingdom. It was split into four republics, centred on Amphipolis, Thessalonica, Pella and Pelagonia, each paying Rome a tribute (*tributum*) half what the king had taken. The national council was abolished, the gold and silver mines were closed and marriage between the districts was banned. Royal officials were deported to Italy. In Epirus, the region of north-western Greece that had backed Perseus, Roman troops sacked seventy towns on a single day and enslaved 150,000 people. Even this did not last: in 150 BC a man claiming to be Perseus's son, Andriscus, raised Macedon in revolt, and after this Fourth Macedonian War (150–148 BC) Macedonia became a Roman province, as the next chapter tells.
 
 ---
