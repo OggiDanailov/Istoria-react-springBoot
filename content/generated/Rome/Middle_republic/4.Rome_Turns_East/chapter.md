@@ -48,7 +48,7 @@ In the war that followed, known as the Roman–Seleucid War (192–188 BC), Anti
 
 Rome and its allies then won command of the sea in two major naval battles. One of Antiochus's fleets, stopped by the Rhodians, was led by the old Carthaginian general who had once invaded Italy and now served at the king's court. In 190 BC a new consul, accompanied by his famous brother, the general who had defeated Carthage, crossed into Asia Minor. Antiochus offered to pay half of Rome's war costs; the Romans demanded everything, and he broke off talks.
 
-Around December 190 BC the armies met near Magnesia in western Asia Minor. The king of Pergamon, Eumenes II (ruled 197–159 BC), led a cavalry charge that smashed one wing, and Antiochus's own elephants threw his infantry into disorder. Ancient writers gave him 72,000 men against 30,000 Romans and allies; one modern study argues both sides had about 50,000.
+Around December 190 BC the armies met near Magnesia in western Asia Minor. Fighting on Rome's side, its ally the king of Pergamon, Eumenes II (ruled 197–159 BC), led a cavalry charge that smashed one wing of Antiochus's army, and the Seleucid king's own panicking elephants threw his infantry into disorder. Ancient writers gave Antiochus 72,000 men against 30,000 Romans and allies; one modern study argues both sides had about 50,000.
 
 ## The Peace of Apamea {#peace-of-apamea}
 
