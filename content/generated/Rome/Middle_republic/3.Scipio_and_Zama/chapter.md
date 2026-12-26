@@ -36,7 +36,7 @@ He treated the 300 Spanish hostages held in the city generously, promising them 
 
 ## Baecula, Ilipa and the Conquest of Spain {#conquest-of-spain}
 
-In 208 BC Scipio fought one of Hannibal's brothers near Baecula in southern Spain. Scipio won the battle but not the campaign. His opponent slipped away with most of his army, crossed the Pyrenees and headed for Italy to join Hannibal.
+In 208 BC Scipio fought one of Hannibal's brothers near Baecula in southern Spain. The town's name has not survived: it was long placed at Bailén, but archaeologists from the University of Jaén, digging since 2001, have found the battlefield itself, with Roman and Carthaginian lead sling bullets, on a hill near the village of Santo Tomé in the upper Guadalquivir valley. Scipio won the battle but not the campaign. His opponent slipped away with most of his army, crossed the Pyrenees and headed for Italy to join Hannibal.
 
 The decisive blow fell in 206 BC at Ilipa, north of modern Seville. There Scipio routed the remaining Carthaginian forces and drove them from the peninsula. The mopping-up was harsh. One town that had killed Roman refugees was severely punished, and the people of another killed themselves rather than surrender. Soon Gades, modern Cádiz, Carthage's last stronghold in Spain, gave up too. Around this time Scipio also founded Italica, about 9 km northwest of Seville, which later became the birthplace of three Roman emperors.
 
