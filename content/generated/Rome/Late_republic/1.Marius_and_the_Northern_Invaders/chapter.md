@@ -8,7 +8,7 @@ In the twenty years this chapter covers, from 121 to 100 BC, two crises showed h
 
 ## Gaius Marius: The Outsider from Arpinum {#marius-origins}
 
-Gaius Marius, the outsider who would be elected to Rome's highest office more often than any man before him, was born around 157 BC near Arpinum, a hill town south-east of Rome. His hometown had only gained full Roman citizenship in 188 BC. One ancient biographer claimed his father was a humble labourer, but modern historians reject this. The family was locally prominent and wealthy, probably from large landholdings, and could afford to launch two sons into politics.
+Gaius Marius, the outsider who would be elected to Rome's highest office more often than any man before him, was born around 157 BC near Arpinum, a hill town south-east of Rome. His hometown had only gained full Roman citizenship in 188 BC. The Greek biographer Plutarch, who wrote his *Parallel Lives* of famous Greeks and Romans around AD 100, claimed his father was a humble labourer, but modern historians reject this. The family was locally prominent and wealthy, probably from large landholdings, and could afford to launch two sons into politics.
 
 In Rome, though, Marius was a "new man" (*novus homo*), the first of his family to reach high office, and the old aristocracy never let him forget it. He first made his name as a young officer in 134 BC at the siege of Numantia, a Celtic stronghold in Spain. According to a later story, someone asked the commander there who could ever replace him. He tapped Marius on the shoulder and said, "Perhaps this is the man."
 
@@ -46,11 +46,11 @@ Gaius Marius, now consul and commander against the Numidian king Jugurtha, neede
 
 Winning proved harder than Marius had boasted. He marched deep into the desert to take Jugurtha's towns, at Capsa killing the adult men and enslaving the rest, and in 106 BC he only narrowly beat off a surprise attack by Jugurtha and his father-in-law, the king of Mauretania, a realm in what is now Morocco.
 
-Fighting alone could not catch Jugurtha, so Marius turned to diplomacy. Sulla bravely entered the Mauretanian king's camp, and the king handed over Jugurtha in chains. In 104 BC Jugurtha was paraded in Marius's triumph (*triumphus*), the grand victory procession through Rome, and later died in an underground prison. But Sulla wore a ring showing the capture, and an ancient biographer called the quarrel over credit "the first seed" of their hatred.
+Fighting alone could not catch Jugurtha, so Marius turned to diplomacy. Sulla bravely entered the Mauretanian king's camp, and the king handed over Jugurtha in chains. In 104 BC Jugurtha was paraded in Marius's triumph (*triumphus*), the grand victory procession through Rome, and later died in an underground prison. But Sulla wore a ring showing the capture, and Plutarch called the quarrel over credit "the first seed" of their hatred.
 
 ## The Cimbri and the Disaster at Arausio {#cimbri-and-arausio}
 
-While Rome fought Jugurtha in Africa, a far greater danger was gathering in the north. The Cimbri, a Germanic people from the Jutland peninsula in modern Denmark, were on the move with their neighbours the Teutones. Some Roman writers said floods drove them from their homes around 120 to 115 BC, though an ancient geographer thought this unlikely.
+While Rome fought Jugurtha in Africa, a far greater danger was gathering in the north. The Cimbri, a Germanic people from the Jutland peninsula in modern Denmark, were on the move with their neighbours the Teutones. Some Roman writers said floods drove them from their homes around 120 to 115 BC, though the Greek geographer Strabo, writing under Augustus, thought this unlikely.
 
 From 113 BC the migrants destroyed one Roman army after another: at Noreia in the Alps, in modern Austria; in Gaul in 109 BC; and again in 107 BC, when their allies the Tigurini, a Celtic tribe, killed a consul. The worst came in 105 BC at Arausio, modern Orange in southern France. Rome had gathered more than 80,000 soldiers, perhaps the largest army it had ever sent into battle, but its two commanders refused to cooperate: the aristocrat Quintus Servilius Caepio would not take orders from the consul Gnaeus Mallius Maximus, a "new man". They fought separately, and both armies were destroyed.
 
@@ -70,7 +70,7 @@ In the end Marius held five consulships in a row, from 104 to 100 BC, on top of 
 
 In 102 BC the northern peoples finally moved on Italy by separate routes. Marius met the Teutones and their allies the Ambrones in southern Gaul, near Aquae Sextiae, and destroyed them, partly thanks to about 3,000 soldiers he had hidden to attack them from behind; their king, Teutobod, was captured. In 101 BC Marius and his fellow consul crushed the Cimbri at Vercellae in northern Italy, where Sulla commanded the cavalry. Ancient writers claimed well over 100,000 dead in each battle, and told how Cimbrian women killed their children and themselves rather than be enslaved. Modern historians think these numbers are greatly exaggerated, but agree that the Teutones and the Cimbri disappeared from history, and that huge numbers of prisoners were sold as slaves.
 
-The consequences reached far beyond the battlefield. Italy was safe, and an ancient biographer says Marius was hailed as Rome's "third founder", after Romulus and Camillus, though modern historians doubt the story. He was now the most powerful man in Rome: a general re-elected again and again, at the head of an army that looked to him. He even granted citizenship to about a thousand Italian allied soldiers on his own authority, without asking the Senate, a sign of how much a victorious general could now do alone. And the fear of invaders from the north lingered for generations: fifty years later Julius Caesar would recall the Cimbri and Teutones to justify his conquest of Gaul.
+The consequences reached far beyond the battlefield. Italy was safe, and Plutarch says Marius was hailed as Rome's "third founder", after Romulus and Camillus, though modern historians doubt the story. He was now the most powerful man in Rome: a general re-elected again and again, at the head of an army that looked to him. He even granted citizenship to about a thousand Italian allied soldiers on his own authority, without asking the Senate, a sign of how much a victorious general could now do alone. And the fear of invaders from the north lingered for generations: fifty years later Julius Caesar would recall the Cimbri and Teutones to justify his conquest of Gaul.
 
 ## Meanwhile in the East: Pirates and Cilicia {#cilicia}
 
@@ -88,13 +88,13 @@ For Marius the result was a disaster. The ordinary people saw him as the man who
 
 ## Did Marius Really Reform the Roman Army? {#marian-reforms-debate}
 
-For generations, textbooks credited Gaius Marius, the general who defeated Jugurtha and the northern tribes, with the "Marian reforms". The idea began with German scholars in the 1840s. Supposedly Marius replaced citizen militias with professional soldiers drawn from the poorest class (*proletarii*). These men looked to their generals for loot and land, and eventually helped them overthrow the Republic.
+For generations, textbooks credited Gaius Marius, the general who defeated Jugurtha and the northern tribes, with the "Marian reforms". The idea goes back to a book of 1846 by the German scholar Ludwig Lange, as the Polish historian Michał Faszcza has shown. Supposedly Marius replaced citizen militias with professional soldiers drawn from the poorest class (*proletarii*). These men looked to their generals for loot and land, and eventually helped them overthrow the Republic.
 
-Today most specialists call this "a construct of modern scholarship". His recruitment of propertyless volunteers in 107 BC seems to have been a one-off. Those men were discharged after Africa, and the army Marius took over against the Cimbri had been raised in the traditional way. Rome kept relying mainly on conscription, and late Republican armies still came mostly from the countryside.
+Today most specialists agree with the American historian Michael Taylor, who in 2019 called the reforms "the construct of modern scholarship". His recruitment of propertyless volunteers in 107 BC seems to have been a one-off. Those men were discharged after Africa, and the army Marius took over against the Cimbri had been raised in the traditional way. Rome kept relying mainly on conscription, and late Republican armies still came mostly from the countryside.
 
 Other changes credited to him fare no better. Citizen cavalry still appears in later evidence, and eagle standards shared the field with wolf and ox standards for decades. If Marius redesigned the heavy javelin, archaeology suggests his design was soon dropped, and no ancient source says he introduced the larger infantry units called cohorts. Making soldiers carry their own gear, the famous "Marius's mules" (*muli Mariani*), was routine for Roman generals.
 
-Much of the old picture rests on two ancient authors, a Roman historian of the war and a later Greek biographer, both moralising critics. Some modern historians argue instead that brutal civil fighting with Italian allies, not Marius, taught Roman soldiers to turn their swords on fellow Romans.
+Much of the old picture rests on two ancient authors, Sallust, a Roman historian who wrote a book on the war against Jugurtha, and Plutarch, both moralising critics. Others, such as the British historian Mary Beard, argue that the brutal fighting against Rome's Italian allies in the Social War, told in the next chapter, not Marius, taught Roman soldiers to turn their swords on fellow Romans.
 
 ## What This Chapter Changed {#what-changed}
 

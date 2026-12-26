@@ -20,7 +20,7 @@ The crisis came to a head in 91 BC. Drusus, a reforming tribune of the plebs (*t
 
 The allies had already been preparing in secret, exchanging hostages to guarantee each other's loyalty. Late in 91 or early in 90 BC, a Roman magistrate heard that Asculum, a town in Picenum near Italy's Adriatic coast, was swapping hostages. He rushed there and threatened the townspeople. Terrified of discovery, they killed him and every Roman in the town. With blood openly spilled, the allies rose together.
 
-The rebels built a rival state they called Italia. According to an ancient summary most scholars accept, its capital was Corfinium, a town in the central Apennine mountains. It had a forum, a senate of 500 members, two consuls and twelve generals. Romans called the conflict the Marsic War, after the Marsi, a mountain people east of Rome. Our name comes from the later Latin *bellum sociale*, the "war of the allies."
+The rebels built a rival state they called Italia. According to the Greek historian Diodorus of Sicily, whose account of these years survives only in a summary made by the Byzantine scholar Photius and accepted by most modern historians, its capital was Corfinium, a town in the central Apennine mountains. It had a forum, a senate of 500 members, two consuls and twelve generals. Romans called the conflict the Marsic War, after the Marsi, a mountain people east of Rome. Our name comes from the later Latin *bellum sociale*, the "war of the allies."
 
 ## Italians Against Romans, 90–89 BC {#fighting-90-89-bc}
 
@@ -46,13 +46,13 @@ Historians still argue about what the rebels actually wanted. The fullest surviv
 
 In 1998 the Danish historian Henrik Mouritsen challenged this in his book *Italian Unification*. He argues that writers living under the emperors, when citizenship was a prized privilege, projected their own values onto the past. Before the war there is little sign of Italians clamouring for citizenship, which would have cost them their independence. Instead, he suggests, the allies were angered by Roman land seizures and rose to throw off Roman domination altogether.
 
-Some evidence supports him. The rebels set up their own state, and another ancient source speaks of allies risking their lives to win their own dominance. Yet his view has not won everyone over. One recent summary blends both sides: whether seeking citizenship or independence, the allies wanted equality and freedom, inside or outside Rome's system. No Italian account survives, apart from a few coins. Minted by the rebel state, some show the Italian bull goring the Roman wolf, with the name *Víteliú*, "Italy", written in Oscan.
+Some evidence supports him. The rebels did not simply demand a place in Rome's system: they set up a state of their own, with its own name, capital, senate and coins. Yet his view has not won everyone over. The British historian Edward Bispham, in *A Companion to Roman Italy* (2016), blends both sides: whether seeking citizenship or independence, the allies wanted equality and freedom, inside or outside Rome's system. No Italian account survives, apart from a few coins. Minted by the rebel state, some show the Italian bull goring the Roman wolf, with the name *Víteliú*, "Italy", written in Oscan.
 
 ## Sulla: The Poor Aristocrat {#sulla-early-career}
 
 Sulla was born in 138 BC into one of Rome's oldest noble families, but a family that had sunk into poverty. With almost no money, he spent his youth among actors, musicians and dancers, even writing comic farces. His later fortune, according to ancient writers, came from two inheritances: one from a loving stepmother and one from an older mistress.
 
-Sulla had red-gold hair, blue eyes and a pale face blotched with red. He was charming and easy with ordinary people, yet capable of startling cruelty. A Roman historian called him "devoted to pleasure but more devoted to glory."
+Sulla had red-gold hair, blue eyes and a pale face blotched with red. He was charming and easy with ordinary people, yet capable of startling cruelty. The Roman historian Sallust, writing a generation later, called him "devoted to pleasure but more devoted to glory."
 
 His career began in 107 BC as a junior officer under Marius, then fighting a rebellious king in Numidia, a kingdom in North Africa. Sulla won fame by persuading a neighbouring ruler to betray the king into Roman hands. Marius took the credit, and the two men's friendship soured into rivalry. Sulla served again in the wars against Germanic invaders and later governed a province in Asia Minor, modern Turkey. There he became the first Roman official to meet an envoy of Parthia, the great power beyond the Euphrates.
 
@@ -62,7 +62,7 @@ Fresh from victory in the Social War, Sulla was elected consul for 88 BC. The Se
 
 Then a tribune proposed spreading the new Italian citizens across all thirty-five voting tribes. Sulla opposed him. The tribune struck a secret deal with Marius, who craved one more command. Marius would back the voting law, and in return the tribune would transfer the war against Mithridates to Marius. Armed gangs filled the streets, and Sulla was even forced to shelter in his rival's house.
 
-The new law stripped Sulla of his command. He went to his army near Nola, warned the soldiers they would lose the plunder of the East, and led them on Rome. No Roman general had ever done this. His officers deserted him, and citizens hurled stones from the rooftops. But Sulla took the city and had Marius and eleven others declared public enemies (*hostes*). Marius fled to Africa. One modern historian calls the march a continuation of the Social War, now between citizens.
+The new law stripped Sulla of his command. He went to his army near Nola, warned the soldiers they would lose the plunder of the East, and led them on Rome. No Roman general had ever done this. His officers deserted him, and citizens hurled stones from the rooftops. But Sulla took the city and had Marius and eleven others declared public enemies (*hostes*). Marius fled to Africa. The British historian Mary Beard, in her history of Rome *SPQR* (2015), calls the march in many ways a continuation of the Social War, now between citizens.
 
 ## War in the East and Civil War at Home, 87–82 BC {#east-and-civil-war}
 
@@ -88,7 +88,7 @@ After a final consulship in 80 BC, Sulla retired to his villa near Puteoli, a po
 
 His reforms crumbled quickly. Within a decade, the tribunes had regained their powers. His example outlasted his laws. He had shown that a general with a loyal army could seize Rome, and a later general reportedly asked, "If Sulla could, why can't I?"
 
-Many historians trace this danger back to the Social War. It brought large armies back onto Italian soil for the first time in a century and taught soldiers to fight fellow Italians. It also blurred the line between Roman and enemy. One historian calls Rome's victory "a Pyrrhic one at best," since it produced both Sulla and an army willing to march on Rome.
+Many historians trace this danger back to the Social War. It brought large armies back onto Italian soil for the first time in a century and taught soldiers to fight fellow Italians. It also blurred the line between Roman and enemy. The American historian Harriet Flower, in *Roman Republics* (2010), calls Rome's victory "a Pyrrhic one at best," since it produced both Sulla and an army willing to march on Rome.
 
 ---
 Based on Wikipedia:
