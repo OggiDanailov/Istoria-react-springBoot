@@ -1,0 +1,971 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-east",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 35.0,
+      "latMax": 42.4,
+      "lonMin": 19.0,
+      "lonMax": 31.0
+    },
+    "regions": [
+      {
+        "name": "Macedon",
+        "color": "#c9a46a",
+        "label": [
+          41.75,
+          21.7
+        ],
+        "parts": [
+          [
+            [
+              42.3,
+              20.5
+            ],
+            [
+              42.2,
+              23.4
+            ],
+            [
+              41.5,
+              24.6
+            ],
+            [
+              41.0,
+              24.9
+            ],
+            [
+              40.8,
+              24.4
+            ],
+            [
+              40.1,
+              23.9
+            ],
+            [
+              39.6,
+              23.2
+            ],
+            [
+              38.9,
+              23.4
+            ],
+            [
+              38.0,
+              24.6
+            ],
+            [
+              37.9,
+              24.0
+            ],
+            [
+              38.7,
+              22.9
+            ],
+            [
+              38.9,
+              22.3
+            ],
+            [
+              39.3,
+              21.3
+            ],
+            [
+              40.0,
+              20.5
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Seleucids",
+        "color": "#a88fc0",
+        "label": [
+          39.5,
+          29.9
+        ],
+        "parts": [
+          [
+            [
+              40.6,
+              28.9
+            ],
+            [
+              40.6,
+              31.0
+            ],
+            [
+              36.0,
+              31.0
+            ],
+            [
+              36.3,
+              30.6
+            ],
+            [
+              36.9,
+              29.0
+            ],
+            [
+              37.4,
+              28.4
+            ],
+            [
+              38.0,
+              27.9
+            ],
+            [
+              38.6,
+              27.7
+            ],
+            [
+              39.4,
+              28.2
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "",
+        "color": "#d58c84",
+        "label": [
+          39.3,
+          27.2
+        ],
+        "parts": [
+          [
+            [
+              39.7,
+              26.6
+            ],
+            [
+              39.7,
+              27.9
+            ],
+            [
+              38.8,
+              27.7
+            ],
+            [
+              38.8,
+              26.7
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "",
+        "color": "#d58c84",
+        "label": [
+          39.6,
+          29.4
+        ],
+        "parts": [
+          [
+            [
+              40.3,
+              26.2
+            ],
+            [
+              40.3,
+              31.0
+            ],
+            [
+              37.8,
+              31.0
+            ],
+            [
+              37.5,
+              29.8
+            ],
+            [
+              37.8,
+              27.0
+            ],
+            [
+              39.4,
+              26.2
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "",
+        "color": "#e0a63a",
+        "label": [
+          36.9,
+          29.6
+        ],
+        "parts": [
+          [
+            [
+              37.5,
+              27.3
+            ],
+            [
+              37.5,
+              29.8
+            ],
+            [
+              36.9,
+              30.9
+            ],
+            [
+              36.1,
+              30.7
+            ],
+            [
+              36.3,
+              28.0
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Macedon (reduced)",
+        "color": "#c9a46a",
+        "label": [
+          41.75,
+          21.7
+        ],
+        "parts": [
+          [
+            [
+              42.3,
+              20.5
+            ],
+            [
+              42.2,
+              23.4
+            ],
+            [
+              41.5,
+              24.6
+            ],
+            [
+              41.0,
+              24.9
+            ],
+            [
+              40.8,
+              24.4
+            ],
+            [
+              40.1,
+              23.9
+            ],
+            [
+              39.9,
+              22.6
+            ],
+            [
+              40.3,
+              21.3
+            ],
+            [
+              40.4,
+              20.5
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Four republics",
+        "color": "#d9cbb0",
+        "label": [
+          41.75,
+          21.7
+        ],
+        "parts": [
+          [
+            [
+              42.3,
+              20.5
+            ],
+            [
+              42.2,
+              23.4
+            ],
+            [
+              41.5,
+              24.6
+            ],
+            [
+              41.0,
+              24.9
+            ],
+            [
+              40.8,
+              24.4
+            ],
+            [
+              40.1,
+              23.9
+            ],
+            [
+              39.9,
+              22.6
+            ],
+            [
+              40.3,
+              21.3
+            ],
+            [
+              40.4,
+              20.5
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Pella",
+        "lat": 40.76,
+        "lon": 22.52,
+        "side": "r",
+        "dy": -4
+      },
+      {
+        "name": "Pydna",
+        "lat": 40.37,
+        "lon": 22.58,
+        "kind": "battle",
+        "side": "r",
+        "dy": 6
+      },
+      {
+        "name": "Cynoscephalae",
+        "lat": 39.42,
+        "lon": 22.58,
+        "kind": "battle",
+        "side": "l"
+      },
+      {
+        "name": "Thermopylae",
+        "lat": 38.8,
+        "lon": 22.53,
+        "kind": "battle",
+        "side": "l"
+      },
+      {
+        "name": "Corinth",
+        "lat": 37.91,
+        "lon": 22.88,
+        "side": "l"
+      },
+      {
+        "name": "Athens",
+        "lat": 37.97,
+        "lon": 23.73,
+        "side": "r",
+        "dy": 4
+      },
+      {
+        "name": "Pergamon",
+        "lat": 39.13,
+        "lon": 27.18,
+        "side": "r",
+        "dy": -4
+      },
+      {
+        "name": "Magnesia",
+        "lat": 38.62,
+        "lon": 27.43,
+        "kind": "battle",
+        "side": "r",
+        "dy": 4
+      },
+      {
+        "name": "Ephesus",
+        "lat": 37.94,
+        "lon": 27.34,
+        "side": "l",
+        "dy": 4
+      },
+      {
+        "name": "Rhodes",
+        "lat": 36.17,
+        "lon": 27.92,
+        "side": "r"
+      },
+      {
+        "name": "Apamea",
+        "lat": 38.07,
+        "lon": 30.17,
+        "side": "l"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Aetolians",
+        "lat": 38.42,
+        "lon": 21.55
+      }
+    ]
+  },
+  "steps": [
+    {
+      "tick": "204",
+      "when": "204–201 BC",
+      "title": "Two kings and a boy",
+      "text": "When a six-year-old boy inherited Egypt, Philip V of Macedon and Antiochus III of the Seleucid Empire agreed to share out Egypt's overseas lands. Philip seized Greek cities on the Dardanelles and in Asia Minor, and Rhodes, Pergamon and Athens appealed to Rome.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "scale": 1
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 14,
+          "path": [
+            [
+              40.76,
+              22.52
+            ],
+            [
+              40.6,
+              24.6
+            ],
+            [
+              40.6,
+              25.8
+            ],
+            [
+              40.2,
+              26.4
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 3.0,
+          "spread": 3,
+          "keep": true,
+          "size": 0.9
+        }
+      ]
+    },
+    {
+      "tick": "200",
+      "when": "200 BC",
+      "title": "Rome goes east",
+      "text": "The assembly first refused, worn out by the war with Hannibal, but at a second vote Rome declared war on Philip, a king who had once allied with Hannibal. A Roman army crossed the Adriatic: the Second Macedonian War had begun.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            40.4,
+            21.4
+          ],
+          "scale": 1.8
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              40.9,
+              19.0
+            ],
+            [
+              40.72,
+              19.47
+            ],
+            [
+              40.6,
+              20.6
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 3.0,
+          "spread": 3,
+          "keep": true,
+          "size": 0.9
+        }
+      ]
+    },
+    {
+      "tick": "197",
+      "when": "197 BC",
+      "title": "Cynoscephalae",
+      "text": "In the hills of Cynoscephalae, \"Dog's Heads\", small detachments blundered into each other and the clash grew into a full battle: the Macedonian phalanx, a dense block of long spears, against the more flexible legions. The legions won, and Philip had to accept peace on Rome's terms.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            39.42,
+            22.58
+          ],
+          "scale": 3.2
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 18,
+          "path": [
+            [
+              39.8,
+              22.4
+            ],
+            [
+              39.42,
+              22.58
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.8,
+          "spread": 3,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              39.05,
+              22.7
+            ],
+            [
+              39.3,
+              22.62
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.8,
+          "spread": 3,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 12,
+          "at": [
+            39.42,
+            22.58
+          ],
+          "r": 6,
+          "close": 0.6,
+          "t0": 2.6,
+          "t1": 5.5,
+          "stagger": 0.4,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "196",
+      "when": "196 BC",
+      "title": "\"The Greeks are free!\"",
+      "text": "At the Isthmian Games near Corinth, Flamininus proclaimed freedom (eleutheria) for the Greeks Philip had ruled, and the crowd went wild. But Roman troops stayed in the \"fetters of Greece\" until 194 BC, and the Aetolians felt cheated.",
+      "scene": {
+        "notes": [
+          {
+            "text": "ἐλευθερία",
+            "x": 0.25,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Flamininus",
+            "x": 0.25
+          },
+          {
+            "look": "plebeian",
+            "label": "Greeks",
+            "x": 0.55
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.68
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.8
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.92
+          }
+        ]
+      }
+    },
+    {
+      "tick": "192",
+      "when": "192 BC",
+      "title": "Antiochus comes to Greece",
+      "text": "Invited by the Aetolian League, Antiochus III landed at Demetrias to \"free the Greeks from Rome\". The Senate could not accept this intrusion, and the Roman–Seleucid War began.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.9,
+            25.0
+          ],
+          "scale": 1.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 14,
+          "path": [
+            [
+              37.94,
+              27.34
+            ],
+            [
+              38.6,
+              25.0
+            ],
+            [
+              39.2,
+              23.4
+            ],
+            [
+              39.35,
+              22.94
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 3.4,
+          "spread": 3,
+          "keep": true,
+          "size": 0.9
+        }
+      ]
+    },
+    {
+      "tick": "191",
+      "when": "191 BC",
+      "title": "Thermopylae",
+      "text": "Few Greeks joined Antiochus, and when a large Roman army arrived, towns surrendered without a fight. Heavily outnumbered, he made his stand at Thermopylae, the \"Hot Gates\", was crushed, and fled back across the Aegean less than six months after landing.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.8,
+            22.53
+          ],
+          "scale": 3.2
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 14,
+          "path": [
+            [
+              38.8,
+              22.53
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 0.3,
+          "spread": 4,
+          "stagger": 0.6,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              38.6,
+              22.3
+            ],
+            [
+              38.8,
+              22.53
+            ]
+          ],
+          "t0": 0.6,
+          "t1": 2.4,
+          "spread": 3,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "190",
+      "when": "190 BC",
+      "title": "Magnesia",
+      "text": "A Roman consul and his famous brother, the victor over Hannibal, crossed into Asia Minor. At Magnesia, Eumenes II of Pergamon, fighting on Rome's side, smashed one wing with his cavalry, and Antiochus's own elephants panicked. The \"Great King\" was beaten.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.62,
+            27.43
+          ],
+          "scale": 3.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              40.2,
+              26.4
+            ],
+            [
+              39.13,
+              27.18
+            ],
+            [
+              38.8,
+              27.3
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.4,
+          "spread": 3,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 22,
+          "path": [
+            [
+              38.4,
+              27.9
+            ],
+            [
+              38.62,
+              27.43
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.0,
+          "spread": 3,
+          "fade": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "188",
+      "when": "188 BC",
+      "title": "The Peace of Apamea",
+      "text": "Antiochus gave up Asia Minor up to the Taurus mountains and paid a huge indemnity. Pergamon and Rhodes took his lands. Hannibal, at his court, fled and was never handed over: years later, cornered in Bithynia, he took poison.",
+      "show": [
+        0,
+        3,
+        4
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "scale": 1
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "settler",
+          "n": 3,
+          "path": [
+            [
+              37.94,
+              27.34
+            ],
+            [
+              36.3,
+              26.0
+            ],
+            [
+              35.25,
+              24.9
+            ],
+            [
+              37.5,
+              27.0
+            ],
+            [
+              40.3,
+              28.6
+            ],
+            [
+              40.8,
+              29.43
+            ]
+          ],
+          "t0": 0.5,
+          "t1": 5.5,
+          "spread": 1.5,
+          "keep": true,
+          "size": 1.4
+        }
+      ]
+    },
+    {
+      "tick": "168",
+      "when": "168 BC",
+      "title": "Pydna",
+      "text": "Philip's son Perseus fought the Third Macedonian War. At Pydna his phalanx at first drove the legions back, but on uneven ground gaps opened, and small Roman units slipped into them. Perseus fled and was captured on Samothrace.",
+      "show": [
+        0,
+        3,
+        4
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            40.37,
+            22.58
+          ],
+          "scale": 3.2
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 22,
+          "path": [
+            [
+              40.55,
+              22.5
+            ],
+            [
+              40.4,
+              22.56
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.6,
+          "spread": 3,
+          "keep": true,
+          "size": 0.55
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              40.15,
+              22.6
+            ],
+            [
+              40.32,
+              22.6
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.6,
+          "spread": 3,
+          "keep": true,
+          "size": 0.55
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 10,
+          "at": [
+            40.4,
+            22.56
+          ],
+          "r": 4,
+          "close": 0.5,
+          "t0": 2.2,
+          "t1": 5.0,
+          "stagger": 0.4,
+          "size": 0.55
+        }
+      ]
+    },
+    {
+      "tick": "167",
+      "when": "167 BC",
+      "title": "The end of Macedon",
+      "text": "Rome split Macedon into four republics and closed its mines. In Epirus, which had backed Perseus, Roman troops sacked seventy towns in a single day and enslaved 150,000 people. Rome was now the master of the Greek world.",
+      "show": [
+        6,
+        3,
+        4
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            40.3,
+            21.6
+          ],
+          "scale": 1.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "fire",
+          "at": [
+            39.7,
+            20.4
+          ],
+          "n": 12,
+          "spread": 7,
+          "t0": 0.6,
+          "size": 0.8
+        }
+      ]
+    }
+  ]
+}
