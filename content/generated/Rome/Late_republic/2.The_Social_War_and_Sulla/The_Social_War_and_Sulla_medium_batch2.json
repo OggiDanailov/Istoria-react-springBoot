@@ -6,21 +6,21 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "Why did ancient critics condemn Sulla's generous peace with Mithridates in 85 BC?",
+      "question": "According to Plutarch, why were even Sulla's own soldiers angry about his generous peace with Mithridates in 85 BC?",
       "options": [
-        "They claimed it handed Athens back to Mithridates",
-        "They said he had accepted a huge personal bribe from the king",
-        "They said it abandoned Rome's ally Parthia",
-        "They called it a betrayal made so he could hurry home for revenge",
-        "They believed it broke an oath sworn to the Senate"
+        "It handed Athens back to Mithridates",
+        "Sulla had accepted a huge personal bribe from the king",
+        "It abandoned Rome's ally Parthia",
+        "The king who had massacred Romans in Asia was let off lightly",
+        "It broke an oath sworn to the Senate"
       ],
       "correctAnswers": [
         3
       ],
       "difficulty": 2,
       "textReference": "#east-and-civil-war",
-      "explanation": "Critics saw the lenient terms as a way to free Sulla for civil war at home. He landed at Brundisium in spring 83 BC with five legions.",
-      "sourceQuote": "Ancient critics called it a betrayal, made so Sulla could hurry home for revenge.",
+      "explanation": "Plutarch says the soldiers hated to see the king who had massacred Romans in Asia sail away with his plunder. Sulla wanted to hurry home for revenge; he landed at Brundisium in spring 83 BC with five legions.",
+      "sourceQuote": "Plutarch says even Sulla's own soldiers resented letting the king off so lightly, but Sulla wanted to hurry home for revenge.",
       "reviewFlags": []
     },
     {

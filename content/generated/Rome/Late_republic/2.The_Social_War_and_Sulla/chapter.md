@@ -74,11 +74,11 @@ The new law stripped Sulla of his command. He went to his army near Nola, warned
 
 ## War in the East and Civil War at Home, 87–82 BC {#east-and-civil-war}
 
-In 87 BC, Sulla sailed for Greece. Behind him, Cinna, an enemy of Sulla elected consul for that year, joined forces with the returning Marius. Late in 87 BC they seized Rome, killed their opponents and declared Sulla an outlaw. Marius died soon after taking up another consulship, leaving Cinna in control.
+In 87 BC, Sulla sailed for Greece. Behind him, Cinna, an enemy of Sulla elected consul for that year, joined forces with the returning Marius. Late in 87 BC they seized Rome, killed their opponents and declared Sulla an outlaw. Marius died in January 86 BC, days after taking up his seventh consulship, leaving Cinna in control of Rome.
 
-Sulla ignored them. On 1 March 86 BC, he stormed and sacked Athens, which had sided with Mithridates. That summer he crushed huge armies of Mithridates at Chaeronea and Orchomenus in central Greece. In 85 BC he offered Mithridates a generous peace. Ancient critics called it a betrayal, made so Sulla could hurry home for revenge.
+Sulla ignored them. On 1 March 86 BC, he stormed and sacked Athens, which had sided with Mithridates. That summer he crushed huge armies of Mithridates at Chaeronea and Orchomenus in central Greece. In 85 BC he offered Mithridates a generous peace. Plutarch says even Sulla's own soldiers resented letting the king off so lightly, but Sulla wanted to hurry home for revenge.
 
-Cinna was killed by mutinous troops before he could stop him. In spring 83 BC, Sulla landed at Brundisium, a port in Italy's heel, with five legions of veterans. Many aristocrats flocked to him, and enemy armies melted away through desertion. The decisive battle came on 1 November 82 BC at the Colline Gate, on Rome's north-eastern edge, against a large Samnite and Lucanian army. Sulla's own wing broke, but his right wing won. The next day, while he addressed the Senate, thousands of prisoners were butchered within earshot.
+Cinna planned to stop Sulla before he could reach Italy by meeting him across the Adriatic Sea. But in 84 BC, at the port of Ancona, his soldiers refused to sail against fellow Romans, mutinied and killed him. In spring 83 BC, Sulla landed at Brundisium, a port in Italy's heel, with five legions of veterans. Many aristocrats flocked to him, and enemy armies melted away through desertion. The decisive battle came on 1 November 82 BC at the Colline Gate, on Rome's north-eastern edge, against a large Samnite and Lucanian army. Sulla's own wing broke, but his right wing, led by the young Marcus Crassus, won. The next day, while he addressed the Senate, thousands of prisoners were butchered within earshot.
 
 ## Dictator: Proscriptions and Reforms {#dictatorship-and-proscriptions}
 
