@@ -4,6 +4,12 @@
 
 By the early first century BC, Rome dominated the Italian peninsula without ruling it directly. Dozens of city-states and peoples were tied to Rome by separate treaties. These allies (*socii*) kept their land and ran their own affairs. In return, they had to send soldiers whenever Rome went to war.
 
+Not all of Italy stood in the same relation to Rome. Its people fell into three groups:
+
+- **Roman citizens** lived in Rome itself and in a broad belt of territory across central Italy. They could vote in Rome's assemblies and served in the legions.
+- **Latins** by now meant not only the old towns of Latium, the region around Rome, but also dozens of "Latin colonies" that Rome had founded all over Italy, settled largely by Romans and Latins. They spoke Latin and had special rights: they could trade and marry with Romans, and men who held office in their towns became Roman citizens.
+- **The other Italian allies** were the many peoples Rome had conquered in earlier centuries, such as the Samnites, the Marsi, the Lucanians, the Etruscans, the Umbrians and the Greek cities of the south. Each had its own language, gods and customs.
+
 That bargain made the allies indispensable. By 218 BC, Rome's armies held three allied soldiers for every two Romans. The allies shared in the plunder, and Rome often backed local elites against popular uprisings. Yet they still saw themselves as separate peoples. Among them were the Samnites, a tough mountain people of south-central Italy who had fought Rome for generations.
 
 Tension grew after 133 BC, when Roman reformers began handing out public land to poor citizens. Much of that land had been claimed by Rome centuries earlier but left in allied hands. Italian communities now complained that Roman officials were seizing property their treaties guaranteed. Several proposals to offer the allies Roman citizenship (*civitas*) failed. Even that offer was complicated, because a person could hold only one citizenship. Becoming Roman meant giving up one's own community.
@@ -18,7 +24,7 @@ The rebels built a rival state they called Italia. According to an ancient summa
 
 ## Italians Against Romans, 90–89 BC {#fighting-90-89-bc}
 
-According to ancient writers, the rebels raised some 100,000 men. Rome answered with an estimated 140,000 in fourteen legions. The Latins, Rome's oldest allies, stayed loyal. Manpower was so short that freed slaves were enlisted for the first time.
+According to ancient writers, the rebels raised some 100,000 men. Rome answered with an estimated 140,000 in fourteen legions. The rebels were not Latins. Most of them were the peoples of the central and southern Apennine mountains, who spoke Oscan and related languages rather than Latin: the Marsi, Paeligni, Vestini, Marrucini, Picentes and Frentani in the north, and the Samnites, Hirpini, Lucanians and Apulians in the south. The Latins, Rome's most privileged allies, stayed loyal, and so did most Greek cities of the south, while the Etruscans and Umbrians in the north wavered but never rose in force. Manpower was so short that freed slaves were enlisted for the first time.
 
 The Italians struck first and hard. They knew Roman tactics intimately, and many Roman soldiers changed sides. At Nola, a town near Naples, most of the captured garrison joined the rebels. On 11 June 90 BC, a Roman consul was killed while leading raw recruits across the Tolenus River against the Marsi. So many corpses came home that the Senate (*senatus*) ordered future war dead buried on the battlefield.
 

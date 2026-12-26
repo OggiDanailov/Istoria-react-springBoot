@@ -5,11 +5,11 @@
       "id": "social-war",
       "sec": "outbreak-at-asculum",
       "title": "Italy in the Social War, 91–88 BC",
-      "caption": "The revolt began at Asculum in Picenum. The rebels' state, Italia, had its capital at Corfinium in the central mountains, and later at Bovianum. The Latins stayed loyal to Rome.",
+      "caption": "The revolt began at Asculum in Picenum. The rebels' state, Italia, had its capital at Corfinium in the central mountains, and later at Bovianum. The rebel peoples (shaded) lived in the mountains of central and southern Italy; the Latins, Etruscans, Umbrians and most Greek cities stayed loyal to Rome.",
       "bounds": {
         "latMin": 39.9,
-        "latMax": 43.5,
-        "lonMin": 11.8,
+        "latMax": 43.9,
+        "lonMin": 10.8,
         "lonMax": 17.0
       },
       "places": [
@@ -72,8 +72,100 @@
         },
         {
           "name": "Picentes",
-          "lat": 43.15,
-          "lon": 13.2
+          "lat": 43.25,
+          "lon": 13.45
+        },
+        {
+          "name": "Etruscans",
+          "lat": 42.55,
+          "lon": 11.85
+        },
+        {
+          "name": "Umbrians",
+          "lat": 42.7,
+          "lon": 12.8
+        }
+      ],
+      "regions": [
+        {
+          "name": "",
+          "color": "#e0a63a",
+          "label": [
+            41.5,
+            15.0
+          ],
+          "parts": [
+            [
+              [
+                43.4,
+                13.0
+              ],
+              [
+                43.4,
+                13.75
+              ],
+              [
+                42.6,
+                14.15
+              ],
+              [
+                42.1,
+                14.75
+              ],
+              [
+                41.9,
+                15.4
+              ],
+              [
+                41.6,
+                15.95
+              ],
+              [
+                41.2,
+                16.35
+              ],
+              [
+                40.6,
+                16.7
+              ],
+              [
+                39.95,
+                16.6
+              ],
+              [
+                39.95,
+                15.6
+              ],
+              [
+                40.3,
+                15.2
+              ],
+              [
+                40.6,
+                14.9
+              ],
+              [
+                41.1,
+                14.6
+              ],
+              [
+                41.5,
+                14.0
+              ],
+              [
+                41.9,
+                13.4
+              ],
+              [
+                42.4,
+                13.0
+              ],
+              [
+                43.0,
+                12.95
+              ]
+            ]
+          ]
         }
       ]
     },
