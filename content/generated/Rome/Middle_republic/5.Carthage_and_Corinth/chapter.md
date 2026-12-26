@@ -82,7 +82,7 @@ Corinth belonged to the Achaean League, an alliance of city-states in the Pelopo
 
 The Greeks knew they were fighting a hopeless war. One Roman army, fresh from crushing the Macedonian revolt, beat the League's main force at Scarpheia. Then Mummius, the consul, arrived with 23,000 infantry and 3,500 cavalry and routed a much smaller Greek army outside Corinth.
 
-Most Corinthians fled. Those who remained suffered terribly: the men were massacred, the women and children enslaved, and the city destroyed. Mummius was famously ignorant of art. Shipping priceless statues and paintings to Italy, he warned the contractors that if they lost any, they would have to supply new ones.
+Most Corinthians fled. Those who remained suffered terribly: the men were massacred, the women and children enslaved, and the city destroyed. Mummius was famously ignorant of art. Shipping priceless statues and paintings to Italy, he warned the contractors that if they lost any, they would have to supply new ones, as if a unique masterpiece by a famous Greek artist could be replaced like a broken pot. Polybius, who saw the city after the sack, watched Roman soldiers playing dice on famous paintings thrown on the ground.
 
 Mummius took the honorary surname "Achaicus". Greek independence was over, and the Greek states came under the Roman province of Macedonia.
 
