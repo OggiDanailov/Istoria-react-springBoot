@@ -1,0 +1,778 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-gracchi",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 33.8,
+      "latMax": 47.2,
+      "lonMin": -9.5,
+      "lonMax": 31.0
+    },
+    "regions": [
+      {
+        "name": "",
+        "color": "#d58c84",
+        "label": [
+          42.6,
+          13.6
+        ],
+        "parts": [
+          [
+            [
+              44.6,
+              7.5
+            ],
+            [
+              44.6,
+              13.0
+            ],
+            [
+              42.0,
+              16.5
+            ],
+            [
+              40.5,
+              18.7
+            ],
+            [
+              36.5,
+              15.6
+            ],
+            [
+              36.5,
+              12.2
+            ],
+            [
+              37.6,
+              12.2
+            ],
+            [
+              38.4,
+              12.3
+            ],
+            [
+              39.5,
+              13.0
+            ],
+            [
+              41.0,
+              11.5
+            ],
+            [
+              43.4,
+              7.5
+            ]
+          ],
+          [
+            [
+              43.1,
+              8.4
+            ],
+            [
+              43.1,
+              9.7
+            ],
+            [
+              38.8,
+              9.9
+            ],
+            [
+              38.8,
+              8.2
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "",
+        "color": "#d58c84",
+        "label": [
+          38.4,
+          -4.2
+        ],
+        "parts": [
+          [
+            [
+              42.6,
+              3.4
+            ],
+            [
+              42.6,
+              0.5
+            ],
+            [
+              41.4,
+              -1.0
+            ],
+            [
+              42.0,
+              -3.8
+            ],
+            [
+              40.0,
+              -6.5
+            ],
+            [
+              38.6,
+              -9.5
+            ],
+            [
+              36.0,
+              -9.5
+            ],
+            [
+              36.0,
+              -1.0
+            ],
+            [
+              38.6,
+              0.5
+            ],
+            [
+              40.5,
+              0.9
+            ],
+            [
+              41.5,
+              2.6
+            ]
+          ],
+          [
+            [
+              37.5,
+              8.8
+            ],
+            [
+              37.5,
+              11.4
+            ],
+            [
+              35.6,
+              11.3
+            ],
+            [
+              35.1,
+              10.4
+            ],
+            [
+              35.9,
+              9.1
+            ]
+          ],
+          [
+            [
+              42.3,
+              19.4
+            ],
+            [
+              42.2,
+              24.6
+            ],
+            [
+              40.9,
+              24.9
+            ],
+            [
+              39.6,
+              23.2
+            ],
+            [
+              38.0,
+              24.6
+            ],
+            [
+              36.4,
+              23.2
+            ],
+            [
+              36.4,
+              21.6
+            ],
+            [
+              38.3,
+              21.0
+            ],
+            [
+              39.3,
+              20.2
+            ],
+            [
+              40.6,
+              19.4
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Asia",
+        "color": "#e0a63a",
+        "label": [
+          38.6,
+          28.6
+        ],
+        "parts": [
+          [
+            [
+              40.4,
+              26.2
+            ],
+            [
+              40.3,
+              30.0
+            ],
+            [
+              38.5,
+              30.6
+            ],
+            [
+              37.0,
+              29.6
+            ],
+            [
+              36.6,
+              28.0
+            ],
+            [
+              37.8,
+              27.0
+            ],
+            [
+              39.4,
+              26.2
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Transalpine Gaul",
+        "color": "#e0a63a",
+        "label": [
+          44.4,
+          4.6
+        ],
+        "parts": [
+          [
+            [
+              45.0,
+              7.2
+            ],
+            [
+              45.6,
+              4.8
+            ],
+            [
+              44.5,
+              3.0
+            ],
+            [
+              43.5,
+              1.4
+            ],
+            [
+              42.5,
+              2.0
+            ],
+            [
+              42.4,
+              3.2
+            ],
+            [
+              43.1,
+              6.2
+            ],
+            [
+              43.7,
+              7.5
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "r",
+        "dy": -4
+      },
+      {
+        "name": "Numantia",
+        "lat": 41.81,
+        "lon": -2.44,
+        "kind": "battle",
+        "side": "r",
+        "dy": -6
+      },
+      {
+        "name": "Pergamon",
+        "lat": 39.13,
+        "lon": 27.18,
+        "side": "l",
+        "dy": -6
+      },
+      {
+        "name": "Massalia",
+        "lat": 43.3,
+        "lon": 5.37,
+        "side": "r",
+        "dy": 8
+      },
+      {
+        "name": "Carthage",
+        "lat": 36.853,
+        "lon": 10.323,
+        "side": "r",
+        "dy": 8
+      }
+    ]
+  },
+  "steps": [
+    {
+      "tick": "Why",
+      "when": "Around 133 BC",
+      "title": "Rich estates, poor soldiers",
+      "text": "Conquest made the rich richer. They filled the land with slaves captured in the wars, while small farmers, away at war for years, lost their farms and drifted to Rome. Fewer men owned enough property to serve in the army.",
+      "scene": {
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Landowner",
+            "x": 0.12
+          },
+          {
+            "look": "slave",
+            "label": "Slaves",
+            "x": 0.27
+          },
+          {
+            "look": "slavewoman",
+            "label": "",
+            "x": 0.39
+          },
+          {
+            "look": "poor",
+            "label": "Ruined farmer",
+            "x": 0.66
+          },
+          {
+            "look": "poorwoman",
+            "label": "",
+            "x": 0.8
+          },
+          {
+            "look": "poorchild",
+            "label": "",
+            "x": 0.91,
+            "scale": 0.65
+          }
+        ],
+        "groups": [
+          {
+            "from": 0.02,
+            "to": 0.46,
+            "text": "great estates"
+          },
+          {
+            "from": 0.55,
+            "to": 0.98,
+            "text": "landless"
+          }
+        ]
+      }
+    },
+    {
+      "tick": "137",
+      "when": "137 BC",
+      "title": "A broken promise at Numantia",
+      "text": "In Spain a trapped Roman army was saved by a treaty that young Tiberius Gracchus negotiated. The Senate rejected it and handed the consul Mancinus to the enemy, naked and bound. Tiberius felt the Senate had betrayed his word.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.81,
+            -2.44
+          ],
+          "scale": 3.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              41.4,
+              -1.3
+            ],
+            [
+              41.65,
+              -2.1
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.8,
+          "spread": 2.4,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "gaul",
+          "n": 18,
+          "at": [
+            41.65,
+            -2.1
+          ],
+          "r": 5,
+          "close": 0.4,
+          "t0": 1.4,
+          "t1": 4.5,
+          "stagger": 0.3,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "133",
+      "when": "133 BC",
+      "title": "The land law",
+      "text": "As tribune, Tiberius proposed to enforce an old limit of about 120 hectares of public land per family and give the surplus to poor citizens. Country people flocked to Rome to support him; many rich senators fought the bill.",
+      "scene": {
+        "tablets": [
+          "Lex Sempronia agraria",
+          "max. 120 ha"
+        ],
+        "figures": [
+          {
+            "look": "tribune",
+            "label": "Tiberius Gracchus",
+            "x": 0.25
+          },
+          {
+            "look": "plebeian",
+            "label": "Country people",
+            "x": 0.55
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.68
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.8
+          },
+          {
+            "look": "senator",
+            "label": "Rich senator",
+            "x": 0.93
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Rules",
+      "when": "133 BC",
+      "title": "Breaking the rules",
+      "text": "Tiberius had a tribune who vetoed his bill voted out of office, then proposed to pay for his land scheme with the treasure Attalus III of Pergamon had left to Rome. Finance belonged to the Senate, and his enemies accused him of wanting to be king.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            40.4,
+            20.0
+          ],
+          "scale": 1.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "settler",
+          "n": 12,
+          "path": [
+            [
+              39.13,
+              27.18
+            ],
+            [
+              37.5,
+              24.0
+            ],
+            [
+              37.6,
+              20.0
+            ],
+            [
+              38.3,
+              15.6
+            ],
+            [
+              40.5,
+              14.0
+            ],
+            [
+              41.893,
+              12.483
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 4.5,
+          "spread": 2,
+          "stagger": 1.2,
+          "keep": true,
+          "size": 1.0
+        }
+      ]
+    },
+    {
+      "tick": "Murder",
+      "when": "133 BC",
+      "title": "Murder on the Capitoline",
+      "text": "When Tiberius stood for a second term, his own cousin, the chief priest Scipio Nasica, led senators and their followers to the voting place. Tiberius and hundreds of supporters were beaten to death and thrown into the Tiber.",
+      "scene": {
+        "notes": [
+          {
+            "text": "Capitoline, 133 BC",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "pontifex",
+            "label": "Scipio Nasica",
+            "x": 0.14
+          },
+          {
+            "look": "senator",
+            "label": "Senators",
+            "x": 0.3
+          },
+          {
+            "look": "patrician",
+            "label": "",
+            "x": 0.43
+          },
+          {
+            "look": "tribune",
+            "label": "Tiberius",
+            "x": 0.72
+          },
+          {
+            "look": "plebeian",
+            "label": "Supporters",
+            "x": 0.88
+          }
+        ]
+      }
+    },
+    {
+      "tick": "129",
+      "when": "132–129 BC",
+      "title": "The land commission",
+      "text": "The land law survived Tiberius. Boundary stones across southern Italy show the commission sharing out about 3,268 km² to perhaps 70,000–130,000 settlers. But the allies protested, and Scipio Aemilianus had the work almost stopped.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.0,
+            15.2
+          ],
+          "scale": 3.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "settler",
+          "n": 26,
+          "path": [
+            [
+              41.0,
+              15.3
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 0.3,
+          "spread": 22,
+          "stagger": 3.0,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "123",
+      "when": "123–122 BC",
+      "title": "Gaius Gracchus",
+      "text": "Tiberius's younger brother Gaius, a brilliant speaker who addressed the crowd rather than the Senate, passed laws for cheap grain, land, new colonies and juries of wealthy equestrians, and proposed citizenship for the Latins.",
+      "scene": {
+        "tablets": [
+          "Cheap grain",
+          "Land",
+          "Colonies",
+          "Juries"
+        ],
+        "figures": [
+          {
+            "look": "tribune",
+            "label": "Gaius Gracchus",
+            "x": 0.2
+          },
+          {
+            "look": "plebeian",
+            "label": "The people",
+            "x": 0.5
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.62
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.74
+          },
+          {
+            "look": "patrician",
+            "label": "Equestrian",
+            "x": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "tick": "121",
+      "when": "121 BC",
+      "title": "Death on the Aventine",
+      "text": "In 121 BC the Senate passed its first \"final decree\", telling the consul Opimius to defend the state by any means. His armed citizens and Cretan archers stormed the Aventine; Gaius and Fulvius Flaccus died, and thousands of supporters were killed afterwards.",
+      "scene": {
+        "notes": [
+          {
+            "text": "senatus consultum ultimum",
+            "x": 0.3,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Opimius",
+            "x": 0.14
+          },
+          {
+            "look": "plebeian",
+            "label": "Cretan archers",
+            "x": 0.32
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.46
+          },
+          {
+            "look": "tribune",
+            "label": "Gaius",
+            "x": 0.74
+          },
+          {
+            "look": "plebconsul",
+            "label": "Fulvius Flaccus",
+            "x": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Empire",
+      "when": "133–121 BC",
+      "title": "Rome keeps growing",
+      "text": "While Rome quarrelled at home, its empire grew. Pergamon became the province of Asia in 129 BC, and by 121 BC wars around Massalia gave Rome the coast from the Alps to the Pyrenees: the province of Transalpine Gaul.",
+      "show": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "scale": 1
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              41.893,
+              12.483
+            ],
+            [
+              42.6,
+              9.5
+            ],
+            [
+              43.2,
+              6.8
+            ],
+            [
+              43.3,
+              5.37
+            ]
+          ],
+          "t0": 0.4,
+          "t1": 3.0,
+          "spread": 3,
+          "keep": true,
+          "size": 0.9
+        }
+      ]
+    },
+    {
+      "tick": "?",
+      "when": "After 121 BC",
+      "title": "A Republic changed",
+      "text": "Opimius built a temple to Concord; someone carved on it \"A work of mad discord produces a temple of Concord\". Most of Gaius's laws survived, but violence now looked like an alternative to compromise, and many historians date the Republic's decline from 133 BC.",
+      "scene": {
+        "tablets": [
+          "Concordia",
+          "\"mad discord\""
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Opimius",
+            "x": 0.3
+          },
+          {
+            "look": "plebeian",
+            "label": "Roman people",
+            "x": 0.6
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.74
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.88
+          }
+        ]
+      }
+    }
+  ]
+}

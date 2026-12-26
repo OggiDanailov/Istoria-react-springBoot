@@ -44,7 +44,7 @@ To pass his land reform, Tiberius Gracchus repeatedly broke the unwritten rules 
 
 The senators answered by persuading another tribune, possibly a former friend of Tiberius, to block the bill with his veto (*intercessio*). Tiberius had him physically removed and voted out of office, something without precedent and against the constitution. The bill then passed.
 
-The Senate struck back by giving the new land commission almost no money. Then news arrived that the king of Pergamum, a rich Greek kingdom in western Asia Minor, had died and left his treasury and kingdom to Rome. Tiberius proposed using this windfall for his land scheme; the ancient sources disagree on exactly how. Finance and foreign affairs belonged to the Senate, and a senator accused Tiberius of wanting to make himself king.
+The Senate struck back by giving the new land commission almost no money. Then news arrived that Attalus III (ruled 138–133 BC), king of Pergamon, a rich Greek kingdom in western Asia Minor, had died and left his treasury and kingdom to Rome. After crushing a revolt led by a pretender to the throne, Rome made the kingdom its province of Asia in 129 BC, soon the richest of all its provinces. Tiberius proposed using this windfall for his land scheme; the ancient sources disagree on exactly how. Finance and foreign affairs belonged to the Senate, and a senator accused Tiberius of wanting to make himself king.
 
 Finally, Tiberius ran for a second term in a row. This may have been illegal, and it certainly broke custom: officials could not be prosecuted while in office, so endless re-election meant endless immunity. Historians note that his enemies feared these tactics more than the reform itself.
 
@@ -56,7 +56,7 @@ Meanwhile the Senate met. Tiberius's own cousin, Scipio Nasica, was chief priest
 
 Tiberius and his supporters did not fight back. They were beaten to death with stones, wooden chairs and other blunt objects, and their bodies were thrown into the Tiber, the river that runs through Rome.
 
-Nothing like it had happened before: Roman political quarrels had almost never ended in killing, and even men facing death sentences were allowed to flee into exile. Afterwards Scipio Nasica was charged with murder, but was sent on a convenient mission to Pergamum, where he died the next year.
+Nothing like it had happened before: Roman political quarrels had almost never ended in killing, and even men facing death sentences were allowed to flee into exile. Afterwards Scipio Nasica was charged with murder, but was sent on a convenient mission to Pergamon, where he died the next year.
 
 ## The Land Commission and the Italian Allies {#land-commission}
 
@@ -96,7 +96,7 @@ In 122 BC Gaius Gracchus, serving a second year as tribune, made his boldest pro
 
 In 121 BC a new tribune moved to cancel the colony at Carthage. During a sacrifice, an attendant jeered at the Gracchans and was stabbed to death with writing styluses. The consul Opimius, a determined enemy of the reformers, called the Senate together. It passed its first "final decree" (*senatus consultum ultimum*), urging him to defend the state by any means necessary.
 
-Gaius and his close ally armed their followers and seized the temple of Diana on the Aventine Hill, in the south of Rome. Opimius marched on them with armed citizens and Cretan archers, offering rewards for the leaders' heads. Gaius's ally and his sons were killed. Gaius fled across the Tiber, where he was either killed or took his own life.
+Gaius and his close ally, the former consul Marcus Fulvius Flaccus, armed their followers and seized the temple of Diana on the Aventine Hill, in the south of Rome. Opimius marched on them with armed citizens and Cretan archers, offering rewards for the leaders' heads. Gaius's ally and his sons were killed. Gaius fled across the Tiber, where he was either killed or took his own life.
 
 ## Aftermath: A Republic Changed {#turning-point}
 
@@ -107,6 +107,8 @@ Opimius ritually purified the city and built a grand temple to the goddess Conco
 Oddly, most of Gaius's laws survived. The grain law lasted until the last decade of the century, and the land commission was closed only in 111 BC, once its work was done.
 
 Both ancient and modern writers see 133 BC, the year of Tiberius Gracchus's murder, as the start of the Republic's decline. A famous Roman orator later wrote that Tiberius had divided one people into two factions. Modern historians warn that the idea of calm agreement before 133 BC is a nostalgic fiction. Still, the killings set a lasting precedent: violence now looked like an alternative to negotiation and compromise.
+
+While Rome quarrelled at home, its power kept spreading. Answering calls for help from its old ally Massalia, today's Marseille, Roman armies fought the Gallic tribes of the region between 125 and 121 BC; one of them was led by Gaius's ally Marcus Fulvius Flaccus. By 121 BC Rome controlled the coast from the Alps to the Pyrenees, the land route between Italy and Spain. It became the province of Transalpine Gaul ("Gaul beyond the Alps"), later called Gallia Narbonensis after the Roman colony of Narbo, today's Narbonne, founded in 118 BC.
 
 ---
 Based on Wikipedia:
