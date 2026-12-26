@@ -18,6 +18,13 @@ The Republic had no single written constitution. It ran on laws, precedents and 
 
 "The people" did not meet in one assembly but in three, and each grouped the voters differently. In all of them votes were counted by group, not by person: each group first voted among its own members, and the majority decided how that group cast its single vote.
 
+The easiest way to see the difference between the two main assemblies is this: **the voters were the same men, sorted into voting groups in two different ways.**
+
+- **The Centuriate Assembly sorted citizens by wealth.** Every five years the censors listed each man's property and placed him in a class. The rich were divided into many small groups ("centuries"); the poor were crowded into a few huge ones. Since each group had one vote, the rich controlled most of the votes. This assembly made the biggest decisions: it chose the consuls, praetors and censors, and voted on war and peace.
+- **The Tribal Assembly sorted citizens by where they lived.** Every citizen belonged to one of 35 districts, called "tribes", and each tribe had one vote, whether its members were rich or poor. This assembly handled more everyday business: it chose the junior officials and passed most laws.
+
+An example: a rich landowner and a poor shoemaker live in the same country district. In the Centuriate Assembly they vote in different groups, and the landowner's small, rich group counts as much as the shoemaker's huge, poor one. In the Tribal Assembly they stand in the same tribe, and their votes weigh the same. The Plebeian Council used the same 35 tribes as the Tribal Assembly, but only plebeians could attend, and it was led by the tribunes.
+
 | | Centuriate Assembly (*comitia centuriata*) | Tribal Assembly (*comitia tributa*) | Plebeian Council (*concilium plebis*) |
 |---|---|---|---|
 | Who could attend | all male citizens, patricians and plebeians | all male citizens | plebeians only, no patricians |
