@@ -30,7 +30,7 @@ After his defeat at Cynoscephalae in 197 BC, Philip V of Macedon accepted a hars
 
 Then came a piece of political theatre. At the Isthmian Games of May 196 BC, a great festival near Corinth, the Roman commander Flamininus proclaimed freedom (*libertas*) for the Greek communities Philip had ruled. The crowd erupted in joy.
 
-The freedom had limits. Rome kept troops in Corinth, Chalcis and Demetrias, three fortresses known as the "fetters of Greece" because whoever held them could control the country. The legions did not fully leave until 194 BC. The Aetolian League, a federation of central Greek states that had fought on Rome's side, felt cheated of cities it wanted and began claiming that Rome meant to become Greece's new master. Meanwhile, Rome used the slogan of Greek freedom to justify a war against Sparta in 195 BC.
+The freedom had limits. Rome kept troops in Corinth, Chalcis and Demetrias, three fortresses known as the "fetters of Greece" because whoever held them could control the country. The legions did not fully leave until 194 BC. The Aetolian League, a federation of central Greek states that had fought on Rome's side, felt cheated of cities it wanted and began claiming that Rome meant to become Greece's new master. Based in Aetolia, the mountain country north of the Gulf of Corinth, with its meeting place at Thermon and towns such as Naupactus and Calydon, the League also controlled the sanctuary of Delphi and was one of the two great powers of Greece; it had been Rome's first ally there, and its cavalry had helped win at Cynoscephalae. Meanwhile, Rome used the slogan of Greek freedom to justify a war against Sparta in 195 BC.
 
 ## A Cold War with Antiochus {#cold-war-with-antiochus}
 
