@@ -957,6 +957,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-ship]').forEach(mountShipCard)
   body.querySelectorAll('[data-carthage]').forEach(mountCarthageCard)
   body.querySelectorAll('[data-power]').forEach(mountPowerCard)
+  body.querySelectorAll('[data-legion]').forEach(mountLegionCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -1019,6 +1020,7 @@ const CHRONICLE_EXTRAS = {
   'five-good-emperors:dacian-wars': '<div class="pantheon allia" data-replay="dacia"></div>',
   'first-punic-war:rome-builds-a-fleet': '<div class="pantheon ship" data-ship></div>',
   'cicero-and-the-triumvirate:alliance-formed': '<div class="pantheon ship" data-who="late60s"></div>',
+  'caesar-in-gaul:legions-and-warriors': '<div class="pantheon ship" data-legion></div>',
   'law-and-government:constitution': '<div class="pantheon ship" data-power></div>',
   'carthage-and-corinth:the-ultimatum': '<div class="pantheon ship" data-carthage></div>',
   'first-punic-war:siege-of-akragas': '<div class="pantheon allia" data-replay="agrigentum"></div>',
@@ -2199,6 +2201,106 @@ function mountWhoCard(el) {
     }
     const txt = picked ? `${(L ? P[picked].bg : P[picked].en)[0]}: ${(L ? P[picked].bg : P[picked].en)[1]}` : (cur >= 0 ? `${cur + 1}/${N} · ${D.steps[cur][L]}` : t('Tap a name, or press play to see how the alliances formed.', 'Докоснете име или натиснете „Пусни“, за да видите как се оформили съюзите.'))
     if (stepEl.textContent !== txt) stepEl.textContent = txt
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+// how a legion was built: 8 tent-mates -> century of 80 -> cohort of 480 -> legion of ten cohorts; battle lines; the older maniples by comparison
+function mountLegionCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const steps = [
+    t('Eight soldiers shared a leather tent, a mule and a cooking pot: a tent-group (contubernium), the smallest unit.', 'Осем войници делели кожена палатка, муле и котел: група по палатка (contubernium) – най-малката част.'),
+    t('Ten tent-groups made a century (centuria) of 80 men, led by a centurion, a tough professional officer.', 'Десет групи по палатка образували центурия (centuria) от 80 души, водена от центурион – корав професионален офицер.'),
+    t('Six centuries made a cohort (cohors) of 480 men.', 'Шест центурии образували кохорта (cohors) от 480 души.'),
+    t('Ten cohorts made a legion: about 4,800 foot soldiers, plus scouts and engineers, some 5,000 men under a legate. Its sacred standard was the eagle (aquila). In Gaul, legions were often well below strength.', 'Десет кохорти образували легион: около 4 800 пехотинци, плюс разузнавачи и инженери – около 5 000 души под командването на легат. Свещеният му знак бил орелът (aquila). В Галия легионите често били доста под пълния си състав.'),
+    t('In battle the cohorts usually stood in three lines, four in front and three in each line behind, with gaps so that tired men could be replaced by fresh ones.', 'В битка кохортите обикновено стояли в три линии – четири отпред и по три във всяка линия отзад, с празнини, за да могат уморените да бъдат сменяни със свежи сили.'),
+    t('Before the cohort, the legion was built of maniples (manipuli) of about 120 men, sorted by wealth and age: the poorest skirmished in front, then young men, then men in their prime, and veterans at the back. The cohort put them all side by side.', 'Преди кохортата легионът се състоял от манипули (manipuli) от около 120 души, подредени по богатство и възраст: най-бедните се сражавали отпред като леки войници, следвали младите мъже, после мъжете в разцвета на силите си, а ветераните – най-отзад. Кохортата ги поставила всички един до друг.'),
+  ]
+  const N = steps.length
+  el.innerHTML = `<div class="pn-head"><b>${t('How a legion was built', 'Как бил устроен легионът')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A diagram of a Roman legion', 'Схема на римски легион')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 6.5, GROW = 1.4
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Build a legion', 'Построй легион') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const VW = 640, VH = 400, RED = '#b8322a', INK = '#2a211c', MUT = '#6a5a44'
+  const cap = (c, s, x, y, col = INK, size = 15) => { c.fillStyle = col; c.font = `800 ${size}px system-ui, sans-serif`; c.textAlign = 'center'; c.fillText(s, x, y) }
+  function soldier(c, x, y, s, col = '#8e2b22') {     // a tiny legionary: shield, helmet
+    c.fillStyle = '#e8c9a0'; c.beginPath(); c.arc(x, y - 22 * s, 6 * s, 0, Math.PI * 2); c.fill()
+    c.fillStyle = '#9a8a70'; c.beginPath(); c.arc(x, y - 24 * s, 6.5 * s, Math.PI, 0); c.fill()
+    c.fillStyle = col; c.beginPath(); c.roundRect(x - 9 * s, y - 15 * s, 18 * s, 26 * s, 4 * s); c.fill()
+    c.strokeStyle = '#d9b44a'; c.lineWidth = 2 * s; c.beginPath(); c.moveTo(x, y - 13 * s); c.lineTo(x, y + 9 * s); c.stroke()
+  }
+  // one century as an 8 x 10 block of dots; returns its size
+  function century(c, x, y, d, g, f = 1, col = '#8e2b22', centurion = true) {
+    const n = Math.round(80 * f)
+    for (let i = 0; i < n; i++) { const r = i % 8, k = Math.floor(i / 8); c.fillStyle = col; c.fillRect(x + r * d, y + k * d, g, g) }
+    if (centurion && f > .95) { c.fillStyle = '#d9b44a'; c.beginPath(); c.arc(x - d * 1.3, y + d * 4.5, g * .9, 0, Math.PI * 2); c.fill() }
+    return [8 * d, 10 * d]
+  }
+  function cohort(c, x, y, d, g, f = 1, col) {        // 6 centuries: 3 wide x 2 deep
+    const [cw, ch] = [8 * d, 10 * d], gap = d * 2
+    for (let i = 0; i < 6; i++) { const ff = Math.max(0, Math.min(1, f * 6 - i)); if (ff) century(c, x + (i % 3) * (cw + gap), y + Math.floor(i / 3) * (ch + gap), d, g, ff, col, d > 2) }
+    return [3 * cw + 2 * gap, 2 * ch + gap]
+  }
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? 3 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW)
+    c.fillStyle = '#fbf3e4'; c.fillRect(0, 0, VW, VH)
+    if (step === 0) {
+      c.fillStyle = '#d8c3a0'; c.beginPath(); c.moveTo(150, 250); c.lineTo(320, 90); c.lineTo(490, 250); c.closePath(); c.fill()
+      for (let i = 0; i < 8; i++) if (f * 8 > i) soldier(c, 110 + i * 60, 330, 1.25)
+      cap(c, '8', 320, 200, '#fff', 40); cap(c, 'contubernium', 320, 385, RED, 18)
+    } else if (step === 1) {
+      const d = 18; century(c, 250, 50, d, 13, f)
+      cap(c, t('centurion', 'центурион'), 175, 145, '#a8862a', 14)
+      c.strokeStyle = '#a8862a'; c.lineWidth = 2; c.beginPath(); c.moveTo(402, 56); c.lineTo(440, 56); c.stroke(); c.fillStyle = '#a8862a'; c.font = '700 13px system-ui, sans-serif'; c.textAlign = 'left'; c.fillText(t('1 row = 1 tent-group of 8', '1 ред = 1 палатка от 8'), 446, 60)
+      cap(c, '80 = 10 × 8', 320, 385, RED, 20)
+    } else if (step === 2) {
+      const d = 7.5, x = (VW - (3 * 8 * d + 4 * d)) / 2; cohort(c, x, 40, d, 5.6, f)
+      cap(c, '480 = 6 × 80', 320, 385, RED, 20)
+    } else if (step === 3) {
+      const d = 2.6, g = 2.1, [cw, ch] = [3 * 8 * d + 4 * d, 2 * 10 * d + 2 * d]
+      const lx = (VW - (5 * cw + 4 * 24)) / 2; for (let i = 0; i < 10; i++) { const ff = Math.max(0, Math.min(1, f * 10 - i)); if (ff) cohort(c, lx + (i % 5) * (cw + 24), 40 + Math.floor(i / 5) * (ch + 40), d, g, ff) }
+      c.fillStyle = '#d9b44a'; c.beginPath(); c.moveTo(320, 300); c.lineTo(305, 330); c.lineTo(335, 330); c.closePath(); c.fill()
+      cap(c, 'aquila', 320, 350, '#a8862a', 14); cap(c, t('10 cohorts ≈ 4,800 foot soldiers · a legion ≈ 5,000 men', '10 кохорти ≈ 4 800 пехотинци · легион ≈ 5 000 души'), 320, 385, RED, 17)
+    } else if (step === 4) {
+      const d = 2.4, g = 2, [cw, ch] = [3 * 8 * d + 4 * d, 2 * 10 * d + 2 * d], gap = cw * .55
+      const lines = [4, 3, 3], y0 = 50
+      let n = 0
+      lines.forEach((m, L) => {
+        const tot = m * cw + (m - 1) * gap, x0 = (VW - tot) / 2
+        for (let i = 0; i < m; i++, n++) { const ff = Math.max(0, Math.min(1, f * 10 - n)); if (ff) cohort(c, x0 + i * (cw + gap), y0 + L * (ch + 34), d, g, ff) }
+      })
+      cap(c, t('enemy', 'враг'), 320, 30, MUT, 14)
+      cap(c, '4 – 3 – 3', 320, 385, RED, 22)
+    } else {
+      const COLS = ['#9fb4c9', '#c98a3a', '#8e2b22', '#5a4a3a'], NAMES = [t('poorest: skirmishers', 'най-бедните: леки войници'), t('young men', 'младите'), t('men in their prime', 'в разцвета'), t('veterans', 'ветерани')]
+      cap(c, t('Before: maniples', 'Преди: манипули'), 160, 28, INK, 16); cap(c, t('Now: cohorts', 'Сега: кохорти'), 480, 28, INK, 16)
+      // maniples: four bands by class
+      for (let L = 0; L < 4; L++) { const y = 50 + L * 62; c.fillStyle = COLS[L]
+        if (L === 0) { for (let i = 0; i < 46; i++) { const rx = ((i * 97) % 251) / 251, ry = ((i * 61) % 113) / 113; c.beginPath(); c.arc(32 + rx * 255, y + 3 + ry * 26, 2.6, 0, Math.PI * 2); c.fill() } }
+        else for (let m = 0; m < 5; m++) c.fillRect(30 + m * 54 + (L === 2 ? 27 : 0), y, 40, 30)
+        c.fillStyle = MUT; c.font = '700 12px system-ui, sans-serif'; c.textAlign = 'left'; c.fillText(NAMES[L], 30, y + 46) }
+      // cohort: everyone mixed in one block
+      if (f > .2) { const d = 7.2, x = 390, y = 60, a = Math.min(1, (f - .2) / .8)
+        for (let i = 0; i < 480 * a; i++) { const r = i % 24, kk = Math.floor(i / 24); c.fillStyle = COLS[(i * 7 + kk * 3) % 4]; c.fillRect(x + r * d * .78, y + kk * d * .95, 4.6, 4.6) } }
+      c.strokeStyle = '#d8c3a0'; c.lineWidth = 2; c.beginPath(); c.moveTo(320, 45); c.lineTo(320, 330); c.stroke()
+      cap(c, t('sorted by wealth and age', 'по богатство и възраст'), 160, 385, RED, 15); cap(c, t('mixed side by side', 'смесени един до друг'), 480, 385, RED, 15)
+    }
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur]}` : t('A legion, from the tent-group to the full army. Press play to build it step by step.', 'Легионът – от групата по палатка до цялата армия. Натиснете „Пусни“, за да го построите стъпка по стъпка.')
     requestAnimationFrame(draw)
   }
   requestAnimationFrame(draw)
