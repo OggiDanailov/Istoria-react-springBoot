@@ -12,7 +12,7 @@ Cicero, Rome's greatest orator and an ex-consul who loathed Antony, saw a chance
 
 In April 43 BC Antony was beaten in two battles, at Forum Gallorum and outside Mutina, and the Senate declared him a public enemy. But Pansa was mortally wounded in the first battle and Hirtius killed in the second, and rumours soon spread, reported by the biographer Suetonius, that Octavian had arranged their deaths. Antony escaped over the Alps. With both consuls dead, Octavian commanded the only victorious army in Italy.
 
-The Senate now tried to drop him. Cicero was said to have joked that the young man should be "praised, honoured and removed", a pun in Latin, since the same word could mean "raised up" or "done away with". Octavian heard of it. He demanded the consulship, and when the Senate refused, he marched on Rome with eight legions.
+The Senate now tried to drop him. Cicero was said to have joked that the young man should be "praised, honoured and removed": in Latin *laudandum adulescentem, ornandum, tollendum*. The pun lies in the last word, from *tollere*, which can mean both "to raise up" and "to do away with". We know of the joke from a letter Decimus Brutus wrote to Cicero, warning him that Octavian had heard of it. He demanded the consulship, and when the Senate refused, he marched on Rome with eight legions.
 
 ## Three Men Take Over the Republic {#forming-the-triumvirate}
 
