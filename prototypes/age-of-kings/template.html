@@ -1019,6 +1019,7 @@ const CHRONICLE_EXTRAS = {
   'four-emperors-and-flavians:siege-of-jerusalem': '<div class="pantheon allia" data-replay="jerusalem"></div>',
   'five-good-emperors:dacian-wars': '<div class="pantheon allia" data-replay="dacia"></div>',
   'first-punic-war:rome-builds-a-fleet': '<div class="pantheon ship" data-ship></div>',
+  'caesars-civil-war:road-to-war': '<div class="pantheon ship" data-who="road49"></div>',
   'cicero-and-the-triumvirate:alliance-formed': '<div class="pantheon ship" data-who="late60s"></div>',
   'caesar-in-gaul:legions-and-warriors': '<div class="pantheon ship" data-legion></div>',
   'law-and-government:constitution': '<div class="pantheon ship" data-power></div>',
@@ -2141,6 +2142,43 @@ const WHO_SETS = {
       ['In 57 BC Pompey had Cicero brought back. Tap any name to see who he or she was.', 'През 57 г. пр.н.е. Помпей върнал Цицерон. Докоснете име, за да видите кой е бил.'],
     ],
   },
+  road49: {
+    title: ['The road to civil war, 54–49 BC', 'Пътят към гражданската война, 54–49 г. пр.н.е.'],
+    people: {
+      pompey: { x: .5, y: .18, camp: 'tri', en: ['Pompey', '106–48 BC · Rome\'s greatest general; sole consul in 52 BC'], bg: ['Помпей', '106–48 г. пр.н.е. · най-великият пълководец на Рим; едноличен консул през 52 г.'] },
+      caesar: { x: .86, y: .4, camp: 'tri', en: ['Caesar', '100–44 BC · conqueror of Gaul, governor with ten legions'], bg: ['Цезар', '100–44 г. пр.н.е. · завоевател на Галия, управител с десет легиона'] },
+      crassus: { x: .14, y: .18, camp: 'tri', gone: 1, en: ['Crassus', 'killed at Carrhae in 53 BC'], bg: ['Крас', 'убит при Каре през 53 г. пр.н.е.'] },
+      julia: { x: .84, y: .1, camp: 'tri', gone: 1, en: ['Julia', 'Caesar\'s daughter, Pompey\'s wife; died in 54 BC'], bg: ['Юлия', 'дъщеря на Цезар, съпруга на Помпей; поч. 54 г. пр.н.е.'] },
+      clodius: { x: .7, y: .68, camp: 'pop', gone: 4, en: ['Clodius', 'popularis gang leader, Caesar\'s ally; killed in 52 BC'], bg: ['Клодий', 'водач на банди на популярите, съюзник на Цезар; убит през 52 г.'] },
+      milo: { x: .26, y: .76, camp: 'sen', en: ['Milo', 'gang leader backed by the optimates and Cicero; exiled in 52 BC'], bg: ['Милон', 'водач на банди, подкрепян от оптиматите и Цицерон; изгонен през 52 г.'] },
+      cicero: { x: .4, y: .55, camp: 'mid', en: ['Cicero', 'orator; defended Milo, tried to make peace in 49 BC'], bg: ['Цицерон', 'оратор; защитавал Милон, опитвал да помири страните през 49 г.'] },
+      cato: { x: .14, y: .5, camp: 'sen', en: ['Cato', 'leader of the optimates, Caesar\'s bitterest enemy'], bg: ['Катон', 'водач на оптиматите, най-заклетият враг на Цезар'] },
+      scipio: { x: .07, y: .86, camp: 'sen', en: ['Scipio', 'Metellus Scipio, an optimate; father of Pompey\'s new wife Cornelia (52 BC)'], bg: ['Сципион', 'Метел Сципион, оптимат; баща на новата съпруга на Помпей Корнелия (52 г.)'] },
+      curio: { x: .93, y: .66, camp: 'pop', en: ['Curio', 'tribune of 50 BC; his debts paid by Caesar'], bg: ['Курион', 'трибун през 50 г.; дълговете му платени от Цезар'] },
+      marcellus: { x: .6, y: .95, camp: 'sen', en: ['Marcellus', 'consul of 50 BC; handed Pompey a sword'], bg: ['Марцел', 'консул през 50 г.; подал меч на Помпей'] },
+      antony: { x: .86, y: .93, camp: 'pop', en: ['Antony', 'tribune of 49 BC; fled to Caesar disguised as a slave'], bg: ['Антоний', 'трибун през 49 г.; избягал при Цезар, преоблечен като роб'] },
+    },
+    links: [
+      ['caesar', 'pompey', 'ally', 0, 5], ['julia', 'pompey', 'kin', 0, 1], ['julia', 'caesar', 'kin', 0, 1], ['crassus', 'caesar', 'ally', 0, 2], ['crassus', 'pompey', 'ally', 0, 2],
+      ['clodius', 'caesar', 'ally', 3, 4], ['milo', 'cicero', 'ally', 3], ['clodius', 'milo', 'foe', 3, 4], ['clodius', 'cicero', 'foe', 3, 4],
+      ['pompey', 'cato', 'ally', 5], ['pompey', 'scipio', 'kin', 5], ['caesar', 'pompey', 'foe', 5], ['cato', 'caesar', 'foe', 5], ['scipio', 'cato', 'ally', 5],
+      ['curio', 'caesar', 'ally', 6],
+      ['marcellus', 'pompey', 'ally', 7], ['marcellus', 'caesar', 'foe', 7],
+      ['antony', 'caesar', 'ally', 8], ['cicero', 'pompey', 'ally', 8],
+    ],
+    show: [['pompey', 'caesar', 'crassus', 'julia'], [], [], ['clodius', 'milo', 'cicero'], [], ['cato', 'scipio'], ['curio'], ['marcellus'], ['antony']],
+    steps: [
+      ['In 54 BC the alliance still held: Pompey was married to Caesar\'s daughter Julia, and Crassus was the third partner.', 'През 54 г. пр.н.е. съюзът още държал: Помпей бил женен за дъщерята на Цезар Юлия, а Крас бил третият партньор.'],
+      ['In 54 BC Julia died in childbirth, and the family tie between Pompey and Caesar died with her.', 'През 54 г. пр.н.е. Юлия умряла при раждане и с нея умряла семейната връзка между Помпей и Цезар.'],
+      ['In 53 BC Crassus was killed at Carrhae. Only two great men were left.', 'През 53 г. пр.н.е. Крас бил убит при Каре. Останали само двама велики мъже.'],
+      ['In Rome, with no police, rival gangs ruled the streets: Clodius for the populares, an ally of Caesar; Milo for the optimates, backed by Cicero.', 'В Рим, без полиция, улиците били владени от съперничещи си банди: тези на Клодий – за популярите, съюзник на Цезар; тези на Милон – за оптиматите, подкрепян от Цицерон.'],
+      ['In January 52 BC Milo\'s men killed Clodius, and his supporters burned the Senate house as his funeral pyre.', 'През януари 52 г. пр.н.е. хората на Милон убили Клодий, а привържениците му изгорили сградата на Сената като негова погребална клада.'],
+      ['The Senate made Pompey sole consul. He married Cornelia, daughter of the optimate Metellus Scipio, and joined Cato\'s side: Caesar\'s ally became his rival.', 'Сенатът направил Помпей едноличен консул. Той се оженил за Корнелия, дъщеря на оптимата Метел Сципион, и минал на страната на Катон: съюзникът на Цезар станал негов съперник.'],
+      ['In December 50 BC Caesar\'s tribune Curio, whose debts Caesar had paid, won a vote of 370 to 22 for both men to disarm together.', 'През декември 50 г. пр.н.е. трибунът на Цезар Курион, чиито дългове Цезар бил платил, спечелил гласуване 370 срещу 22 двамата да се разоръжат едновременно.'],
+      ['The consul Marcellus ignored the vote and handed Pompey a sword to defend the Republic.', 'Консулът Марцел пренебрегнал гласуването и подал на Помпей меч, за да защити Републиката.'],
+      ['In January 49 BC the tribune Antony fled to Caesar, and Caesar crossed the Rubicon. Cicero, after trying to make peace, joined Pompey. Tap any name to see who he or she was.', 'През януари 49 г. пр.н.е. трибунът Антоний избягал при Цезар и Цезар прекосил Рубикон. Цицерон, след като опитал да помири страните, се присъединил към Помпей. Докоснете име, за да видите кой е бил.'],
+    ],
+  },
 }
 function mountWhoCard(el) {
   const t = (en, bg) => LANG === 'bg' ? bg : en
@@ -2181,22 +2219,25 @@ function mountWhoCard(el) {
     if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
     const step = cur < 0 ? N - 1 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW)
     c.fillStyle = '#fbf3e4'; c.fillRect(0, 0, VW, VH)
-    for (const [a, b, kind, st] of D.links) {
+    for (const [a, b, kind, st, until] of D.links) {
       if (st > step) continue
-      const g = st === step ? f : 1, [x1, y1] = pos(a), [x2, y2] = pos(b)
+      const ending = until != null && step >= until; if (ending && step > until) continue   // a tie broken at step `until` fades away during that step
+      const g = ending ? 1 - f : st === step ? f : 1, [x1, y1] = pos(a), [x2, y2] = pos(b)
       const hi = picked && (a === picked || b === picked), dim = picked && !hi
-      c.globalAlpha = dim ? .15 : 1; c.strokeStyle = LINK[kind]; c.lineWidth = hi ? 6 : 4; c.setLineDash(kind === 'foe' ? [10, 7] : kind === 'kin' ? [3, 5] : [])
-      c.beginPath(); c.moveTo(x1, y1); c.lineTo(x1 + (x2 - x1) * g, y1 + (y2 - y1) * g); c.stroke(); c.setLineDash([]); c.globalAlpha = 1
+      c.globalAlpha = (dim ? .15 : 1) * Math.max(0, g); c.strokeStyle = LINK[kind]; c.lineWidth = hi ? 6 : 4; c.setLineDash(kind === 'foe' ? [10, 7] : kind === 'kin' ? [3, 5] : [])
+      const gl = ending ? 1 : g; c.beginPath(); c.moveTo(x1, y1); c.lineTo(x1 + (x2 - x1) * gl, y1 + (y2 - y1) * gl); c.stroke(); c.setLineDash([]); c.globalAlpha = 1
     }
     for (const key in P) {
       if (shownAt[key] > step) continue
       const g = shownAt[key] === step ? f : 1, [x, y] = pos(key), p = P[key], nm = (L ? p.bg : p.en)[0]
-      const dim = picked && picked !== key && !D.links.some(([a, b, , st]) => st <= step && ((a === picked && b === key) || (b === picked && a === key)))
-      c.globalAlpha = (dim ? .3 : 1) * g
+      const dim = picked && picked !== key && !D.links.some(([a, b, , st, until]) => st <= step && !(until != null && step >= until) && ((a === picked && b === key) || (b === picked && a === key)))
+      const gone = p.gone != null && step >= p.gone, fade = gone ? (step === p.gone ? 1 - .65 * f : .35) : 1
+      c.globalAlpha = (dim ? .3 : 1) * g * fade
       c.fillStyle = '#fff8ec'; c.strokeStyle = COL[p.camp]; c.lineWidth = picked === key ? 7 : 5
       c.beginPath(); c.arc(x, y, R * (.6 + .4 * g), 0, Math.PI * 2); c.fill(); c.stroke()
       c.fillStyle = '#2a211c'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '800 17px system-ui, sans-serif'
       c.fillText(nm, x, y, R * 2.6)
+      if (gone) { c.fillStyle = '#6a5a44'; c.font = '800 15px system-ui, sans-serif'; c.fillText('†', x + R * .78, y - R * .78) }
       c.globalAlpha = 1
     }
     const txt = picked ? `${(L ? P[picked].bg : P[picked].en)[0]}: ${(L ? P[picked].bg : P[picked].en)[1]}` : (cur >= 0 ? `${cur + 1}/${N} · ${D.steps[cur][L]}` : t('Tap a name, or press play to see how the alliances formed.', 'Докоснете име или натиснете „Пусни“, за да видите как се оформили съюзите.'))
