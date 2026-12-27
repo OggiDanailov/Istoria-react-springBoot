@@ -4,11 +4,17 @@
 
 For almost ten years Julius Caesar had been conquering Gaul, the vast land roughly matching modern France. By late 50 BC he was rich, famous and backed by devoted legions. The question gripping Rome was what would happen when his command ended.
 
-Caesar had once been allied with Pompey, Rome's most celebrated general, but their partnership had frayed. As gang violence engulfed Rome, the Senate (*senatus*), the council of Rome's leading men, drew close to Pompey. Caesar wanted a second term as consul, Rome's highest office, before giving up his army. Pompey and the hardliners demanded he disarm first.
+Caesar had once been allied with Pompey, Rome's most celebrated general, but their partnership had frayed. Julia, Caesar's daughter and Pompey's wife, had died in 54 BC, and Crassus, the third partner, in 53.
+
+Meanwhile Rome itself slid into chaos. The city had no police force, and since the days of Clodius politicians had hired gangs of poor citizens, freed slaves and gladiators to control the streets and the voting. Clodius's gangs, who fought for the *populares*, clashed again and again with those of Titus Annius Milo, a politician backed by Cicero and the optimates. Riots blocked the elections so often that the year 53 BC began without any consuls. In January 52 BC Milo's men killed Clodius in a brawl on the Appian Way. His furious supporters carried the body into the Senate house (*curia*) and burned it there as a funeral pyre, and the building burned down with it.
+
+In desperation the Senate (*senatus*), the council of Rome's leading men, turned to Pompey, the one man with soldiers near the city, and made him sole consul for 52 BC, without a colleague, something never seen before. Even Cato supported it as the lesser evil. Pompey restored order with his troops, and Milo was tried and exiled, despite a defence speech by Cicero. Pompey also married Cornelia, the daughter of a leading optimate, Metellus Scipio. From then on he stood with the Senate's hard-liners, and Caesar, still in Gaul, stood alone.
+
+The quarrel came down to one question: who would give way first? A law of 52 BC allowed Caesar to stand for a second consulship without coming to Rome, so that he could step straight from his army into high office. Pompey and the hard-liners now demanded that he give up his army first and stand as a private citizen.
 
 On 1 December 50 BC the Senate voted 370 to 22 that both men should lay down their commands, but Pompey and a consul rejected the vote. In January 49 BC the Senate passed its emergency final decree (*senatus consultum ultimum*). Pro-Caesar tribunes (*tribuni plebis*), officials elected to protect ordinary citizens, fled to his camp.
 
-Caesar said he was defending his personal honour (*dignitas*). Some modern historians doubt ancient claims that he feared prosecution. Pride on both sides seems to have tipped Rome into war.
+Caesar said he was defending his personal honour (*dignitas*). The biographer Suetonius adds that Cato had sworn to prosecute him the moment he gave up his army, and that fear of a trial drove him to war. Modern historians such as the American Erich Gruen and Robert Morstein-Marx doubt this: there is no sign that anyone was seriously preparing a trial in 50–49 BC. For Gruen, pride on both sides tipped Rome into war: Caesar would not bow to Pompey and the hard-liners, and they would not let him return to Rome on his own terms.
 
 ## Crossing the Rubicon {#crossing-the-rubicon}
 
