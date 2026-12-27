@@ -6,11 +6,17 @@ On 15 March 44 BC, Julius Caesar, the dictator who had made himself master of Ro
 
 The man best placed to profit was Mark Antony, Caesar's most important general and one of the two consuls (*consules*), the elected heads of state, that year. In June, amid intimidation, he pushed through a law giving himself the provinces of Gaul, roughly modern France and northern Italy. From there he could menace Rome itself.
 
-He had a young rival. Octavian, Caesar's great-nephew and adopted heir, lured Caesar's veterans away from Antony and raised a private army. Cicero, Rome's greatest orator and an ex-consul who loathed Antony, persuaded the Senate (*senatus*) to back the young man. On 21 April 43 BC the Senate's forces beat Antony at Mutina, a town in northern Italy, and declared him a public enemy. But both consuls died in the fighting, and Octavian marched on Rome to claim power for himself.
+He had a young rival. Gaius Octavius, the 18-year-old grandson of Caesar's sister, learned that Caesar's will had adopted him as his son and heir. He took the name Gaius Julius Caesar; historians call him Octavian. Antony sneered that he was "a boy who owes everything to a name", but the name was worth a great deal: Octavian lured Caesar's veterans away from Antony with promises of money and raised a private army.
+
+Cicero, Rome's greatest orator and an ex-consul who loathed Antony, saw a chance to restore the Senate's power. In fourteen fiery speeches he called the *Philippics*, after the speeches of the Athenian orator Demosthenes against Philip of Macedon, he attacked Antony and persuaded the Senate (*senatus*) to back the young man. When Antony besieged Decimus Brutus, one of Caesar's assassins, in Mutina, today's Modena in northern Italy, the Senate sent both consuls of 43 BC, Aulus Hirtius and Gaius Vibius Pansa, with Octavian beside them. Both were former officers of Caesar; Hirtius had even written the last book of Caesar's *Gallic War*.
+
+In April 43 BC Antony was beaten in two battles, at Forum Gallorum and outside Mutina, and the Senate declared him a public enemy. But Pansa was mortally wounded in the first battle and Hirtius killed in the second, and rumours soon spread, reported by the biographer Suetonius, that Octavian had arranged their deaths. Antony escaped over the Alps. With both consuls dead, Octavian commanded the only victorious army in Italy.
+
+The Senate now tried to drop him. Cicero was said to have joked that the young man should be "praised, honoured and removed", a pun in Latin, since the same word could mean "raised up" or "done away with". Octavian heard of it. He demanded the consulship, and when the Senate refused, he marched on Rome with eight legions.
 
 ## Three Men Take Over the Republic {#forming-the-triumvirate}
 
-Octavian reached Rome on 19 August 43 BC and had himself elected consul. He confirmed his adoption as Caesar's son, set up courts to condemn the assassins in their absence, and quietly cancelled Antony's status as a public enemy.
+Octavian reached Rome on 19 August 43 BC and, aged nineteen, had himself elected consul, the youngest in Rome's history. He confirmed his adoption as Caesar's son, set up courts to condemn the assassins in their absence, and quietly cancelled Antony's status as a public enemy.
 
 Then, rather than fight Antony, he made a deal with him. Urged on by their soldiers, the two met in northern Italy under the protection of Lepidus, a Caesarian general commanding in the west. The three men named themselves the board of three for restoring the republic (*triumviri rei publicae constituendae*). A friendly tribune passed a law, the *lex Titia*, on 27 November 43 BC, giving them this power for five years.
 
