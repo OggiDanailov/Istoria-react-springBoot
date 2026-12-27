@@ -24,7 +24,7 @@ The Helvetii, a group of related tribes on the Swiss plateau, were being squeeze
 
 Julius Caesar, the Roman governor, refused them passage through his province, so they turned north, away from Roman land. He followed and attacked them anyway. He slaughtered those still crossing the river Saône, then met the main force near Bibracte, chief town of the Aedui, a Gallic tribe allied to Rome. When the Romans were surrounded, Caesar had his rear line turn about and fight on two fronts, and he won. His men then killed fighters, women and children in the enemy camps.
 
-Next Caesar turned on the king of the Suebi, a Germanic people from across the Rhine. Only the year before, the Senate (*senatus*) had named this king a friend of Rome. Gallic allies complained of the king's conquests. Caesar beat him, helped by a cavalry charge led by the son of Crassus, and drove him back over the Rhine.
+Next Caesar turned on Ariovistus, king of the Suebi, a Germanic people from across the Rhine. Only the year before, the Senate (*senatus*) had named this king a friend of Rome. Gallic allies complained of the king's conquests. Caesar beat him, helped by a cavalry charge led by the son of Crassus, and drove him back over the Rhine.
 
 ## 57-56 BC: The Belgae, the Nervii and the Veneti {#belgae-nervii-veneti}
 
@@ -76,13 +76,24 @@ The war made Caesar rich and famous. The Senate decreed 20 days of thanksgiving 
 
 Vercingetorix, the Gallic war leader, was held captive for about six years. In 46 BC he was paraded in Caesar's triumph and then strangled in the Tullianum, Rome's prison. Since the 19th century he has been celebrated as a French national hero.
 
+## What the Conquest of Gaul Changed {#what-changed}
+
+In eight years Caesar had added to Rome a land larger than today's France, and the consequences reached far beyond Gaul:
+
+- **A terrible human cost.** Plutarch, writing about 150 years later, says Caesar captured 800 towns, subdued 300 peoples, fought three million men, killed a million and enslaved another million. The figures are surely exaggerated, but historians agree that Gaul lost a large part of its population to war, famine and the slave markets.
+- **A general richer and stronger than the state.** Caesar came out of Gaul with a fortune large enough to pay off his debts, bribe politicians and fund public buildings in Rome. The historian Suetonius says Caesar had so much Gallic gold that he sold it across Italy and the provinces at 3,000 sesterces a pound, well below its usual price. Above all he now had battle-hardened legions that had served him for nine years and trusted him more than the Senate.
+- **The balance of power broken.** With Crassus dead, Caesar's new glory and wealth made him Pompey's equal, or more. The optimates and Pompey drew together against him, and in January 49 BC the rivalry turned into civil war, told in the next chapter.
+- **The making of Roman Gaul.** Over the next centuries Gaul was covered with Roman roads, towns and villas; Lugdunum, today's Lyon, founded in 43 BC, became its capital. Gauls learned Latin, which slowly turned into French, and in AD 48 the emperor Claudius admitted Gallic nobles to the Roman Senate. Gaul became one of the richest and most Roman parts of the empire.
+- **A frontier on the Rhine.** Caesar's war fixed Rome's northern border on the Rhine, with Germanic peoples on the other side. That line would shape the map of Europe for centuries, and his two crossings into Britain opened the way for the Roman conquest of the island a hundred years later.
+- **How Europe imagined the Gauls.** Because only Caesar's version survives, he shaped how later centuries saw the Gauls: brave, divided and quarrelsome. The French later turned this into a source of national pride, from the statues of Vercingetorix to the comic-book hero Asterix, created in 1959, whose little Gallic village still holds out against Caesar.
+
 ## Caesar's Own Story: Can We Trust It? {#caesars-account}
 
 Almost everything known about the war comes from Julius Caesar himself. His Commentaries on the Gallic War (*Commentarii de Bello Gallico*) reached Rome in instalments and kept his exploits before the public. The Gauls wrote no histories, so their side of the story is lost. The book's plain, clear Latin still makes it a classic school text.
 
-Until the 20th century scholars largely trusted it. Since the Second World War they have grown sceptical. Caesar claims over a million Gauls killed and almost no Roman dead. He says a census written in Greek, found in the camp of the Helvetii, counted 368,000 people. Modern estimates for the Helvetii and their allies run from 20,000 to 50,000. One historian calls Caesar one of history's earliest "spin doctors".
+Until the 20th century scholars largely trusted it. Since the Second World War they have grown sceptical. Caesar claims over a million Gauls killed and almost no Roman dead. He says a census written in Greek, found in the camp of the Helvetii, counted 368,000 people. Modern estimates for the Helvetii and their allies run from 20,000 to 50,000. The American historian David Henige, in 1998, called Caesar one of history's earliest "spin doctors".
 
-Caesar presented the war as defence against barbarians. Historians agree it served mainly his career and his debts, though Gallic and Germanic raids on Roman land were real. Some call his massacre near the Rhine genocide. Others argue that by ancient standards he was not unusually brutal, and that his account holds more truth than critics allow.
+Caesar presented the war as defence against barbarians. Historians agree it served mainly his career and his debts, though Gallic and Germanic raids on Roman land were real. Even in his own day his methods shocked some Romans: when Caesar attacked two Germanic peoples near the Rhine during a truce in 55 BC and slaughtered them, Cato proposed that he be handed over to the Germans, and modern historians such as the Dutch historian Jona Lendering call the massacre genocide. Caesar's contemporary, the historian Gaius Asinius Pollio, already thought the Commentaries careless and sometimes untrue, though he partly blamed the reports of Caesar's officers.
 
 ---
 Based on Wikipedia:

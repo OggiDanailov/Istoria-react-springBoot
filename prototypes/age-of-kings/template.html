@@ -2768,7 +2768,7 @@ function mountSummary(el) {
   const viewFor = z => { const w = vb.width / z.scale, h = vb.height / z.scale, [cx, cy] = z.at ? P(...z.at) : [vb.width / 2, vb.height / 2]; return [Math.max(0, Math.min(vb.width - w, cx - w / 2)), Math.max(0, Math.min(vb.height - h, cy - h / 2)), w, h] }
   function runAnim(items, zoom) {
     cancelAnimationFrame(frame); if (!layer) return; layer.innerHTML = ''
-    texts ??= [...svg.querySelectorAll('text, tspan')].map(tx => [tx, parseFloat(getComputedStyle(tx).fontSize) || 8])
+    texts ??= [...svg.querySelectorAll('text')].map(tx => [tx, +(tx.dataset.ax ?? tx.getAttribute('x') ?? 0), +(tx.dataset.ay ?? tx.getAttribute('y') ?? 0)])   // each label scales around its own dot (or itself), so it stays beside its marker when the map zooms
     marks ??= [...svg.querySelectorAll('circle.town, circle.rome, path.battle, ellipse.lake, path.route-head')].map(m => { const b = m.getBBox(); return [m, b.x + b.width / 2, b.y + b.height / 2] })
     const keys = (zoom ?? [{ t: 0, scale: 1 }]).map(z => ({ t: z.t ?? 0, v: viewFor(z) })), from = view.slice()
     const zoomAt = t => {   // the view at time t: glide (1.2 s) from the previous view to each keyframe in turn
@@ -2776,7 +2776,7 @@ function mountSummary(el) {
       for (const k of keys) { if (t < k.t) break; const f = Math.min(1, (t - k.t) / 1.2), e = f * f * (3 - 2 * f); v = v.map((a, j) => a + (k.v[j] - a) * e) }
       return v
     }
-    if (!items?.length && !zoom) { view = [0, 0, vb.width, vb.height]; svg.setAttribute('viewBox', view.join(' ')); for (const [tx] of texts) tx.style.fontSize = ''; for (const [m] of marks) m.removeAttribute('transform'); lastZ = 1; return }
+    if (!items?.length && !zoom) { view = [0, 0, vb.width, vb.height]; svg.setAttribute('viewBox', view.join(' ')); for (const [tx] of texts) tx.removeAttribute('transform'); for (const [m] of marks) m.removeAttribute('transform'); lastZ = 1; return }
     items ??= []
     const rnd = (k => () => (k = (k * 16807) % 2147483647) / 2147483647)(7), els = []
     for (const a of items) {
@@ -2791,7 +2791,7 @@ function mountSummary(el) {
       if (!el.isConnected) return   // the chronicle was closed
       const t = (now - t0) / 1000
       view = zoomAt(t); svg.setAttribute('viewBox', view.map(v => v.toFixed(2)).join(' '))
-      const z = vb.width / view[2]; if (Math.abs(z - lastZ) > 0.01) { lastZ = z; for (const [tx, fs] of texts) tx.style.fontSize = (fs / z).toFixed(2) + 'px'; for (const [m, cx, cy] of marks) m.setAttribute('transform', `translate(${cx} ${cy}) scale(${(1 / z).toFixed(3)}) translate(${-cx} ${-cy})`) }   // names and markers keep their size on screen
+      const z = vb.width / view[2]; if (Math.abs(z - lastZ) > 0.01) { lastZ = z; for (const [tx, ax, ay] of texts) tx.setAttribute('transform', `translate(${ax} ${ay}) scale(${(1 / z).toFixed(3)}) translate(${-ax} ${-ay})`); for (const [m, cx, cy] of marks) m.setAttribute('transform', `translate(${cx} ${cy}) scale(${(1 / z).toFixed(3)}) translate(${-cx} ${-cy})`) }   // names and markers keep their size on screen
       for (const e of els) {
         const a = e.a, f = Math.max(0, Math.min(1, (t - (a.t0 ?? 0) - (e.lag ?? 0)) / ((a.t1 ?? 4) - (a.t0 ?? 0))))
         if (a.type === 'wall') { e.c.setAttribute('stroke-dashoffset', e.len * (1 - Math.max(0, Math.min(1, (t - (a.t0 ?? 0)) / ((a.t1 ?? 4) - (a.t0 ?? 0)))))); continue }
@@ -3014,7 +3014,7 @@ function chronicleMap(m) {
     if (room < w * 0.75) { const other = r ? x - gap - 2 : W - 2 - x - gap; if (other > room) { r = !r; room = other } }   // flip only if squeezing is not enough
     const squeeze = room < w ? ` textLength="${Math.max(10, room).toFixed(0)}" lengthAdjust="spacingAndGlyphs"` : ''
     const tx = (x + (r ? gap : -gap)).toFixed(1), ty = y + 3.2 + (p.dy ?? 0)
-    return `<text x="${tx}" y="${ty.toFixed(1)}" text-anchor="${r ? 'start' : 'end'}"><tspan${squeeze}>${esc(p.name)}</tspan>${p.note ? ` <tspan class="note">(${esc(p.note)})</tspan>` : ''}${p.latin ? `<tspan class="la" x="${tx}" dy="9.5">${esc(p.latin)}</tspan>` : ''}</text>`
+    return `<text x="${tx}" y="${ty.toFixed(1)}" data-ax="${x.toFixed(1)}" data-ay="${y.toFixed(1)}" text-anchor="${r ? 'start' : 'end'}"><tspan${squeeze}>${esc(p.name)}</tspan>${p.note ? ` <tspan class="note">(${esc(p.note)})</tspan>` : ''}${p.latin ? `<tspan class="la" x="${tx}" dy="9.5">${esc(p.latin)}</tspan>` : ''}</text>`
   }
   let art = ''
   // a battle plan: unit blocks and arrows in a 300-wide grid (Rome red, the enemy blue)
