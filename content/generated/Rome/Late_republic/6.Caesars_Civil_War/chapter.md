@@ -32,7 +32,7 @@ With Pompey gone east, Julius Caesar turned west in spring 49 BC. First he stopp
 
 Caesar left the episode out of his own account of the war. Some scholars see it as proof that his claim to be defending tribunes' rights was hollow.
 
-Leaving Mark Antony, his trusted lieutenant, in charge of Italy, Caesar marched to Spain. That summer he defeated Pompey's commanders at Ilerda, in north-east Spain, and the peninsula soon fell to him.
+Leaving Mark Antony, his trusted lieutenant, in charge of Italy, Caesar marched to Spain. Antony came from a family we have already met: he was the grandson of the Marcus Antonius who fought the Cilician pirates, and the nephew of Gaius Antonius Hybrida, Cicero's colleague as consul in 63 BC. That summer he defeated Pompey's commanders Afranius and Petreius, the same Petreius who had destroyed Catiline's army, at Ilerda, today's Lleida in Catalonia, in north-east Spain, and the peninsula soon fell to him.
 
 Back in Rome that December, he had himself named dictator, an emergency office with sweeping powers. He ran elections, won a second consulship, and resigned the dictatorship after just eleven days before setting off after Pompey.
 
