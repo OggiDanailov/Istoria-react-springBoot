@@ -62,7 +62,7 @@ Pompey, the general who stole Crassus' glory in the Spartacus war, was born in 1
 
 Pompey won battles in Italy and then hunted down the dictator's enemies in Sicily and North Africa. His execution of a captured former consul, Gnaeus Papirius Carbo, earned him the nickname "teenage butcher" (*adulescentulus carnifex*). His own soldiers, however, hailed him as "the Great" (*Magnus*), after Alexander the Great, and he made the name officially his. He even forced the dictator to grant him a triumph (*triumphus*), Rome's grand victory parade, at an unheard-of young age.
 
-Normally a Roman climbed a fixed ladder of elected offices (*cursus honorum*) before commanding armies. Pompey skipped it. In 77 BC he helped crush the march on Rome of Marcus Aemilius Lepidus, a former consul who had tried to undo Sulla's laws. Then, though he had never held any elected office, the Senate sent him with an army to Spain.
+Normally a Roman climbed a fixed ladder of elected offices (*cursus honorum*) before commanding armies. Pompey skipped it. In 77 BC he helped crush the march on Rome of Marcus Aemilius Lepidus, a former consul who had tried to undo Sulla's laws (his son of the same name would later join Mark Antony and Octavian in the Second Triumvirate). Then, though he had never held any elected office, the Senate sent him with an army to Spain.
 
 ## The War Against Sertorius in Spain, 80–71 BC {#sertorius}
 
