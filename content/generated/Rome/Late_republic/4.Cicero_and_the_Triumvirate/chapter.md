@@ -76,13 +76,13 @@ Cato's stubbornness had pushed three rivals into each other's arms. Pompey and C
 
 ## Caesar's Stormy Consulship, 59 BC {#caesar-consulship}
 
-Caesar began his year as consul politely. He drafted a carefully balanced land law (*lex agraria*) to settle Pompey's veterans and poor citizens, and offered the Senate changes to win its support. A leading conservative senator talked endlessly to block it. Caesar had him dragged off to jail, then quickly released him when senators protested.
+Caesar began his year as consul politely. He drafted a carefully balanced land law (*lex agraria*) to settle Pompey's veterans and poor citizens, and offered the Senate changes to win its support. Cato talked endlessly to block it, as he had done the year before. Caesar had him dragged off to jail, then quickly released him when senators protested.
 
-Caesar took the law to the people. Bibulus declared: "You will not have this law this year, not even should you all want it!" Caesar then revealed his secret allies. Pompey said that if anyone raised a sword against the law, he would bring a shield.
+So Caesar took the law straight to the people's assembly. At a public meeting in the Forum, Bibulus declared: "You will not have this law this year, not even should you all want it!" Then Caesar played his trump card. Until that moment hardly anyone knew of his pact with Pompey and Crassus. Now he called both men up onto the speakers' platform beside him and asked them, in front of the crowd, whether they supported the law. Both said yes. Pompey added that if anyone raised a sword against the law, he would bring a shield, a barely veiled threat, since everyone knew he could call on thousands of his veterans. Rome suddenly saw that its greatest general and its richest man stood behind the consul.
 
 When Bibulus tried to block the vote, a mob threw him from the speakers' platform and broke his fasces, the bundle of rods around an axe carried before a consul as a symbol of his authority. The law passed. Caesar then cut the tax companies' debt by a third for Crassus and approved Pompey's eastern settlement. Pompey married Caesar's daughter Julia to seal the bond, and Caesar received a five-year command in Gaul.
 
-Bibulus shut himself at home, declaring bad omens, and Romans joked that this was the consulship of "Julius and Caesar". By summer, public opinion had turned against the three men.
+Bibulus shut himself at home for the rest of the year, announcing that he was watching the sky for bad omens, a religious objection which, in theory, made all public business that day invalid, and Romans joked that this was the consulship of "Julius and Caesar". By summer, public opinion had turned against the three men.
 
 ## Renewal at Luca and the Consulship of 55 BC {#luca-renewal}
 
