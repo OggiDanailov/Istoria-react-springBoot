@@ -38,7 +38,7 @@ On the night of 2 to 3 December, as the envoys left Rome with the letters, Cicer
 
 On 5 December the Senate met in the Temple of Concord to decide their fate. The emergency decree did not give Cicero legal immunity, so he sought the Senate's advice, probably to share responsibility for whatever followed.
 
-The senior senators all called for death. Then Caesar, a rising politician due to take high office the next year, proposed life imprisonment or custody until trial. His milder plan won many over, though it was also illegal. The mood turned only when a stern young senator famous for old-fashioned morals spoke. He hinted that Caesar sympathised with the plotters and claimed Catiline's army was almost at the gates.
+The senior senators all called for death. Then Caesar, a rising politician due to take high office the next year, proposed life imprisonment or custody until trial. His milder plan won many over, though it was also illegal. The mood turned only when Marcus Porcius Cato spoke. Known as Cato the Younger (95–46 BC), he was the great-grandson of the Cato who had demanded the destruction of Carthage, a follower of Stoic philosophy, famous for his incorruptibility and old-fashioned morals, and only 32 years old. For the next twenty years he would be the most stubborn defender of the Senate's authority against Pompey, Crassus and Caesar. He hinted that Caesar sympathised with the plotters and claimed Catiline's army was almost at the gates.
 
 The Senate backed execution without trial. When the men had been strangled, Cicero announced it with a single grim word, "they have lived" (*vixerunt*), meaning they were dead. Senators hailed him as "father of the fatherland" (*pater patriae*).
 
@@ -46,7 +46,7 @@ The Senate backed execution without trial. When the men had been strangled, Cice
 
 After the executions in Rome, support for Catiline melted away. In early January 62 BC his remaining force, at least 3,000 men, met the government army near Pistoria, modern Pistoia in Tuscany. Their commander, Antonius, claimed to be ill with gout and left his deputy, Marcus Petreius, a veteran soldier, in command. Catiline's army was destroyed, and Catiline himself died fighting.
 
-For Cicero, glory quickly soured. To his dismay, he had to share the credit with the stern senator whose speech had swung the vote. At the end of his year in office, two tribunes of the plebs (*tribuni plebis*), officials elected to protect ordinary citizens and armed with a veto, blocked his farewell speech. One tried to prosecute him for killing citizens without trial, until the Senate threatened anyone who did so.
+For Cicero, glory quickly soured. To his dismay, he had to share the credit with Cato, whose speech had swung the vote. At the end of his year in office, two tribunes of the plebs (*tribuni plebis*), officials elected to protect ordinary citizens and armed with a veto, blocked his farewell speech. One tried to prosecute him for killing citizens without trial, until the Senate threatened anyone who did so.
 
 His enemies waited. In 58 BC a rabble-rousing tribune passed a law banishing anyone who had executed a citizen without trial. Cicero fled to Greece and was recalled only the following year, thanks to Pompey, Rome's greatest general.
 
@@ -66,13 +66,13 @@ Older theories that Catiline was a puppet of Caesar or Crassus are now discredit
 
 By 60 BC three powerful Romans were stuck. Each wanted something the Senate's conservatives would not give.
 
-Pompey, Rome's greatest general, had returned from a long war in the east against the king of Pontus, a realm on the Black Sea. He wanted his peace arrangements there approved and land for his veterans, but opponents tied up his proposals in endless review.
+Pompey, Rome's greatest general, had returned from a long war in the east against the king of Pontus, a realm on the Black Sea. He wanted his peace arrangements there approved and land for his veterans, but opponents led by Lucullus, the general he had replaced, and Cato tied up his proposals in endless review.
 
-Crassus, one of the richest men in Rome, had grown wealthy buying up confiscated property during the civil wars. He championed the businessmen who bid for the right to collect taxes. They had badly overbid for the province of Asia, in western Turkey, and wanted their payments cut. That too was blocked.
+Crassus, one of the richest men in Rome, had grown wealthy buying up confiscated property during the civil wars. He championed the businessmen who bid for the right to collect taxes. They had badly overbid for the province of Asia, in western Turkey, and wanted their payments cut. Cato blocked that too.
 
-Caesar, back from governing southern Spain, gave up a triumph (*triumphus*), the grand victory parade every general craved, so he could stand for consul. His enemies saddled him with a hostile fellow consul, Marcus Calpurnius Bibulus, whose campaign they paid for with bribes.
+Caesar, back from governing southern Spain, gave up a triumph (*triumphus*), the grand victory parade every general craved, so he could stand for consul: a general waiting for a triumph had to stay outside the city, while a candidate had to register inside it, and when Caesar asked to stand in his absence, Cato talked until sunset so that no vote could be taken. His enemies saddled him with a hostile fellow consul, Marcus Calpurnius Bibulus, Cato's son-in-law, whose campaign they paid for with bribes.
 
-Pompey and Crassus were personal rivals who could only cooperate through a go-between, and Caesar was that man. Sometime between July 60 and January 59 BC the three struck a secret pact to back one another. They would probably have called it simply friendship (*amicitia*), the normal Roman word for a political alliance.
+Cato's stubbornness had pushed three rivals into each other's arms. Pompey and Crassus were personal rivals who could only cooperate through a go-between, and Caesar was that man. Sometime between July 60 and January 59 BC the three struck a secret pact to back one another. They would probably have called it simply friendship (*amicitia*), the normal Roman word for a political alliance.
 
 ## Caesar's Stormy Consulship, 59 BC {#caesar-consulship}
 
