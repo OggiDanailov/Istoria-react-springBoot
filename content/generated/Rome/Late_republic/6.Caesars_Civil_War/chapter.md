@@ -22,7 +22,7 @@ Caesar said he was defending his personal honour (*dignitas*). The biographer Su
 
 On 10 or 11 January 49 BC, Julius Caesar led his troops across the Rubicon, a small river marking the boundary between his province and Italy proper. That single act made him a rebel.
 
-According to one ancient biographer, he declared "the die is cast" (*alea iacta est*). Another ancient writer says he quoted a Greek poet instead, and Caesar's own account never mentions the river at all.
+According to the biographer Suetonius, he declared "the die is cast" (*alea iacta est*). Plutarch says he spoke in Greek instead, quoting the comic poet Menander: "let the die be cast", and Caesar's own account never mentions the river at all.
 
 Italy was unprepared, and towns opened their gates. Pompey, now the Senate's champion, abandoned Rome with many senators. At Corfinium, a town in central Italy, a garrison surrendered after a week. Caesar freed some fifty senators and noblemen and even handed back the war chest to their commander.
 
@@ -32,7 +32,7 @@ This mercy (*clementia*) was shrewd. Unlike earlier civil-war leaders, Caesar to
 
 With Pompey gone east, Julius Caesar turned west in spring 49 BC. First he stopped in Rome. When a tribune vetoed his plan to seize the state treasury, Caesar threatened the man's life until he gave way. The haul included some 15,000 gold bars and 30,000 silver bars.
 
-Caesar left the episode out of his own account of the war. Some scholars see it as proof that his claim to be defending tribunes' rights was hollow.
+Caesar left the episode out of his own account of the war. The episode sits awkwardly with his claim to be fighting for the rights of the tribunes.
 
 Leaving Mark Antony, his trusted lieutenant, in charge of Italy, Caesar marched to Spain. Antony came from a family we have already met: he was the grandson of the Marcus Antonius who fought the Cilician pirates, and the nephew of Gaius Antonius Hybrida, Cicero's colleague as consul in 63 BC. That summer he defeated Pompey's commanders Afranius and Petreius, the same Petreius who had destroyed Catiline's army, at Ilerda, today's Lleida in Catalonia, in north-east Spain, and the peninsula soon fell to him.
 
@@ -46,7 +46,7 @@ Pompey's overconfident allies pushed him to finish the war. On 9 August 48 BC th
 
 Pompey planned for his infantry to hold while his cavalry swept round Caesar's flank. But Caesar had hidden a fourth line behind his right. When the horsemen charged, these men leapt up and jabbed their javelins at them. The cavalry fled, Pompey's left wing collapsed, and Pompey himself escaped.
 
-Caesar claimed to have lost about 200 men and killed 15,000, with 24,000 more captured; another ancient source gives a likelier 1,200 and 6,000. Among those who sought pardon was Brutus, a young aristocrat whose mother had been Caesar's lover. Caesar welcomed him warmly.
+Caesar claimed to have lost about 200 men and killed 15,000, with 24,000 more captured; Asinius Pollio, who fought in the battle on Caesar's side, gave a likelier figure of 6,000 Pompeian dead, as Plutarch reports, and Appian mentions an estimate of 1,200 Caesarian dead. Among those who sought pardon was Brutus, a young aristocrat whose mother had been Caesar's lover. Caesar welcomed him warmly.
 
 ## Pompey's Death and Cleopatra {#pompey-and-cleopatra}
 
@@ -66,7 +66,7 @@ In mid-47 BC Julius Caesar left Egypt to punish Pharnaces II, king of Pontus, a 
 
 A new Pompeian army had gathered in North Africa, backed by Juba I, king of Numidia, roughly modern Algeria, with some 120 war elephants. According to an anecdote, Caesar tripped on landing and laughed off the bad omen by grabbing sand and crying, "I have hold of you, Africa!"
 
-At Thapsus, in modern Tunisia, in 46 BC, Caesar's veterans charged before he gave the order; one ancient writer says he was having an epileptic fit. Some 10,000 Pompeians died, against about 50 of Caesar's men.
+At Thapsus, in modern Tunisia, in 46 BC, Caesar's veterans charged before he gave the order; Plutarch reports a story that he was having an epileptic fit. Some 10,000 Pompeians died, against about 50 of Caesar's men.
 
 In nearby Utica, Cato the Younger, Caesar's most uncompromising enemy in the Senate, stabbed himself. When a doctor stitched the wound, he tore it open and died. Caesar regretted losing the chance to pardon him.
 
@@ -74,7 +74,7 @@ In nearby Utica, Cato the Younger, Caesar's most uncompromising enemy in the Sen
 
 Back in Rome in 46 BC, Julius Caesar celebrated four triumphs (*triumphi*), the grand victory parades of Roman generals. Seventy-two attendants (*lictores*) marched before him carrying the fasces, bundles of rods around an axe that symbolised the power to punish. That was three times a dictator's usual number.
 
-Then came rebellion in Spain, led by Pompey's sons. In 45 BC the armies met on a ridge near Munda, in southern Spain. Caesar's men wavered and he rushed to the front himself. One ancient writer says he had often fought for victory, but now for the first time for his life. He won, losing around 1,000 men, and Pompey's elder son was caught and beheaded.
+Then came rebellion in Spain, led by Pompey's sons. In 45 BC the armies met on a ridge near Munda, in southern Spain. Caesar's men wavered and he rushed to the front himself. Plutarch says Caesar remarked afterwards that he had often fought for victory, but now for the first time for his life. He won, losing around 1,000 men, and Pompey's elder son was caught and beheaded.
 
 A flattering Senate heaped on honours: fifty days of thanksgiving, the title "Father of his Country" (*parens patriae*), and the renaming of his birth month, Quinctilis, which became July. Early in 44 BC he was made dictator for life (*dictator perpetuo*).
 
@@ -106,7 +106,7 @@ The killers of Julius Caesar marched through Rome proclaiming freedom, but citiz
 
 Caesar's will named as heir his 18-year-old grandnephew, Octavian. The struggle between him and Mark Antony for Caesar's power would bring the Republic to its end.
 
-Historians still debate the war's role. Some see it as the blow that broke the Republic, triggered by miscalculation rather than design. Others call it a symptom of a Republic already unable to reform itself.
+Historians still debate the war's role. The American historian Erich Gruen, in *The Last Generation of the Roman Republic* (1974), argues that the Republic was still working and that the civil war, triggered by miscalculation rather than design, was the blow that broke it. Others, following the New Zealand-born historian Ronald Syme in *The Roman Revolution* (1939), see the war as a symptom of a Republic already unable to reform itself, run by a narrow and quarrelling aristocracy.
 
 ---
 Based on Wikipedia:
