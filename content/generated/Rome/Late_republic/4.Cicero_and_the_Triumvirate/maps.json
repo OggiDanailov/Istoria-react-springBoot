@@ -60,6 +60,180 @@
       ]
     },
     {
+      "id": "parthia",
+      "sec": "carrhae",
+      "title": "The Parthian empire in Crassus's time",
+      "caption": "The Parthian empire (green) stretched from the Euphrates to the borders of India; to the west it met the Roman province of Syria (red). Parthia itself, the dynasty's homeland, lay south-east of the Caspian Sea. Borders are approximate.",
+      "bounds": {
+        "latMin": 24.0,
+        "latMax": 43.0,
+        "lonMin": 31.0,
+        "lonMax": 67.0
+      },
+      "regions": [
+        {
+          "name": "Parthian empire",
+          "color": "#8fb3a0",
+          "label": [
+            29.6,
+            55.0
+          ],
+          "parts": [
+            [
+              [
+                36.6,
+                39.2
+              ],
+              [
+                37.6,
+                43.0
+              ],
+              [
+                38.6,
+                46.2
+              ],
+              [
+                39.6,
+                49.0
+              ],
+              [
+                39.2,
+                53.5
+              ],
+              [
+                38.6,
+                57.0
+              ],
+              [
+                37.6,
+                61.5
+              ],
+              [
+                36.2,
+                65.0
+              ],
+              [
+                33.0,
+                63.8
+              ],
+              [
+                30.0,
+                62.5
+              ],
+              [
+                27.0,
+                61.5
+              ],
+              [
+                25.2,
+                58.5
+              ],
+              [
+                26.8,
+                56.0
+              ],
+              [
+                29.0,
+                51.0
+              ],
+              [
+                30.0,
+                48.5
+              ],
+              [
+                31.0,
+                47.4
+              ],
+              [
+                32.6,
+                45.0
+              ],
+              [
+                34.6,
+                41.4
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Syria",
+          "color": "#d58c84",
+          "label": [
+            35.0,
+            36.8
+          ],
+          "parts": [
+            [
+              [
+                37.0,
+                36.0
+              ],
+              [
+                37.0,
+                38.4
+              ],
+              [
+                35.6,
+                38.2
+              ],
+              [
+                33.0,
+                36.8
+              ],
+              [
+                33.0,
+                35.3
+              ],
+              [
+                35.5,
+                35.7
+              ]
+            ]
+          ]
+        }
+      ],
+      "places": [
+        {
+          "name": "Ctesiphon",
+          "lat": 33.09,
+          "lon": 44.58,
+          "side": "l"
+        },
+        {
+          "name": "Ecbatana",
+          "lat": 34.8,
+          "lon": 48.5,
+          "side": "r"
+        },
+        {
+          "name": "Nisa",
+          "lat": 37.95,
+          "lon": 58.2,
+          "side": "l",
+          "note": "early capital"
+        },
+        {
+          "name": "Carrhae",
+          "lat": 36.87,
+          "lon": 39.02,
+          "kind": "battle",
+          "side": "l"
+        }
+      ],
+      "peoples": [
+        {
+          "name": "Caspian Sea",
+          "lat": 41.5,
+          "lon": 50.8
+        },
+        {
+          "name": "Parthia",
+          "lat": 36.9,
+          "lon": 57.0
+        }
+      ]
+    },
+    {
       "id": "carrhae",
       "sec": "carrhae",
       "title": "Carrhae, 53 BC",
