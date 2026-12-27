@@ -1,0 +1,605 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-civil",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 24.0,
+      "latMax": 52.0,
+      "lonMin": -7.0,
+      "lonMax": 38.0
+    },
+    "regions": [],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "l",
+        "dy": 8
+      },
+      {
+        "name": "Rubicon",
+        "lat": 44.17,
+        "lon": 12.44,
+        "side": "r"
+      },
+      {
+        "name": "Ilerda",
+        "lat": 41.62,
+        "lon": 0.63,
+        "kind": "battle",
+        "side": "r"
+      },
+      {
+        "name": "Munda",
+        "lat": 37.4,
+        "lon": -4.9,
+        "kind": "battle",
+        "side": "r"
+      },
+      {
+        "name": "Pharsalus",
+        "lat": 39.3,
+        "lon": 22.38,
+        "kind": "battle",
+        "side": "r",
+        "dy": 6
+      },
+      {
+        "name": "Alexandria",
+        "lat": 31.2,
+        "lon": 29.9,
+        "side": "l"
+      },
+      {
+        "name": "Zela",
+        "lat": 40.3,
+        "lon": 35.88,
+        "kind": "battle",
+        "side": "l"
+      },
+      {
+        "name": "Thapsus",
+        "lat": 35.62,
+        "lon": 11.04,
+        "kind": "battle",
+        "side": "r"
+      }
+    ],
+    "peoples": []
+  },
+  "steps": [
+    {
+      "tick": "Why",
+      "when": "50 BC",
+      "title": "Two men too many",
+      "text": "With Julia and Crassus dead and Pompey on the optimates' side, Rome faced a showdown. The Senate voted 370 to 22 for both generals to disarm, but the consul Marcellus handed Pompey a sword instead.",
+      "scene": {
+        "tablets": [
+          "370 : 22"
+        ],
+        "figures": [
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.15
+          },
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.4
+          },
+          {
+            "look": "consul",
+            "label": "Marcellus",
+            "x": 0.62
+          },
+          {
+            "look": "consul",
+            "label": "Pompey",
+            "x": 0.85,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "49",
+      "when": "January 49 BC",
+      "title": "Across the Rubicon",
+      "text": "Caesar led his troops across the Rubicon, the little river marking the edge of Italy, and became a rebel. Italy's towns opened their gates, and Pompey and many senators abandoned Rome.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            42.8,
+            13.2
+          ],
+          "scale": 4.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              44.42,
+              12.2
+            ],
+            [
+              44.1,
+              12.5
+            ],
+            [
+              43.2,
+              13.2
+            ],
+            [
+              42.2,
+              12.7
+            ],
+            [
+              41.95,
+              12.55
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 3.6,
+          "spread": 0.8,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "Mercy",
+      "when": "Spring 49 BC",
+      "title": "Clemency",
+      "text": "Unlike Sulla, Caesar took no revenge: at Corfinium he freed the captured senators and let his men plunder nothing. Pompey sailed east from Brundisium to raise an army, and Caesar turned west to beat Pompey's commanders in Spain.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.0,
+            9.0
+          ],
+          "scale": 1.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 10,
+          "path": [
+            [
+              40.63,
+              17.94
+            ],
+            [
+              41.0,
+              19.4
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.8,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              41.893,
+              12.483
+            ],
+            [
+              43.6,
+              7.2
+            ],
+            [
+              42.4,
+              3.0
+            ],
+            [
+              41.62,
+              0.8
+            ]
+          ],
+          "t0": 1.6,
+          "t1": 4.2,
+          "spread": 0.8,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "48",
+      "when": "48 BC",
+      "title": "Pharsalus",
+      "text": "Caesar crossed to Greece. After a setback at Dyrrachium, he met Pompey's much larger army at Pharsalus, where a hidden fourth line routed Pompey's cavalry. Pompey fled.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            40.2,
+            20.6
+          ],
+          "scale": 3.2
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              40.8,
+              17.2
+            ],
+            [
+              41.3,
+              19.4
+            ],
+            [
+              40.2,
+              21.2
+            ],
+            [
+              39.4,
+              22.2
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.6,
+          "spread": 0.8,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 18,
+          "path": [
+            [
+              39.1,
+              22.6
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 0.3,
+          "spread": 4,
+          "stagger": 1.0,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 12,
+          "at": [
+            39.3,
+            22.38
+          ],
+          "r": 4,
+          "close": 0.5,
+          "t0": 2.6,
+          "t1": 4.2,
+          "stagger": 0.2,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "Egypt",
+      "when": "48–47 BC",
+      "title": "Pompey's end, Cleopatra's rise",
+      "text": "Pompey fled to Egypt and was murdered on the orders of the boy king Ptolemy XIII. Caesar followed, was besieged in Alexandria, won, and made Cleopatra queen; she bore him a son, Caesarion.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            34.5,
+            27.0
+          ],
+          "scale": 2.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 6,
+          "path": [
+            [
+              39.0,
+              23.5
+            ],
+            [
+              36.5,
+              26.0
+            ],
+            [
+              33.0,
+              28.5
+            ],
+            [
+              31.4,
+              29.8
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.6,
+          "spread": 0.5,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 10,
+          "path": [
+            [
+              39.0,
+              23.5
+            ],
+            [
+              36.0,
+              26.5
+            ],
+            [
+              31.5,
+              29.7
+            ]
+          ],
+          "t0": 2.2,
+          "t1": 4.4,
+          "spread": 0.7,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "Queen",
+      "when": "47 BC",
+      "title": "Caesar and Cleopatra",
+      "text": "Cleopatra, the last of the Greek Ptolemies, became Caesar's lover. Their affair is well attested; whether Caesarion was really his son was disputed even then.",
+      "scene": {
+        "figures": [
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.3,
+            "scale": 1.1
+          },
+          {
+            "look": "matron",
+            "label": "Cleopatra",
+            "x": 0.6
+          },
+          {
+            "look": "child",
+            "label": "Caesarion",
+            "x": 0.78,
+            "scale": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "tick": "47",
+      "when": "47 BC",
+      "title": "I came, I saw, I conquered",
+      "text": "Caesar crushed Pharnaces II of Pontus at Zela in a few hours and summed it up in three words: \"Veni, vidi, vici\", \"I came, I saw, I conquered\".",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.5,
+            33.5
+          ],
+          "scale": 3.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              36.5,
+              36.0
+            ],
+            [
+              38.5,
+              36.2
+            ],
+            [
+              40.1,
+              35.9
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.2,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 12,
+          "at": [
+            40.3,
+            35.88
+          ],
+          "r": 3,
+          "close": 0.6,
+          "t0": 2.0,
+          "t1": 3.4,
+          "stagger": 0.2,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "46",
+      "when": "46 BC",
+      "title": "Thapsus and Cato's death",
+      "text": "In North Africa Caesar destroyed the last Pompeian army, with its Numidian elephants, at Thapsus. In nearby Utica, Cato killed himself rather than accept Caesar's pardon.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            36.5,
+            11.0
+          ],
+          "scale": 4.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 14,
+          "path": [
+            [
+              35.62,
+              10.8
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 0.3,
+          "spread": 3,
+          "stagger": 1.0,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 14,
+          "at": [
+            35.62,
+            11.04
+          ],
+          "r": 3,
+          "close": 0.5,
+          "t0": 1.6,
+          "t1": 3.6,
+          "stagger": 0.2,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "45",
+      "when": "45–44 BC",
+      "title": "Dictator for life",
+      "text": "After beating Pompey's sons at Munda in Spain, Caesar was showered with honours: his birth month was renamed July, and early in 44 BC he became dictator for life.",
+      "scene": {
+        "tablets": [
+          "dictator perpetuo",
+          "July"
+        ],
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Senators",
+            "x": 0.18
+          },
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.5
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.82,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Ides",
+      "when": "15 March 44 BC",
+      "title": "The Ides of March",
+      "text": "Fearing he meant to be king, some sixty senators led by Brutus and Cassius stabbed Caesar 23 times in the Senate's meeting hall at the Theatre of Pompey. He fell at the foot of Pompey's statue.",
+      "scene": {
+        "notes": [
+          {
+            "text": "Idus Martiae",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Brutus",
+            "x": 0.16
+          },
+          {
+            "look": "senator",
+            "label": "Cassius",
+            "x": 0.32
+          },
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.55,
+            "lie": true
+          },
+          {
+            "look": "senator",
+            "label": "Conspirators",
+            "x": 0.8
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.92
+          }
+        ]
+      }
+    },
+    {
+      "tick": "?",
+      "when": "What changed",
+      "title": "A dead dictator, an 18-year-old heir",
+      "text": "The killers proclaimed freedom, but Rome did not rise for them. Caesar's will named his 18-year-old grandnephew Octavian as heir, and his struggle with Mark Antony would finish off the Republic.",
+      "scene": {
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Octavian",
+            "x": 0.3
+          },
+          {
+            "look": "consul",
+            "label": "Mark Antony",
+            "x": 0.72,
+            "flip": true
+          }
+        ],
+        "tablets": [
+          "Caesar's will"
+        ]
+      }
+    }
+  ]
+}
