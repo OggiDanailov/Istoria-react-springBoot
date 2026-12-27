@@ -26,7 +26,7 @@ Reports followed of armed men gathering in Etruria, the region north of Rome. Th
 
 Catiline stayed in Rome and was charged with public violence in early November. The plotters met, probably on 6 November, and two volunteers agreed to murder Cicero. The attempt failed the next morning.
 
-Cicero summoned the Senate and delivered a blistering speech denouncing Catiline to his face. Catiline tried to reply, sneering at Cicero's humble ancestry, but was shouted down. He left the city to join the rebel army, where he put on the trappings of a consul. The Senate declared him a public enemy (*hostis*) and sent Cicero's fellow consul to fight him.
+Cicero summoned the Senate and delivered a blistering speech denouncing Catiline to his face. Catiline tried to reply, sneering at Cicero's humble ancestry, but was shouted down. He left the city to join the rebel army, where he put on the trappings of a consul. The Senate declared him a public enemy (*hostis*) and sent Cicero's fellow consul, Gaius Antonius Hybrida, uncle of the later Mark Antony, to fight him. Antonius had once campaigned alongside Catiline, and Cicero had secured his loyalty by giving up to him the rich province of Macedonia.
 
 ## The Debate Over the Prisoners {#execution-debate}
 
@@ -40,7 +40,7 @@ The Senate backed execution without trial. When the men had been strangled, Cice
 
 ## Catiline's End and Cicero's Reckoning {#pistoria-and-exile}
 
-After the executions in Rome, support for Catiline melted away. In early January 62 BC his remaining force, at least 3,000 men, met the government army near Pistoria, modern Pistoia in Tuscany. Their commander, Cicero's former fellow consul, claimed to be ill and left a deputy in command. Catiline's army was destroyed, and Catiline himself died fighting.
+After the executions in Rome, support for Catiline melted away. In early January 62 BC his remaining force, at least 3,000 men, met the government army near Pistoria, modern Pistoia in Tuscany. Their commander, Antonius, claimed to be ill with gout and left his deputy, Marcus Petreius, a veteran soldier, in command. Catiline's army was destroyed, and Catiline himself died fighting.
 
 For Cicero, glory quickly soured. To his dismay, he had to share the credit with the stern senator whose speech had swung the vote. At the end of his year in office, two tribunes of the plebs (*tribuni plebis*), officials elected to protect ordinary citizens and armed with a veto, blocked his farewell speech. One tried to prosecute him for killing citizens without trial, until the Senate threatened anyone who did so.
 
@@ -66,7 +66,7 @@ Pompey, Rome's greatest general, had returned from a long war in the east agains
 
 Crassus, one of the richest men in Rome, had grown wealthy buying up confiscated property during the civil wars. He championed the businessmen who bid for the right to collect taxes. They had badly overbid for the province of Asia, in western Turkey, and wanted their payments cut. That too was blocked.
 
-Caesar, back from governing southern Spain, gave up a triumph (*triumphus*), the grand victory parade every general craved, so he could stand for consul. His enemies saddled him with a hostile fellow consul.
+Caesar, back from governing southern Spain, gave up a triumph (*triumphus*), the grand victory parade every general craved, so he could stand for consul. His enemies saddled him with a hostile fellow consul, Marcus Calpurnius Bibulus, whose campaign they paid for with bribes.
 
 Pompey and Crassus were personal rivals who could only cooperate through a go-between, and Caesar was that man. Sometime between July 60 and January 59 BC the three struck a secret pact to back one another. They would probably have called it simply friendship (*amicitia*), the normal Roman word for a political alliance.
 
@@ -74,11 +74,11 @@ Pompey and Crassus were personal rivals who could only cooperate through a go-be
 
 Caesar began his year as consul politely. He drafted a carefully balanced land law (*lex agraria*) to settle Pompey's veterans and poor citizens, and offered the Senate changes to win its support. A leading conservative senator talked endlessly to block it. Caesar had him dragged off to jail, then quickly released him when senators protested.
 
-Caesar took the law to the people. His fellow consul, an opponent, declared: "You will not have this law this year, not even should you all want it!" Caesar then revealed his secret allies. Pompey said that if anyone raised a sword against the law, he would bring a shield.
+Caesar took the law to the people. Bibulus declared: "You will not have this law this year, not even should you all want it!" Caesar then revealed his secret allies. Pompey said that if anyone raised a sword against the law, he would bring a shield.
 
-When the fellow consul tried to block the vote, a mob threw him from the speakers' platform and broke his fasces, the bundle of rods around an axe carried before a consul as a symbol of his authority. The law passed. Caesar then cut the tax companies' debt by a third for Crassus and approved Pompey's eastern settlement. Pompey married Caesar's daughter to seal the bond, and Caesar received a five-year command in Gaul.
+When Bibulus tried to block the vote, a mob threw him from the speakers' platform and broke his fasces, the bundle of rods around an axe carried before a consul as a symbol of his authority. The law passed. Caesar then cut the tax companies' debt by a third for Crassus and approved Pompey's eastern settlement. Pompey married Caesar's daughter Julia to seal the bond, and Caesar received a five-year command in Gaul.
 
-His colleague shut himself at home, declaring bad omens. By summer, public opinion had turned against the three men.
+Bibulus shut himself at home, declaring bad omens, and Romans joked that this was the consulship of "Julius and Caesar". By summer, public opinion had turned against the three men.
 
 ## Renewal at Luca and the Consulship of 55 BC {#luca-renewal}
 
