@@ -1,0 +1,18 @@
+- [User profile](user-profile.md) — solo dev, newer to DevOps, prefers step-by-step server guidance
+- [Game direction](game-direction.md) — approved PvZ-style lane defence 'Hold the Line', standalone first, canvas+JS
+- [Gods games](gods-level-open.md) — Pantheon Siege + Falling Gods removed from the chapter Dec 14 (code kept); test score → army rules settled Nov 11
+- [Chronicle replays](chronicle-replays.md) — every chapter battle game needs a dot replay in its chronicle; done through ch.24 (Dacia)
+- [Finale plan](finale-plan.md) — Grand Test + Battle of Battles + triumph statue, built last (spec in ROADMAP)
+- [Print PDFs](print-pdfs.md) — Desktop PDFs rebuilt by ./tools/print/make-pdfs.sh; rerun after content/battle changes
+- [Moving battles](moving-battles.md) — Empire battles should use the scrolling 'army advances' view first built for Actium; confirm effects step by step
+- [Fewer cards](fewer-cards.md) — keep ~6 soldier cards per battle; no unit should be safe all battle
+- [Siege design](siege-design.md) — Jerusalem recipe the user loved: fast recharge, tap-to-collect grain, enemy engines grow, Roman ones must not
+- [Reinforcement battles](reinforcement-battles.md) — no-grain battles where soldiers arrive scaled to enemy pressure (Milvian Bridge)
+- [All-battles check](all-battles-check.md) — after engine changes, start every battle + open briefings to catch crashes/'undefined'
+- [Chapter review](chapter-review.md) — chapter-by-chapter text review from Dec 5: worldwide audience, explain terms, modern parallels
+- [Chapter summaries](chapter-summaries.md) — animated 'chapter in one minute' card approved Dec 13 (ch.4); add one per chapter during review
+- [Historians from many countries](historians-diversity.md) — cite French, German, Italian, Russian, Spanish… historians too, not only English-speaking
+- [Greek terms](greek-terms.md) — give Greek script + transliteration for key Greek terms/places, like Latin; Bulgarian uses classical transliteration
+- [Reign dates](reign-dates.md) — every king/emperor gets years of rule at first mention per chapter (done ch.1–12)
+- [Bulgarian edit scripts](bg-edit-scripts.md) — run Cyrillic edits from .py files, chain with && so a failed edit never gets committed
+- [Family trees](family-trees.md) — user wants who's-who/family-tree cards for the 1st century BC (Marius/Sulla onward); first one built for the Cicero chapter (WHO_SETS)
