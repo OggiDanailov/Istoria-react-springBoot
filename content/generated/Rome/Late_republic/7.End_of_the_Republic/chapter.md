@@ -14,15 +14,15 @@ In April 43 BC Antony was beaten in two battles, at Forum Gallorum and outside M
 
 The Senate now tried to drop him. Cicero was said to have joked that the young man should be "praised, honoured and removed": in Latin *laudandum adulescentem, ornandum, tollendum*. The pun lies in the last word, from *tollere*, which can mean both "to raise up" and "to do away with". We know of the joke from a letter Decimus Brutus wrote to Cicero, warning him that Octavian had heard of it. He demanded the consulship, and when the Senate refused, he marched on Rome with eight legions.
 
-## Three Men Take Over the Republic {#forming-the-triumvirate}
+## The Second Triumvirate: Three Men Take Over the Republic {#forming-the-triumvirate}
 
 Octavian reached Rome on 19 August 43 BC and, aged nineteen, had himself elected consul, the youngest in Rome's history. He confirmed his adoption as Caesar's son, set up courts to condemn the assassins in their absence, and quietly cancelled Antony's status as a public enemy.
 
-Then, rather than fight Antony, he made a deal with him. Urged on by their soldiers, the two met in northern Italy under the protection of Lepidus, a Caesarian general commanding in the west. The three men named themselves the board of three for restoring the republic (*triumviri rei publicae constituendae*). A friendly tribune passed a law, the *lex Titia*, on 27 November 43 BC, giving them this power for five years.
+Then, rather than fight Antony, he made a deal with him. Urged on by their soldiers, the two met in October 43 BC on a small island in a river near Bononia, today's Bologna, under the protection of Marcus Aemilius Lepidus, a Caesarian general commanding in the west and the son of the Lepidus who had marched on Rome in 77 BC. The three men named themselves the board of three for restoring the republic (*triumviri rei publicae constituendae*). A friendly tribune, Publius Titius, passed a law, the *lex Titia*, on 27 November 43 BC, giving them this power for five years.
 
 It was close to absolute rule. The three could make binding decrees, overrule any governor, punish without right of appeal, and appoint every magistrate. Official records listed them above the consuls. They also divided the west between them: Gaul to Antony, southern Gaul and Spain to Lepidus, Africa and the islands to Octavian, then the junior partner.
 
-We call this the Second Triumvirate, but that label is modern, first used in the 17th century, and many historians now avoid it as misleading.
+This is the Second Triumvirate. Unlike the first, it was not a private pact: the earlier alliance of Pompey, Crassus and Caesar had no legal standing, and only modern writers call it the "First Triumvirate". This one was a real office, created by law and with an official Latin title; only the number "second" is modern.
 
 ## The Proscriptions {#proscriptions}
 
