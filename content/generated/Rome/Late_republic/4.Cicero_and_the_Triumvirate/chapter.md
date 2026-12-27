@@ -64,7 +64,9 @@ Older theories that Catiline was a puppet of Caesar or Crassus are now discredit
 
 ## Three Frustrated Men Join Forces {#alliance-formed}
 
-By 60 BC three powerful Romans were stuck. Each wanted something the Senate's conservatives would not give.
+By 60 BC Roman politics can look like a confusing brawl, but it makes more sense as a struggle between two ways of doing politics. Rome had no political parties, but historians speak of the *optimates*, "the best men": senators who believed that the Senate should guide the state together and that no single man should grow too powerful. Against them stood the *populares*, "men of the people": politicians who took their proposals straight to the people's assemblies, over the Senate's head, as the Gracchi had done. The great fear of the optimates was another Sulla, a general so popular and with so many loyal soldiers that he could rule alone.
+
+That fear explains what happened next. Three powerful men each wanted something only the Senate could give, and the optimates, led by Cato, refused all three.
 
 Pompey, Rome's greatest general, had returned from a long war in the east against the king of Pontus, a realm on the Black Sea. He wanted his peace arrangements there approved and land for his veterans, but opponents led by Lucullus, the general he had replaced, and Cato tied up his proposals in endless review.
 
@@ -72,7 +74,9 @@ Crassus, one of the richest men in Rome, had grown wealthy buying up confiscated
 
 Caesar, back from governing southern Spain, gave up a triumph (*triumphus*), the grand victory parade every general craved, so he could stand for consul: a general waiting for a triumph had to stay outside the city, while a candidate had to register inside it, and when Caesar asked to stand in his absence, Cato talked until sunset so that no vote could be taken. His enemies saddled him with a hostile fellow consul, Marcus Calpurnius Bibulus, Cato's son-in-law, whose campaign they paid for with bribes.
 
-Cato's stubbornness had pushed three rivals into each other's arms. Pompey and Crassus were personal rivals who could only cooperate through a go-between, and Caesar was that man. Sometime between July 60 and January 59 BC the three struck a secret pact to back one another. They would probably have called it simply friendship (*amicitia*), the normal Roman word for a political alliance.
+Why such stubborn opposition? Partly it was principle. Approving Pompey's settlement of the East and giving land to his veterans would make him the patron of tens of thousands of soldiers and of half the kings of the East, exactly the one-man power the optimates feared. Cato also believed that contracts must be honoured, even by greedy tax companies. And partly it was personal: Lucullus resented Pompey for taking over his war and overturning his arrangements in the East, and many senators distrusted Caesar as a dangerous *popularis*.
+
+The result was the opposite of what Cato wanted. His stubbornness pushed three rivals into each other's arms, and blocked in the Senate, they did exactly what the optimates feared: they joined forces and went over the Senate's head. Pompey and Crassus were personal rivals who could only cooperate through a go-between, and Caesar was that man. Sometime between July 60 and January 59 BC the three struck a secret pact to back one another. They would probably have called it simply friendship (*amicitia*), the normal Roman word for a political alliance.
 
 ## Caesar's Stormy Consulship, 59 BC {#caesar-consulship}
 

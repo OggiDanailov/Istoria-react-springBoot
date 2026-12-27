@@ -2147,7 +2147,7 @@ function mountWhoCard(el) {
   el.innerHTML = `<div class="pn-head"><b>${D.title[L]}</b></div>
     <div class="pn-stage"><canvas aria-label="${D.title[L]}"></canvas></div>
     <div class="wh-key"><span class="k-ally">${t('allies', 'съюзници')}</span><span class="k-foe">${t('rivals / opponents', 'съперници / противници')}</span><span class="k-kin">${t('family / marriage', 'роднини / брак')}</span></div>
-    <div class="wh-key wh-camps"><span class="c-tri">${t('the three allies', 'тримата съюзници')}</span><span class="c-sen">${t('Senate hard-liners', 'непримиримите в Сената')}</span><span class="c-mid">${t('in between', 'по средата')}</span><span class="c-pop">${t('rebels and street politicians', 'бунтовници и улични политици')}</span></div>
+    <div class="wh-key wh-camps"><span class="c-tri">${t('the three allies', 'тримата съюзници')}</span><span class="c-sen">${t('Senate hard-liners (optimates)', 'непримиримите в Сената (оптимати)')}</span><span class="c-mid">${t('in between', 'по средата')}</span><span class="c-pop">${t('rebels and street politicians', 'бунтовници и улични политици')}</span></div>
     <p class="sh-step" aria-live="polite"></p>
     <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
   const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
