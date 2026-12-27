@@ -48,7 +48,7 @@ After the executions in Rome, support for Catiline melted away. In early January
 
 For Cicero, glory quickly soured. To his dismay, he had to share the credit with Cato, whose speech had swung the vote. At the end of his year in office, two tribunes of the plebs (*tribuni plebis*), officials elected to protect ordinary citizens and armed with a veto, blocked his farewell speech. One tried to prosecute him for killing citizens without trial, until the Senate threatened anyone who did so.
 
-His enemies waited. The most dangerous was Publius Clodius Pulcher, the young aristocrat who had stirred up Lucullus's soldiers to mutiny. Cicero had given evidence against him in a scandal, and Clodius never forgave him. To become a tribune, an office open only to plebeians, Clodius had himself adopted into a plebeian family, with Caesar's help. As tribune in 58 BC, backed by gangs of supporters in the streets, he passed a law banishing anyone who had executed a citizen without trial. Cicero fled to Greece and was recalled only the following year, thanks to Pompey, Rome's greatest general.
+His enemies waited. The most dangerous was Publius Clodius Pulcher, the young aristocrat who had stirred up Lucullus's soldiers to mutiny. Cicero had given evidence against him in a scandal, and Clodius never forgave him. To become a tribune, an office open only to plebeians, Clodius had himself adopted into a plebeian family, with Caesar's help. As tribune in 58 BC, backed by gangs of supporters in the streets, he passed a law banishing anyone who had executed a citizen without trial. Cicero fled to Greece and was recalled only the following year, thanks to Pompey, Rome's greatest general. In the same year Clodius had Rome annex the island of Cyprus, then ruled by a brother of the king of Egypt, and sent Cato to organise the new province: a clever way of getting Rome's most stubborn senator out of the city.
 
 Modern verdicts are mixed. Many accept that Cicero acted out of necessity. The American historian Harriet Flower argues that he saved the republic only "by circumventing due process and the civil rights of citizens."
 
@@ -90,7 +90,7 @@ Bibulus shut himself at home for the rest of the year, announcing that he was wa
 
 ## Renewal at Luca and the Consulship of 55 BC {#luca-renewal}
 
-By 56 BC the alliance was fraying. In Rome, Pompey was harassed by a rabble-rousing tribune and frozen out by the nobility. In Gaul, Caesar was winning record honours for his conquests, but enemies threatened to strip him of his command.
+By 56 BC the alliance was fraying. In Rome, Pompey was harassed by Clodius and his street gangs and frozen out by the nobility. In Gaul, Caesar was winning record honours for his conquests, but enemies threatened to strip him of his command.
 
 Caesar met Crassus at Ravenna and Pompey at Luca, modern Lucca, then the southernmost town of Caesar's province in northern Italy. Some two hundred senators flocked there to curry favour. The deal suited all three: Pompey and Crassus would share the consulship again, take rich provinces, and extend Caesar's command.
 
@@ -98,7 +98,7 @@ Winning the election was not easy. An allied tribune vetoed elections until the 
 
 As consuls, Pompey and Crassus passed a law giving themselves five-year commands, Spain for Pompey and Syria for Crassus. Caesar's command was extended by five years.
 
-The naked use of force backfired, confirming critics' warnings of tyranny. When Crassus left for Syria on 14 November 55 BC, a tribune solemnly cursed him at the city gate.
+The naked use of force backfired, confirming critics' warnings of tyranny. When Crassus left for Syria on 14 November 55 BC, the tribune Gaius Ateius Capito solemnly cursed him at the city gate.
 
 ## Disaster at Carrhae, 53 BC {#carrhae}
 
@@ -118,11 +118,11 @@ Publius Crassus led a breakout, was lured away and killed; his head was paraded 
 
 The alliance of Pompey, Crassus and Caesar is famous as the "First Triumvirate", from a Latin word for a board of three officials. But no ancient writer called it that, and it was never an official post. The term is first recorded in 1681 and many modern historians now avoid it as misleading.
 
-Contemporaries had their own labels. Cicero, the orator who had crushed Catiline, complained of "three men" holding kingly power. A satirist called the trio a "three-headed monster". One modern popular historian prefers "Gang of Three".
+Contemporaries had their own labels. Cicero, the orator who had crushed Catiline, complained of "three men" holding kingly power. The scholar Marcus Terentius Varro wrote a satire calling the trio a "three-headed monster". The British historian Mary Beard, in *SPQR* (2015), prefers "Gang of Three".
 
 How much did they really control? Since ancient times, some have seen their pact as the moment the free republic died: never before had three men had the power to impose private arrangements on the state. Others point out that the allies often lost elections, quarrelled constantly, and won big only when fully united, as in 59 and 55 BC.
 
-Crassus's death at Carrhae in 53 BC turned a balanced trio into a two-man rivalry. Caesar, enriched by his Gallic victories, was no longer a junior partner. As Pompey sought new allies among Caesar's enemies, trust collapsed, and in January 49 BC the rivalry exploded into civil war.
+The bonds broke one by one. In 54 BC Julia, Caesar's daughter and Pompey's wife, died in childbirth, and the family tie between the two men died with her. Then Crassus's death at Carrhae in 53 BC turned a balanced trio into a two-man rivalry. Caesar, enriched by his Gallic victories, was no longer a junior partner. As Pompey sought new allies among Caesar's enemies, trust collapsed, and in January 49 BC the rivalry exploded into civil war.
 
 ---
 Based on Wikipedia:

@@ -1,0 +1,479 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-cicero",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 28.0,
+      "latMax": 48.0,
+      "lonMin": 6.0,
+      "lonMax": 44.0
+    },
+    "regions": [
+      {
+        "name": "Cyprus",
+        "color": "#e0a63a",
+        "label": [
+          34.1,
+          33.3
+        ],
+        "parts": [
+          [
+            [
+              35.8,
+              32.1
+            ],
+            [
+              35.8,
+              34.7
+            ],
+            [
+              34.45,
+              34.7
+            ],
+            [
+              34.45,
+              32.1
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "r",
+        "dy": -6
+      },
+      {
+        "name": "Luca",
+        "lat": 43.84,
+        "lon": 10.5,
+        "side": "r",
+        "dy": -8
+      },
+      {
+        "name": "Carrhae",
+        "lat": 36.87,
+        "lon": 39.02,
+        "kind": "battle",
+        "side": "l"
+      }
+    ],
+    "peoples": []
+  },
+  "steps": [
+    {
+      "tick": "Why",
+      "when": "67–63 BC",
+      "title": "A restless city",
+      "text": "While Pompey conquered the East, Rome waited anxiously: would he come home as another Sulla? Crassus built a web of allies, among them the young, indebted Caesar, and Italy was full of desperate debtors.",
+      "scene": {
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Crassus",
+            "x": 0.16
+          },
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.36
+          },
+          {
+            "look": "poor",
+            "label": "Debtors",
+            "x": 0.64
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.76
+          },
+          {
+            "look": "poorwoman",
+            "label": "",
+            "x": 0.88
+          }
+        ]
+      }
+    },
+    {
+      "tick": "63",
+      "when": "63 BC",
+      "title": "A new man as consul",
+      "text": "Cicero, a \"new man\" from Arpinum and the greatest speaker of his age, became consul, helped by nobles who feared his rival Catiline even more.",
+      "scene": {
+        "notes": [
+          {
+            "text": "novus homo",
+            "x": 0.25,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Cicero",
+            "x": 0.3,
+            "scale": 1.1
+          },
+          {
+            "look": "patrician",
+            "label": "Catiline",
+            "x": 0.72,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Plot",
+      "when": "Autumn 63 BC",
+      "title": "Catiline's conspiracy",
+      "text": "Defeated again, Catiline plotted a coup with ruined nobles and indebted veterans. Gallic envoys whom the plotters tried to recruit became Cicero's double agents, and their sealed letters exposed the plan.",
+      "scene": {
+        "tablets": [
+          "Sealed letters"
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Cicero",
+            "x": 0.18
+          },
+          {
+            "look": "plebeian",
+            "label": "Gallic envoys",
+            "x": 0.48
+          },
+          {
+            "look": "patrician",
+            "label": "Conspirators",
+            "x": 0.76
+          },
+          {
+            "look": "patrician",
+            "label": "",
+            "x": 0.88
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Dec.",
+      "when": "5 December 63 BC",
+      "title": "Death without trial",
+      "text": "Caesar proposed prison; the young Cato demanded death, and won. The five conspirators were strangled without trial, and Cicero was hailed as \"father of the fatherland\". Catiline died fighting at Pistoria weeks later.",
+      "scene": {
+        "notes": [
+          {
+            "text": "vixerunt",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.18
+          },
+          {
+            "look": "senator",
+            "label": "Cato",
+            "x": 0.5
+          },
+          {
+            "look": "consul",
+            "label": "Cicero",
+            "x": 0.82
+          }
+        ]
+      }
+    },
+    {
+      "tick": "60",
+      "when": "62–60 BC",
+      "title": "Three men blocked",
+      "text": "The optimates, led by Cato and Lucullus, feared one-man power. They refused Pompey land for his veterans, refused Crassus's tax companies a cut, and made Caesar choose between a triumph and the consulship.",
+      "scene": {
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Pompey",
+            "x": 0.12
+          },
+          {
+            "look": "consul",
+            "label": "Crassus",
+            "x": 0.28
+          },
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.44
+          },
+          {
+            "look": "senator",
+            "label": "Cato",
+            "x": 0.72,
+            "flip": true
+          },
+          {
+            "look": "senator",
+            "label": "Lucullus",
+            "x": 0.88,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "59",
+      "when": "60–59 BC",
+      "title": "The pact revealed",
+      "text": "So the three rivals joined forces in secret. As consul in 59 BC Caesar called Pompey and Crassus onto the platform, passed their laws by force, gave Pompey his daughter Julia and won a five-year command in Gaul.",
+      "scene": {
+        "tablets": [
+          "amicitia"
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Pompey",
+            "x": 0.2
+          },
+          {
+            "look": "woman",
+            "label": "Julia",
+            "x": 0.36
+          },
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.56,
+            "scale": 1.1
+          },
+          {
+            "look": "consul",
+            "label": "Crassus",
+            "x": 0.82,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "58",
+      "when": "58–57 BC",
+      "title": "Clodius and the streets",
+      "text": "The tribune Clodius, backed by street gangs and by Caesar, drove Cicero into exile and sent Cato away to annex Cyprus. Pompey brought Cicero back the next year.",
+      "show": [
+        0
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            37.5,
+            25.0
+          ],
+          "scale": 1.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 6,
+          "path": [
+            [
+              41.893,
+              12.483
+            ],
+            [
+              39.5,
+              17.5
+            ],
+            [
+              36.5,
+              24.0
+            ],
+            [
+              35.2,
+              31.0
+            ],
+            [
+              35.1,
+              33.2
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 4.0,
+          "spread": 1.0,
+          "keep": true,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "tick": "56",
+      "when": "56–55 BC",
+      "title": "Renewed at Luca",
+      "text": "With the pact fraying, the three met at Luca in 56 BC. Pompey and Crassus took the consulship of 55 BC by force and bribery and gave themselves five-year commands; Caesar's in Gaul was extended.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            43.2,
+            11.6
+          ],
+          "scale": 4.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 10,
+          "path": [
+            [
+              45.2,
+              9.8
+            ],
+            [
+              44.2,
+              10.4
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.8,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 10,
+          "path": [
+            [
+              41.893,
+              12.483
+            ],
+            [
+              43.0,
+              11.2
+            ],
+            [
+              43.75,
+              10.6
+            ]
+          ],
+          "t0": 0.4,
+          "t1": 2.4,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "53",
+      "when": "53 BC",
+      "title": "Disaster at Carrhae",
+      "text": "Craving glory, Crassus attacked the Parthian empire. At Carrhae Surena's horse archers destroyed his army; Crassus and his son died, and the legions' eagles were lost.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            36.5,
+            38.0
+          ],
+          "scale": 3.2
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              36.2,
+              36.2
+            ],
+            [
+              36.9,
+              37.4
+            ],
+            [
+              37.05,
+              37.95
+            ],
+            [
+              36.95,
+              38.6
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.6,
+          "spread": 1.0,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "gaul",
+          "n": 18,
+          "at": [
+            36.87,
+            39.02
+          ],
+          "r": 1.6,
+          "close": 0.5,
+          "t0": 2.4,
+          "t1": 4.6,
+          "stagger": 0.2,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "?",
+      "when": "What changed",
+      "title": "From three to two",
+      "text": "The optimates had tried to stop one man from ruling Rome and instead created three. Julia died in 54 BC, Crassus in 53; only Pompey and Caesar were left, and the road led to civil war.",
+      "scene": {
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Pompey",
+            "x": 0.25,
+            "scale": 1.1
+          },
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.75,
+            "scale": 1.1,
+            "flip": true
+          }
+        ],
+        "notes": [
+          {
+            "text": "49 BC: civil war",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ]
+      }
+    }
+  ]
+}
