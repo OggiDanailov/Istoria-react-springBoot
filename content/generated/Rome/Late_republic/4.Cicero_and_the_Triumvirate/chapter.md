@@ -48,7 +48,7 @@ After the executions in Rome, support for Catiline melted away. In early January
 
 For Cicero, glory quickly soured. To his dismay, he had to share the credit with Cato, whose speech had swung the vote. At the end of his year in office, two tribunes of the plebs (*tribuni plebis*), officials elected to protect ordinary citizens and armed with a veto, blocked his farewell speech. One tried to prosecute him for killing citizens without trial, until the Senate threatened anyone who did so.
 
-His enemies waited. In 58 BC a rabble-rousing tribune passed a law banishing anyone who had executed a citizen without trial. Cicero fled to Greece and was recalled only the following year, thanks to Pompey, Rome's greatest general.
+His enemies waited. The most dangerous was Publius Clodius Pulcher, the young aristocrat who had stirred up Lucullus's soldiers to mutiny. Cicero had given evidence against him in a scandal, and Clodius never forgave him. To become a tribune, an office open only to plebeians, Clodius had himself adopted into a plebeian family, with Caesar's help. As tribune in 58 BC, backed by gangs of supporters in the streets, he passed a law banishing anyone who had executed a citizen without trial. Cicero fled to Greece and was recalled only the following year, thanks to Pompey, Rome's greatest general.
 
 Modern verdicts are mixed. Many accept that Cicero acted out of necessity. The American historian Harriet Flower argues that he saved the republic only "by circumventing due process and the civil rights of citizens."
 

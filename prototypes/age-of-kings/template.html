@@ -349,7 +349,7 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .allia .al-key { flex-wrap: wrap; justify-content: flex-end; row-gap: 2px; }
 .allia .al-key i { margin-left: 6px; }
 .allia .pn-stage canvas { height: 230px; cursor: default; }
-.ship .pn-stage canvas { height: auto; cursor: default; } .ship .sh-key { margin: 0; padding-left: 22px; font-size: 14px; line-height: 1.4; } .ship .sh-key li::marker { color: #8e2b22; font-weight: 800; } .ship .sh-note { margin: 0; font-size: 13px; color: #6a5a44; } .ship .sh-step { margin: 0; min-height: 1.3em; font-weight: 800; color: #8e2b22; font-size: 14px; }
+.ship .pn-stage canvas { height: auto; cursor: default; } .wh-key { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; font-weight: 700; color: #6a5a44; } .wh-key span::before { content: ''; display: inline-block; width: 22px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 4px solid; } .wh-key .k-ally::before { border-color: #3f8a3a; } .wh-key .k-foe::before { border-top-style: dashed; border-color: #b8322a; } .wh-key .k-kin::before { border-top-style: dotted; border-color: #c9a227; } .wh-camps span::before { width: 12px; height: 12px; border: 3px solid; border-radius: 50%; background: #fff8ec; } .wh-camps .c-tri::before { border-color: #c98a3a; } .wh-camps .c-sen::before { border-color: #2f5f9a; } .wh-camps .c-mid::before { border-color: #5b8a5a; } .wh-camps .c-pop::before { border-color: #b8322a; } [data-who] .pn-stage canvas { cursor: pointer; } .ship .sh-key { margin: 0; padding-left: 22px; font-size: 14px; line-height: 1.4; } .ship .sh-key li::marker { color: #8e2b22; font-weight: 800; } .ship .sh-note { margin: 0; font-size: 13px; color: #6a5a44; } .ship .sh-step { margin: 0; min-height: 1.3em; font-weight: 800; color: #8e2b22; font-size: 14px; }
 .al-cap { margin: 0; min-height: 3.2em; font-size: 14.5px; line-height: 1.4; }
 .al-cap b { color: #8e2b22; margin-right: 4px; font-variant-numeric: tabular-nums; }
 .kg-steps { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 3px; }
@@ -957,6 +957,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-ship]').forEach(mountShipCard)
   body.querySelectorAll('[data-carthage]').forEach(mountCarthageCard)
   body.querySelectorAll('[data-power]').forEach(mountPowerCard)
+  body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
   body.querySelectorAll('.ctable-wrap').forEach(w => w.classList.toggle('wide', w.scrollWidth > w.clientWidth + 1 || w.querySelectorAll('th').length >= 4 && w.clientWidth < 420))   // swipe hint where the table is wider than the screen
@@ -1017,6 +1018,7 @@ const CHRONICLE_EXTRAS = {
   'four-emperors-and-flavians:siege-of-jerusalem': '<div class="pantheon allia" data-replay="jerusalem"></div>',
   'five-good-emperors:dacian-wars': '<div class="pantheon allia" data-replay="dacia"></div>',
   'first-punic-war:rome-builds-a-fleet': '<div class="pantheon ship" data-ship></div>',
+  'cicero-and-the-triumvirate:alliance-formed': '<div class="pantheon ship" data-who="late60s"></div>',
   'law-and-government:constitution': '<div class="pantheon ship" data-power></div>',
   'carthage-and-corinth:the-ultimatum': '<div class="pantheon ship" data-carthage></div>',
   'first-punic-war:siege-of-akragas': '<div class="pantheon allia" data-replay="agrigentum"></div>',
@@ -2096,6 +2098,111 @@ function mountCarthageCard(el) {
   requestAnimationFrame(draw)
 }
 // how the Republic worked: who elected whom, who advised and who could block, and at the end who could take part at all
+// who's who: the men (and one woman) of the 60s and 50s BC, their alliances, rivalries and family ties, built up step by step
+const WHO_SETS = {
+  late60s: {
+    title: ['Who\'s who, 70–56 BC', 'Кой кой е, 70–56 г. пр.н.е.'],
+    people: {
+      pompey: { x: .5, y: .2, camp: 'tri', en: ['Pompey', '106–48 BC · Rome\'s greatest general; conquered the East'], bg: ['Помпей', '106–48 г. пр.н.е. · най-великият пълководец на Рим; завладял Изтока'] },
+      crassus: { x: .17, y: .44, camp: 'tri', en: ['Crassus', 'c. 115–53 BC · richest man in Rome; crushed Spartacus'], bg: ['Крас', 'ок. 115–53 г. пр.н.е. · най-богатият човек в Рим; смазал Спартак'] },
+      caesar: { x: .83, y: .44, camp: 'tri', en: ['Caesar', '100–44 BC · ambitious politician, nephew of Marius\'s wife; consul 59 BC'], bg: ['Цезар', '100–44 г. пр.н.е. · амбициозен политик, племенник на съпругата на Марий; консул през 59 г.'] },
+      julia: { x: .83, y: .12, camp: 'tri', en: ['Julia', 'died 54 BC · Caesar\'s daughter; married Pompey in 59 BC'], bg: ['Юлия', 'поч. 54 г. пр.н.е. · дъщеря на Цезар; омъжена за Помпей през 59 г.'] },
+      cato: { x: .2, y: .8, camp: 'sen', en: ['Cato', '95–46 BC · Stoic, leader of the Senate\'s hard-liners'], bg: ['Катон', '95–46 г. пр.н.е. · стоик, водач на непримиримите в Сената'] },
+      bibulus: { x: .07, y: .62, camp: 'sen', en: ['Bibulus', 'died 48 BC · Cato\'s son-in-law; Caesar\'s colleague in 59 BC'], bg: ['Бибул', 'поч. 48 г. пр.н.е. · зет на Катон; колега на Цезар през 59 г.'] },
+      lucullus: { x: .17, y: .14, camp: 'sen', en: ['Lucullus', 'c. 118–57 BC · general replaced by Pompey in the East'], bg: ['Лукул', 'ок. 118–57 г. пр.н.е. · пълководецът, сменен от Помпей на Изток'] },
+      cicero: { x: .5, y: .66, camp: 'mid', en: ['Cicero', '106–43 BC · "new man", great orator; consul 63 BC'], bg: ['Цицерон', '106–43 г. пр.н.е. · „нов човек“, велик оратор; консул през 63 г.'] },
+      catiline: { x: .5, y: .93, camp: 'pop', en: ['Catiline', 'died 62 BC · failed aristocrat; plotted a coup in 63 BC'], bg: ['Катилина', 'поч. 62 г. пр.н.е. · провалил се аристократ; заговор за преврат през 63 г.'] },
+      clodius: { x: .85, y: .8, camp: 'pop', en: ['Clodius', 'c. 93–52 BC · street-gang tribune of 58 BC; Cicero\'s enemy'], bg: ['Клодий', 'ок. 93–52 г. пр.н.е. · трибун с улични банди през 58 г.; враг на Цицерон'] },
+    },
+    // [from, to, kind, step]  kind: ally | foe | kin
+    links: [
+      ['pompey', 'crassus', 'foe', 0],
+      ['caesar', 'crassus', 'ally', 1],
+      ['caesar', 'pompey', 'ally', 2], ['crassus', 'pompey', 'ally', 2],
+      ['julia', 'pompey', 'kin', 3], ['julia', 'caesar', 'kin', 3],
+      ['cato', 'pompey', 'foe', 4], ['cato', 'crassus', 'foe', 4], ['cato', 'caesar', 'foe', 4], ['bibulus', 'cato', 'kin', 4], ['bibulus', 'caesar', 'foe', 4],
+      ['lucullus', 'pompey', 'foe', 5],
+      ['cicero', 'catiline', 'foe', 6], ['cicero', 'cato', 'ally', 6],
+      ['clodius', 'cicero', 'foe', 7], ['clodius', 'caesar', 'ally', 7], ['clodius', 'lucullus', 'kin', 7],
+      ['pompey', 'cicero', 'ally', 8],
+    ],
+    show: [['pompey', 'crassus'], ['caesar'], [], ['julia'], ['cato', 'bibulus'], ['lucullus'], ['cicero', 'catiline'], ['clodius'], []],
+    steps: [
+      ['Pompey and Crassus, the two most powerful men in Rome, had been bitter rivals since they shared the consulship in 70 BC.', 'Помпей и Крас, двамата най-могъщи мъже в Рим, били заклети съперници, откакто споделили консулството през 70 г. пр.н.е.'],
+      ['Caesar, ambitious and deep in debt, was backed by Crassus, who stood guarantor for his huge debts.', 'Цезар, амбициозен и затънал в дългове, бил подкрепян от Крас, който гарантирал огромните му дългове.'],
+      ['In 60–59 BC Caesar brought the two rivals together in a secret pact: the so-called First Triumvirate.', 'През 60–59 г. пр.н.е. Цезар събрал двамата съперници в таен пакт – т.нар. Първи триумвират.'],
+      ['To seal the pact, Caesar\'s daughter Julia married Pompey.', 'За да скрепи пакта, дъщерята на Цезар Юлия се омъжила за Помпей.'],
+      ['Against all three stood the Senate\'s hard-liners, led by Cato. His son-in-law Bibulus was Caesar\'s colleague as consul in 59 BC.', 'Срещу тримата стояли непримиримите в Сената, водени от Катон. Зет му Бибул бил колега на Цезар като консул през 59 г. пр.н.е.'],
+      ['Lucullus, whom Pompey had replaced in the war against Mithridates, never forgave him and helped block his plans.', 'Лукул, когото Помпей бил сменил във войната срещу Митридат, никога не му простил и помагал да се блокират плановете му.'],
+      ['In 63 BC the consul Cicero crushed Catiline\'s plot; Cato\'s speech won the vote to execute the conspirators.', 'През 63 г. пр.н.е. консулът Цицерон смазал заговора на Катилина; речта на Катон спечелила гласуването за екзекуцията на заговорниците.'],
+      ['Clodius, Lucullus\'s brother-in-law turned enemy, became tribune with Caesar\'s help and drove Cicero into exile in 58 BC.', 'Клодий, шурей и враг на Лукул, станал трибун с помощта на Цезар и през 58 г. пр.н.е. прогонил Цицерон в изгнание.'],
+      ['In 57 BC Pompey had Cicero brought back. Tap any name to see who he or she was.', 'През 57 г. пр.н.е. Помпей върнал Цицерон. Докоснете име, за да видите кой е бил.'],
+    ],
+  },
+}
+function mountWhoCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const D = WHO_SETS[el.dataset.who]; if (!D) return
+  const L = LANG === 'bg' ? 1 : 0, N = D.steps.length
+  el.innerHTML = `<div class="pn-head"><b>${D.title[L]}</b></div>
+    <div class="pn-stage"><canvas aria-label="${D.title[L]}"></canvas></div>
+    <div class="wh-key"><span class="k-ally">${t('allies', 'съюзници')}</span><span class="k-foe">${t('rivals / opponents', 'съперници / противници')}</span><span class="k-kin">${t('family / marriage', 'роднини / брак')}</span></div>
+    <div class="wh-key wh-camps"><span class="c-tri">${t('the three allies', 'тримата съюзници')}</span><span class="c-sen">${t('Senate hard-liners', 'непримиримите в Сената')}</span><span class="c-mid">${t('in between', 'по средата')}</span><span class="c-pop">${t('rebels and street politicians', 'бунтовници и улични политици')}</span></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 6.5, GROW = 1.2
+  let cur = -1, since = 0, playing = false, picked = null
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Show step by step', 'Покажи стъпка по стъпка') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now(); picked = null }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const VW = 640, VH = 520, R = 38
+  const COL = { tri: '#c98a3a', sen: '#2f5f9a', mid: '#5b8a5a', pop: '#b8322a' }
+  const LINK = { ally: '#3f8a3a', foe: '#b8322a', kin: '#c9a227' }
+  const P = D.people, pos = k => [P[k].x * (VW - 2 * R - 20) + R + 10, P[k].y * (VH - 2 * R - 30) + R + 10]
+  const shownAt = {}; D.show.forEach((ks, i) => ks.forEach(k => { shownAt[k] = i }))
+  cv.addEventListener('click', ev => {
+    const b = cv.getBoundingClientRect(), x = (ev.clientX - b.left) * VW / b.width, y = (ev.clientY - b.top) * VH / b.height
+    const step = cur < 0 ? N - 1 : cur
+    for (const k in P) { if (shownAt[k] > step) continue; const [px, py] = pos(k); if ((x - px) ** 2 + (y - py) ** 2 < (R + 8) ** 2) { picked = k; playing = false; label(); return } }
+    picked = null
+  })
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? N - 1 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW)
+    c.fillStyle = '#fbf3e4'; c.fillRect(0, 0, VW, VH)
+    for (const [a, b, kind, st] of D.links) {
+      if (st > step) continue
+      const g = st === step ? f : 1, [x1, y1] = pos(a), [x2, y2] = pos(b)
+      const hi = picked && (a === picked || b === picked), dim = picked && !hi
+      c.globalAlpha = dim ? .15 : 1; c.strokeStyle = LINK[kind]; c.lineWidth = hi ? 6 : 4; c.setLineDash(kind === 'foe' ? [10, 7] : kind === 'kin' ? [3, 5] : [])
+      c.beginPath(); c.moveTo(x1, y1); c.lineTo(x1 + (x2 - x1) * g, y1 + (y2 - y1) * g); c.stroke(); c.setLineDash([]); c.globalAlpha = 1
+    }
+    for (const key in P) {
+      if (shownAt[key] > step) continue
+      const g = shownAt[key] === step ? f : 1, [x, y] = pos(key), p = P[key], nm = (L ? p.bg : p.en)[0]
+      const dim = picked && picked !== key && !D.links.some(([a, b, , st]) => st <= step && ((a === picked && b === key) || (b === picked && a === key)))
+      c.globalAlpha = (dim ? .3 : 1) * g
+      c.fillStyle = '#fff8ec'; c.strokeStyle = COL[p.camp]; c.lineWidth = picked === key ? 7 : 5
+      c.beginPath(); c.arc(x, y, R * (.6 + .4 * g), 0, Math.PI * 2); c.fill(); c.stroke()
+      c.fillStyle = '#2a211c'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '800 17px system-ui, sans-serif'
+      c.fillText(nm, x, y, R * 2.6)
+      c.globalAlpha = 1
+    }
+    const txt = picked ? `${(L ? P[picked].bg : P[picked].en)[0]}: ${(L ? P[picked].bg : P[picked].en)[1]}` : (cur >= 0 ? `${cur + 1}/${N} · ${D.steps[cur][L]}` : t('Tap a name, or press play to see how the alliances formed.', 'Докоснете име или натиснете „Пусни“, за да видите как се оформили съюзите.'))
+    if (stepEl.textContent !== txt) stepEl.textContent = txt
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
 function mountPowerCard(el) {
   const t = (en, bg) => LANG === 'bg' ? bg : en
   const steps = [
