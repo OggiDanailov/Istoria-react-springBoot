@@ -38,7 +38,11 @@ In 56 BC the Veneti, seafaring tribes of Brittany, seized Roman officers sent to
 
 In 56 BC Caesar renewed his pact with Pompey and Crassus. He got five more years in Gaul, and his two partners got the consulship for 55 BC. With these rivals in the spotlight, Caesar needed headlines. He chose to do what no Roman army had done before: cross both the Rhine and the English Channel.
 
-First, two peoples driven from their lands by the Germanic Suebi crossed the Rhine in search of land and defeated a Roman cavalry force. Caesar then fell on their undefended camp, killing men, women and children. His claim of 430,000 dead is impossible. Still, the massacre was bad enough that his enemies in the Senate wanted to prosecute him. Next he bridged the Rhine with timber in ten days, raided for 18 days, and burned the bridge behind him.
+First, two Germanic peoples, the Usipetes and the Tencteri, driven from their lands by the Suebi, crossed the Rhine in search of new land. During talks their horsemen attacked a Roman cavalry force. When their chiefs came to Caesar's camp to apologise and negotiate, he detained them, then fell on their leaderless, undefended camp, killing men, women and children. His claim of 430,000 dead is impossible.
+
+In Rome the outrage was not really about the dead: Romans killed enemies all the time. What shocked senators was that Caesar had seized envoys and attacked during a truce. Envoys were sacred, and breaking faith (*fides*) with an enemy was thought to bring the anger of the gods on Rome. The old remedy was to hand the guilty general over to the wronged enemy, as Rome had done with the consul Mancinus at Numantia in 137 BC, and Cato proposed exactly that. For Cato it was also a political weapon. While Caesar held his command he could not be put on trial, so his enemies were collecting charges for the day he came home. Nothing came of it, but the fear of being prosecuted once he lost his command would shape Caesar's choices in 49 BC.
+
+Next he bridged the Rhine with timber in ten days, raided for 18 days, and burned the bridge behind him.
 
 In late August he landed in Britain with two legions. His men hesitated before the waiting Britons. Then the standard bearer (*signifer*) of the Tenth Legion leapt into the sea, and the soldiers followed rather than lose their standard. Caesar gained little, yet Rome voted him a 20-day thanksgiving. In 54 BC he returned with five legions, defeated the Britons and imposed tribute.
 
