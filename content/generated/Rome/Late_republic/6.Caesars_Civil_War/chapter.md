@@ -50,7 +50,7 @@ Caesar claimed to have lost about 200 men and killed 15,000, with 24,000 more ca
 
 ## Pompey's Death and Cleopatra {#pompey-and-cleopatra}
 
-After his defeat at Pharsalus, Pompey fled to Egypt. A boat came out carrying Egyptian officials and two Roman officers who had served under him. Once aboard, he was stabbed to death in sight of his wife, on the orders of Egypt's boy king, Ptolemy XIII.
+After his defeat at Pharsalus, Pompey fled to Egypt. The king's advisers decided that a dead Pompey was safer than a living one, since helping him would mean war with Caesar. A small boat came out to his ship carrying the Egyptian general Achillas and two Roman officers who had served under him, one of them Lucius Septimius. Pompey climbed down into the boat, and as it reached the shore and he rose to step out, in September 48 BC, a day before his 58th birthday, Septimius stabbed him in the back, and the others joined in. It was done on the orders of Egypt's boy king, Ptolemy XIII, while Pompey's wife Cornelia watched helplessly from the ship. She was the daughter of Metellus Scipio and the widow of Publius Crassus, who had died at Carrhae.
 
 Julius Caesar reached Alexandria, Egypt's capital, three days later and was presented with Pompey's head and signet ring. He wept at the ring and recoiled from the head, though historians debate whether his grief was genuine.
 
