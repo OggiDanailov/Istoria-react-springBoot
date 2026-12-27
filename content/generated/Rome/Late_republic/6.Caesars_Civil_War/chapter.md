@@ -90,13 +90,15 @@ Third, at the Lupercalia, a February festival, Mark Antony, by now Caesar's fell
 
 ## The Ides of March {#ides-of-march}
 
-In February 44 BC Brutus, the aristocrat Caesar had pardoned after Pharsalus, joined his brother-in-law Cassius, a fellow senator. They agreed that Julius Caesar must be stopped from becoming king. About sixty men joined them, many of them Caesar's own officers.
+In February 44 BC Marcus Junius Brutus, the aristocrat Caesar had pardoned after Pharsalus, joined his brother-in-law Gaius Cassius Longinus, a fellow senator. Brutus's ties ran deep: his mother Servilia had been Caesar's lover, his uncle was Cato, and his family claimed descent from the Brutus who had driven out Rome's last king. Cassius was the officer who had led the survivors of Carrhae to safety. They agreed that Julius Caesar must be stopped from becoming king. About sixty men joined them, many of them Caesar's own officers.
 
 Some wanted to kill Mark Antony too. Brutus refused, arguing that killing only Caesar would look like removing a tyrant rather than a purge. They chose a Senate meeting, where Caesar's friends could not protect him. The last one before he left to fight the Parthians, a great eastern empire, fell on the Ides of March (*Idus Martiae*), 15 March.
 
-According to tradition, a seer had warned Caesar of danger by the Ides, and his wife begged him to stay home after a nightmare. He went anyway, to a hall in the Theatre of Pompey. As one plotter pulled down his toga, the rest closed in. Stabbed 23 times, he fell near Pompey's statue.
+According to tradition, the seer Spurinna had warned Caesar of danger by the Ides, and his wife Calpurnia begged him to stay home after a nightmare. He went anyway. Since the Senate house had burned in 52 BC, the senators were meeting in a hall attached to the Theatre of Pompey, the first permanent stone theatre in Rome, built by Pompey in 55 BC. As one plotter, Tillius Cimber, pulled down his toga, another, Casca, struck first, and the rest closed in. Stabbed 23 times, he fell at the foot of a statue of Pompey himself.
 
-His last words are disputed. Some ancient writers say he spoke none; others report "You too, child?" in Greek. One says he covered his face on seeing Brutus.
+That statue was still standing because Caesar had protected it. After Pharsalus, Pompey's statues in Rome had been thrown down, and Caesar had them set up again, a gesture of reconciliation; Plutarch says Cicero remarked that by restoring Pompey's statues Caesar had made his own more secure. Ancient writers loved the irony that he died at his old rival's feet.
+
+His last words are disputed. The biographer Suetonius says he spoke none, though some claimed he said in Greek "You too, child?" (*kai sy, teknon?*) to Brutus; Plutarch says he simply covered his face with his toga when he saw Brutus among the attackers. The famous "Et tu, Brute?" ("You too, Brutus?") comes from William Shakespeare's play *Julius Caesar*, written in 1599.
 
 ## Aftermath and the Fall of the Republic {#aftermath-and-debate}
 
