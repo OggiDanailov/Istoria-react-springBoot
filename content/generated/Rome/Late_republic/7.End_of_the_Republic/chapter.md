@@ -58,7 +58,7 @@ While Antony was away, Italy boiled over. Veterans demanded land in the middle o
 
 Octavian trapped them in Perusia, modern Perugia in central Italy. When the town fell, he let Antony's family go and spared their soldiers, but massacred the town's councillors and burned it to the ground.
 
-Antony hurried back with an army, and in 40 BC the two rivals faced each other at Brundisium, Italy's main port for Greece. Their soldiers refused to fight one another and pushed them to negotiate. The treaty confirmed Antony as master of the east, gave Octavian the west, and left Lepidus in Africa. It was sealed by a marriage: Antony wed Octavian's sister Octavia, a recent widow. Italy celebrated wildly. In 39 BC the triumvirs also made peace with Sextus Pompey, freeing his runaway slaves and giving his soldiers veterans' rewards.
+Antony hurried back with an army, and in 40 BC the two rivals faced each other at Brundisium, Italy's main port for Greece. Their soldiers refused to fight one another and pushed them to negotiate. The treaty confirmed Antony as master of the east, gave Octavian the west, with the dividing line at Scodra, today's Shkodër in Albania, and left Lepidus in Africa. It was sealed by a marriage: Antony wed Octavian's sister Octavia, a recent widow. Italy celebrated wildly. In 39 BC the triumvirs also made peace with Sextus Pompey, freeing his runaway slaves and giving his soldiers veterans' rewards.
 
 ## Disaster in Parthia, Victory in Sicily {#parthia-sicily-lepidus}
 

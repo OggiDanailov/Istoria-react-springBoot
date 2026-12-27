@@ -5,40 +5,27 @@
       "id": "triumvirs",
       "sec": "battle-of-philippi",
       "title": "The wars of the triumvirs, 43–30 BC",
-      "caption": "Antony was beaten at Mutina in 43 BC; the triumvirs avenged Caesar at Philippi in 42 BC. Octavian burned Perusia and his admiral won off Naulochus; Antony ruled the East with Cleopatra until Actium in 31 BC and Alexandria in 30 BC.",
+      "caption": "Spheres of the triumvirs after the Treaty of Brundisium, 40 BC: Octavian held the West, Antony the East, with the line at Scodra, and Lepidus Africa; Sextus Pompey ruled Sicily and Sardinia from the sea, and Cleopatra's Egypt was Antony's ally. Antony was beaten at Mutina in 43 BC; the triumvirs avenged Caesar at Philippi in 42 BC; Octavian burned Perusia and his admiral won off Naulochus; Antony's reign in the East ended at Actium in 31 BC and Alexandria in 30 BC. Borders are approximate.",
       "bounds": {
-        "latMin": 30.4,
-        "latMax": 46.0,
-        "lonMin": 8.5,
-        "lonMax": 34.0
+        "latMin": 28.5,
+        "latMax": 52.0,
+        "lonMin": -10.0,
+        "lonMax": 42.0
       },
       "places": [
         {
           "name": "Rome",
-          "latin": "Roma",
           "lat": 41.893,
           "lon": 12.483,
           "kind": "rome",
-          "side": "l",
-          "dy": 8
+          "side": "r",
+          "dy": -2
         },
         {
           "name": "Mutina",
           "lat": 44.647,
           "lon": 10.925,
           "kind": "battle",
-          "side": "r"
-        },
-        {
-          "name": "Perusia",
-          "lat": 43.11,
-          "lon": 12.39,
-          "side": "r"
-        },
-        {
-          "name": "Brundisium",
-          "lat": 40.633,
-          "lon": 17.94,
           "side": "r"
         },
         {
@@ -61,7 +48,7 @@
           "lat": 38.95,
           "lon": 20.77,
           "kind": "battle",
-          "side": "l",
+          "side": "r",
           "dy": 8
         },
         {
@@ -71,16 +58,347 @@
           "side": "l"
         }
       ],
-      "peoples": [
+      "peoples": [],
+      "regions": [
         {
-          "name": "Egypt",
-          "lat": 30.75,
-          "lon": 32.6
+          "name": "Octavian",
+          "color": "#d58c84",
+          "label": [
+            46.0,
+            2.0
+          ],
+          "parts": [
+            [
+              [
+                51.0,
+                -5.0
+              ],
+              [
+                51.5,
+                2.5
+              ],
+              [
+                51.8,
+                6.2
+              ],
+              [
+                49.0,
+                8.3
+              ],
+              [
+                47.6,
+                7.6
+              ],
+              [
+                47.5,
+                13.5
+              ],
+              [
+                46.5,
+                16.5
+              ],
+              [
+                45.0,
+                19.5
+              ],
+              [
+                42.1,
+                19.5
+              ],
+              [
+                41.5,
+                19.3
+              ],
+              [
+                40.0,
+                18.6
+              ],
+              [
+                37.8,
+                15.8
+              ],
+              [
+                38.5,
+                15.5
+              ],
+              [
+                41.0,
+                12.0
+              ],
+              [
+                43.5,
+                7.5
+              ],
+              [
+                43.3,
+                3.5
+              ],
+              [
+                42.5,
+                3.2
+              ],
+              [
+                41.5,
+                2.0
+              ],
+              [
+                39.5,
+                0.2
+              ],
+              [
+                38.5,
+                0.1
+              ],
+              [
+                36.7,
+                -2.2
+              ],
+              [
+                36.0,
+                -5.6
+              ],
+              [
+                37.0,
+                -9.5
+              ],
+              [
+                42.0,
+                -9.4
+              ],
+              [
+                43.7,
+                -8.0
+              ],
+              [
+                43.5,
+                -1.8
+              ],
+              [
+                46.0,
+                -1.5
+              ],
+              [
+                47.8,
+                -4.8
+              ],
+              [
+                49.0,
+                -2.0
+              ]
+            ]
+          ]
         },
         {
-          "name": "Greece",
-          "lat": 39.6,
-          "lon": 22.2
+          "name": "Antony",
+          "color": "#8fb3a0",
+          "label": [
+            39.0,
+            33.5
+          ],
+          "parts": [
+            [
+              [
+                42.1,
+                19.5
+              ],
+              [
+                45.0,
+                19.5
+              ],
+              [
+                45.0,
+                28.8
+              ],
+              [
+                42.0,
+                28.0
+              ],
+              [
+                41.6,
+                31.0
+              ],
+              [
+                42.0,
+                36.0
+              ],
+              [
+                41.2,
+                41.5
+              ],
+              [
+                37.0,
+                41.0
+              ],
+              [
+                33.5,
+                36.8
+              ],
+              [
+                31.3,
+                34.3
+              ],
+              [
+                33.5,
+                33.0
+              ],
+              [
+                36.3,
+                30.0
+              ],
+              [
+                36.3,
+                26.0
+              ],
+              [
+                36.0,
+                22.5
+              ],
+              [
+                38.0,
+                20.5
+              ],
+              [
+                40.0,
+                19.3
+              ]
+            ],
+            [
+              [
+                33.3,
+                19.6
+              ],
+              [
+                33.3,
+                23.4
+              ],
+              [
+                31.6,
+                25.1
+              ],
+              [
+                30.4,
+                24.0
+              ],
+              [
+                30.7,
+                19.9
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Lepidus",
+          "color": "#e0a63a",
+          "label": [
+            34.6,
+            9.6
+          ],
+          "parts": [
+            [
+              [
+                37.4,
+                8.3
+              ],
+              [
+                37.4,
+                11.3
+              ],
+              [
+                35.5,
+                11.2
+              ],
+              [
+                33.5,
+                11.5
+              ],
+              [
+                33.2,
+                10.0
+              ],
+              [
+                34.5,
+                8.3
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Sextus Pompey",
+          "color": "#9fb4c9",
+          "label": [
+            38.2,
+            7.2
+          ],
+          "parts": [
+            [
+              [
+                38.4,
+                12.3
+              ],
+              [
+                38.4,
+                15.7
+              ],
+              [
+                36.6,
+                15.2
+              ],
+              [
+                36.6,
+                12.3
+              ]
+            ],
+            [
+              [
+                41.3,
+                8.1
+              ],
+              [
+                41.3,
+                9.9
+              ],
+              [
+                38.8,
+                9.9
+              ],
+              [
+                38.8,
+                8.1
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Egypt (Cleopatra)",
+          "color": "#c9d9b0",
+          "label": [
+            29.8,
+            29.0
+          ],
+          "parts": [
+            [
+              [
+                31.6,
+                25.1
+              ],
+              [
+                31.5,
+                32.5
+              ],
+              [
+                31.3,
+                34.3
+              ],
+              [
+                29.0,
+                34.9
+              ],
+              [
+                29.0,
+                25.0
+              ]
+            ]
+          ]
         }
       ]
     },
