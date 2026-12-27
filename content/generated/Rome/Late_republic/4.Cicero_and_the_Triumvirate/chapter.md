@@ -1,14 +1,22 @@
 # Late Republic: Cicero, Catiline and the Triumvirate (63-53 BCE)
 
+## Rome While Pompey Was Away {#rome-while-pompey-away}
+
+While Pompey was winning glory in the East, from 67 to 62 BC, the city he had left behind was restless. Everyone wondered what he would do when he came home at the head of a victorious army: would he become another Sulla? Crassus, the richest man in Rome and Pompey's bitter rival, stayed in the city and used his money to build a network of debtors and allies. One of them was a young, ambitious and deeply indebted politician, Gaius Julius Caesar, whose aunt had been the wife of Marius.
+
+Italy was also full of angry men in debt: nobles who had ruined themselves paying for election campaigns, farmers who had lost their land in the civil wars, and some of Sulla's own veterans, who had failed as farmers. Many of them dreamed of "new account books" (*tabulae novae*), a cancellation of all debts.
+
+In this tense city a "new man" reached the top. Marcus Tullius Cicero (106–43 BC), from Arpinum, the same small town as Marius, had no noble ancestors but was the greatest speaker of his age. He had made his name in the law courts, above all in 70 BC, when he prosecuted Verres, a governor who had plundered Sicily, so crushingly that Verres fled into exile. Cicero was elected consul for 63 BC, helped by nobles who feared his chief rival even more. That rival was Catiline.
+
 ## Catiline: An Aristocrat Who Kept Losing {#catiline}
 
-In 63 BC one of the angriest men in Rome was Catiline, an aristocrat from an ancient family whose career had stalled. None of his ancestors had held the consulship, Rome's top office, shared each year by two consuls (*consules*), for some four centuries. Catiline had stood for it repeatedly and been rejected by the voters every time.
+Lucius Sergius Catilina, known in English as Catiline, was in 63 BC one of the angriest men in Rome: an aristocrat from an ancient family whose career had stalled. None of his ancestors had held the consulship, Rome's top office, shared each year by two consuls (*consules*), for some four centuries. Catiline had stood for it repeatedly and been rejected by the voters every time.
 
 He was no outsider. When he was prosecuted in 65 and 64 BC, former consuls spoke in his defence and he was acquitted. Even Cicero, the brilliant lawyer who would become his nemesis, once considered running for office alongside him.
 
 After yet another defeat in the elections of autumn 63, Catiline decided to seize by force what the voters had denied him. He gathered a ragged coalition of senators expelled for immorality or bribery, failed candidates, and men from fading noble families. The plot's real muscle came from farmers who had lost their land in the civil wars of the 80s BC, and from veterans settled on farms who had sunk into debt after bad harvests.
 
-Ancient writers blamed crushing debts. Modern historians add wounded pride, the shame of failing to match one's ancestors. Despite warnings of a slave revolt, the evidence suggests Catiline wanted a coup that would put him in charge, not a social revolution.
+The ancient writers blamed crushing debts. The American historian Erich Gruen, in *The Last Generation of the Roman Republic*, adds wounded pride: many plotters could not reach the offices their ancestors had held. Despite warnings of a slave revolt, Gruen concludes, Catiline wanted a coup that would put him in charge, not a social revolution.
 
 ## Cicero Exposes the Plot {#cicero-exposes-plot}
 
@@ -38,17 +46,17 @@ For Cicero, glory quickly soured. To his dismay, he had to share the credit with
 
 His enemies waited. In 58 BC a rabble-rousing tribune passed a law banishing anyone who had executed a citizen without trial. Cicero fled to Greece and was recalled only the following year, thanks to Pompey, Rome's greatest general.
 
-Modern verdicts are mixed. Many accept that Cicero acted out of necessity. One modern historian argues he saved the republic only "by circumventing due process and the civil rights of citizens."
+Modern verdicts are mixed. Many accept that Cicero acted out of necessity. The American historian Harriet Flower argues that he saved the republic only "by circumventing due process and the civil rights of citizens."
 
 ## How Dangerous Was Catiline Really? {#catiline-historians}
 
 Almost everything we know about Catiline comes from his enemies. The first source is Cicero, the consul who crushed the plot. He published his speeches against Catiline around 60 BC, partly to defend himself against charges of killing citizens without trial. He also wrote a memoir and a poem celebrating his own consulship.
 
-The second is a short history written about twenty years later by a Roman politician who had been abroad in 63 BC. He leaned heavily on Cicero and portrayed Catiline as a villain bent on destroying Rome from the start, a symbol of the moral decay he believed was ruining the republic.
+The second is *The War of Catiline*, a short history written about twenty years later by the Roman politician Sallust, who had been away from Rome in 63 BC, probably on military service. He leaned heavily on Cicero and portrayed Catiline as a villain bent on destroying Rome from the start, a symbol of the moral decay he believed was ruining the republic.
 
-Some critics have gone further, arguing that Cicero invented or provoked the whole affair. Two well-known studies from the 1970s made versions of this case, but most scholars reject them. The consensus is that the plot was real, but its danger was exaggerated.
+Some critics have gone further, arguing that Cicero invented or provoked the whole affair. Two well-known studies from the 1970s, by Kenneth Waters (1970) and the British historian Robin Seager (1973), made versions of this case, but most scholars reject them. The consensus is that the plot was real, but its danger was exaggerated.
 
-Older theories that Catiline was a puppet of Caesar or Crassus are now discredited. One scholar called the affair "one of the best known and least significant episodes in Roman history." Others reply that, while it never threatened to topple the government, it exposed real hardship, which soon prompted a grain law and land reforms.
+Older theories that Catiline was a puppet of Caesar or Crassus are now discredited. In 1937 the American classicist Louis Lord called the affair "one of the best known and least significant episodes in Roman history." Others, such as Erich Gruen, reply that, while it never threatened to topple the government, it exposed real hardship, which soon prompted a grain law and land reforms.
 
 ## Three Frustrated Men Join Forces {#alliance-formed}
 
@@ -88,7 +96,7 @@ The naked use of force backfired, confirming critics' warnings of tyranny. When 
 
 Crassus, now about 62, craved military glory to match Pompey and Caesar. His target was the Parthian Empire, a power ruling Iran and Mesopotamia. Critics objected that Parthia had given Rome no reason for war.
 
-According to an ancient biographer, Crassus raised seven legions, some 28,000 to 35,000 heavy infantry, plus light troops and 4,000 cavalry, including Gallic horsemen brought by his son. He twice refused the Armenian king's offer of a safer route through Armenia, and after early successes spent the winter in Syria, losing the advantage of surprise.
+According to Plutarch, Crassus raised seven legions, some 28,000 to 35,000 heavy infantry, plus light troops and 4,000 cavalry, including Gallic horsemen brought by his son. He twice refused the Armenian king's offer of a safer route through Armenia, and after early successes spent the winter in Syria, losing the advantage of surprise.
 
 In spring 53 BC he marched into Mesopotamia. Near Carrhae, modern Harran in south-eastern Turkey, he met a Parthian army of about 10,000 cavalry, on 9 June according to a Roman poet. Drums thundered and armoured horsemen revealed gleaming steel. Mounted archers rained arrows on the Roman square, resupplied by a train of camels.
 

@@ -6,9 +6,9 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "Освен огромните дългове, какъв мотив добавят съвременните историци за заговора на Катилина?",
+      "question": "Освен смазващите дългове, какъв мотив за заговора на Катилина добавя историкът Ерих Груен?",
       "options": [
-        "Наранена гордост, че не е стигнал предците си",
+        "Наранена гордост, че не могат да стигнат длъжностите на предците си",
         "Тайни заповеди от Крас",
         "Желание да освободи робите на Италия",
         "Отмъщение за екзекуцията на роднина",
@@ -20,7 +20,7 @@
       "difficulty": 2,
       "textReference": "#catiline",
       "explanation": "Античните автори обвиняват дълговете, а съвременните историци добавят наранената гордост. Изворите подсказват, че Катилина е искал преврат, който да го постави начело, а не социална революция.",
-      "sourceQuote": "Modern historians add wounded pride, the shame of failing to match one's ancestors.",
+      "sourceQuote": "The American historian Erich Gruen, in The Last Generation of the Roman Republic, adds wounded pride: many plotters could not reach the offices their ancestors had held.",
       "reviewFlags": []
     },
     {
