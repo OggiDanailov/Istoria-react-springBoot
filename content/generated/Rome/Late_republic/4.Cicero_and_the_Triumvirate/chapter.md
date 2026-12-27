@@ -30,7 +30,11 @@ Cicero summoned the Senate and delivered a blistering speech denouncing Catiline
 
 ## The Debate Over the Prisoners {#execution-debate}
 
-With Catiline gone, Cicero hunted his allies inside Rome. A senior magistrate among the plotters had tried to recruit the Allobroges, a Gallic tribe from what is now south-eastern France. Their envoys revealed the scheme, and Cicero used them as double agents. On 2 or 3 December five conspirators were arrested and confessed.
+Catiline had left Rome, but his allies stayed behind. Their leader was Publius Cornelius Lentulus Sura, a former consul who was serving that year as praetor, the senior judge. The plan, as Cicero later told it, was that when Catiline's army approached, they would set fires across the city and murder Cicero and other leading men.
+
+But the conspirators needed more soldiers, and they made a fatal mistake. Envoys of the Allobroges, a Gallic tribe from what is now south-eastern France, happened to be in Rome to complain about their debts and about greedy Roman governors. Lentulus's agents asked them to join the revolt and send Gallic cavalry. The envoys hesitated, then told their Roman patron, who told Cicero. Cicero asked them to play along as double agents and to demand written, sealed promises from the plotters to show their people at home. Five leading conspirators wrote and sealed the letters.
+
+On the night of 2 to 3 December, as the envoys left Rome with the letters, Cicero's men ambushed them at the Mulvian Bridge over the Tiber. The next morning, in front of the Senate, the conspirators had to admit that the seals were their own. Caught red-handed, the five were arrested and confessed.
 
 On 5 December the Senate met in the Temple of Concord to decide their fate. The emergency decree did not give Cicero legal immunity, so he sought the Senate's advice, probably to share responsibility for whatever followed.
 
