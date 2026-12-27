@@ -1,0 +1,823 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-end",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 24.0,
+      "latMax": 52.0,
+      "lonMin": -8.0,
+      "lonMax": 40.0
+    },
+    "regions": [
+      {
+        "name": "Octavian",
+        "color": "#d58c84",
+        "label": [
+          46.0,
+          2.0
+        ],
+        "parts": [
+          [
+            [
+              51.0,
+              -5.0
+            ],
+            [
+              51.5,
+              2.5
+            ],
+            [
+              51.8,
+              6.2
+            ],
+            [
+              49.0,
+              8.3
+            ],
+            [
+              47.6,
+              7.6
+            ],
+            [
+              47.5,
+              13.5
+            ],
+            [
+              46.5,
+              16.5
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              42.1,
+              19.5
+            ],
+            [
+              41.5,
+              19.3
+            ],
+            [
+              40.0,
+              18.6
+            ],
+            [
+              37.8,
+              15.8
+            ],
+            [
+              38.5,
+              15.5
+            ],
+            [
+              41.0,
+              12.0
+            ],
+            [
+              43.5,
+              7.5
+            ],
+            [
+              43.3,
+              3.5
+            ],
+            [
+              42.5,
+              3.2
+            ],
+            [
+              41.5,
+              2.0
+            ],
+            [
+              39.5,
+              0.2
+            ],
+            [
+              38.5,
+              0.1
+            ],
+            [
+              36.7,
+              -2.2
+            ],
+            [
+              36.0,
+              -5.6
+            ],
+            [
+              37.0,
+              -9.5
+            ],
+            [
+              42.0,
+              -9.4
+            ],
+            [
+              43.7,
+              -8.0
+            ],
+            [
+              43.5,
+              -1.8
+            ],
+            [
+              46.0,
+              -1.5
+            ],
+            [
+              47.8,
+              -4.8
+            ],
+            [
+              49.0,
+              -2.0
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Antony",
+        "color": "#8fb3a0",
+        "label": [
+          39.0,
+          33.5
+        ],
+        "parts": [
+          [
+            [
+              42.1,
+              19.5
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              45.0,
+              28.8
+            ],
+            [
+              42.0,
+              28.0
+            ],
+            [
+              41.6,
+              31.0
+            ],
+            [
+              42.0,
+              36.0
+            ],
+            [
+              41.2,
+              41.5
+            ],
+            [
+              37.0,
+              41.0
+            ],
+            [
+              33.5,
+              36.8
+            ],
+            [
+              31.3,
+              34.3
+            ],
+            [
+              33.5,
+              33.0
+            ],
+            [
+              36.3,
+              30.0
+            ],
+            [
+              36.3,
+              26.0
+            ],
+            [
+              36.0,
+              22.5
+            ],
+            [
+              38.0,
+              20.5
+            ],
+            [
+              40.0,
+              19.3
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Lepidus",
+        "color": "#e0a63a",
+        "label": [
+          34.6,
+          9.6
+        ],
+        "parts": [
+          [
+            [
+              37.4,
+              8.3
+            ],
+            [
+              37.4,
+              11.3
+            ],
+            [
+              35.5,
+              11.2
+            ],
+            [
+              33.5,
+              11.5
+            ],
+            [
+              33.2,
+              10.0
+            ],
+            [
+              34.5,
+              8.3
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Egypt",
+        "color": "#e0a63a",
+        "label": [
+          29.8,
+          29.5
+        ],
+        "parts": [
+          [
+            [
+              31.6,
+              25.1
+            ],
+            [
+              31.5,
+              32.5
+            ],
+            [
+              31.3,
+              34.3
+            ],
+            [
+              29.0,
+              34.9
+            ],
+            [
+              29.0,
+              25.0
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "r",
+        "dy": -2
+      },
+      {
+        "name": "Mutina",
+        "lat": 44.647,
+        "lon": 10.925,
+        "kind": "battle",
+        "side": "r"
+      },
+      {
+        "name": "Philippi",
+        "lat": 41.01,
+        "lon": 24.29,
+        "kind": "battle",
+        "side": "r"
+      },
+      {
+        "name": "Naulochus",
+        "lat": 38.24,
+        "lon": 15.4,
+        "kind": "battle",
+        "side": "l",
+        "dy": 8
+      },
+      {
+        "name": "Actium",
+        "lat": 38.95,
+        "lon": 20.77,
+        "kind": "battle",
+        "side": "r",
+        "dy": 8
+      },
+      {
+        "name": "Alexandria",
+        "lat": 31.2,
+        "lon": 29.9,
+        "side": "l"
+      }
+    ],
+    "peoples": []
+  },
+  "steps": [
+    {
+      "tick": "Why",
+      "when": "March 44 BC",
+      "title": "Who gets Caesar's power?",
+      "text": "Caesar's killers proclaimed liberty, but Rome did not rise for them. His power was up for grabs: Antony, his consul and lieutenant, held Rome, while Brutus and Cassius left for the East.",
+      "scene": {
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Antony",
+            "x": 0.2
+          },
+          {
+            "look": "senator",
+            "label": "Brutus",
+            "x": 0.62
+          },
+          {
+            "look": "senator",
+            "label": "Cassius",
+            "x": 0.8
+          }
+        ],
+        "notes": [
+          {
+            "text": "libertas?",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Heir",
+      "when": "44 BC",
+      "title": "An 18-year-old heir",
+      "text": "Caesar's will adopted Octavian, the grandson of his sister. Antony mocked \"a boy who owes everything to a name\", but the name won him Caesar's veterans.",
+      "scene": {
+        "tablets": [
+          "Caesar's will"
+        ],
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Octavian",
+            "x": 0.3
+          },
+          {
+            "look": "plebeian",
+            "label": "Veterans",
+            "x": 0.62
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.76
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "tick": "43",
+      "when": "43 BC",
+      "title": "Mutina, and a march on Rome",
+      "text": "Urged on by Cicero, the Senate sent both consuls and Octavian against Antony at Mutina. Antony lost, but both consuls died, and Octavian marched on Rome and made himself consul at nineteen.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            43.5,
+            11.6
+          ],
+          "scale": 4.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "siege",
+          "side": "gaul",
+          "n": 14,
+          "at": [
+            44.647,
+            10.925
+          ],
+          "r": 4,
+          "close": 0.5,
+          "t0": 0.2,
+          "t1": 2.0,
+          "stagger": 0.2,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              44.5,
+              11.2
+            ],
+            [
+              43.3,
+              12.2
+            ],
+            [
+              41.95,
+              12.55
+            ]
+          ],
+          "t0": 2.2,
+          "t1": 4.4,
+          "spread": 0.8,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "Three",
+      "when": "43 BC",
+      "title": "The Second Triumvirate",
+      "text": "Octavian, Antony and Lepidus became a legal board of three with near-absolute power. Their proscriptions killed hundreds of senators and equestrians, Cicero among them.",
+      "scene": {
+        "notes": [
+          {
+            "text": "proscriptio",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Octavian",
+            "x": 0.18
+          },
+          {
+            "look": "consul",
+            "label": "Antony",
+            "x": 0.36
+          },
+          {
+            "look": "consul",
+            "label": "Lepidus",
+            "x": 0.54
+          },
+          {
+            "look": "senator",
+            "label": "Cicero",
+            "x": 0.84,
+            "lie": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "42",
+      "when": "42 BC",
+      "title": "Philippi",
+      "text": "In Macedonia the triumvirs destroyed the armies of Brutus and Cassius, who both killed themselves. Antony was the real victor; the historian Tacitus later dated the end of the Republic to this battle.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            40.6,
+            22.5
+          ],
+          "scale": 3.2
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              40.8,
+              18.2
+            ],
+            [
+              41.0,
+              20.5
+            ],
+            [
+              40.9,
+              23.4
+            ],
+            [
+              41.0,
+              24.0
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.6,
+          "spread": 0.8,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 14,
+          "at": [
+            41.01,
+            24.29
+          ],
+          "r": 3.5,
+          "close": 0.5,
+          "t0": 2.6,
+          "t1": 4.4,
+          "stagger": 0.2,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "40",
+      "when": "41–40 BC",
+      "title": "East and West",
+      "text": "Antony took the East and began his affair with Cleopatra; Octavian crushed a revolt at Perusia. At Brundisium they split the world, West to Octavian, East to Antony, Africa to Lepidus, and Antony married Octavian's sister Octavia.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            40.0,
+            15.0
+          ],
+          "scale": 1.0
+        }
+      ]
+    },
+    {
+      "tick": "36",
+      "when": "36 BC",
+      "title": "Victory in Sicily, disaster in Parthia",
+      "text": "Agrippa destroyed Sextus Pompey's fleet off Naulochus, and Lepidus, trying to seize Sicily, was abandoned by his own troops. Antony's invasion of Parthia ended in a costly retreat.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.4,
+            15.6
+          ],
+          "scale": 4.5
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              38.9,
+              16.2
+            ],
+            [
+              38.4,
+              15.6
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.8,
+          "spread": 0.8,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 12,
+          "at": [
+            38.24,
+            15.4
+          ],
+          "r": 2.5,
+          "close": 0.5,
+          "t0": 1.8,
+          "t1": 3.6,
+          "stagger": 0.2,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "32",
+      "when": "34–32 BC",
+      "title": "The war of words",
+      "text": "Antony crowned Cleopatra's children as rulers of eastern lands and divorced Octavia. Octavian seized and read Antony's will to the Senate, and Rome declared war on Cleopatra.",
+      "scene": {
+        "tablets": [
+          "Antony's will"
+        ],
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Octavian",
+            "x": 0.2
+          },
+          {
+            "look": "vestal",
+            "label": "Vestal Virgin",
+            "x": 0.4
+          },
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.66
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.82
+          }
+        ]
+      }
+    },
+    {
+      "tick": "31",
+      "when": "2 September 31 BC",
+      "title": "Actium",
+      "text": "Off western Greece, Agrippa's nimble ships fought Antony's heavy fleet. Cleopatra broke through to the open sea and Antony followed, leaving most of his fleet and army behind.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.6,
+            20.2
+          ],
+          "scale": 6.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 14,
+          "path": [
+            [
+              38.95,
+              20.77
+            ],
+            [
+              38.85,
+              20.4
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.4,
+          "spread": 0.5,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              38.55,
+              20.1
+            ],
+            [
+              38.78,
+              20.3
+            ]
+          ],
+          "t0": 0.4,
+          "t1": 1.8,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.45
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 5,
+          "path": [
+            [
+              38.85,
+              20.4
+            ],
+            [
+              38.3,
+              20.6
+            ],
+            [
+              37.6,
+              21.2
+            ]
+          ],
+          "t0": 2.6,
+          "t1": 4.4,
+          "spread": 0.3,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "30",
+      "when": "30 BC",
+      "title": "The end in Alexandria",
+      "text": "As Octavian took Alexandria, Antony and then Cleopatra killed themselves. Caesarion was put to death, \"two Caesars are one too many\", and Egypt became a Roman province.",
+      "show": [
+        3
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            31.5,
+            28.5
+          ],
+          "scale": 3.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              32.5,
+              34.5
+            ],
+            [
+              31.3,
+              32.2
+            ],
+            [
+              31.2,
+              30.2
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.6,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "27",
+      "when": "27 BC",
+      "title": "Augustus",
+      "text": "Master of the whole Mediterranean, Octavian kept the Senate and the consuls but held the real power. In 27 BC the Senate named him Augustus, \"the revered\". The Republic was over; the Empire had begun.",
+      "scene": {
+        "tablets": [
+          "princeps",
+          "Augustus"
+        ],
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.18
+          },
+          {
+            "look": "augustus",
+            "label": "Augustus",
+            "x": 0.5,
+            "scale": 1.15
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.82,
+            "flip": true
+          }
+        ]
+      }
+    }
+  ]
+}
