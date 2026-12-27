@@ -100,7 +100,23 @@ In 66 BC a tribune passed the Manilian Law (*lex Manilia*), handing Pompey, fres
 
 Pompey was a superb organiser. He persuaded the king of Parthia, the great empire beyond the Euphrates, to attack Armenia, then cornered Mithridates at the river Lycus and defeated him. The king of Armenia surrendered, and his kingdom became a dependent ally of Rome. Mithridates fled to the Crimea and planned yet another war, but in 63 BC his own son led a revolt against him. According to tradition, his poison failed because he had long taken small doses to build immunity, so he had his bodyguard kill him with a sword.
 
-Meanwhile Pompey turned Syria into a Roman province in 64 BC and in 63 BC captured Jerusalem after a three-month siege. He entered the Temple's most sacred chamber, which only the high priest could enter, an act Jews saw as desecration, though he left its treasures untouched. Pompey returned to Rome with an enormous fortune and unmatched prestige.
+Meanwhile Pompey turned Syria, the last remnant of the Seleucid kingdom, into a Roman province in 64 BC. That brought him to Judea, though not as a conqueror bent on war: he was drawn into a Jewish civil war. Judea was then ruled by the Hasmoneans, a dynasty of Jewish priest-kings who had won independence from the Seleucids about eighty years earlier, in the revolt of the Maccabees still remembered at the festival of Hanukkah. Two Hasmonean brothers, Hyrcanus II and Aristobulus II, were fighting over the throne, and both asked Pompey for support. He chose Hyrcanus, and when Aristobulus' followers held out in the Temple, Pompey besieged it for three months and took it in 63 BC; the Jewish historian Josephus says some 12,000 Jews died. Pompey entered the Temple's most sacred chamber, which only the high priest could enter, an act Jews saw as desecration, though he left its treasures untouched.
+
+So Pompey did not annex Judea, but he ended its independence. He abolished the title of king, left Hyrcanus as high priest over a smaller Judea that had to pay tribute to Rome, freed the Greek cities of the coast and east of the Jordan, and placed the whole region under the watch of the governor of Syria. Judea became a full Roman province only in AD 6, and its great revolts against Rome are told in the chapters on the Empire.
+
+Pompey returned to Italy in 62 BC with an enormous fortune and unmatched prestige. Unlike Sulla, he dismissed his army as soon as he landed.
+
+## What This Chapter Changed {#what-changed}
+
+The sixteen years from Sulla's death to Pompey's return reshaped Rome's world:
+
+- **The last great slave war.** Spartacus's revolt shook Italy for two years, ended with 6,000 crosses along the Appian Way, and was never repeated on such a scale.
+- **Power outside the rules.** Pompey commanded armies in Spain, against the pirates and against Mithridates without having climbed the ladder of offices, and became consul at 36 before holding any other office. Each time a tribune and the people's assembly gave him a special command over the Senate's objections: the "extraordinary command" became the road to supreme power.
+- **Sulla's system undone.** In 70 BC the consuls Pompey and Crassus, both former officers of Sulla, gave the tribunes back their powers. The rivalry between the two richest and most powerful men in Rome had only begun.
+- **"Our Sea".** By clearing the pirates in three months, Rome took charge of the whole Mediterranean, which Romans now called *mare nostrum*, "our sea".
+- **A new map of the East.** Pompey created or enlarged the provinces of Bithynia and Pontus, Syria and Cilicia, and surrounded them with client kings, from Armenia to Judea. Plutarch says Rome's yearly revenues rose from 50 to 85 million drachmas. Rome's frontier now touched the Parthian empire, a meeting that would soon prove deadly.
+- **A great man with nowhere to go.** Back in Rome, Pompey found the Senate refusing to approve his eastern settlement or give land to his veterans. Frustrated, he would soon seek new allies, Crassus and a rising politician named Julius Caesar, as the next chapter tells.
+
 
 ---
 Based on Wikipedia:

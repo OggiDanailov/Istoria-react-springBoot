@@ -1,0 +1,699 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-spartacus",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 24.0,
+      "latMax": 51.0,
+      "lonMin": -10.0,
+      "lonMax": 45.0
+    },
+    "regions": [
+      {
+        "name": "Bithynia and Pontus",
+        "color": "#e0a63a",
+        "label": [
+          40.9,
+          35.5
+        ],
+        "parts": [
+          [
+            [
+              41.4,
+              29.0
+            ],
+            [
+              42.1,
+              33.4
+            ],
+            [
+              41.2,
+              41.5
+            ],
+            [
+              40.2,
+              40.6
+            ],
+            [
+              40.5,
+              34.8
+            ],
+            [
+              40.3,
+              29.0
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Syria",
+        "color": "#e0a63a",
+        "label": [
+          35.0,
+          38.0
+        ],
+        "parts": [
+          [
+            [
+              37.0,
+              36.0
+            ],
+            [
+              37.0,
+              40.0
+            ],
+            [
+              35.0,
+              41.0
+            ],
+            [
+              33.0,
+              38.5
+            ],
+            [
+              33.0,
+              35.5
+            ],
+            [
+              35.5,
+              35.7
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Cilicia",
+        "color": "#e0a63a",
+        "label": [
+          36.7,
+          33.0
+        ],
+        "parts": [
+          [
+            [
+              37.0,
+              30.4
+            ],
+            [
+              37.35,
+              32.5
+            ],
+            [
+              37.25,
+              34.5
+            ],
+            [
+              37.05,
+              36.1
+            ],
+            [
+              36.5,
+              36.3
+            ],
+            [
+              35.9,
+              33.5
+            ],
+            [
+              36.0,
+              32.2
+            ],
+            [
+              36.7,
+              30.6
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "l",
+        "dy": -4
+      },
+      {
+        "name": "Capua",
+        "lat": 41.08,
+        "lon": 14.25,
+        "side": "r"
+      },
+      {
+        "name": "Rhegium",
+        "lat": 38.11,
+        "lon": 15.65,
+        "side": "r"
+      },
+      {
+        "name": "Osca",
+        "lat": 42.14,
+        "lon": -0.41,
+        "side": "r"
+      },
+      {
+        "name": "Cyzicus",
+        "lat": 40.39,
+        "lon": 27.87,
+        "kind": "battle",
+        "side": "l"
+      },
+      {
+        "name": "Tigranocerta",
+        "lat": 38.1,
+        "lon": 40.9,
+        "kind": "battle",
+        "side": "l"
+      },
+      {
+        "name": "Jerusalem",
+        "lat": 31.778,
+        "lon": 35.235,
+        "side": "l"
+      }
+    ],
+    "peoples": []
+  },
+  "steps": [
+    {
+      "tick": "Why",
+      "when": "Around 78 BC",
+      "title": "A world built on slaves",
+      "text": "Rome's wars had flooded Italy with captives, sometimes tens of thousands at once. Most toiled for life in the mines and on great estates; under the law a slave was property, not a person, and some were trained as gladiators to fight for the crowd.",
+      "scene": {
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Landowner",
+            "x": 0.15
+          },
+          {
+            "look": "slave",
+            "label": "Slaves",
+            "x": 0.42
+          },
+          {
+            "look": "slavewoman",
+            "label": "",
+            "x": 0.54
+          },
+          {
+            "look": "slave",
+            "label": "",
+            "x": 0.66
+          },
+          {
+            "look": "murmillo",
+            "label": "Gladiator",
+            "x": 0.86
+          }
+        ]
+      }
+    },
+    {
+      "tick": "73",
+      "when": "73 BC",
+      "title": "Escape from Capua",
+      "text": "About seventy gladiators, led by the Thracian Spartacus, broke out of a training school at Capua with kitchen knives and hid on Mount Vesuvius. Runaway slaves flocked to them in thousands.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            40.95,
+            14.4
+          ],
+          "scale": 7.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 8,
+          "path": [
+            [
+              41.08,
+              14.25
+            ],
+            [
+              40.82,
+              14.43
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 1.6,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 22,
+          "path": [
+            [
+              40.82,
+              14.43
+            ]
+          ],
+          "t0": 1.8,
+          "t1": 1.9,
+          "spread": 2.5,
+          "stagger": 2.5,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "72",
+      "when": "72 BC",
+      "title": "Rome humiliated",
+      "text": "Spartacus's army, 70,000 strong and growing, beat both consuls and marched the length of Italy to the Alps, then turned back south. Appian and Plutarch disagree on the details, and nobody knows what he really wanted.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            42.4,
+            12.6
+          ],
+          "scale": 2.8
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 18,
+          "path": [
+            [
+              40.5,
+              15.8
+            ],
+            [
+              41.8,
+              14.6
+            ],
+            [
+              43.5,
+              12.6
+            ],
+            [
+              44.65,
+              10.93
+            ],
+            [
+              45.4,
+              9.5
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 3.0,
+          "spread": 1.6,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 18,
+          "path": [
+            [
+              45.4,
+              9.5
+            ],
+            [
+              44.0,
+              12.0
+            ],
+            [
+              42.0,
+              14.6
+            ],
+            [
+              39.5,
+              16.2
+            ]
+          ],
+          "t0": 3.2,
+          "t1": 5.6,
+          "spread": 1.6,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "71",
+      "when": "71 BC",
+      "title": "Crassus and the crosses",
+      "text": "The immensely rich Crassus took command, restored discipline by decimation, trapped the rebels in the toe of Italy and destroyed them. Spartacus died fighting; 6,000 prisoners were crucified along the Appian Way. Pompey, back from Spain, claimed the credit.",
+      "scene": {
+        "notes": [
+          {
+            "text": "Via Appia",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Crassus",
+            "x": 0.18
+          },
+          {
+            "look": "slave",
+            "label": "Prisoners",
+            "x": 0.5
+          },
+          {
+            "look": "slave",
+            "label": "",
+            "x": 0.64
+          },
+          {
+            "look": "slave",
+            "label": "",
+            "x": 0.78
+          }
+        ]
+      }
+    },
+    {
+      "tick": "76",
+      "when": "80–71 BC",
+      "title": "War in Spain",
+      "text": "In Spain, Quintus Sertorius, a general of Marius's party, led the Lusitanians and Celtiberians against Sulla's Rome. He beat the young Pompey more than once, until his own officer Perperna murdered him and Pompey won.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            40.2,
+            -3.2
+          ],
+          "scale": 3.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 16,
+          "path": [
+            [
+              40.8,
+              -3.5
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 0.3,
+          "spread": 10,
+          "stagger": 2.0,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              42.4,
+              3.0
+            ],
+            [
+              41.2,
+              1.0
+            ],
+            [
+              39.6,
+              -0.4
+            ]
+          ],
+          "t0": 1.5,
+          "t1": 4.0,
+          "spread": 1.4,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "70",
+      "when": "70 BC",
+      "title": "Two generals, two consuls",
+      "text": "Pompey and Crassus camped their armies outside Rome and were elected consuls, Pompey without having held any office before. Together they undid Sulla's system by giving the tribunes back their powers, but they never trusted each other.",
+      "scene": {
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Pompey",
+            "x": 0.25
+          },
+          {
+            "look": "tribune",
+            "label": "Tribunes",
+            "x": 0.5
+          },
+          {
+            "look": "consul",
+            "label": "Crassus",
+            "x": 0.75,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "67",
+      "when": "67 BC",
+      "title": "Pirates swept away",
+      "text": "Pirates had grown so bold that they raided Ostia, Rome's own port. A special law gave Pompey command of the whole sea; he divided it into zones and cleared it in three months. The Mediterranean became \"our sea\".",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.0,
+            18.0
+          ],
+          "scale": 1.5
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 6,
+          "path": [
+            [
+              38.0,
+              4.0
+            ],
+            [
+              37.5,
+              11.0
+            ],
+            [
+              36.5,
+              18.0
+            ],
+            [
+              35.5,
+              24.0
+            ],
+            [
+              36.2,
+              31.0
+            ],
+            [
+              36.6,
+              33.4
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 4.0,
+          "spread": 1.4,
+          "stagger": 0.6,
+          "keep": true,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "tick": "69",
+      "when": "73–67 BC",
+      "title": "Lucullus in the East",
+      "text": "When Bithynia was left to Rome, Mithridates attacked again. Lucullus destroyed his army at Cyzicus, drove him into Armenia and beat Tigranes the Great at Tigranocerta, but his weary soldiers mutinied and Mithridates came back.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            39.4,
+            34.5
+          ],
+          "scale": 2.4
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              40.39,
+              27.87
+            ],
+            [
+              40.6,
+              33.0
+            ],
+            [
+              40.59,
+              36.95
+            ],
+            [
+              39.2,
+              39.0
+            ],
+            [
+              38.2,
+              40.7
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 4.0,
+          "spread": 1.4,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "63",
+      "when": "66–63 BC",
+      "title": "Pompey in the East",
+      "text": "Pompey took over, defeated Mithridates, who died in 63 BC, and accepted the surrender of Tigranes. He made Syria a province and, drawn into a Jewish civil war, took the Temple in Jerusalem, ending Judea's independence.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            35.0,
+            36.8
+          ],
+          "scale": 2.4
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              40.3,
+              38.4
+            ],
+            [
+              37.5,
+              37.5
+            ],
+            [
+              35.5,
+              36.5
+            ],
+            [
+              33.5,
+              35.6
+            ],
+            [
+              31.9,
+              35.3
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 3.6,
+          "spread": 1.2,
+          "keep": true,
+          "size": 0.6
+        },
+        {
+          "type": "siege",
+          "side": "rome",
+          "n": 12,
+          "at": [
+            31.778,
+            35.235
+          ],
+          "r": 1.2,
+          "close": 0.5,
+          "t0": 3.4,
+          "t1": 5.0,
+          "stagger": 0.2,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "Map",
+      "when": "62 BC",
+      "title": "A new map of the East",
+      "text": "Pompey left behind new or enlarged provinces, Bithynia and Pontus, Cilicia and Syria, ringed by client kings from Armenia to Judea. Rome's revenues rose from 50 to 85 million drachmas, and its border now touched the Parthian empire.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            37.5,
+            34.5
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "tick": "?",
+      "when": "What changed",
+      "title": "One man above the Senate",
+      "text": "Pompey had won everything through special commands voted by the people over the Senate's objections. When he came home in 62 BC, the Senate refused his demands, and he turned to Crassus and a rising politician, Julius Caesar.",
+      "scene": {
+        "tablets": [
+          "lex Gabinia",
+          "lex Manilia"
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Pompey",
+            "x": 0.2,
+            "scale": 1.1
+          },
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.5
+          },
+          {
+            "look": "consul",
+            "label": "Crassus",
+            "x": 0.72
+          },
+          {
+            "look": "caesar",
+            "label": "Caesar",
+            "x": 0.88
+          }
+        ]
+      }
+    }
+  ]
+}
