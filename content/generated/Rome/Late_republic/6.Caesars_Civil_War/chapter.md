@@ -52,9 +52,11 @@ After his defeat at Pharsalus, Pompey fled to Egypt. A boat came out carrying Eg
 
 Julius Caesar reached Alexandria, Egypt's capital, three days later and was presented with Pompey's head and signet ring. He wept at the ring and recoiled from the head, though historians debate whether his grief was genuine.
 
-The king was feuding with his sister Cleopatra, named his co-ruler in their father's will. Caesar demanded money to pay his troops and offered to settle the quarrel. The king's regent answered by besieging him in the palace quarter. Cleopatra slipped secretly into the palace and became Caesar's lover.
+Egypt was ruled by the Ptolemies, a Greek-Macedonian dynasty founded almost three centuries earlier by Ptolemy, one of Alexander the Great's generals; the court spoke Greek and lived in the Greek city of Alexandria. The young king Ptolemy XIII (ruled 51–47 BC) was feuding with his sister Cleopatra VII (ruled 51–30 BC), named his co-ruler in their father's will. Cleopatra, then about 21, was highly educated; Plutarch says she spoke many languages and was the first of her family to learn Egyptian. Caesar demanded money to pay his troops and offered to settle the quarrel. The king's regent, the court official Pothinus, answered by besieging him in the palace quarter. Cleopatra slipped secretly into the palace (according to Plutarch, carried in by a servant inside a bundle of bedding) and became Caesar's lover.
 
 When reinforcements arrived, Caesar crushed the Egyptians, and the king drowned in flight. Caesar made Cleopatra queen alongside a younger brother and cruised the Nile with her for three months. In 47 BC she bore a son, Caesarion, and Caesar, believing the boy was his, let him carry the Caesar name.
+
+How sure can we be? The love affair itself is well attested: besides the later histories, Cicero's own letters show Cleopatra living in Caesar's gardens across the Tiber in 46–44 BC, and Caesar set up a golden statue of her in his new temple of Venus in Rome. Whether Caesarion was really his son cannot be proved. Suetonius reports that Caesar's friend Gaius Oppius wrote a pamphlet denying it, while Mark Antony told the Senate that Caesar had acknowledged the boy. After Caesar's death Cleopatra's story became bound up with Antony's, as the next chapter tells.
 
 ## I Came, I Saw, I Conquered: Zela and Thapsus {#zela-and-thapsus}
 
