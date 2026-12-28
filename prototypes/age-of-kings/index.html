@@ -5169,7 +5169,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 27 Dec, 22:49</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 27 Dec, 22:56</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -7137,7 +7137,7 @@ function mountRomeCard(el) {
     t('How big was that? Rome was about twice the size of Alexandria and four times that of Chang\'an, the Chinese capital. No European city matched it again until London around 1800.', 'Колко голям бил това? Рим бил около два пъти по-голям от Александрия и четири пъти по-голям от Чанъан, китайската столица. Никой европейски град не го достигнал отново чак до Лондон около 1800 г.'),
   ]
   const N = steps.length
-  el.innerHTML = `<div class="pn-head"><b>${t('Rome around AD 1', 'Рим около 1 г. сл.н.е.')}</b></div>
+  el.innerHTML = `<div class="pn-head"><b>${t('Rome under Augustus, around the year AD 1', 'Рим при Август, около 1 година сл.н.е.')}</b></div>
     <div class="pn-stage"><canvas aria-label="${t('A map of ancient Rome', 'Карта на древния Рим')}"></canvas></div>
     <p class="sh-step" aria-live="polite"></p>
     <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
@@ -7165,7 +7165,7 @@ function mountRomeCard(el) {
   const AQ = [[[41.889, 12.512], [41.8935, 12.505], [41.8965, 12.5025]], [[41.884, 12.512], [41.887, 12.503], [41.8885, 12.4985]], [[41.912, 12.5], [41.905, 12.488], [41.8995, 12.4785]], [[41.877, 12.512], [41.8825, 12.5], [41.8855, 12.492]]]
   // pseudo-random dots for the people: inside a broad blob around the city, denser near the centre
   const DOTS = []; { let k = 13; const r = () => (k = (k * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 1500; i++) { const a = r() * Math.PI * 2, d = Math.pow(r(), 0.7) * 0.0215; DOTS.push([41.893 + Math.sin(a) * d * 0.95, 12.483 + Math.cos(a) * d * 1.15, r()]) } }
-  const BARS = [['Rome', 'Рим', 1000, '#b8322a', t('about 1,000,000 (estimates 500,000–1,000,000)', 'около 1 000 000 (оценки 500 000–1 000 000)')], ['Alexandria', 'Александрия', 500, '#c98a3a', t('about 500,000', 'около 500 000')], ['Antioch', 'Антиохия', 250, '#c98a3a', t('about 250,000', 'около 250 000')], ['Chang\'an', 'Чанъан', 246, '#5b8a5a', t('246,000 (Chinese census, AD 2)', '246 000 (китайско преброяване, 2 г.)')], ['Pompeii', 'Помпей', 11, '#9fb4c9', t('about 11,000', 'около 11 000')], ['London, 1800', 'Лондон, 1800', 1000, '#8a7a6a', t('about 1,000,000, the next to match Rome', 'около 1 000 000 – първият, достигнал Рим')]]
+  const BARS = [['Rome', 'Рим', 1000, '#b8322a', t('about 1,000,000 (estimates 500,000–1,000,000)', 'около 1 000 000 (оценки 500 000–1 000 000)')], ['Alexandria', 'Александрия', 500, '#c98a3a', t('about 500,000', 'около 500 000')], ['Antioch', 'Антиохия', 250, '#c98a3a', t('about 250,000', 'около 250 000')], ['Chang\'an', 'Чанъан', 246, '#5b8a5a', t('246,000 (Chinese census, AD 2)', '246 000 (китайско преброяване, 2 г. сл.н.е.)')], ['Pompeii', 'Помпей', 11, '#9fb4c9', t('about 11,000', 'около 11 000')], ['London, 1800', 'Лондон, 1800', 1000, '#8a7a6a', t('about 1,000,000, the next to match Rome', 'около 1 000 000 – първият, достигнал Рим')]]
   const path = (c, pts) => { pts.forEach(([la, lo], i) => { const [x, y] = P(la, lo); i ? c.lineTo(x, y) : c.moveTo(x, y) }) }
   function map(c, step, f) {
     c.fillStyle = '#efe3c8'; c.fillRect(0, 0, VW, VH)
@@ -7211,7 +7211,7 @@ function mountRomeCard(el) {
   }
   function bars(c, f) {
     c.fillStyle = '#fbf3e4'; c.fillRect(0, 0, VW, VH)
-    c.fillStyle = '#2a211c'; c.font = '800 20px system-ui, sans-serif'; c.textAlign = 'left'; c.fillText(t('Largest cities around AD 1', 'Най-големите градове около 1 г.'), 30, 50)
+    c.fillStyle = '#2a211c'; c.font = '800 20px system-ui, sans-serif'; c.textAlign = 'left'; c.fillText(t('The largest cities around the year AD 1', 'Най-големите градове около 1 година сл.н.е.'), 30, 50)
     const x0 = 30, w = VW - 60, top = 90, h = 70
     BARS.forEach(([en, bgn, v, col, note], i) => {
       const g = Math.max(0, Math.min(1, f * BARS.length - i)), y = top + i * (h + 18)
