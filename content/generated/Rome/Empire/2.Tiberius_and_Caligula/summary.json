@@ -1,0 +1,916 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-tiberius",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 24.0,
+      "latMax": 56.0,
+      "lonMin": -10.0,
+      "lonMax": 44.0
+    },
+    "regions": [
+      {
+        "name": "The empire in AD 14",
+        "color": "#d58c84",
+        "label": [
+          45.6,
+          1.5
+        ],
+        "parts": [
+          [
+            [
+              51.0,
+              -5.0
+            ],
+            [
+              51.5,
+              2.5
+            ],
+            [
+              51.8,
+              6.2
+            ],
+            [
+              49.0,
+              8.3
+            ],
+            [
+              47.6,
+              7.6
+            ],
+            [
+              47.5,
+              13.5
+            ],
+            [
+              46.5,
+              16.5
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              42.1,
+              19.5
+            ],
+            [
+              41.5,
+              19.3
+            ],
+            [
+              40.0,
+              18.6
+            ],
+            [
+              37.8,
+              15.8
+            ],
+            [
+              38.5,
+              15.5
+            ],
+            [
+              41.0,
+              12.0
+            ],
+            [
+              43.5,
+              7.5
+            ],
+            [
+              43.3,
+              3.5
+            ],
+            [
+              42.5,
+              3.2
+            ],
+            [
+              41.5,
+              2.0
+            ],
+            [
+              39.5,
+              0.2
+            ],
+            [
+              38.5,
+              0.1
+            ],
+            [
+              36.7,
+              -2.2
+            ],
+            [
+              36.0,
+              -5.6
+            ],
+            [
+              37.0,
+              -9.5
+            ],
+            [
+              42.0,
+              -9.4
+            ],
+            [
+              43.7,
+              -8.0
+            ],
+            [
+              43.5,
+              -1.8
+            ],
+            [
+              46.0,
+              -1.5
+            ],
+            [
+              47.8,
+              -4.8
+            ],
+            [
+              49.0,
+              -2.0
+            ]
+          ],
+          [
+            [
+              42.1,
+              19.5
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              45.0,
+              28.8
+            ],
+            [
+              42.0,
+              28.0
+            ],
+            [
+              41.6,
+              31.0
+            ],
+            [
+              42.0,
+              36.0
+            ],
+            [
+              41.2,
+              41.5
+            ],
+            [
+              37.0,
+              41.0
+            ],
+            [
+              33.5,
+              36.8
+            ],
+            [
+              31.3,
+              34.3
+            ],
+            [
+              33.5,
+              33.0
+            ],
+            [
+              36.3,
+              30.0
+            ],
+            [
+              36.3,
+              26.0
+            ],
+            [
+              36.0,
+              22.5
+            ],
+            [
+              38.0,
+              20.5
+            ],
+            [
+              40.0,
+              19.3
+            ]
+          ],
+          [
+            [
+              37.4,
+              8.3
+            ],
+            [
+              37.4,
+              11.3
+            ],
+            [
+              35.5,
+              11.2
+            ],
+            [
+              33.5,
+              11.5
+            ],
+            [
+              33.2,
+              10.0
+            ],
+            [
+              34.5,
+              8.3
+            ]
+          ],
+          [
+            [
+              31.6,
+              25.1
+            ],
+            [
+              31.5,
+              32.5
+            ],
+            [
+              31.3,
+              34.3
+            ],
+            [
+              29.0,
+              34.9
+            ],
+            [
+              29.0,
+              25.0
+            ]
+          ],
+          [
+            [
+              43.7,
+              -9.3
+            ],
+            [
+              43.6,
+              -4.5
+            ],
+            [
+              42.6,
+              -4.5
+            ],
+            [
+              42.0,
+              -6.5
+            ],
+            [
+              42.0,
+              -8.9
+            ]
+          ],
+          [
+            [
+              47.6,
+              7.6
+            ],
+            [
+              48.5,
+              10.5
+            ],
+            [
+              48.8,
+              13.5
+            ],
+            [
+              48.2,
+              16.8
+            ],
+            [
+              47.7,
+              18.8
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              46.5,
+              16.5
+            ],
+            [
+              47.5,
+              13.5
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Cappadocia, AD 17",
+        "color": "#b8322a",
+        "label": [
+          41.6,
+          35.5
+        ],
+        "parts": [
+          [
+            [
+              40.6,
+              33.4
+            ],
+            [
+              40.9,
+              37.6
+            ],
+            [
+              38.0,
+              38.6
+            ],
+            [
+              37.5,
+              34.0
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Mauretania, AD 40",
+        "color": "#b8322a",
+        "label": [
+          32.0,
+          -3.0
+        ],
+        "parts": [
+          [
+            [
+              35.8,
+              -5.9
+            ],
+            [
+              35.2,
+              -1.2
+            ],
+            [
+              36.6,
+              2.8
+            ],
+            [
+              36.9,
+              6.0
+            ],
+            [
+              35.3,
+              6.2
+            ],
+            [
+              34.0,
+              4.8
+            ],
+            [
+              33.0,
+              -2.0
+            ],
+            [
+              31.2,
+              -8.6
+            ],
+            [
+              33.6,
+              -9.0
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "l",
+        "dy": -2
+      },
+      {
+        "name": "Capri",
+        "lat": 40.55,
+        "lon": 14.24,
+        "side": "r",
+        "dy": 6
+      },
+      {
+        "name": "Antioch",
+        "lat": 36.2,
+        "lon": 36.16,
+        "side": "l",
+        "dy": 10
+      },
+      {
+        "name": "Jerusalem",
+        "lat": 31.78,
+        "lon": 35.23,
+        "side": "l"
+      },
+      {
+        "name": "Boulogne",
+        "lat": 50.72,
+        "lon": 1.61,
+        "side": "l"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Germanic peoples",
+        "lat": 52.6,
+        "lon": 12.0
+      },
+      {
+        "name": "Parthians",
+        "lat": 33.5,
+        "lon": 41.0
+      },
+      {
+        "name": "Armenia",
+        "lat": 40.2,
+        "lon": 42.0
+      }
+    ]
+  },
+  "steps": [
+    {
+      "tick": "14",
+      "when": "AD 14",
+      "title": "The reluctant heir",
+      "text": "Augustus's stepson Tiberius, 55 and a fine general, took over without a civil war. But he took the job reluctantly, and he never got on with the Senate.",
+      "scene": {
+        "tablets": [
+          "princeps"
+        ],
+        "figures": [
+          {
+            "look": "emperor",
+            "label": "Tiberius",
+            "x": 0.3,
+            "scale": 1.1
+          },
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.62
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.8,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "16",
+      "when": "AD 14–16",
+      "title": "Stop at the Rhine",
+      "text": "Germanicus, Tiberius's nephew and adopted son, led the Rhine legions into Germany for three years and recovered two lost eagles. Then Tiberius called him back and left the Germans to their own quarrels. Rome stopped at the Rhine for good.",
+      "show": [
+        0
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            51.2,
+            9.0
+          ],
+          "scale": 3.2
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              50.6,
+              6.6
+            ],
+            [
+              51.8,
+              8.6
+            ],
+            [
+              52.6,
+              10.0
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.4,
+          "spread": 0.5,
+          "keep": false,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              52.6,
+              10.0
+            ],
+            [
+              51.6,
+              8.0
+            ],
+            [
+              50.6,
+              6.4
+            ]
+          ],
+          "t0": 2.6,
+          "t1": 4.4,
+          "spread": 0.5,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "19",
+      "when": "AD 17–19",
+      "title": "The East: kings, not legions",
+      "text": "Cappadocia became a province, and its taxes let Tiberius halve a tax in Italy. Germanicus crowned a friendly king of Armenia, then died at Antioch in AD 19, convinced he had been poisoned.",
+      "show": [
+        0,
+        1
+      ],
+      "focus": 1,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.0,
+            37.5
+          ],
+          "scale": 3.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 10,
+          "path": [
+            [
+              36.3,
+              36.2
+            ],
+            [
+              38.6,
+              39.5
+            ],
+            [
+              40.0,
+              42.5
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 2.4,
+          "spread": 0.4,
+          "keep": false,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 10,
+          "path": [
+            [
+              40.0,
+              42.5
+            ],
+            [
+              37.6,
+              38.5
+            ],
+            [
+              36.3,
+              36.3
+            ]
+          ],
+          "t0": 2.6,
+          "t1": 4.2,
+          "spread": 0.4,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "Peace",
+      "when": "AD 17–26",
+      "title": "Revolts crushed, borders held",
+      "text": "Revolts in North Africa, Gaul and Thrace were crushed. Tiberius kept about 25 legions along the Rhine, the Danube and the Euphrates, and fought no wars of conquest.",
+      "show": [
+        0
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.0,
+            15.0
+          ],
+          "scale": 1.25
+        }
+      ],
+      "anim": [
+        {
+          "type": "fire",
+          "at": [
+            35.0,
+            8.0
+          ],
+          "n": 10,
+          "spread": 1.6,
+          "t0": 0.3,
+          "stagger": 0.3,
+          "size": 0.45
+        },
+        {
+          "type": "fire",
+          "at": [
+            46.5,
+            4.0
+          ],
+          "n": 10,
+          "spread": 1.6,
+          "t0": 1.3,
+          "stagger": 0.3,
+          "size": 0.45
+        },
+        {
+          "type": "fire",
+          "at": [
+            42.6,
+            25.0
+          ],
+          "n": 10,
+          "spread": 1.6,
+          "t0": 2.3,
+          "stagger": 0.3,
+          "size": 0.45
+        }
+      ]
+    },
+    {
+      "tick": "30",
+      "when": "around AD 30–33",
+      "title": "Judea",
+      "text": "In Judea the prefect Pontius Pilate had a Jewish preacher, Jesus of Nazareth, crucified. Rome barely noticed. Three centuries later the faith of his followers became the religion of the emperors.",
+      "show": [
+        0
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            32.5,
+            35.0
+          ],
+          "scale": 4.5
+        }
+      ]
+    },
+    {
+      "tick": "31",
+      "when": "AD 26–31",
+      "title": "Capri and Sejanus",
+      "text": "Tiberius withdrew to Capri, and Sejanus, commander of the Praetorian Guard, ran Rome, destroying Germanicus's widow and sons in treason trials. In AD 31 a letter from Tiberius, read out in the Senate, doomed him.",
+      "scene": {
+        "tablets": [
+          "Tiberius's letter"
+        ],
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.2
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.36
+          },
+          {
+            "look": "patrician",
+            "label": "Sejanus",
+            "x": 0.72,
+            "lie": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "37",
+      "when": "AD 37",
+      "title": "\"To the Tiber with Tiberius!\"",
+      "text": "Tiberius died at 77, hated, but leaving nearly 3 billion sesterces and a stable empire. Rome greeted his successor with joy: Caligula, the 24-year-old son of Germanicus.",
+      "scene": {
+        "figures": [
+          {
+            "look": "emperor",
+            "label": "Tiberius",
+            "x": 0.26,
+            "lie": true
+          },
+          {
+            "look": "caesar",
+            "label": "Caligula",
+            "x": 0.5,
+            "scale": 1.1
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.7
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.82
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.93,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "39",
+      "when": "AD 37–39",
+      "title": "From golden age to terror",
+      "text": "After a grave illness Caligula began to kill: his co-heir Gemellus, his protector Macro, his father-in-law. He told the senators it was better they feared him, dressed as gods, and joked about making his horse a consul.",
+      "scene": {
+        "notes": [
+          {
+            "text": "\"Let them hate, so long as they fear\"",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "caesar",
+            "label": "Caligula",
+            "x": 0.28,
+            "scale": 1.1
+          },
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.62
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.8,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "40",
+      "when": "AD 39–40",
+      "title": "Caligula abroad",
+      "text": "On the Rhine he crushed a plot; on the Channel coast he called off an invasion of Britain; in Mauretania he executed his cousin, King Ptolemy, and the kingdom was annexed. His order to put his statue in the Temple in Jerusalem nearly started a war.",
+      "show": [
+        0,
+        2
+      ],
+      "focus": 2,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            40.5,
+            3.0
+          ],
+          "scale": 1.45
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              45.5,
+              7.5
+            ],
+            [
+              49.5,
+              7.8
+            ],
+            [
+              50.5,
+              3.5
+            ],
+            [
+              50.7,
+              1.8
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.8,
+          "spread": 0.5,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "41",
+      "when": "24 January AD 41",
+      "title": "Murder in the palace",
+      "text": "Officers of his own Praetorian Guard, led by Cassius Chaerea, stabbed Caligula. The Senate talked of restoring the Republic, but the soldiers found his uncle Claudius hiding behind a curtain and made him emperor.",
+      "scene": {
+        "figures": [
+          {
+            "look": "caesar",
+            "label": "Caligula",
+            "x": 0.26,
+            "lie": true
+          },
+          {
+            "look": "murmillo",
+            "label": "Chaerea",
+            "x": 0.42
+          },
+          {
+            "look": "patrician",
+            "label": "Claudius",
+            "x": 0.74
+          },
+          {
+            "look": "murmillo",
+            "label": "Guard",
+            "x": 0.9,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Changed",
+      "when": "AD 14–41",
+      "title": "What these reigns changed",
+      "text": "The emperor's office survived its founder. Tiberius set frontiers that held for centuries. But there was still no law of succession and no lawful way to remove a bad emperor, and the Guard had learned that it could make and unmake them.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "scene": {
+        "tablets": [
+          "princeps",
+          "Praetorian Guard"
+        ],
+        "figures": [
+          {
+            "look": "emperor",
+            "label": "Tiberius",
+            "x": 0.2
+          },
+          {
+            "look": "caesar",
+            "label": "Caligula",
+            "x": 0.4
+          },
+          {
+            "look": "patrician",
+            "label": "Claudius",
+            "x": 0.6
+          },
+          {
+            "look": "murmillo",
+            "label": "Guard",
+            "x": 0.82,
+            "flip": true
+          }
+        ]
+      }
+    }
+  ]
+}

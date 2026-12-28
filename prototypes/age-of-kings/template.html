@@ -959,6 +959,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-power]').forEach(mountPowerCard)
   body.querySelectorAll('[data-legion]').forEach(mountLegionCard)
   body.querySelectorAll('[data-romecity]').forEach(mountRomeCard)
+  body.querySelectorAll('[data-tree]').forEach(mountTreeCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -1023,6 +1024,7 @@ const CHRONICLE_EXTRAS = {
   'end-of-the-republic:after-caesars-murder': '<div class="pantheon ship" data-who="late40s"></div>',
   'caesars-civil-war:road-to-war': '<div class="pantheon ship" data-who="road49"></div>',
   'cicero-and-the-triumvirate:alliance-formed': '<div class="pantheon ship" data-who="late60s"></div>',
+  'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
   'augustus:city-of-a-million': '<div class="pantheon ship" data-romecity></div>',
   'caesar-in-gaul:legions-and-warriors': '<div class="pantheon ship" data-legion></div>',
   'law-and-government:constitution': '<div class="pantheon ship" data-power></div>',
@@ -2398,6 +2400,117 @@ function mountRomeCard(el) {
     const step = cur < 0 ? 6 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW)
     if (step === N - 1) bars(c, Math.min(1, e / 2.2)); else map(c, step, f)
     stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur]}` : t('Rome in the age of Augustus. Press play to build the city step by step.', 'Рим в епохата на Август. Натиснете „Пусни“, за да построите града стъпка по стъпка.')
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+
+// family trees, revealed one generation per step; the last step lights up the emperors
+const TREE_SETS = {
+  julioclaudian: {
+    title: ['The family of the first emperors', 'Семейството на първите императори'],
+    // id: [name en, name bg, line 2 en, line 2 bg, line 3 en, line 3 bg, x, row, step, emperor]
+    nodes: {
+      aug: ['Augustus', 'Август', 'emperor', 'император', '27 BC–AD 14', '27 г. пр.н.е.–14 г.', 110, 0, 0, 1],
+      liv: ['Livia', 'Ливия', 'his wife', 'съпругата му', '', '', 250, 0, 0],
+      oct: ['Octavia', 'Октавия', 'his sister', 'сестра му', '', '', 440, 0, 0],
+      tib: ['Tiberius', 'Тиберий', 'Livia\'s son', 'син на Ливия', 'emperor 14–37', 'император 14–37', 80, 1, 1, 1],
+      dru: ['Drusus', 'Друз', 'Livia\'s son', 'син на Ливия', 'died 9 BC', 'умрял 9 г. пр.н.е.', 300, 1, 1],
+      ant: ['Antonia', 'Антония', 'Octavia\'s', 'дъщеря на', 'daughter', 'Октавия', 440, 1, 1],
+      drm: ['Drusus', 'Друз', 'the Younger', 'Младши', 'died AD 23', 'умрял 23 г.', 54, 2, 2],
+      agr: ['Agrippina', 'Агрипина', 'the Elder', 'Старша', 'Augustus\'s', 'внучка на', 166, 2, 2, 0, 'granddaughter', 'Август'],
+      ger: ['Germanicus', 'Германик', 'died AD 19', 'умрял 19 г.', 'at Antioch', 'в Антиохия', 310, 2, 2],
+      cla: ['Claudius', 'Клавдий', 'emperor', 'император', '41–54', '41–54', 455, 2, 2, 1],
+      gem: ['Gemellus', 'Гемел', 'killed', 'убит', 'AD 37/38', '37/38 г.', 55, 3, 3],
+      nd: ['Nero and', 'Нерон и', 'Drusus', 'Друз', 'died 31/33', 'умрели 31/33', 160, 3, 3],
+      cal: ['Caligula', 'Калигула', 'emperor', 'император', '37–41', '37–41', 265, 3, 3, 1],
+      agy: ['Agrippina', 'Агрипина', 'the Younger', 'Младша', 'Nero\'s mother', 'майка на Нерон', 370, 3, 3],
+      drs: ['Drusilla', 'Друзила', 'made a', 'обявена за', 'goddess', 'богиня', 470, 3, 3],
+      ner: ['Nero', 'Нерон', 'emperor', 'император', '54–68', '54–68', 370, 4, 4, 1],
+    },
+    unions: [['aug', 'liv', 0], ['dru', 'ant', 1], ['agr', 'ger', 2]],
+    // [parents (one id or a union "a+b"), children, step, dashed (adopted)]
+    kids: [['liv', ['tib', 'dru'], 1], ['oct', ['ant'], 1], ['dru+ant', ['ger', 'cla'], 2], ['tib', ['drm'], 2], ['drm', ['gem'], 3], ['agr+ger', ['nd', 'cal', 'agy', 'drs'], 3], ['agy', ['ner'], 4],
+      ['aug', ['tib'], 1, 1]],
+    steps: [
+      ['Augustus married Livia in 38 BC. They had no children together. His sister Octavia had daughters with Mark Antony.', 'Август се оженил за Ливия през 38 г. пр.н.е. Двамата нямали общи деца. Сестра му Октавия имала дъщери от Марк Антоний.'],
+      ['Livia\'s sons from her first marriage, Tiberius and Drusus, became Augustus\'s best generals. Drusus married Antonia, Octavia\'s daughter, but died in 9 BC. Augustus adopted Tiberius (dashed line) in AD 4.', 'Синовете на Ливия от първия ѝ брак, Тиберий и Друз, станали най-добрите пълководци на Август. Друз се оженил за Антония, дъщерята на Октавия, но умрял през 9 г. пр.н.е. Август осиновил Тиберий (пунктирът) през 4 г. сл.н.е.'],
+      ['Drusus\'s sons were Germanicus and Claudius. Germanicus married Agrippina the Elder, Augustus\'s own granddaughter, so their children had the blood of both Augustus and Livia. Tiberius had to adopt Germanicus; his own son, Drusus the Younger, died in AD 23.', 'Синовете на Друз били Германик и Клавдий. Германик се оженил за Агрипина Старша, внучката на самия Август, така че децата им носели кръвта и на Август, и на Ливия. Тиберий трябвало да осинови Германик; собственият му син, Друз Младши, умрял през 23 г. сл.н.е.'],
+      ['Germanicus\'s children: Nero and Drusus died as Tiberius\'s prisoners; Caligula became emperor; Drusilla, his favourite sister, was made a goddess. Tiberius\'s grandson Gemellus, Caligula\'s co-heir, was forced to kill himself.', 'Децата на Германик: Нерон и Друз умрели като затворници на Тиберий; Калигула станал император; Друзила, любимата му сестра, била обявена за богиня. Внукът на Тиберий Гемел, сънаследник на Калигула, бил принуден да се самоубие.'],
+      ['Every emperor until AD 68 came from this one family, the Julio-Claudians: Augustus, Tiberius, Caligula, Claudius and, in the next chapter, Nero, the son of Agrippina the Younger.', 'Всички императори до 68 г. сл.н.е. произлизали от това едно семейство – Юлиево-Клавдиевата династия: Август, Тиберий, Калигула, Клавдий и, в следващата глава, Нерон, синът на Агрипина Младша.'],
+    ],
+  },
+}
+function mountTreeCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en, T = TREE_SETS[el.dataset.tree]
+  const steps = T.steps.map(s => t(...s)), N = steps.length
+  el.innerHTML = `<div class="pn-head"><b>${t(...T.title)}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A family tree', 'Родословно дърво')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 8, GROW = 1.2
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Grow the tree', 'Покажи дървото') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const rows = 1 + Math.max(...Object.values(T.nodes).map(n => n[7]))
+  const VW = 520, BW = 98, BH = 72, GAP = 120, VH = 24 + rows * GAP
+  const pos = id => { const n = T.nodes[id]; return [n[6], 20 + n[7] * GAP] }   // box centre x, box top y
+  const from = p => { if (!p.includes('+')) { const [x, y] = pos(p); return [x, y + BH] } const [a, b] = p.split('+').map(pos); return [(a[0] + b[0]) / 2, a[1] + BH / 2] }
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? N - 1 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW), last = step === N - 1
+    const alpha = st => st > step ? 0 : st === step ? f : 1
+    c.fillStyle = '#fbf3e4'; c.fillRect(0, 0, VW, VH)
+    c.lineCap = 'round'
+    // marriages
+    for (const [a, b, st] of T.unions) {
+      const A = alpha(st); if (!A) continue
+      const [x1, y1] = pos(a), [x2] = pos(b); c.globalAlpha = A * (last ? .5 : 1)
+      c.strokeStyle = '#8e2b22'; c.lineWidth = 2.5
+      for (const d of [-3, 3]) { c.beginPath(); c.moveTo(x1 + BW / 2, y1 + BH / 2 + d); c.lineTo(x2 - BW / 2, y1 + BH / 2 + d); c.stroke() }
+    }
+    // parents to children
+    for (const [p, ch, st, adopted] of T.kids) {
+      const A = alpha(st); if (!A) continue
+      const [px, py] = from(p), ys = pos(ch[0])[1], by = ys - 16
+      c.globalAlpha = A * (last ? .5 : 1); c.lineWidth = 2
+      if (adopted) {
+        const [cx, cy] = pos(ch[0]); c.strokeStyle = '#2f6f9a'; c.setLineDash([6, 5])
+        c.beginPath(); c.moveTo(px - 16, py); c.bezierCurveTo(px - 16, py + 20, cx + 16, cy - 30, cx + 16, cy); c.stroke(); c.setLineDash([])
+        continue
+      }
+      c.strokeStyle = '#6a5a44'; c.beginPath(); c.moveTo(px, py); c.lineTo(px, by)
+      const xs = ch.map(id => pos(id)[0]); c.moveTo(Math.min(px, ...xs), by); c.lineTo(Math.max(px, ...xs), by)
+      for (const x of xs) { c.moveTo(x, by); c.lineTo(x, ys) }
+      c.stroke()
+    }
+    // people
+    for (const [id, n] of Object.entries(T.nodes)) {
+      const A = alpha(n[8]); if (!A) continue
+      const [x, y] = pos(id), emp = n[9] === 1
+      c.globalAlpha = A * (last && !emp ? .45 : 1)
+      c.fillStyle = emp ? '#f3dc96' : '#fffaf0'; c.strokeStyle = emp ? '#b8860b' : '#a8957a'; c.lineWidth = emp ? 3 : 1.5
+      c.beginPath(); c.roundRect(x - BW / 2, y, BW, BH, 8); c.fill(); c.stroke()
+      c.textAlign = 'center'; c.fillStyle = '#2a211c'; c.font = '800 16px system-ui, sans-serif'; c.fillText(t(n[0], n[1]), x, y + 21)
+      c.fillStyle = '#5a4a3a'; c.font = '600 12.5px system-ui, sans-serif'
+      const fit = c.fillText.bind(c); c.fillText = (s, x, y) => { let z = 12.5; while (z > 9 && c.measureText(s).width > BW - 8) { z -= .5; c.font = `600 ${z}px system-ui, sans-serif` } fit(s, x, y); c.font = '600 12.5px system-ui, sans-serif' }
+      const l2 = t(n[2], n[3]), l3 = n[10] ? t(n[4], n[5]) + ' ' + t(n[10], n[11]) : t(n[4], n[5])
+      if (n[10]) { c.fillText(l2, x, y + 38); c.fillText(t(n[4], n[5]), x, y + 52); c.fillText(t(n[10], n[11]), x, y + 65) }
+      else { c.fillText(l2, x, y + 42); if (l3) c.fillText(l3, x, y + 58) }
+      delete c.fillText
+    }
+    c.globalAlpha = 1; delete c.fillText
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur]}` : t('Gold: emperors. Double line: marriage. Dashed: adoption. Press play to follow the family generation by generation.', 'Злато: императори. Двойна линия: брак. Пунктир: осиновяване. Натиснете „Пусни“, за да проследите семейството поколение по поколение.')
     requestAnimationFrame(draw)
   }
   requestAnimationFrame(draw)
