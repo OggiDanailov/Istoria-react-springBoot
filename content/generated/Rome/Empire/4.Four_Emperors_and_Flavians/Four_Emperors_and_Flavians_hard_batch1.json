@@ -6,7 +6,7 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "Josephus, a Jewish commander turned historian, claimed that Titus tried to save the Second Temple. What do most modern scholars think of this claim?",
+      "question": "Josephus, a Jewish commander turned historian, claimed that Titus tried to save the Second Temple. What do most historians think of this claim?",
       "options": [
         "They think the Temple survived and was razed years later",
         "They accept it, since he watched from the Roman side",
@@ -20,8 +20,8 @@
       ],
       "difficulty": 3,
       "textReference": "#siege-of-jerusalem",
-      "explanation": "Most modern scholars doubt Josephus's claim; some suspect he was protecting Titus's reputation.",
-      "sourceQuote": "Most modern scholars doubt this. Some suspect he was protecting Titus's reputation; several see the destruction as deliberate.",
+      "explanation": "Josephus wrote under Titus's protection, and Sulpicius Severus, probably drawing on a lost part of Tacitus, says Titus ordered the Temple destroyed. Most scholars think the destruction was deliberate.",
+      "sourceQuote": "Most modern scholars think the destruction was deliberate.",
       "reviewFlags": []
     },
     {
@@ -40,7 +40,7 @@
       "difficulty": 3,
       "textReference": "#vespasian-wins",
       "explanation": "The Danube legions invaded Italy for Vespasian and crushed Vitellius's army at the Second Battle of Bedriacum on 24 October 69.",
-      "sourceQuote": "The legions of the Danube moved first on his behalf, invading Italy and crushing Vitellius's army at the Second Battle of Bedriacum on 24 October.",
+      "sourceQuote": "The legions of the Danube, led by Antonius Primus, moved first on his behalf, invading Italy and crushing Vitellius's army at the Second Battle of Bedriacum on 24 October.",
       "reviewFlags": []
     },
     {
@@ -59,8 +59,8 @@
       ],
       "difficulty": 3,
       "textReference": "#titus",
-      "explanation": "The fire destroyed the rebuilt temple of Jupiter and the Pantheon. According to one ancient biographer, a plague struck at the same time.",
-      "sourceQuote": "In 80 a three-day fire swept Rome, destroying the rebuilt temple of Jupiter and the Pantheon, and according to one ancient biographer a plague struck at the same time.",
+      "explanation": "The fire destroyed the rebuilt temple of Jupiter and the Pantheon. According to Suetonius, a plague struck at the same time.",
+      "sourceQuote": "In 80 a three-day fire swept Rome, destroying the rebuilt temple of Jupiter and the Pantheon, and according to Suetonius a plague struck at the same time.",
       "reviewFlags": []
     },
     {
@@ -105,12 +105,12 @@
       "reviewFlags": []
     },
     {
-      "question": "What was unusual about the governor in Gaul who launched the revolt of 68?",
+      "question": "What was unusual about Vindex, the governor in Gaul who launched the revolt of 68?",
       "options": [
         "He belonged to the ruling family and sought the throne",
         "He commanded the Rhine legions that later backed Vitellius",
         "He was a centurion's grandson who later founded a dynasty",
-        "He was of humble origins and did not want the throne himself",
+        "He was a Gallic noble who did not want the throne himself",
         "He was an elderly, childless senator from Spain",
         "He was a former Praetorian commander bribed by Galba"
       ],
@@ -119,8 +119,8 @@
       ],
       "difficulty": 3,
       "textReference": "#fall-of-nero",
-      "explanation": "The rebel governor was a man of humble origins who did not want the throne and went looking for a candidate instead. He found one in Galba.",
-      "sourceQuote": "In March of that year a governor in Gaul, a man of humble origins who did not want the throne himself, raised an army of Gallic warriors and went looking for a candidate.",
+      "explanation": "Vindex, a Romanised Gallic noble descended from the kings of Aquitania, did not want the throne and went looking for a candidate instead. He found one in Galba.",
+      "sourceQuote": "He was a Romanised Gallic noble, descended, according to Cassius Dio, from the kings of Aquitania, and he did not want the throne himself.",
       "reviewFlags": []
     },
     {
@@ -139,11 +139,11 @@
       "difficulty": 3,
       "textReference": "#domitian",
       "explanation": "The revolt was crushed within 24 days. Executions of senators followed, and Domitian was eventually assassinated in 96.",
-      "sourceQuote": "In 89 a Rhine governor rebelled; the revolt was crushed within 24 days.",
+      "sourceQuote": "In 89 Lucius Antonius Saturninus, governor of Upper Germany, rebelled; the revolt was crushed within 24 days.",
       "reviewFlags": []
     },
     {
-      "question": "How did a Roman historian describe Galba's journey from Spain to Rome?",
+      "question": "How did Tacitus describe Galba's journey from Spain to Rome?",
       "options": [
         "\"a journey paid for in silver\"",
         "\"the slow road of an old man\"",
@@ -158,7 +158,7 @@
       "difficulty": 3,
       "textReference": "#galba",
       "explanation": "The historian called it \"a long and bloody march\". Galba took months to reach Rome and killed officials who had opposed him along the way.",
-      "sourceQuote": "A Roman historian called his journey \"a long and bloody march\".",
+      "sourceQuote": "Tacitus called his journey \"slow and bloody\".",
       "reviewFlags": []
     },
     {

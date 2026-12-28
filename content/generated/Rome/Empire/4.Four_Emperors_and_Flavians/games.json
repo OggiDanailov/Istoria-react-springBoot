@@ -41,7 +41,7 @@
           "label": "Domitian is assassinated",
           "when": "18 September 96",
           "year": 96,
-          "fact": "Court officials killed Domitian, ending the Flavian dynasty, and the Senate condemned his memory.",
+          "fact": "Court officials led by the chamberlain Parthenius had Domitian killed, ending the Flavian dynasty, and the Senate condemned his memory.",
           "sectionId": "domitian",
           "reviewFlags": []
         }
@@ -92,7 +92,7 @@
           "reviewFlags": []
         },
         {
-          "label": "A Rhine governor rebels against Domitian",
+          "label": "Saturninus, governor of Upper Germany, rebels against Domitian",
           "when": "AD 89",
           "year": 89,
           "fact": "The revolt was crushed within 24 days, and executions of senators followed.",
@@ -342,9 +342,9 @@
           "reviewFlags": []
         },
         {
-          "claim": "Most modern scholars accept that Titus tried to save the Temple in Jerusalem.",
+          "claim": "Most historians accept Josephus's claim that Titus tried to save the Temple in Jerusalem.",
           "answer": false,
-          "why": "Most modern scholars doubt the claim, suspecting the Jewish historian was protecting Titus's reputation.",
+          "why": "Josephus wrote under Titus's protection, and Sulpicius Severus, probably following a lost part of Tacitus, says Titus ordered the Temple destroyed.",
           "sectionId": "siege-of-jerusalem",
           "reviewFlags": []
         },
@@ -417,7 +417,7 @@
         "Luring rivals to the palace"
       ],
       "oddIndex": 2,
-      "why": "Ancient writers accuse Vitellius of feasting, torturing moneylenders and murdering lured rivals; decimating the sailor legion was Galba's doing.",
+      "why": "Suetonius and Cassius Dio accuse Vitellius of feasting, torturing moneylenders and murdering lured rivals; decimating the sailor legion was Galba's doing.",
       "sectionId": "galba",
       "reviewFlags": []
     },
@@ -466,7 +466,7 @@
           ],
           "clues": [
             "I became chief priest on the unlucky anniversary of the Battle of the Allia.",
-            "One biographer claims I held three banquets a day.",
+            "Suetonius claims I held three or four banquets a day.",
             "Before I took power, I was best known as a penniless glutton.",
             "The legions of the lower Rhine proclaimed me emperor on 2 January 69."
           ],
@@ -542,7 +542,7 @@
             "I raised the silver content of the denarius by 12%.",
             "I added a fourth level to the Colosseum and built a vast palace on the Palatine.",
             "In 69 I escaped Rome disguised as a worshipper of Isis.",
-            "Court officials assassinated me in 96, and the Senate condemned my memory."
+            "Court officials had me stabbed in 96, and the Senate condemned my memory."
           ],
           "sectionId": "domitian",
           "reviewFlags": []
