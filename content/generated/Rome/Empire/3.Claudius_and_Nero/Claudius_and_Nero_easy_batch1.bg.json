@@ -6,7 +6,7 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "Как гледат днес съвременните историци на Клавдий?",
+      "question": "Как гледат на Клавдий съвременни историци като Момиляно и Левик?",
       "options": [
         "Като способен и трудолюбив управник",
         "Като жесток тиранин като Нерон",
@@ -18,8 +18,8 @@
       ],
       "difficulty": 1,
       "textReference": "#judging-the-sources",
-      "explanation": "Съвременните историци преразглеждат античната представа за глупака и виждат в него способен управник. Репутацията му пострадала отчасти защото собствените му книги са изгубени.",
-      "sourceQuote": "Modern historians have revised that view and see an able, hard-working administrator.",
+      "explanation": "Историци от италианеца Арналдо Момиляно до британката Барбара Левик преразглеждат античната представа за глупака и виждат в него способен управник. Репутацията му пострадала отчасти защото собствените му книги са изгубени.",
+      "sourceQuote": "Modern historians, from the Italian Arnaldo Momigliano in the 1930s to the British Barbara Levick, have revised that view and see an able, hard-working administrator.",
       "reviewFlags": []
     },
     {
@@ -40,7 +40,7 @@
       "reviewFlags": []
     },
     {
-      "question": "Според почти всички античини автори как Агрипина уж убила Клавдий?",
+      "question": "Според Тацит, Светоний и Касий Дион как Агрипина уж убила Клавдий?",
       "options": [
         "С отровено вино на празник",
         "С отровни гъби",
@@ -52,8 +52,8 @@
       ],
       "difficulty": 1,
       "textReference": "#claudius-wives-and-death",
-      "explanation": "Античните автори твърдят, че го отровила с гъби или с перо, пъхнато в гърлото му. Някои съвременни историци се съмняват, че изобщо е имало убийство.",
-      "sourceQuote": "Nearly all ancient writers blamed Agrippina, saying she poisoned him with mushrooms, or with a feather pushed down his throat to make him vomit.",
+      "explanation": "И тримата твърдят, че го отровила с гъби или с перо, пъхнато в гърлото му. Убийството обаче не е сигурно: Клавдий бил тежко болен.",
+      "sourceQuote": "Tacitus, Suetonius and Cassius Dio all blamed Agrippina, saying she poisoned him with mushrooms, or with a feather pushed down his throat to make him vomit.",
       "reviewFlags": []
     },
     {
@@ -69,8 +69,8 @@
       ],
       "difficulty": 1,
       "textReference": "#nero-downfall",
-      "explanation": "Античните автори разказват, че промърморил това във вилата на един освободен роб извън Рим. Когато конниците наближили, той се наръгал в гърлото с помощта на секретаря си.",
-      "sourceQuote": "There, ancient writers say, he muttered \"What an artist the world is losing!\"",
+      "explanation": "Светоний разказва, че промърморил това във вилата на освободения си роб Фаон извън Рим. Когато конниците наближили, той се наръгал в гърлото с помощта на секретаря си Епафродит.",
+      "sourceQuote": "There, Suetonius says, he muttered \"What an artist the world is losing!\"",
       "reviewFlags": []
     },
     {
@@ -121,7 +121,7 @@
       "difficulty": 1,
       "textReference": "#claudius-accession",
       "explanation": "Преториански офицери, към които се присъединили няколко сенатори, убили императора на 24 януари 41 г. сл.н.е. В хаоса германските телохранители посекли невинни благородници, сред тях и приятели на Клавдий.",
-      "sourceQuote": "On 24 January AD 41, Claudius's nephew, the emperor, was murdered by officers of the Praetorian Guard (*cohortes praetoriae*), the elite bodyguard stationed in Rome, together with several senators.",
+      "sourceQuote": "On 24 January AD 41, Claudius's nephew, the emperor Caligula, was murdered by officers of the Praetorian Guard (cohortes praetoriae), the elite bodyguard stationed in Rome, together with several senators.",
       "reviewFlags": []
     },
     {

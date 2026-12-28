@@ -6,7 +6,7 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "How do modern historians generally see Claudius today?",
+      "question": "How do modern historians such as Momigliano and Levick see Claudius?",
       "options": [
         "As an able, hard-working administrator",
         "As a cruel tyrant like Nero",
@@ -18,8 +18,8 @@
       ],
       "difficulty": 1,
       "textReference": "#judging-the-sources",
-      "explanation": "Modern historians have revised the ancient picture of a fool and see an able administrator. His reputation suffered partly because his own books are lost.",
-      "sourceQuote": "Modern historians have revised that view and see an able, hard-working administrator.",
+      "explanation": "Historians from the Italian Arnaldo Momigliano to the British Barbara Levick have revised the ancient picture of a fool and see an able administrator. His reputation suffered partly because his own books are lost.",
+      "sourceQuote": "Modern historians, from the Italian Arnaldo Momigliano in the 1930s to the British Barbara Levick, have revised that view and see an able, hard-working administrator.",
       "reviewFlags": []
     },
     {
@@ -40,7 +40,7 @@
       "reviewFlags": []
     },
     {
-      "question": "According to nearly all ancient writers, how did Agrippina supposedly kill Claudius?",
+      "question": "According to Tacitus, Suetonius and Cassius Dio, how did Agrippina supposedly kill Claudius?",
       "options": [
         "With poisoned wine at a festival",
         "With poisoned mushrooms",
@@ -52,8 +52,8 @@
       ],
       "difficulty": 1,
       "textReference": "#claudius-wives-and-death",
-      "explanation": "Ancient writers said she poisoned him with mushrooms, or with a feather pushed down his throat. Some modern historians doubt there was a murder at all.",
-      "sourceQuote": "Nearly all ancient writers blamed Agrippina, saying she poisoned him with mushrooms, or with a feather pushed down his throat to make him vomit.",
+      "explanation": "All three said she poisoned him with mushrooms, or with a feather pushed down his throat. Yet the murder is not certain: Claudius had been seriously ill.",
+      "sourceQuote": "Tacitus, Suetonius and Cassius Dio all blamed Agrippina, saying she poisoned him with mushrooms, or with a feather pushed down his throat to make him vomit.",
       "reviewFlags": []
     },
     {
@@ -69,8 +69,8 @@
       ],
       "difficulty": 1,
       "textReference": "#nero-downfall",
-      "explanation": "Ancient writers say he muttered this at a freedman's villa outside Rome. As horsemen approached, he stabbed himself in the throat with his secretary's help.",
-      "sourceQuote": "There, ancient writers say, he muttered \"What an artist the world is losing!\"",
+      "explanation": "Suetonius says he muttered this at the villa of his freedman Phaon outside Rome. As horsemen approached, he stabbed himself in the throat with the help of his secretary Epaphroditus.",
+      "sourceQuote": "There, Suetonius says, he muttered \"What an artist the world is losing!\"",
       "reviewFlags": []
     },
     {
@@ -121,7 +121,7 @@
       "difficulty": 1,
       "textReference": "#claudius-accession",
       "explanation": "Praetorian officers, joined by several senators, killed the emperor on 24 January AD 41. In the chaos, the German bodyguards cut down innocent nobles, including friends of Claudius.",
-      "sourceQuote": "On 24 January AD 41, Claudius's nephew, the emperor, was murdered by officers of the Praetorian Guard (*cohortes praetoriae*), the elite bodyguard stationed in Rome, together with several senators.",
+      "sourceQuote": "On 24 January AD 41, Claudius's nephew, the emperor Caligula, was murdered by officers of the Praetorian Guard (cohortes praetoriae), the elite bodyguard stationed in Rome, together with several senators.",
       "reviewFlags": []
     },
     {

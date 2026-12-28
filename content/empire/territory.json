@@ -1,8 +1,8 @@
 {
   "description": "Rome's territory over time, for the Roman World map. Drawn by hand from Wikipedia's maps: each outline is rough inland and is clipped to the real coastline when drawn, so only land borders matter. 'from' is the year it became Roman (negative = BC); 'to' (optional) the year it was lost. Points are [lat, lon]. 'at' is where the name goes.",
-  "until": 41,
+  "until": 68,
   "skip": ["roman-religion", "society-and-daily-life", "neighbours-republic", "law-and-government", "neighbours-empire", "roman-art", "rome-legacy"],
-  "bounds": { "latMin": 27.5, "latMax": 52.5, "lonMin": -10.5, "lonMax": 41.5 },
+  "bounds": { "latMin": 27.5, "latMax": 56.0, "lonMin": -10.5, "lonMax": 41.5 },
   "regions": [
     { "id": "rome", "small": true, "name": "Rome", "bg": "Рим", "from": -509, "at": [41.9, 12.5], "pts": [[42.15, 12.25], [42.15, 12.85], [41.75, 12.95], [41.6, 12.5], [41.75, 12.2]] },
     { "id": "veii", "small": true, "name": "Veii", "bg": "Вейи", "from": -396, "at": [42.1, 12.1], "pts": [[42.45, 11.85], [42.35, 12.55], [42.12, 12.5], [42.05, 11.9]] },
@@ -37,6 +37,10 @@
     { "id": "judea", "name": "Judea", "bg": "Юдея", "small": true, "from": 6, "at": [30.6, 35.6], "pts": [[32.6, 34.85], [32.6, 35.6], [31.8, 35.55], [31.0, 35.45], [30.5, 34.9], [31.2, 34.25], [31.8, 34.6]] },
     { "id": "pannonia", "name": "Pannonia and Dalmatia", "bg": "Панония и Далмация", "short": "Pannonia", "shortBg": "Панония", "from": 9, "at": [45.6, 17.3], "pts": [[48.2, 16.9], [47.8, 18.9], [45.9, 18.9], [44.8, 19.5], [43.5, 19.6], [42.75, 19.7], [42.75, 18.3], [43.5, 16.5], [44.6, 14.9], [45.4, 14.3], [46.4, 13.8], [47.0, 16.0]] },
     { "id": "cappadocia", "name": "Cappadocia", "bg": "Кападокия", "from": 17, "at": [39.2, 36.6], "pts": [[40.5, 35.0], [40.4, 37.6], [41.05, 38.2], [40.3, 39.8], [38.9, 39.0], [37.8, 38.2], [37.05, 36.1], [37.25, 34.5], [38.3, 34.0], [39.4, 34.8]] },
-    { "id": "mauretania", "name": "Mauretania", "bg": "Мавретания", "from": 40, "at": [34.4, -2.8], "pts": [[35.9, -5.6], [35.2, -2.0], [35.4, 0.0], [36.8, 3.0], [37.05, 4.9], [35.8, 4.7], [34.8, 5.5], [34.0, 4.0], [33.5, -1.0], [32.0, -4.5], [31.0, -9.9], [34.0, -6.8]] }
+    { "id": "mauretania", "name": "Mauretania", "bg": "Мавретания", "from": 40, "at": [34.4, -2.8], "pts": [[35.9, -5.6], [35.2, -2.0], [35.4, 0.0], [36.8, 3.0], [37.05, 4.9], [35.8, 4.7], [34.8, 5.5], [34.0, 4.0], [33.5, -1.0], [32.0, -4.5], [31.0, -9.9], [34.0, -6.8]] },
+    { "id": "britannia", "name": "Britannia", "bg": "Британия", "from": 43, "at": [52.3, -1.2], "pts": [[53.9, -3.1], [54.0, 0.0], [53.5, 0.5], [52.9, 1.9], [51.5, 1.6], [50.8, 1.4], [50.6, -1.0], [50.2, -3.5], [49.9, -5.8], [50.6, -5.0], [51.2, -4.2], [51.5, -3.1], [52.4, -3.0], [53.4, -3.0]] },
+    { "id": "lycia", "name": "Lycia", "bg": "Ликия", "small": true, "from": 43, "at": [36.0, 29.6], "pts": [[36.9, 28.9], [37.0, 30.4], [36.7, 30.6], [36.2, 30.3], [36.2, 29.1], [36.6, 28.9]] },
+    { "id": "thrace", "name": "Thrace", "bg": "Тракия", "from": 46, "at": [42.1, 25.6], "pts": [[42.25, 22.8], [42.7, 22.8], [42.8, 25.5], [43.2, 27.9], [42.0, 28.1], [41.2, 29.1], [40.9, 28.0], [40.6, 26.5], [40.8, 24.8], [41.55, 24.7]] },
+    { "id": "pontus-east", "name": "Eastern Pontus", "bg": "Източен Понт", "short": "Pontus", "shortBg": "Понт", "small": true, "from": 64, "at": [40.0, 39.4], "pts": [[41.05, 38.2], [41.0, 40.0], [41.5, 41.5], [40.7, 41.4], [40.3, 39.8]] }
   ]
 }

@@ -1,0 +1,967 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-claudius",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 26.0,
+      "latMax": 56.0,
+      "lonMin": -10.0,
+      "lonMax": 42.0
+    },
+    "regions": [
+      {
+        "name": "The empire in AD 41",
+        "color": "#d58c84",
+        "label": [
+          47.6,
+          0.5
+        ],
+        "parts": [
+          [
+            [
+              51.0,
+              -5.0
+            ],
+            [
+              51.5,
+              2.5
+            ],
+            [
+              51.8,
+              6.2
+            ],
+            [
+              49.0,
+              8.3
+            ],
+            [
+              47.6,
+              7.6
+            ],
+            [
+              47.5,
+              13.5
+            ],
+            [
+              46.5,
+              16.5
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              42.1,
+              19.5
+            ],
+            [
+              41.5,
+              19.3
+            ],
+            [
+              40.0,
+              18.6
+            ],
+            [
+              37.8,
+              15.8
+            ],
+            [
+              38.5,
+              15.5
+            ],
+            [
+              41.0,
+              12.0
+            ],
+            [
+              43.5,
+              7.5
+            ],
+            [
+              43.3,
+              3.5
+            ],
+            [
+              42.5,
+              3.2
+            ],
+            [
+              41.5,
+              2.0
+            ],
+            [
+              39.5,
+              0.2
+            ],
+            [
+              38.5,
+              0.1
+            ],
+            [
+              36.7,
+              -2.2
+            ],
+            [
+              36.0,
+              -5.6
+            ],
+            [
+              37.0,
+              -9.5
+            ],
+            [
+              42.0,
+              -9.4
+            ],
+            [
+              43.7,
+              -8.0
+            ],
+            [
+              43.5,
+              -1.8
+            ],
+            [
+              46.0,
+              -1.5
+            ],
+            [
+              47.8,
+              -4.8
+            ],
+            [
+              49.0,
+              -2.0
+            ]
+          ],
+          [
+            [
+              42.1,
+              19.5
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              45.0,
+              28.8
+            ],
+            [
+              42.0,
+              28.0
+            ],
+            [
+              41.6,
+              31.0
+            ],
+            [
+              42.0,
+              36.0
+            ],
+            [
+              41.2,
+              41.5
+            ],
+            [
+              37.0,
+              41.0
+            ],
+            [
+              33.5,
+              36.8
+            ],
+            [
+              31.3,
+              34.3
+            ],
+            [
+              33.5,
+              33.0
+            ],
+            [
+              36.3,
+              30.0
+            ],
+            [
+              36.3,
+              26.0
+            ],
+            [
+              36.0,
+              22.5
+            ],
+            [
+              38.0,
+              20.5
+            ],
+            [
+              40.0,
+              19.3
+            ]
+          ],
+          [
+            [
+              37.4,
+              8.3
+            ],
+            [
+              37.4,
+              11.3
+            ],
+            [
+              35.5,
+              11.2
+            ],
+            [
+              33.5,
+              11.5
+            ],
+            [
+              33.2,
+              10.0
+            ],
+            [
+              34.5,
+              8.3
+            ]
+          ],
+          [
+            [
+              31.6,
+              25.1
+            ],
+            [
+              31.5,
+              32.5
+            ],
+            [
+              31.3,
+              34.3
+            ],
+            [
+              29.0,
+              34.9
+            ],
+            [
+              29.0,
+              25.0
+            ]
+          ],
+          [
+            [
+              43.7,
+              -9.3
+            ],
+            [
+              43.6,
+              -4.5
+            ],
+            [
+              42.6,
+              -4.5
+            ],
+            [
+              42.0,
+              -6.5
+            ],
+            [
+              42.0,
+              -8.9
+            ]
+          ],
+          [
+            [
+              47.6,
+              7.6
+            ],
+            [
+              48.5,
+              10.5
+            ],
+            [
+              48.8,
+              13.5
+            ],
+            [
+              48.2,
+              16.8
+            ],
+            [
+              47.7,
+              18.8
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              46.5,
+              16.5
+            ],
+            [
+              47.5,
+              13.5
+            ]
+          ],
+          [
+            [
+              40.6,
+              33.4
+            ],
+            [
+              40.9,
+              37.6
+            ],
+            [
+              38.0,
+              38.6
+            ],
+            [
+              37.5,
+              34.0
+            ]
+          ],
+          [
+            [
+              35.8,
+              -5.9
+            ],
+            [
+              35.2,
+              -1.2
+            ],
+            [
+              36.6,
+              2.8
+            ],
+            [
+              36.9,
+              6.0
+            ],
+            [
+              35.3,
+              6.2
+            ],
+            [
+              34.0,
+              4.8
+            ],
+            [
+              33.0,
+              -2.0
+            ],
+            [
+              31.2,
+              -8.6
+            ],
+            [
+              33.6,
+              -9.0
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Britannia, AD 43",
+        "color": "#b8322a",
+        "label": [
+          54.6,
+          -1.5
+        ],
+        "parts": [
+          [
+            [
+              53.9,
+              -3.1
+            ],
+            [
+              54.0,
+              0.0
+            ],
+            [
+              53.5,
+              0.5
+            ],
+            [
+              52.9,
+              1.9
+            ],
+            [
+              51.5,
+              1.6
+            ],
+            [
+              50.8,
+              1.4
+            ],
+            [
+              50.6,
+              -1.0
+            ],
+            [
+              50.2,
+              -3.5
+            ],
+            [
+              49.9,
+              -5.8
+            ],
+            [
+              50.6,
+              -5.0
+            ],
+            [
+              51.2,
+              -4.2
+            ],
+            [
+              51.5,
+              -3.1
+            ],
+            [
+              52.4,
+              -3.0
+            ],
+            [
+              53.4,
+              -3.0
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Thrace, AD 46",
+        "color": "#b8322a",
+        "label": [
+          43.6,
+          26.5
+        ],
+        "parts": [
+          [
+            [
+              42.25,
+              22.8
+            ],
+            [
+              42.7,
+              22.8
+            ],
+            [
+              42.8,
+              25.5
+            ],
+            [
+              43.2,
+              27.9
+            ],
+            [
+              42.0,
+              28.1
+            ],
+            [
+              41.2,
+              29.1
+            ],
+            [
+              40.9,
+              28.0
+            ],
+            [
+              40.6,
+              26.5
+            ],
+            [
+              40.8,
+              24.8
+            ],
+            [
+              41.55,
+              24.7
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "l",
+        "dy": -2
+      },
+      {
+        "name": "Camulodunum",
+        "lat": 51.89,
+        "lon": 0.9,
+        "side": "r"
+      },
+      {
+        "name": "Londinium",
+        "lat": 51.51,
+        "lon": -0.13,
+        "side": "l",
+        "dy": 8
+      },
+      {
+        "name": "Lugdunum",
+        "lat": 45.76,
+        "lon": 4.84,
+        "side": "r"
+      },
+      {
+        "name": "Olympia",
+        "lat": 37.64,
+        "lon": 21.63,
+        "side": "l"
+      }
+    ],
+    "peoples": []
+  },
+  "steps": [
+    {
+      "tick": "41",
+      "when": "24 January AD 41",
+      "title": "Found behind a curtain",
+      "text": "After Caligula's murder, a guardsman found his uncle Claudius hiding in the palace and hailed him emperor. Claudius, 50, limping and stammering, paid each guardsman 15,000 sesterces: the first emperor made by the soldiers.",
+      "scene": {
+        "tablets": [
+          "15 000 HS"
+        ],
+        "figures": [
+          {
+            "look": "murmillo",
+            "label": "Guard",
+            "x": 0.2
+          },
+          {
+            "look": "emperor",
+            "label": "Claudius",
+            "x": 0.5,
+            "scale": 1.1
+          },
+          {
+            "look": "murmillo",
+            "label": "",
+            "x": 0.8,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Work",
+      "when": "AD 41–54",
+      "title": "A scholar at work",
+      "text": "The \"fool\" proved an able ruler. He brought Gallic nobles into the Senate, ran the empire through skilled freedmen such as Narcissus and Pallas, built two aqueducts and a new harbour for Rome's grain.",
+      "scene": {
+        "figures": [
+          {
+            "look": "emperor",
+            "label": "Claudius",
+            "x": 0.22
+          },
+          {
+            "look": "freedman",
+            "label": "Narcissus",
+            "x": 0.45
+          },
+          {
+            "look": "freedman",
+            "label": "Pallas",
+            "x": 0.62
+          },
+          {
+            "look": "senator",
+            "label": "a Gaul in the Senate",
+            "x": 0.84,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "43",
+      "when": "AD 43",
+      "title": "The conquest of Britain",
+      "text": "Four legions crossed the Channel. Claudius came for sixteen days, took the surrender of British kings at Camulodunum (Colchester) and celebrated a triumph. Britain stayed Roman for over 350 years.",
+      "show": [
+        0,
+        1
+      ],
+      "focus": 1,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            51.8,
+            0.0
+          ],
+          "scale": 4.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              50.75,
+              1.6
+            ],
+            [
+              51.2,
+              1.3
+            ],
+            [
+              51.4,
+              0.6
+            ],
+            [
+              51.85,
+              0.85
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 3.0,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "54",
+      "when": "AD 48–54",
+      "title": "Wives, heirs and mushrooms",
+      "text": "Messalina was executed in AD 48. Claudius then married his niece Agrippina and adopted her son Nero over his own son Britannicus. When he died in AD 54, Tacitus, Suetonius and Cassius Dio all blamed Agrippina and a dish of mushrooms.",
+      "scene": {
+        "figures": [
+          {
+            "look": "woman",
+            "label": "Messalina",
+            "x": 0.2,
+            "lie": true
+          },
+          {
+            "look": "emperor",
+            "label": "Claudius",
+            "x": 0.47,
+            "lie": true
+          },
+          {
+            "look": "matron",
+            "label": "Agrippina",
+            "x": 0.69
+          },
+          {
+            "look": "patrician",
+            "label": "Nero",
+            "x": 0.81
+          },
+          {
+            "look": "child",
+            "label": "Britannicus",
+            "x": 0.93,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "59",
+      "when": "AD 54–59",
+      "title": "Good years, then matricide",
+      "text": "Guided by Seneca and Burrus, the 16-year-old Nero began well. But Britannicus was poisoned in AD 55, and in AD 59 Nero had his mother killed: Agrippina could make, or unmake, an emperor.",
+      "scene": {
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Seneca",
+            "x": 0.16
+          },
+          {
+            "look": "murmillo",
+            "label": "Burrus",
+            "x": 0.33
+          },
+          {
+            "look": "caesar",
+            "label": "Nero",
+            "x": 0.5,
+            "scale": 1.1
+          },
+          {
+            "look": "matron",
+            "label": "Agrippina",
+            "x": 0.8,
+            "lie": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "61",
+      "when": "AD 60–61",
+      "title": "Boudica's revolt",
+      "text": "Queen Boudica of the Iceni burned Camulodunum, Londinium and Verulamium; 70,000 people or more died. The governor Paulinus crushed her army, but Nero briefly thought of giving Britain up.",
+      "show": [
+        0,
+        1
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            52.0,
+            -0.5
+          ],
+          "scale": 4.5
+        }
+      ],
+      "anim": [
+        {
+          "type": "fire",
+          "at": [
+            51.89,
+            0.9
+          ],
+          "n": 10,
+          "spread": 0.25,
+          "t0": 0.3,
+          "stagger": 0.2,
+          "size": 0.45
+        },
+        {
+          "type": "fire",
+          "at": [
+            51.51,
+            -0.13
+          ],
+          "n": 10,
+          "spread": 0.25,
+          "t0": 1.3,
+          "stagger": 0.2,
+          "size": 0.45
+        },
+        {
+          "type": "fire",
+          "at": [
+            51.75,
+            -0.34
+          ],
+          "n": 8,
+          "spread": 0.2,
+          "t0": 2.1,
+          "stagger": 0.2,
+          "size": 0.45
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              53.0,
+              -3.0
+            ],
+            [
+              52.6,
+              -1.8
+            ]
+          ],
+          "t0": 2.6,
+          "t1": 4.2,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "64",
+      "when": "July AD 64",
+      "title": "Rome burns",
+      "text": "A fire raged for nine days and destroyed three of Rome's fourteen districts. Rumour blamed Nero, who was building his Golden House; Nero blamed the Christians, the first persecution of the faith.",
+      "show": [
+        0
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.9,
+            12.5
+          ],
+          "scale": 7.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "fire",
+          "at": [
+            41.893,
+            12.483
+          ],
+          "n": 16,
+          "spread": 0.25,
+          "t0": 0.3,
+          "stagger": 0.25,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "67",
+      "when": "AD 65–67",
+      "title": "The artist emperor",
+      "text": "Piso's conspiracy failed, and Seneca and the poet Lucan were forced to kill themselves. Nero sang on stage and in AD 67 \"won\" every contest at the Olympic Games, even a chariot race he never finished.",
+      "scene": {
+        "setting": "arena",
+        "figures": [
+          {
+            "look": "caesar",
+            "label": "Nero",
+            "x": 0.5,
+            "scale": 1.1
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.2
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.32
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.75,
+            "flip": true
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.88,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "68",
+      "when": "AD 68",
+      "title": "Revolt in the provinces",
+      "text": "Vindex rose in Gaul and Galba, the governor of Spain, claimed the throne. The Guard deserted Nero and the Senate declared him a public enemy. On 9 June he killed himself: \"What an artist the world is losing!\"",
+      "show": [
+        0
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            43.0,
+            5.0
+          ],
+          "scale": 2.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "fire",
+          "at": [
+            45.76,
+            4.84
+          ],
+          "n": 10,
+          "spread": 0.6,
+          "t0": 0.3,
+          "stagger": 0.2,
+          "size": 0.45
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              41.1,
+              1.25
+            ],
+            [
+              43.3,
+              5.4
+            ],
+            [
+              43.8,
+              7.8
+            ],
+            [
+              42.5,
+              11.5
+            ],
+            [
+              41.95,
+              12.4
+            ]
+          ],
+          "t0": 1.4,
+          "t1": 4.4,
+          "spread": 0.4,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "Changed",
+      "when": "AD 41–68",
+      "title": "The end of Augustus's family",
+      "text": "The empire grew, with Britain, Thrace and more, and provincial nobles entered the Senate. But Nero's fall ended the family of Augustus and revealed, says Tacitus, the secret of empire: an emperor could be made far from Rome.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "scene": {
+        "tablets": [
+          "the secret of empire"
+        ],
+        "figures": [
+          {
+            "look": "emperor",
+            "label": "Claudius",
+            "x": 0.13
+          },
+          {
+            "look": "caesar",
+            "label": "Nero",
+            "x": 0.4,
+            "lie": true
+          },
+          {
+            "look": "senator",
+            "label": "Galba",
+            "x": 0.68,
+            "scale": 1.05
+          },
+          {
+            "look": "murmillo",
+            "label": "Legions",
+            "x": 0.87,
+            "flip": true
+          }
+        ]
+      }
+    }
+  ]
+}

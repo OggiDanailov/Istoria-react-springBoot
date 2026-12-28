@@ -87,7 +87,7 @@
           "label": "Nero has his mother killed",
           "when": "AD 59",
           "year": 59,
-          "fact": "Ancient writers say a freedman arranged a shipwreck, then murdered Agrippina when she swam ashore and called it suicide.",
+          "fact": "Tacitus and Suetonius say the freedman Anicetus arranged a shipwreck, then had Agrippina murdered when she swam ashore and called it suicide.",
           "sectionId": "nero-early-reign",
           "reviewFlags": []
         },
@@ -117,7 +117,7 @@
           "label": "Claudius's third wife weds her lover",
           "when": "AD 48",
           "year": 48,
-          "fact": "While Claudius was away at Ostia, his third wife publicly married a senator; she was executed.",
+          "fact": "While Claudius was away at Ostia, his third wife Messalina publicly married the senator Gaius Silius; she was executed.",
           "sectionId": "claudius-wives-and-death",
           "reviewFlags": []
         },
@@ -133,7 +133,7 @@
           "label": "Claudius dies, aged 63",
           "when": "13 October AD 54",
           "year": 54,
-          "fact": "Nearly all ancient writers blamed Agrippina and poisoned mushrooms, though some modern historians doubt the murder.",
+          "fact": "Tacitus, Suetonius and Cassius Dio blamed Agrippina and poisoned mushrooms, though the murder is not certain.",
           "sectionId": "claudius-wives-and-death",
           "reviewFlags": []
         },
@@ -165,7 +165,7 @@
           "label": "Governor in Gaul rebels against Nero",
           "when": "March AD 68",
           "year": 68,
-          "fact": "The governor rebelled against Nero's taxes and urged the governor of Spain to claim the throne.",
+          "fact": "Vindex, governor of central Gaul, rebelled against Nero's taxes and urged Galba, the governor of Spain, to claim the throne.",
           "sectionId": "nero-downfall",
           "reviewFlags": []
         }
@@ -303,7 +303,7 @@
         {
           "claim": "Claudius died on 13 October AD 54, aged 63.",
           "answer": true,
-          "why": "Ancient writers blamed Agrippina for poisoning him, but some modern historians doubt the murder.",
+          "why": "Tacitus, Suetonius and Cassius Dio blamed Agrippina for poisoning him, but the murder is not certain: Claudius had been seriously ill.",
           "sectionId": "claudius-wives-and-death",
           "reviewFlags": []
         }
@@ -323,7 +323,7 @@
         {
           "claim": "Tacitus blamed Nero's first wife for the murder of Agrippina.",
           "answer": false,
-          "why": "Tacitus blamed Nero's mistress; modern historians doubt this, since Nero married her only three years later.",
+          "why": "Tacitus blamed Nero's mistress Poppaea, but Nero married her only three years later, so the political motive looks stronger.",
           "sectionId": "nero-early-reign",
           "reviewFlags": []
         },
@@ -365,7 +365,7 @@
         {
           "claim": "Tacitus and the other main writers on Nero wrote within ten years of his death.",
           "answer": false,
-          "why": "Tacitus and the biographer wrote more than fifty years after Nero's death, the Greek senator more than 150.",
+          "why": "Tacitus and Suetonius wrote more than fifty years after Nero's death, Cassius Dio more than 150.",
           "sectionId": "judging-the-sources",
           "reviewFlags": []
         }
@@ -381,7 +381,7 @@
         "Verulamium"
       ],
       "oddIndex": 2,
-      "why": "Boudica's rebels attacked and burned Camulodunum, Londinium and Verulamium; Anglesey is the island in Wales where the governor was campaigning.",
+      "why": "Boudica's rebels attacked and burned Camulodunum, Londinium and Verulamium; Anglesey is the island in Wales where the governor Suetonius Paulinus was campaigning.",
       "sectionId": "boudica-revolt",
       "reviewFlags": []
     },
@@ -417,7 +417,7 @@
         "Nero wed his mistress years later"
       ],
       "oddIndex": 3,
-      "why": "The first three are why some modern historians doubt Claudius was murdered; the late marriage is why they doubt Nero's mistress drove him to kill Agrippina.",
+      "why": "The first three are why Claudius's murder is not certain; the late marriage is why Tacitus's story that Poppaea drove Nero to kill Agrippina is doubtful.",
       "sectionId": "claudius-wives-and-death",
       "reviewFlags": []
     },
@@ -448,12 +448,12 @@
     {
       "items": [
         "Tacitus",
-        "A biographer of the emperors",
-        "A Jewish historian",
-        "A later Greek senator"
+        "Suetonius, biographer of the emperors",
+        "Josephus, a Jewish historian",
+        "Cassius Dio, a Greek senator"
       ],
       "oddIndex": 2,
-      "why": "Almost everything we know comes from Tacitus, the biographer and the Greek senator; the Jewish historian only complained about flattering and lying writers.",
+      "why": "Almost everything we know comes from Tacitus, Suetonius and Cassius Dio; Josephus only complained about flattering and lying writers.",
       "sectionId": "judging-the-sources",
       "reviewFlags": []
     }
@@ -548,7 +548,7 @@
           "clues": [
             "My portrait appeared on my son's coins in the place reserved for the emperor.",
             "A great-granddaughter of the first emperor, I married my own uncle.",
-            "Ancient writers said I poisoned my husband with mushrooms.",
+            "Tacitus, Suetonius and Cassius Dio said I poisoned my husband with mushrooms.",
             "My son had me killed in AD 59 after a staged shipwreck."
           ],
           "sectionId": "claudius-wives-and-death",
@@ -600,7 +600,7 @@
       "wikipediaTitle": "Anglesey",
       "lat": 53.28333333,
       "lon": -4.33333333,
-      "why": "The governor was campaigning on this Welsh island when Boudica's revolt broke out.",
+      "why": "The governor Suetonius Paulinus was campaigning on this Welsh island when Boudica's revolt broke out.",
       "sectionId": "boudica-revolt",
       "coordinates": "Wikipedia: Anglesey",
       "reviewFlags": []

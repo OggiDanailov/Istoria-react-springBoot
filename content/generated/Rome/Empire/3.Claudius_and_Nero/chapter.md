@@ -14,19 +14,19 @@ Only in AD 37 did he hold a top office, serving as consul (*consul*), one of the
 
 ## Found Behind a Curtain {#claudius-accession}
 
-On 24 January AD 41, Claudius's nephew, the emperor, was murdered by officers of the Praetorian Guard (*cohortes praetoriae*), the elite bodyguard stationed in Rome, together with several senators. The killers then murdered the dead emperor's wife and daughter, and seemed ready to wipe out the whole imperial family.
+On 24 January AD 41, Claudius's nephew, the emperor Caligula, was murdered by officers of the Praetorian Guard (*cohortes praetoriae*), the elite bodyguard stationed in Rome, together with several senators. The killers then murdered the dead emperor's wife and daughter, and seemed ready to wipe out the whole imperial family.
 
-In the chaos, German bodyguards cut down innocent nobles, including friends of Claudius. He fled into the palace and hid. According to tradition, a guardsman found him cowering behind a curtain and, instead of killing him, hailed him as emperor. Claudius, now the last adult man of his family, was hurried off to the guards' camp.
+In the chaos, German bodyguards cut down innocent nobles, including friends of Claudius. He fled into the palace and hid. According to Suetonius and Cassius Dio, a guardsman found him cowering behind a curtain and, instead of killing him, hailed him as emperor. Claudius, now the last adult man of his family, was hurried off to the guards' camp.
 
 Meanwhile the Senate (*senatus*), Rome's council of elder statesmen, debated a change of government but fell to arguing over which of its members should rule. It demanded that Claudius come before it for approval. He wisely refused, and the senators were forced to accept him.
 
-Claudius pardoned most people involved but executed the actual assassins, partly for his own safety. He rewarded each guardsman with 15,000 sesterces. Critics called this the first time an emperor had bought the army's loyalty, although earlier emperors had left similar gifts in their wills. Claudius was the first emperor made by the soldiers rather than the Senate, and his reputation never fully recovered from it.
+Claudius pardoned most people involved but executed the actual assassins, partly for his own safety. He rewarded each guardsman with 15,000 sesterces. Suetonius called this the first time an emperor had bought the army's loyalty, although earlier emperors had left similar gifts in their wills. Claudius was the first emperor made by the soldiers rather than the Senate, and his reputation never fully recovered from it.
 
 ## Claudius at Work {#claudius-government}
 
-Despite his inexperience, Claudius proved an able ruler. He tried hard to please the Senate, sitting among the senators and scolding them for simply saying "I approve" instead of debating. In AD 47 he revived the old office of censor (*censor*), who kept the lists of citizens and senators. He used it to admit nobles from Gaul into the Senate, a speech still preserved on a bronze plaque found at Lyon. His census of AD 48 counted 5,984,072 adult male citizens, about a million more than a generation before.
+Despite his inexperience, Claudius proved an able ruler. He tried hard to please the Senate, sitting among the senators and scolding them for simply saying "I approve" instead of debating. In AD 47 he revived the old office of censor (*censor*), who kept the lists of citizens and senators. He used it to admit nobles from Gaul into the Senate, a speech still preserved on a bronze plaque found at Lyon, the Lyon Tablet. His census of AD 48 counted 5,984,072 adult male citizens, about a million more than a generation before.
 
-To run the empire day to day, he relied on freedmen (*liberti*), former slaves, who headed separate offices for letters, finance and justice. Senators were appalled and whispered that the freedmen ruled their master. In fact his policies stayed consistent whoever was in favour.
+To run the empire day to day, he relied on freedmen (*liberti*), former slaves, who headed separate offices: Narcissus for letters, Pallas for finance and Callistus for petitions. Senators were appalled, and Tacitus and Suetonius both claim the freedmen ruled their master. In fact his policies stayed consistent whoever was in favour.
 
 Claudius loved law and judged many cases himself. One famous ruling freed sick slaves whom masters had abandoned to die on an island in the Tiber, if they recovered.
 
@@ -34,21 +34,21 @@ He was also a great builder. Two new aqueducts brought water into Rome in AD 52.
 
 ## The Conquest of Britain {#conquest-of-britain}
 
-Under Claudius the empire made its first major conquests in decades, and the greatest was Britain. In AD 43, after a British ally driven from his lands appealed for help, Claudius sent four legions (*legiones*), Rome's heavy infantry divisions of several thousand men each, across the Channel. The island tempted Rome with its mines and potential slaves, and it had sheltered rebels from Gaul.
+Under Claudius the empire made its first major conquests in decades, and the greatest was Britain. In AD 43, after Verica, a British king allied to Rome, was driven from his lands and appealed for help, Claudius sent four legions under Aulus Plautius (*legiones*), Rome's heavy infantry divisions of several thousand men each, across the Channel. The island tempted Rome with its mines and potential slaves, and it had sheltered rebels from Gaul.
 
-Once the first fighting was over, Claudius crossed over himself with reinforcements. Ancient writers claimed he brought elephants, a story modern historians doubt. He spent just sixteen days on the island. Camulodunum, modern Colchester, became a colony (*colonia*), a settlement of retired soldiers, and the capital of the new province, with a great temple dedicated to Claudius.
+Once the first fighting was over, Claudius crossed over himself with reinforcements. Cassius Dio claims he brought elephants, a story many historians doubt, since no trace of them has been found. He spent just sixteen days on the island. Camulodunum, modern Colchester, became a colony (*colonia*), a settlement of retired soldiers, and the capital of the new province, with a great temple dedicated to Claudius.
 
 Back in Rome, the Senate voted him a triumph (*triumphus*), the grand victory parade through the city. He was offered the title "Britannicus", conqueror of Britain, but took it only for his baby son, who became known by that name. When Caratacus, a leading British war chief, was captured in AD 50, Claudius spared him, and he lived out his life on land provided by Rome, a rare mercy for a defeated enemy. The conquest also left a legacy of resentment that would explode under Claudius's successor.
 
 ## Wives, Heirs and a Poisoned Dish {#claudius-wives-and-death}
 
-Claudius married four times, and ancient writers mocked him as a man ruled by women. His third wife, Messalina, a young cousin, was portrayed by later historians as wildly unfaithful. In AD 48, while Claudius was away at Ostia, she publicly married her lover, a senator. Whether this was a plot to seize the throne is still debated. She was executed.
+Claudius married four times, and Suetonius and Cassius Dio mocked him as a man ruled by women. His third wife, Messalina, a young cousin, was portrayed by Tacitus, Suetonius and the satirist Juvenal as wildly unfaithful. In AD 48, while Claudius was away at Ostia, she publicly married her lover, the senator Gaius Silius. Whether this was a plot to seize the throne is still debated. She was executed.
 
-Claudius then married his own niece, Agrippina, a great-granddaughter of the first emperor. Ancient writers said she won him with her charms. Modern historians see politics: Claudius needed the prestige of her bloodline, and his son Britannicus was still a child. In AD 50 he adopted Agrippina's son, renamed him Nero, married him to his daughter and made him joint heir.
+Claudius then married his own niece, Agrippina, a great-granddaughter of the first emperor. Tacitus and Suetonius said she won him with her charms. Politics probably mattered more: Claudius needed the prestige of her bloodline, and his son Britannicus was still a child. In AD 50 he adopted Agrippina's son, renamed him Nero, married him to his daughter and made him joint heir.
 
-Claudius died on 13 October AD 54, aged 63. Nearly all ancient writers blamed Agrippina, saying she poisoned him with mushrooms, or with a feather pushed down his throat to make him vomit. Her motive, they said, was that Claudius had begun talking about his own son coming of age. Some modern historians doubt the murder. Claudius had been seriously ill, his food taster kept his job under Nero, and AD 54 was an unhealthy year in Rome.
+Claudius died on 13 October AD 54, aged 63. Tacitus, Suetonius and Cassius Dio all blamed Agrippina, saying she poisoned him with mushrooms, or with a feather pushed down his throat to make him vomit. Her motive, they said, was that Claudius had begun talking about his own son coming of age. Yet the murder is not certain. Claudius had been seriously ill, his food taster kept his job under Nero, and AD 54 was an unhealthy year in Rome.
 
-Nero and the Senate declared Claudius a god. Yet Nero's tutor, the philosopher Seneca, soon wrote a cruel satire turning him into a figure of fun.
+Nero and the Senate declared Claudius a god. Yet Nero's tutor, the philosopher Seneca, soon wrote a cruel satire, the *Apocolocyntosis* ("Pumpkinification"), turning the new god into a figure of fun.
 
 ## Nero's Promising Start and His Mother's Murder {#nero-early-reign}
 
@@ -66,13 +66,13 @@ After his mother's death, historians agree, Nero's conduct grew far worse. Treas
 
 ## Boudica's Revolt {#boudica-revolt}
 
-Boudica was queen of the Iceni, a British tribe in what is now Norfolk in eastern England. Her husband, the king, ruled as a Roman ally and left his kingdom jointly to their two daughters and the emperor Nero. When he died, in AD 60 or 61, Rome ignored his will and seized the kingdom. According to Tacitus, one of two ancient historians who described the revolt, Boudica was flogged and her daughters raped. Another ancient writer blamed Roman loans suddenly called in.
+Boudica was queen of the Iceni, a British tribe in what is now Norfolk in eastern England. Her husband, King Prasutagus, ruled as a Roman ally and left his kingdom jointly to their two daughters and the emperor Nero. When he died, in AD 60 or 61, Rome ignored his will and seized the kingdom. According to Tacitus, one of the two ancient historians who described the revolt, Boudica was flogged and her daughters raped. The other, Cassius Dio, blamed Roman loans suddenly called in, including loans from Nero's adviser Seneca.
 
 Boudica led the Iceni and their neighbours in revolt. Their first target was Camulodunum, modern Colchester, a colony of Roman veterans hated for its expensive temple to the god-emperor Claudius. Survivors held out inside that temple for two days before being killed, and the town was burned to the ground. A Roman relief force was wiped out.
 
-The governor hurried back from a campaign on the island of Anglesey in Wales, but he was too weak to save Londinium, a trading town just twenty years old. He abandoned it, and the rebels burned it, then Verulamium, modern St Albans. Ancient writers put the dead at 70,000 to 80,000.
+The governor, Gaius Suetonius Paulinus, hurried back from a campaign on the island of Anglesey in Wales, but he was too weak to save Londinium, a trading town just twenty years old. He abandoned it, and the rebels burned it, then Verulamium, modern St Albans. Tacitus puts the dead at 70,000, Cassius Dio at 80,000.
 
-The governor gathered almost 10,000 men in a narrow pass with woods behind them. Heavily outnumbered, the Romans hurled javelins, charged in wedge formation and crushed the Britons. Boudica died soon after, by poison according to Tacitus, by illness according to another source. The shock made Nero consider abandoning Britain. Later centuries made her a national heroine.
+Paulinus gathered almost 10,000 men in a narrow pass with woods behind them. Heavily outnumbered, the Romans hurled javelins, charged in wedge formation and crushed the Britons. Boudica died soon after, by poison according to Tacitus, by illness according to Cassius Dio. The shock made Nero consider abandoning Britain. Later centuries made her a national heroine.
 
 ## The Great Fire of AD 64 {#great-fire-of-rome}
 
@@ -96,21 +96,31 @@ Rome was rebuilt with brick houses on wider streets. To pay for it, Nero raised 
 
 Nero loved the arts. He sang, played the cithara, a kind of large lyre, acted in tragedies and drove chariots, all activities Romans associated with slaves and entertainers. The aristocracy was scandalised, but ordinary people loved his shows. In AD 67 he competed at the Olympic Games in Greece and won every contest, including a chariot race in which he fell out and never finished.
 
-At home, plots multiplied. In AD 65 a conspiracy of senators and guard officers was betrayed, and its members were executed. Nero's old tutor Seneca was ordered to kill himself.
+At home, plots multiplied. In AD 65 a conspiracy of senators and guard officers, led by the senator Gaius Calpurnius Piso, was betrayed, and its members were executed or forced to kill themselves. Among them were Nero's old tutor Seneca and Seneca's nephew, the poet Lucan.
 
-In March AD 68 the governor of part of Gaul rebelled against Nero's taxes and urged the governor of Spain to claim the throne. The rebellion in Gaul was crushed, but support for the governor of Spain grew, and even the commander of the Praetorian Guard, the emperor's bodyguard, abandoned Nero. The Senate declared Nero a public enemy (*hostis publicus*).
+In March AD 68 Gaius Julius Vindex, governor of central Gaul, rebelled against Nero's taxes and urged Servius Sulpicius Galba, the elderly governor of Spain, to claim the throne. Vindex's rebellion was crushed, but support for Galba grew, and even Nymphidius Sabinus, commander of the Praetorian Guard, the emperor's bodyguard, abandoned Nero. The Senate declared Nero a public enemy (*hostis publicus*).
 
-Nero woke at midnight to find his guards and friends gone. He fled in disguise to a freedman's villa about 6 km (four miles) outside Rome. There, ancient writers say, he muttered "What an artist the world is losing!" As horsemen approached, he stabbed himself in the throat with his secretary's help. He died on 9 June AD 68, aged 30. His dynasty died with him, and civil war followed. In the eastern provinces many believed he would return, and at least three impostors claimed to be Nero.
+Nero woke at midnight to find his guards and friends gone. He fled in disguise to the villa of his freedman Phaon, about 6 km (four miles) outside Rome. There, Suetonius says, he muttered "What an artist the world is losing!" (*Qualis artifex pereo*). As horsemen approached, he stabbed himself in the throat with the help of his secretary Epaphroditus. He died on 9 June AD 68, aged 30. His dynasty died with him, and civil war followed. In the eastern provinces many believed he would return, and at least three impostors claimed to be Nero.
 
 ## Can We Trust the Ancient Historians? {#judging-the-sources}
 
-Almost everything we know about Claudius and Nero comes from three writers: Tacitus, the senator-historian, a biographer of the emperors and a later Greek senator. All came from Rome's upper classes. Tacitus and the biographer wrote more than fifty years after Nero's death, the Greek senator more than 150. They usually took the Senate's side against the emperor.
+Almost everything we know about Claudius and Nero comes from three writers: Tacitus, the senator-historian; Suetonius, the biographer of the emperors; and Cassius Dio, a Greek senator. All came from Rome's upper classes. Tacitus and Suetonius wrote more than fifty years after Nero's death, Cassius Dio more than 150. They usually took the Senate's side against the emperor.
 
-Claudius suffered badly. His own books are lost, and his chief secretary burned his letters when Agrippina had him killed. The historians painted Claudius as a fool steered by wives and freedmen. Modern historians have revised that view and see an able, hard-working administrator.
+Claudius suffered badly. His own books are lost, and his chief secretary Narcissus burned his letters when Agrippina had him killed. The ancient historians painted Claudius as a fool steered by wives and freedmen. Modern historians, from the Italian Arnaldo Momigliano in the 1930s to the British Barbara Levick, have revised that view and see an able, hard-working administrator.
 
-Nero is harder to rescue. The three writers contradict one another on key events, such as the deaths of Claudius and Agrippina and the Great Fire, but agree in condemning him. Tacitus himself admitted that histories of these emperors were falsified out of fear while they lived and written in fresh hatred after they died. A Jewish historian of the time complained that some writers flattered Nero while others raved against him with lies.
+Nero is harder to rescue. The three writers contradict one another on key events, such as the deaths of Claudius and Agrippina and the Great Fire, but agree in condemning him. Tacitus himself admitted that histories of these emperors were falsified out of fear while they lived and written in fresh hatred after they died. Josephus, a Jewish historian of the time, complained that some writers flattered Nero while others raved against him with lies.
 
-There is also evidence of real popularity. Ordinary Romans mourned him, and two of his short-lived successors courted his memory. After his death many portraits were reworked or defaced, part of the condemnation of a ruler's memory (*damnatio memoriae*). Yet people went on making images of him. Some modern historians therefore doubt how tyrannical Nero really was.
+There is also evidence of real popularity. Ordinary Romans mourned him, and two of his short-lived successors, Otho and Vitellius, courted his memory. After his death many portraits were reworked or defaced, part of the condemnation of a ruler's memory (*damnatio memoriae*). Yet people went on making images of him. Some modern historians, such as the American Edward Champlin, therefore argue that much of Nero's wild behaviour was deliberate showmanship aimed at the crowd, and doubt how tyrannical he really was.
+
+## What These Reigns Changed {#what-changed}
+
+Claudius showed that the system could survive even an emperor nobody had expected. He was the first to be made by the soldiers and the first born outside Italy, and he brought nobles from Gaul into the Senate, a sign that the empire was slowly becoming a partnership of provincial elites rather than simply a Roman conquest. The offices his freedmen ran for letters, finance and petitions grew into an imperial civil service that later emperors would staff with equestrians.
+
+Under both emperors the empire kept growing. Britain, Thrace, Lycia and eastern Pontus became provinces, and Mauretania was organised into two. Britain would remain Roman for more than 350 years.
+
+Nero's fall ended the family of Augustus, which had ruled for almost a century. It also revealed what Tacitus called the secret of empire: that an emperor could be made somewhere other than Rome. Galba was proclaimed by his legions in Spain, and in the year after Nero's death four emperors would rule in turn, each backed by a different army. Who chose the emperor, the Senate, the Guard or the legions, would trouble Rome for centuries.
+
+Meanwhile, almost unnoticed, the small community that Nero had blamed for the fire survived him, and kept growing.
 
 ---
 Based on Wikipedia:
