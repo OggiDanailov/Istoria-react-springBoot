@@ -14,7 +14,9 @@ Galba, the elderly governor of Spain proclaimed emperor in 68, took months to re
 
 Galba also refused to pay the Praetorian Guard the reward promised in his name, and he trusted only a small circle of greedy favourites: Titus Vinius, the guard commander Cornelius Laco and his freedman Icelus.
 
-On 1 January 69 the legions of the lower Rhine refused to swear loyalty to him, and the next day they proclaimed their own governor, Vitellius, emperor. Panicking, Galba adopted a young senator, Lucius Calpurnius Piso Licinianus, as his heir. That choice was fatal. Otho, an ambitious nobleman who had expected the honour, bribed the Guard, and on 15 January 69 soldiers killed Galba and his heir in the Forum, Rome's great public square, and stuck their heads on poles.
+On 1 January 69 the legions of the lower Rhine refused to swear loyalty to him, and the next day they proclaimed their own governor, Vitellius, emperor. Panicking, Galba decided to name an heir, and two men were in the running. Otho, an ambitious nobleman and governor of Lusitania, had been the first governor to back Galba's revolt and fully expected the honour; according to Suetonius and Tacitus he was also deep in debt, and only the throne could save him. Galba's favourite Titus Vinius backed Otho, while the guard commander Laco backed Lucius Calpurnius Piso Licinianus, a serious young aristocrat descended from Crassus and Pompey, with no military record.
+
+On 10 January 69 Galba adopted Piso. Tacitus gives him a famous speech: since Rome could no longer be a republic, the next best thing was for an emperor to choose the best man by adoption, rather than leave power to whoever happened to be born into it. The idea would return a generation later. But the choice was fatal. Otho bribed the Guard, and on 15 January 69, just five days after the adoption, soldiers killed Galba and Piso in the Forum, Rome's great public square, and stuck their heads on poles.
 
 ## Otho: The Three-Month Emperor {#the-nobleman-emperor}
 
