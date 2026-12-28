@@ -958,6 +958,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-carthage]').forEach(mountCarthageCard)
   body.querySelectorAll('[data-power]').forEach(mountPowerCard)
   body.querySelectorAll('[data-legion]').forEach(mountLegionCard)
+  body.querySelectorAll('[data-romecity]').forEach(mountRomeCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -1022,6 +1023,7 @@ const CHRONICLE_EXTRAS = {
   'end-of-the-republic:after-caesars-murder': '<div class="pantheon ship" data-who="late40s"></div>',
   'caesars-civil-war:road-to-war': '<div class="pantheon ship" data-who="road49"></div>',
   'cicero-and-the-triumvirate:alliance-formed': '<div class="pantheon ship" data-who="late60s"></div>',
+  'augustus:city-of-a-million': '<div class="pantheon ship" data-romecity></div>',
   'caesar-in-gaul:legions-and-warriors': '<div class="pantheon ship" data-legion></div>',
   'law-and-government:constitution': '<div class="pantheon ship" data-power></div>',
   'carthage-and-corinth:the-ultimatum': '<div class="pantheon ship" data-carthage></div>',
@@ -2288,6 +2290,119 @@ function mountWhoCard(el) {
   requestAnimationFrame(draw)
 }
 // how a legion was built: 8 tent-mates -> century of 80 -> cohort of 480 -> legion of ten cohorts; battle lines; the older maniples by comparison
+// Rome around AD 1, built up step by step on real coordinates, ending with a comparison of city sizes
+function mountRomeCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const steps = [
+    t('The site: a bend of the river Tiber and the seven hills, where the first villages grew into a city.', 'Мястото: завой на река Тибър и седемте хълма, където първите селища израснали в град.'),
+    t('The old city: the ancient wall around the hills, the Forum at its heart, the Temple of Jupiter on the Capitol and the island in the Tiber.', 'Старият град: древната стена около хълмовете, Форумът в сърцето му, храмът на Юпитер на Капитолия и островът в Тибър.'),
+    t('Augustus\'s centre: his new Forum, the rebuilt Senate house beside the old Forum, his own modest house on the Palatine and the Theatre of Marcellus.', 'Центърът на Август: новият му Форум, възстановената сграда на Сената, собствената му скромна къща на Палатина и театърът на Марцел.'),
+    t('The Field of Mars, once open ground for the army, filled with monuments: the Pantheon and Baths of Agrippa, the Theatre of Pompey, the Altar of Peace and Augustus\'s own Mausoleum.', 'Марсовото поле, някога открито място за войската, се изпълнило с паметници: Пантеонът и баните на Агрипа, театърът на Помпей, Олтарът на мира и Мавзолеят на самия Август.'),
+    t('The Circus Maximus, the chariot-racing track between the Palatine and the Aventine, could seat around 150,000 people, more than any stadium today.', 'Циркус Максимус, пистата за колесни надбягвания между Палатина и Авентина, побирала около 150 000 души – повече от всеки днешен стадион.'),
+    t('Water: seven aqueducts brought fresh water from the hills, feeding fountains, baths and the houses of the rich.', 'Водата: седем акведукта докарвали прясна вода от хълмовете за чешмите, баните и къщите на богатите.'),
+    t('People: perhaps a million, crammed into apartment blocks, spilling far beyond the old wall and across the river. Augustus divided the city into fourteen districts.', 'Хората: може би милион, натъпкани в жилищни блокове, разлели се далеч отвъд старата стена и през реката. Август разделил града на четиринадесет района.'),
+    t('How big was that? Rome was about twice the size of Alexandria and four times that of Chang\'an, the Chinese capital. No European city matched it again until London around 1800.', 'Колко голям бил това? Рим бил около два пъти по-голям от Александрия и четири пъти по-голям от Чанъан, китайската столица. Никой европейски град не го достигнал отново чак до Лондон около 1800 г.'),
+  ]
+  const N = steps.length
+  el.innerHTML = `<div class="pn-head"><b>${t('Rome around AD 1', 'Рим около 1 г. сл.н.е.')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A map of ancient Rome', 'Карта на древния Рим')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 7, GROW = 1.6
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Build the city', 'Построй града') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const VW = 600, VH = 640, LA0 = 41.872, LA1 = 41.912, LO0 = 12.455, LO1 = 12.508
+  const P = (la, lo) => [(lo - LO0) / (LO1 - LO0) * VW, (LA1 - la) / (LA1 - LA0) * VH]
+  const TIBER = [[41.915, 12.468], [41.906, 12.471], [41.901, 12.4705], [41.8975, 12.4688], [41.8945, 12.4712], [41.8918, 12.4752], [41.8897, 12.4776], [41.8868, 12.4778], [41.8825, 12.4762], [41.877, 12.4735], [41.871, 12.471]]
+  const WALL = [[41.8935, 12.479], [41.9005, 12.4835], [41.9045, 12.4905], [41.902, 12.5], [41.896, 12.5045], [41.888, 12.5005], [41.883, 12.495], [41.879, 12.4845], [41.8828, 12.478], [41.889, 12.4788]]
+  const HILLS = [['Capitoline', 'Капитолий', 41.8933, 12.4828, 32, -999], ['Palatine', 'Палатин', 41.8892, 12.4875, 42, -4, 30], ['Aventine', 'Авентин', 41.8833, 12.4800, 44], ['Caelian', 'Целий', 41.8858, 12.4955, 44], ['Esquiline', 'Есквилин', 41.8955, 12.4985, 50], ['Viminal', 'Виминал', 41.9005, 12.4958, 32], ['Quirinal', 'Квиринал', 41.9005, 12.4885, 40]]
+  // [en, bg, lat, lon, kind, step, label dx, label dy]
+  const MON = [
+    ['Forum and Senate house', 'Форумът и Сенатът', 41.8925, 12.4855, 'sq', 1, 10, 16], ['Temple of Jupiter (Capitol)', 'Храм на Юпитер (Капитолий)', 41.8929, 12.4818, 'tm', 1, -10, -10], ['Tiber Island', 'Тибърски остров', 41.8905, 12.4776, 'is', 1, -14, 14],
+    ['Forum of Augustus', 'Форум на Август', 41.8942, 12.4877, 'sq', 2, 10, -10], ['Senate house', 'Сенатът', 41.8932, 12.4851, 'dot', 2, 0, 0], ['Augustus\'s house', 'Къщата на Август', 41.8885, 12.4858, 'sq', 2, -10, 5], ['Theatre of Marcellus', 'Театър на Марцел', 41.8919, 12.4798, 'th', 2, -12, 4],
+    ['Pantheon', 'Пантеон', 41.8986, 12.4769, 'ci', 3, 12, 4], ['Baths of Agrippa', 'Бани на Агрипа', 41.8975, 12.4755, 'sq', 3, -10, 18], ['Theatre of Pompey', 'Театър на Помпей', 41.8953, 12.4728, 'th', 3, -12, 4], ['Altar of Peace', 'Олтар на мира', 41.9061, 12.4752, 'sq', 3, 12, 14], ['Mausoleum of Augustus', 'Мавзолей на Август', 41.9062, 12.4765, 'ci', 3, 12, -6],
+    ['Circus Maximus', 'Циркус Максимус', 41.8861, 12.4853, 'cx', 4, 0, 32],
+  ]
+  const AQ = [[[41.889, 12.512], [41.8935, 12.505], [41.8965, 12.5025]], [[41.884, 12.512], [41.887, 12.503], [41.8885, 12.4985]], [[41.912, 12.5], [41.905, 12.488], [41.8995, 12.4785]], [[41.877, 12.512], [41.8825, 12.5], [41.8855, 12.492]]]
+  // pseudo-random dots for the people: inside a broad blob around the city, denser near the centre
+  const DOTS = []; { let k = 13; const r = () => (k = (k * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 1500; i++) { const a = r() * Math.PI * 2, d = Math.pow(r(), 0.7) * 0.0215; DOTS.push([41.893 + Math.sin(a) * d * 0.95, 12.483 + Math.cos(a) * d * 1.15, r()]) } }
+  const BARS = [['Rome', 'Рим', 1000, '#b8322a', t('about 1,000,000 (estimates 500,000–1,000,000)', 'около 1 000 000 (оценки 500 000–1 000 000)')], ['Alexandria', 'Александрия', 500, '#c98a3a', t('about 500,000', 'около 500 000')], ['Antioch', 'Антиохия', 250, '#c98a3a', t('about 250,000', 'около 250 000')], ['Chang\'an', 'Чанъан', 246, '#5b8a5a', t('246,000 (Chinese census, AD 2)', '246 000 (китайско преброяване, 2 г.)')], ['Pompeii', 'Помпей', 11, '#9fb4c9', t('about 11,000', 'около 11 000')], ['London, 1800', 'Лондон, 1800', 1000, '#8a7a6a', t('about 1,000,000, the next to match Rome', 'около 1 000 000 – първият, достигнал Рим')]]
+  const path = (c, pts) => { pts.forEach(([la, lo], i) => { const [x, y] = P(la, lo); i ? c.lineTo(x, y) : c.moveTo(x, y) }) }
+  function map(c, step, f) {
+    c.fillStyle = '#efe3c8'; c.fillRect(0, 0, VW, VH)
+    // hills
+    c.globalAlpha = .55
+    for (const [, , la, lo, r] of HILLS) { const [x, y] = P(la, lo); const g = c.createRadialGradient(x, y, 2, x, y, r); g.addColorStop(0, '#cdb88f'); g.addColorStop(1, 'rgba(205,184,143,0)'); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill() }
+    c.globalAlpha = 1
+    // people (step 6+)
+    if (step >= 6) { const n = Math.floor(DOTS.length * (step === 6 ? f : 1)); c.fillStyle = 'rgba(142,43,34,.55)'; for (let i = 0; i < n; i++) { const [la, lo] = DOTS[i], [x, y] = P(la, lo); c.fillRect(x, y, 2.4, 2.4) } }
+    // river
+    c.strokeStyle = '#7fa8c9'; c.lineWidth = 16; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); path(c, TIBER); c.stroke()
+    c.strokeStyle = '#a9c6de'; c.lineWidth = 9; c.beginPath(); path(c, TIBER); c.stroke()
+    c.fillStyle = '#4a6f8f'; c.font = 'italic 700 15px Georgia, serif'; c.textAlign = 'center'; const [tx, ty] = P(41.879, 12.468); c.fillText(t('Tiber', 'Тибър'), tx, ty)
+    // wall
+    if (step >= 1) { c.save(); c.strokeStyle = '#6a5a44'; c.lineWidth = 3; c.setLineDash([9, 5]); c.globalAlpha = step === 1 ? f : 1; c.beginPath(); path(c, WALL); c.closePath(); c.stroke(); c.restore() }
+    // aqueducts
+    if (step >= 5) for (const aq of AQ) { const g = step === 5 ? f : 1, n = aq.length, pts = []; for (let i = 0; i < n; i++) pts.push(aq[i]); c.save(); c.strokeStyle = '#2f6f9a'; c.lineWidth = 4; c.setLineDash([2, 5]); c.globalAlpha = g; c.beginPath(); path(c, pts); c.stroke(); c.restore() }
+    // hill names
+    c.font = '700 13px system-ui, sans-serif'; c.fillStyle = '#7a6448'; c.textAlign = 'center'
+    for (const [en, bgn, la, lo, , dx = 0, dy = 30] of HILLS) { if (dx === -999) continue; const [x, y] = P(la, lo); c.fillText(LANG === 'bg' ? bgn : en, x + dx, y + dy) }
+    // monuments
+    for (const [en, bgn, la, lo, kind, st, dx, dy] of MON) {
+      if (st > step) continue
+      const g = st === step ? f : 1, [x, y] = P(la, lo); c.globalAlpha = g
+      c.fillStyle = '#fff8ec'; c.strokeStyle = '#8e2b22'; c.lineWidth = 2.5
+      if (kind === 'cx') { c.beginPath(); c.ellipse(x, y, 46, 10, 0.32, 0, Math.PI * 2); c.fill(); c.stroke() }
+      else if (kind === 'th') { c.beginPath(); c.arc(x, y, 9, Math.PI * .1, Math.PI * 1.1); c.closePath(); c.fill(); c.stroke() }
+      else if (kind === 'ci') { c.beginPath(); c.arc(x, y, 7, 0, Math.PI * 2); c.fill(); c.stroke() }
+      else if (kind === 'tm') { c.beginPath(); c.moveTo(x - 8, y + 5); c.lineTo(x, y - 7); c.lineTo(x + 8, y + 5); c.closePath(); c.fill(); c.stroke() }
+      else if (kind === 'is') { c.beginPath(); c.ellipse(x, y, 9, 4, -0.9, 0, Math.PI * 2); c.fillStyle = '#d9caa8'; c.fill(); c.stroke() }
+      else if (kind === 'dot') { c.beginPath(); c.arc(x, y, 4, 0, Math.PI * 2); c.fillStyle = '#8e2b22'; c.fill(); c.globalAlpha = 1; continue }
+      else { c.beginPath(); c.rect(x - 6, y - 6, 12, 12); c.fill(); c.stroke() }
+      c.font = '800 12.5px system-ui, sans-serif'; c.textAlign = dx < 0 ? 'right' : dx > 0 ? 'left' : 'center'
+      const lx = x + dx, ly = y + dy, s = LANG === 'bg' ? bgn : en, w = c.measureText(s).width
+      c.fillStyle = 'rgba(251,243,228,.85)'; c.fillRect(c.textAlign === 'right' ? lx - w - 3 : c.textAlign === 'left' ? lx - 3 : lx - w / 2 - 3, ly - 12, w + 6, 16)
+      c.fillStyle = '#2a211c'; c.fillText(s, lx, ly)
+      c.globalAlpha = 1
+    }
+    // scale bar
+    const [s0] = P(41.874, 12.497), [s1] = P(41.874, 12.497 + 1 / (111.32 * Math.cos(41.89 * Math.PI / 180)))
+    c.strokeStyle = '#2a211c'; c.lineWidth = 3; c.beginPath(); c.moveTo(s0, VH - 22); c.lineTo(s1, VH - 22); c.stroke()
+    c.fillStyle = '#2a211c'; c.font = '700 12px system-ui, sans-serif'; c.textAlign = 'center'; c.fillText(t('1 km', '1 км'), (s0 + s1) / 2, VH - 30)
+  }
+  function bars(c, f) {
+    c.fillStyle = '#fbf3e4'; c.fillRect(0, 0, VW, VH)
+    c.fillStyle = '#2a211c'; c.font = '800 20px system-ui, sans-serif'; c.textAlign = 'left'; c.fillText(t('Largest cities around AD 1', 'Най-големите градове около 1 г.'), 30, 50)
+    const x0 = 30, w = VW - 60, top = 90, h = 70
+    BARS.forEach(([en, bgn, v, col, note], i) => {
+      const g = Math.max(0, Math.min(1, f * BARS.length - i)), y = top + i * (h + 18)
+      c.fillStyle = '#2a211c'; c.font = '800 16px system-ui, sans-serif'; c.fillText(LANG === 'bg' ? bgn : en, x0, y + 18)
+      c.fillStyle = '#e9dcc2'; c.fillRect(x0, y + 26, w, 26)
+      c.fillStyle = col; c.globalAlpha = en.startsWith('London') ? .55 : 1; c.fillRect(x0, y + 26, Math.max(3, w * v / 1000 * g), 26); c.globalAlpha = 1
+      c.fillStyle = '#5a4a3a'; c.font = '600 13px system-ui, sans-serif'; c.fillText(note, x0, y + 70)
+    })
+  }
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? 6 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW)
+    if (step === N - 1) bars(c, Math.min(1, e / 2.2)); else map(c, step, f)
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur]}` : t('Rome in the age of Augustus. Press play to build the city step by step.', 'Рим в епохата на Август. Натиснете „Пусни“, за да построите града стъпка по стъпка.')
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+
 function mountLegionCard(el) {
   const t = (en, bg) => LANG === 'bg' ? bg : en
   const steps = [

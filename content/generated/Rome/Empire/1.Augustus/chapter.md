@@ -56,6 +56,14 @@ Agrippa, his old friend and admiral, took charge of the water supply, drains, pu
 
 He also gave the Romans spectacle. Rome's first stone amphitheatre opened in his time, and in 2 BC he staged a mock naval battle on an artificial lake fed by a new aqueduct more than 30 km (twenty miles) long, recreating a famous Greek sea victory over Persia.
 
+## The City of a Million {#city-of-a-million}
+
+By the time of Augustus, Rome had become the largest city the world had yet seen. Nobody counted everyone, but Augustus himself recorded, in the account of his deeds he left behind (*Res Gestae*), that he gave cash handouts to 320,000 male citizens of the city, and that in 2 BC about 200,000 received free grain. Add women, children, slaves and the many foreigners, and most historians, such as the British historian Neville Morley, arrive at close to a million people; the most cautious estimates go down to about half a million.
+
+Nothing else came close. Alexandria in Egypt, the second city of the Roman world, may have had around half a million people, and Antioch in Syria perhaps a quarter of a million. On the other side of the world, a Chinese census of AD 2, one of the few real counts from antiquity, recorded about 246,000 people in Chang'an, the capital of the Han emperors. Most Roman towns had a few thousand inhabitants; Pompeii, a busy country town, perhaps 10,000 to 12,000. After Rome declined, no city in Europe would reach a million people again until London, around 1800.
+
+Most Romans lived crammed into apartment blocks (*insulae*) several storeys high, built of timber and rubble, often above shops, while the rich lived in spacious houses (*domus*) on the hills. Augustus limited new blocks to 70 Roman feet, about 21 metres, because they kept collapsing. Fires and floods of the Tiber were constant dangers, which is why he divided the city into fourteen districts with their own fire brigades and night police. Feeding the city took fleets of grain ships from Egypt, Sicily and North Africa, and seven aqueducts brought fresh water from the hills.
+
 ## Conquest and the Roman Peace {#expansion-and-peace}
 
 Augustus called his peace one "born of victories". His armies completed the conquest of Spain, took the Alps and pushed Rome's frontier to the Danube river. By AD 13 his troops had hailed him as victorious general (*imperator*) 21 times.
