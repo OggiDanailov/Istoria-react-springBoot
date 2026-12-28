@@ -2,13 +2,15 @@
 
 ## The Emperor Nobody Expected {#claudius-early-life}
 
-Claudius was born in 10 BC at Lugdunum, modern Lyon in France, the first Roman emperor born outside Italy. He belonged to the very top of Rome's ruling family, but as a child he suffered an illness that left him with a limp, a stammer and a shaking head. His father, a celebrated general, died on campaign in Germany when the boy was one.
+Claudius, Rome's fourth emperor (ruled AD 41–54), was born in 10 BC at Lugdunum, modern Lyon in France, the first Roman emperor born outside Italy. He belonged to the very top of Rome's ruling family, but as a child he suffered an illness that left him with a limp, a stammer and a shaking head. His father, Drusus the Elder, a celebrated general, died on campaign in Germany when the boy was one.
 
-His family treated him with contempt. His mother called him a monster and used him as her yardstick for stupidity. A former mule-driver was hired to discipline him, on the theory that his condition came from laziness.
+He was related to every emperor before him. His father Drusus was the younger son of Livia, Augustus's wife, and the brother of Tiberius. His mother, Antonia the Younger, was the daughter of Mark Antony and of Octavia, Augustus's sister. So Claudius was Augustus's step-grandson and great-nephew, Tiberius's nephew, and the younger brother of the popular general Germanicus, which made him the uncle of Caligula, Germanicus's son.
+
+His family treated him with contempt. According to the biographer Suetonius, his mother Antonia called him "a monster of a man, unfinished by Nature" and, when she wanted to call someone stupid, said he was "a bigger fool than my son Claudius". Augustus's letters, which Suetonius quotes, show the old emperor unsure what to do with him. Claudius himself later complained that a former mule-driver had been hired to discipline him, on the theory that his condition came from laziness.
 
 Yet Claudius had a sharp mind. Livy, Rome's most famous historian, tutored him, and he became a serious scholar. He wrote twenty books on the Etruscans, the people who had ruled much of Italy before Rome, eight on Carthage and even one on dice. His early history of Rome's civil wars was too frank for his family, who stopped it and kept him out of public life.
 
-Only in AD 37 did he hold a top office, serving as consul (*consul*), one of the two highest magistrates, alongside his nephew, the reigning emperor, who mocked and humiliated him. Claudius later claimed he had exaggerated his ailments to stay alive. It may have worked: in an age of purges, nobody saw him as a threat. Modern doctors have guessed at polio, cerebral palsy or Tourette syndrome.
+Only in AD 37 did he hold a top office, serving as consul (*consul*), one of the two highest magistrates, alongside his nephew Caligula, the reigning emperor, who mocked and humiliated him. Claudius later claimed he had exaggerated his ailments to stay alive. It may have worked: in an age of purges, nobody saw him as a threat. Modern doctors have guessed at polio, cerebral palsy or Tourette syndrome.
 
 ## Found Behind a Curtain {#claudius-accession}
 
