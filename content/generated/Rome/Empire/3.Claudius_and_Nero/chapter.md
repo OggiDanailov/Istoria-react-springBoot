@@ -52,13 +52,17 @@ Nero and the Senate declared Claudius a god. Yet Nero's tutor, the philosopher S
 
 ## Nero's Promising Start and His Mother's Murder {#nero-early-reign}
 
-Nero was born Lucius Domitius Ahenobarbus on 15 December AD 37 at Antium, a seaside town south of Rome. Through his mother, Agrippina, he descended from the first emperor. When his stepfather Claudius died in AD 54, the Praetorian Guard and the Senate backed the 16-year-old as emperor.
+Nero, Rome's fifth emperor (ruled AD 54–68), was born Lucius Domitius Ahenobarbus on 15 December AD 37 at Antium, a seaside town south of Rome. Through his mother, Agrippina, he descended from the first emperor. When his stepfather Claudius died in AD 54, the Praetorian Guard and the Senate backed the 16-year-old as emperor.
 
-His first speech, written by his tutor Seneca, a Stoic philosopher, promised respect for the Senate and an end to secret trials and powerful palace favourites. Agrippina meant to rule through her son, and her portrait even appeared on his coins in the place normally reserved for the emperor. But Nero's tutor and the commander of the guard steered government, and these years were later remembered as "Nero's five good years" (*quinquennium Neronis*). Tax collectors were placed under stricter control, and slaves were allowed to complain about mistreatment.
+His first speech, written by his tutor Seneca, a Stoic philosopher, promised respect for the Senate and an end to secret trials and powerful palace favourites. Agrippina meant to rule through her son, and her portrait even appeared on his coins in the place normally reserved for the emperor. But Seneca and Sextus Afranius Burrus, the commander of the Praetorian Guard, steered government, and these years were later remembered as "Nero's five good years" (*quinquennium Neronis*). Tax collectors were placed under stricter control, and slaves were allowed to complain about mistreatment.
 
-The family was deadly. In AD 55 Claudius's son Britannicus was poisoned after Agrippina threatened to back him. In AD 59 Nero had his mother killed: according to ancient writers, a freedman arranged a shipwreck, and when she swam ashore he murdered her and called it suicide. Tacitus, the senator-historian whose Annals give the fullest account of Nero, blamed Nero's mistress. Modern historians doubt this, since he married her only three years later.
+Agrippina soon lost the struggle for power. In AD 55 she quarrelled with Nero over his affair with Acte, a freedwoman, and threatened to back Claudius's own son, the 14-year-old Britannicus, as the rightful heir. Within weeks Britannicus collapsed at a family dinner, poisoned, says Tacitus, the senator-historian whose Annals give the fullest account of Nero, on Nero's orders. Nero then moved his mother out of the palace and took away her bodyguard.
 
-After his mother's death, historians agree, Nero's conduct grew far worse. Treason trials (*maiestas*) returned, and his first wife was exiled and executed.
+Why would Nero kill his own mother? The political reason was simple: Agrippina was the one person who could make, or unmake, an emperor. She was Augustus's great-granddaughter and Germanicus's daughter, respected by soldiers who remembered her father, and she had already put one emperor on the throne. Tacitus reports that she took the side of Nero's neglected wife Octavia, Claudius's daughter, and that in AD 55 she was accused of plotting to replace Nero with Rubellius Plautus, another descendant of Augustus. As long as she lived, a rival with a strong claim could appear behind her, and Nero could never be his own master.
+
+In AD 59 he had her killed. According to Tacitus and Suetonius, Anicetus, a freedman who commanded the fleet at Misenum, built a boat designed to fall apart at sea. When Agrippina swam ashore, his men murdered her at her villa, and Nero told the Senate she had plotted against him and taken her own life. Tacitus adds a personal motive: Nero's mistress Poppaea Sabina mocked him as his mother's puppet. But Nero married Poppaea only in AD 62, three years later, so the political motive looks the stronger one.
+
+After his mother's death, historians agree, Nero's conduct grew far worse. Treason trials (*maiestas*) returned, and in AD 62 his first wife, Octavia, was divorced, exiled and executed.
 
 ## Boudica's Revolt {#boudica-revolt}
 
