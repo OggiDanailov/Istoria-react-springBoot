@@ -40,7 +40,9 @@ Vespasian (ruled 69–79), the general who would end the civil war and found the
 
 With four legions, nearly 80,000 men, and Egypt, the source of Rome's grain, within reach, he was a formidable contender. On 1 July 69 he was proclaimed emperor in Alexandria, Egypt's great port. The legions of the Danube, led by Antonius Primus, moved first on his behalf, invading Italy and crushing Vitellius's army at the Second Battle of Bedriacum on 24 October.
 
-Rome itself saw savage fighting. Vespasian's brother Flavius Sabinus, commander of the city garrison, was besieged on the Capitoline Hill and executed, and the temple of Jupiter, Rome's holiest shrine, burned. Vespasian's younger son Domitian escaped disguised as a worshipper of the goddess Isis. Vitellius died on 20 December, and the next day the Senate proclaimed Vespasian emperor.
+Vespasian himself never marched on Rome. He stayed in Alexandria, holding Egypt and its grain over the capital's head, while his armies did the fighting: the main eastern army under Mucianus, governor of Syria, marched slowly west, but Antonius Primus and the Danube legions got there first.
+
+Rome itself saw savage fighting. Vespasian's brother Flavius Sabinus was the city prefect, the official in charge of Rome, who had served Nero, Otho and Vitellius in turn; Vespasian's younger son Domitian, aged 18, was also in the city. In practice both were hostages. On 18 December Vitellius, beaten, agreed with Sabinus to give up the throne, but his own soldiers refused to accept it and attacked Sabinus, who took refuge on the Capitoline Hill with Domitian. The Vitellians stormed the hill, the temple of Jupiter, Rome's holiest shrine, burned, and Sabinus was killed. Domitian escaped disguised as a worshipper of the goddess Isis. Two days later Primus's troops fought their way into Rome and killed Vitellius on 20 December, and the next day the Senate proclaimed Vespasian emperor. He reached Rome only in the autumn of 70.
 
 ## Vespasian Rebuilds Rome {#vespasian-reign}
 
