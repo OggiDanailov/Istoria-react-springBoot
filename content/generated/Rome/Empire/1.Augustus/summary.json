@@ -1,0 +1,929 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-augustus",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 24.0,
+      "latMax": 56.0,
+      "lonMin": -10.0,
+      "lonMax": 42.0
+    },
+    "regions": [
+      {
+        "name": "The empire in 31 BC",
+        "color": "#d58c84",
+        "label": [
+          45.6,
+          1.5
+        ],
+        "parts": [
+          [
+            [
+              51.0,
+              -5.0
+            ],
+            [
+              51.5,
+              2.5
+            ],
+            [
+              51.8,
+              6.2
+            ],
+            [
+              49.0,
+              8.3
+            ],
+            [
+              47.6,
+              7.6
+            ],
+            [
+              47.5,
+              13.5
+            ],
+            [
+              46.5,
+              16.5
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              42.1,
+              19.5
+            ],
+            [
+              41.5,
+              19.3
+            ],
+            [
+              40.0,
+              18.6
+            ],
+            [
+              37.8,
+              15.8
+            ],
+            [
+              38.5,
+              15.5
+            ],
+            [
+              41.0,
+              12.0
+            ],
+            [
+              43.5,
+              7.5
+            ],
+            [
+              43.3,
+              3.5
+            ],
+            [
+              42.5,
+              3.2
+            ],
+            [
+              41.5,
+              2.0
+            ],
+            [
+              39.5,
+              0.2
+            ],
+            [
+              38.5,
+              0.1
+            ],
+            [
+              36.7,
+              -2.2
+            ],
+            [
+              36.0,
+              -5.6
+            ],
+            [
+              37.0,
+              -9.5
+            ],
+            [
+              42.0,
+              -9.4
+            ],
+            [
+              43.7,
+              -8.0
+            ],
+            [
+              43.5,
+              -1.8
+            ],
+            [
+              46.0,
+              -1.5
+            ],
+            [
+              47.8,
+              -4.8
+            ],
+            [
+              49.0,
+              -2.0
+            ]
+          ],
+          [
+            [
+              42.1,
+              19.5
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              45.0,
+              28.8
+            ],
+            [
+              42.0,
+              28.0
+            ],
+            [
+              41.6,
+              31.0
+            ],
+            [
+              42.0,
+              36.0
+            ],
+            [
+              41.2,
+              41.5
+            ],
+            [
+              37.0,
+              41.0
+            ],
+            [
+              33.5,
+              36.8
+            ],
+            [
+              31.3,
+              34.3
+            ],
+            [
+              33.5,
+              33.0
+            ],
+            [
+              36.3,
+              30.0
+            ],
+            [
+              36.3,
+              26.0
+            ],
+            [
+              36.0,
+              22.5
+            ],
+            [
+              38.0,
+              20.5
+            ],
+            [
+              40.0,
+              19.3
+            ]
+          ],
+          [
+            [
+              37.4,
+              8.3
+            ],
+            [
+              37.4,
+              11.3
+            ],
+            [
+              35.5,
+              11.2
+            ],
+            [
+              33.5,
+              11.5
+            ],
+            [
+              33.2,
+              10.0
+            ],
+            [
+              34.5,
+              8.3
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Egypt",
+        "color": "#e0a63a",
+        "label": [
+          29.8,
+          29.5
+        ],
+        "parts": [
+          [
+            [
+              31.6,
+              25.1
+            ],
+            [
+              31.5,
+              32.5
+            ],
+            [
+              31.3,
+              34.3
+            ],
+            [
+              29.0,
+              34.9
+            ],
+            [
+              29.0,
+              25.0
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Conquered under Augustus",
+        "color": "#b8322a",
+        "label": [
+          49.6,
+          15.5
+        ],
+        "parts": [
+          [
+            [
+              43.7,
+              -9.3
+            ],
+            [
+              43.6,
+              -4.5
+            ],
+            [
+              42.6,
+              -4.5
+            ],
+            [
+              42.0,
+              -6.5
+            ],
+            [
+              42.0,
+              -8.9
+            ]
+          ],
+          [
+            [
+              47.6,
+              7.6
+            ],
+            [
+              48.5,
+              10.5
+            ],
+            [
+              48.8,
+              13.5
+            ],
+            [
+              48.2,
+              16.8
+            ],
+            [
+              47.7,
+              18.8
+            ],
+            [
+              45.0,
+              19.5
+            ],
+            [
+              46.5,
+              16.5
+            ],
+            [
+              47.5,
+              13.5
+            ]
+          ],
+          [
+            [
+              41.0,
+              31.0
+            ],
+            [
+              40.8,
+              34.5
+            ],
+            [
+              38.5,
+              34.5
+            ],
+            [
+              38.3,
+              31.0
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Germany, lost in AD 9",
+        "color": "#8a7a6a",
+        "label": [
+          54.4,
+          9.5
+        ],
+        "parts": [
+          [
+            [
+              51.8,
+              6.2
+            ],
+            [
+              53.4,
+              7.0
+            ],
+            [
+              53.9,
+              9.0
+            ],
+            [
+              53.2,
+              10.8
+            ],
+            [
+              52.4,
+              11.8
+            ],
+            [
+              51.0,
+              11.5
+            ],
+            [
+              50.0,
+              8.6
+            ],
+            [
+              49.0,
+              8.3
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "r",
+        "dy": -2
+      },
+      {
+        "name": "Actium",
+        "lat": 38.95,
+        "lon": 20.77,
+        "kind": "battle",
+        "side": "r",
+        "dy": 8
+      },
+      {
+        "name": "Alexandria",
+        "lat": 31.2,
+        "lon": 29.9,
+        "side": "l"
+      },
+      {
+        "name": "Teutoburg Forest",
+        "lat": 52.41,
+        "lon": 8.13,
+        "kind": "battle",
+        "side": "l"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Parthians",
+        "lat": 34.5,
+        "lon": 39.5
+      }
+    ]
+  },
+  "steps": [
+    {
+      "tick": "Heir",
+      "when": "44–43 BC",
+      "title": "Caesar's heir at 18",
+      "text": "Julius Caesar's will adopted his great-nephew Octavius, aged 18. With Caesar's name and money he won over the veterans, and at 19 he marched on Rome and became consul.",
+      "scene": {
+        "tablets": [
+          "Caesar's will"
+        ],
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Octavian",
+            "x": 0.3
+          },
+          {
+            "look": "plebeian",
+            "label": "Veterans",
+            "x": 0.62
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.76
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "tick": "31",
+      "when": "31–30 BC",
+      "title": "Actium and Egypt",
+      "text": "With Antony and Lepidus he destroyed Caesar's killers, then turned on Antony. Agrippa won the sea battle of Actium; Antony and Cleopatra killed themselves, and Egypt's treasure became Octavian's.",
+      "show": [
+        0,
+        1
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            35.0,
+            25.5
+          ],
+          "scale": 2.2
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              38.6,
+              20.2
+            ],
+            [
+              36.0,
+              22.5
+            ],
+            [
+              33.0,
+              27.0
+            ],
+            [
+              31.3,
+              29.8
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 3.4,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "27",
+      "when": "27 BC",
+      "title": "A Republic \"restored\"",
+      "text": "Romans hated kings, so he staged a handover: he \"gave back\" power to the Senate, which begged him to keep the provinces with the legions. It named him Augustus, \"the revered\"; he called himself princeps, the first citizen.",
+      "scene": {
+        "tablets": [
+          "Augustus",
+          "princeps"
+        ],
+        "figures": [
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.18
+          },
+          {
+            "look": "augustus",
+            "label": "Augustus",
+            "x": 0.5,
+            "scale": 1.15
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.82,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "23",
+      "when": "23 BC",
+      "title": "Power without a crown",
+      "text": "He gave up the yearly consulship for something stronger: command over every governor, and a tribune's power, for life, to call the Senate, propose laws and veto anything. He said he ruled by prestige (auctoritas), not by office.",
+      "scene": {
+        "tablets": [
+          "tribunicia potestas",
+          "imperium maius"
+        ],
+        "figures": [
+          {
+            "look": "augustus",
+            "label": "Augustus",
+            "x": 0.25,
+            "scale": 1.1
+          },
+          {
+            "look": "tribune",
+            "label": "a tribune's powers",
+            "x": 0.5
+          },
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.78,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "State",
+      "when": "27 BC–AD 8",
+      "title": "Building a state",
+      "text": "He cut the army to 28 professional legions with a pension fund, founded the Praetorian Guard, gave the capital firemen and night police, and replaced the greedy tax companies with salaried collectors.",
+      "scene": {
+        "notes": [
+          {
+            "text": "28 legions",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "augustus",
+            "label": "Augustus",
+            "x": 0.2
+          },
+          {
+            "look": "vigil",
+            "label": "Vigiles",
+            "x": 0.45
+          },
+          {
+            "look": "tribune",
+            "label": "Tax collector",
+            "x": 0.7
+          },
+          {
+            "look": "plebeian",
+            "label": "Veteran",
+            "x": 0.88,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "City",
+      "when": "around the year AD 1",
+      "title": "A city of marble, a city of a million",
+      "text": "He boasted that he found Rome brick and left it marble: a new Forum, the Altar of Peace, Agrippa's Pantheon, new aqueducts. With perhaps a million people, Rome was the largest city the world had yet seen.",
+      "scene": {
+        "setting": "street",
+        "notes": [
+          {
+            "text": "≈ 1 000 000",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.15
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.3
+          },
+          {
+            "look": "child",
+            "label": "",
+            "x": 0.42
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.58
+          },
+          {
+            "look": "vigil",
+            "label": "",
+            "x": 0.72
+          },
+          {
+            "look": "slavewoman",
+            "label": "",
+            "x": 0.86,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Peace",
+      "when": "25 BC–AD 6",
+      "title": "A peace \"born of victories\"",
+      "text": "His armies finished conquering Spain, took the Alps and reached the Danube. Diplomacy won back the standards lost to Parthia. The Roman Peace (Pax Romana) began: about two centuries without major wars inside the empire.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "focus": 2,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            43.0,
+            13.0
+          ],
+          "scale": 1.25
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 10,
+          "path": [
+            [
+              41.0,
+              -4.0
+            ],
+            [
+              43.0,
+              -7.5
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.2,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              45.5,
+              10.5
+            ],
+            [
+              47.8,
+              11.5
+            ]
+          ],
+          "t0": 0.6,
+          "t1": 2.6,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 12,
+          "path": [
+            [
+              45.5,
+              15.0
+            ],
+            [
+              47.5,
+              17.5
+            ]
+          ],
+          "t0": 1.0,
+          "t1": 3.0,
+          "spread": 0.6,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "9",
+      "when": "AD 9",
+      "title": "Disaster in the Teutoburg Forest",
+      "text": "Arminius, a Germanic chieftain who had served as a Roman officer, lured the governor Varus and three legions into an ambush. Some 15,000–20,000 Romans died. Augustus begged the dead Varus to give back his legions, and Rome stopped at the Rhine.",
+      "show": [
+        0,
+        2,
+        3
+      ],
+      "focus": 3,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            51.6,
+            9.0
+          ],
+          "scale": 4.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              51.2,
+              9.6
+            ],
+            [
+              51.9,
+              8.9
+            ],
+            [
+              52.35,
+              8.2
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.2,
+          "spread": 0.4,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "siege",
+          "side": "gaul",
+          "n": 16,
+          "at": [
+            52.41,
+            8.13
+          ],
+          "r": 1.4,
+          "close": 0.6,
+          "t0": 2.0,
+          "t1": 4.0,
+          "stagger": 0.15,
+          "size": 0.45
+        }
+      ]
+    },
+    {
+      "tick": "Heirs",
+      "when": "23 BC–AD 4",
+      "title": "The search for an heir",
+      "text": "With no son, he promoted relatives instead: his nephew, then Agrippa, then his grandsons Gaius and Lucius. All died before him. In AD 4 he adopted Tiberius, his wife Livia's son.",
+      "scene": {
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Agrippa",
+            "x": 0.2,
+            "lie": true
+          },
+          {
+            "look": "patrician",
+            "label": "Gaius",
+            "x": 0.38,
+            "lie": true
+          },
+          {
+            "look": "patrician",
+            "label": "Lucius",
+            "x": 0.54,
+            "lie": true
+          },
+          {
+            "look": "augustus",
+            "label": "Augustus",
+            "x": 0.7
+          },
+          {
+            "look": "matron",
+            "label": "Livia",
+            "x": 0.82
+          },
+          {
+            "look": "patrician",
+            "label": "Tiberius",
+            "x": 0.93,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "14",
+      "when": "AD 14",
+      "title": "\"The play is over\"",
+      "text": "Augustus died near Naples in AD 14, aged 75, after more than forty years as master of Rome. His reported last words: \"The play is over; applaud.\" The Senate declared him a god, and Tiberius took his place.",
+      "scene": {
+        "notes": [
+          {
+            "text": "Acta est fabula, plaudite",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "tablets": [
+          "Res Gestae"
+        ],
+        "figures": [
+          {
+            "look": "augustus",
+            "label": "Augustus",
+            "x": 0.3,
+            "lie": true
+          },
+          {
+            "look": "matron",
+            "label": "Livia",
+            "x": 0.62
+          },
+          {
+            "look": "patrician",
+            "label": "Tiberius",
+            "x": 0.8,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Legacy",
+      "when": "after AD 14",
+      "title": "A monarchy in disguise",
+      "text": "Augustus turned the Republic into a monarchy that kept the Republic's forms. His army, his dynasty and his rebuilt capital outlived him by centuries, and his family name Caesar became a title, surviving as kaiser and czar.",
+      "show": [
+        0,
+        1,
+        2
+      ],
+      "scene": {
+        "tablets": [
+          "Imperator",
+          "Caesar",
+          "Augustus"
+        ],
+        "figures": [
+          {
+            "look": "augustus",
+            "label": "Augustus",
+            "x": 0.3,
+            "scale": 1.15
+          },
+          {
+            "look": "emperor",
+            "label": "the emperors after him",
+            "x": 0.7,
+            "flip": true
+          }
+        ]
+      }
+    }
+  ]
+}
