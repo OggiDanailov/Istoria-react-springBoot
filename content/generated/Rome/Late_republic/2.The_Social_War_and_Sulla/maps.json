@@ -173,10 +173,10 @@
       "id": "mithridates",
       "sec": "mithridates",
       "title": "Pontus and Mithridates, 89–88 BC",
-      "caption": "The kingdom of Pontus (green) on the southern shore of the Black Sea; Mithridates also conquered the Crimea, on the northern shore, beyond the map. The Roman province of Asia (red), which he overran in 89–88 BC, and the disputed kingdoms of Bithynia and Cappadocia.",
+      "caption": "The kingdom of Pontus (green) on the southern shore of the Black Sea, and the Crimea, which Mithridates conquered. The Roman province of Asia (red), which he overran in 89–88 BC, and the disputed kingdoms of Bithynia and Cappadocia.",
       "bounds": {
         "latMin": 36.3,
-        "latMax": 43.6,
+        "latMax": 46.6,
         "lonMin": 25.0,
         "lonMax": 41.5
       },
@@ -324,6 +324,34 @@
               ]
             ]
           ]
+        },
+        {
+          "name": "Crimea",
+          "color": "#8fb3a0",
+          "label": [
+            45.3,
+            34.2
+          ],
+          "parts": [
+            [
+              [
+                46.0,
+                32.3
+              ],
+              [
+                46.0,
+                36.9
+              ],
+              [
+                44.2,
+                36.9
+              ],
+              [
+                44.2,
+                32.3
+              ]
+            ]
+          ]
         }
       ],
       "places": [
@@ -350,8 +378,8 @@
       "peoples": [
         {
           "name": "Black Sea",
-          "lat": 42.9,
-          "lon": 33.0
+          "lat": 43.4,
+          "lon": 34.0
         }
       ]
     },
