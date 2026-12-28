@@ -88,6 +88,8 @@ Rome, with its large Jewish community, was reached early. Suetonius reports that
 
 To deflect suspicion, Tacitus says, Nero blamed the Christians. Many were thrown to wild beasts, crucified or burned alive, out of cruelty rather than justice. Later Christian writers, such as Tertullian around AD 200 and the church historian Eusebius in the 4th century, called Nero the first persecutor of their faith and placed the deaths of the apostles Peter and Paul in his reign.
 
+Why the Christians in particular? Roman religion was about doing, not believing: as long as people joined in the sacrifices that kept the gods friendly to Rome, they could worship any other gods they liked, Isis and Mithras included. Christians, like Jews, worshipped one god and refused to sacrifice to any other, which to Romans looked like atheism and put the whole city at risk. But the Jews had an excuse that Romans respected: theirs was an ancient religion, the custom of their ancestors, and Julius Caesar and Augustus had protected it by law. Christianity was new, it drew converts away from their families' gods, and its members met in secret, which bred rumours of terrible crimes. That made them the perfect scapegoats.
+
 Rome was rebuilt with brick houses on wider streets. To pay for it, Nero raised taxes and debased the coinage.
 
 ## The Artist Emperor's Fall {#nero-downfall}
