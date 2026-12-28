@@ -4,8 +4,8 @@
     {
       "id": "tiberius-world",
       "sec": "tiberius-before-power",
-      "title": "Where it happened, AD 14–41",
-      "caption": "Tiberius retired to Rhodes; Germanicus fought beyond the Rhine and died at Antioch; Smyrna had Tiberius’s only temple; Caligula annexed Mauretania and wanted his statue in Jerusalem.",
+      "title": "The world of Tiberius and Caligula, AD 14–41",
+      "caption": "Tiberius (ruled AD 14–37), Augustus's stepson and successor, had once withdrawn to the island of Rhodes, and spent his last years on Capri. His nephew and adopted son Germanicus, a popular general, fought the Germans beyond the Rhine and died at Antioch in Syria. Smyrna, today's İzmir in Turkey, built the only temple Tiberius allowed in his honour. Caligula (ruled 37–41), Germanicus's son and Tiberius's successor, made Mauretania (today's Morocco and western Algeria) a Roman province and ordered his statue set up in the Temple at Jerusalem.",
       "bounds": {
         "latMin": 29.0,
         "latMax": 55.0,
@@ -27,33 +27,39 @@
           "lat": 40.55,
           "lon": 14.24,
           "side": "r",
-          "dy": 6
+          "dy": 6,
+          "note": "Tiberius's retreat"
         },
         {
           "name": "Rhodes",
           "lat": 36.43,
           "lon": 28.22,
           "side": "l",
-          "dy": 8
+          "dy": 8,
+          "note": "Tiberius's exile"
         },
         {
           "name": "Smyrna",
           "lat": 38.42,
           "lon": 27.14,
-          "side": "r"
+          "side": "l",
+          "note": "temple to Tiberius",
+          "dy": 0
         },
         {
           "name": "Antioch",
           "lat": 36.2,
           "lon": 36.16,
           "side": "l",
-          "dy": 16
+          "dy": 16,
+          "note": "Germanicus died"
         },
         {
           "name": "Jerusalem",
           "lat": 31.78,
           "lon": 35.23,
-          "side": "l"
+          "side": "l",
+          "note": "Caligula's statue"
         }
       ],
       "rivers": [
