@@ -2063,7 +2063,7 @@ function mountCarthageCard(el) {
   const houses = []; { let k = 7; const rnd = () => (k = (k * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 90; i++) { const a = rnd() * Math.PI * 2, r = 40 + rnd() * 70; houses.push([420 + Math.cos(a) * r, 262 + Math.sin(a) * r * 0.75]) } }
   function draw(now) {
     if (!el.isConnected) return
-    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
     if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
     const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
     const T = now / 1000, e = (now - since) / 1000
@@ -2257,7 +2257,7 @@ function mountWhoCard(el) {
   })
   function draw(now) {
     if (!el.isConnected) return
-    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
     if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
     const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
     const e = (now - since) / 1000
@@ -2293,6 +2293,12 @@ function mountWhoCard(el) {
 }
 // how a legion was built: 8 tent-mates -> century of 80 -> cohort of 480 -> legion of ten cohorts; battle lines; the older maniples by comparison
 // Rome around AD 1, built up step by step on real coordinates, ending with a comparison of city sizes
+// a diagram canvas fills the card's width, but never grows taller than about 55% of the window, so the step text below it stays in view on wide screens
+function fitCanvas(cv, VW, VH) {
+  const box = cv.parentElement.clientWidth || 320, w = Math.round(Math.min(box, Math.max(280, innerHeight * 0.55) * VW / VH))
+  if (cv.style.width !== w + 'px') { cv.style.width = w + 'px'; cv.style.marginInline = 'auto' }
+  return w
+}
 function mountRomeCard(el) {
   const t = (en, bg) => LANG === 'bg' ? bg : en
   const steps = [
@@ -2392,7 +2398,7 @@ function mountRomeCard(el) {
   }
   function draw(now) {
     if (!el.isConnected) return
-    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
     if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
     const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
     const e = (now - since) / 1000
@@ -2463,7 +2469,7 @@ function mountTreeCard(el) {
   const from = p => { if (!p.includes('+')) { const [x, y] = pos(p); return [x, y + BH] } const [a, b] = p.split('+').map(pos); return [(a[0] + b[0]) / 2, a[1] + BH / 2] }
   function draw(now) {
     if (!el.isConnected) return
-    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
     if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
     const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
     const e = (now - since) / 1000
@@ -2562,7 +2568,7 @@ function mountLegionCard(el) {
   }
   function draw(now) {
     if (!el.isConnected) return
-    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
     if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
     const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
     const e = (now - since) / 1000
@@ -2710,7 +2716,7 @@ function mountPowerCard(el) {
   }
   function draw(now) {
     if (!el.isConnected) return
-    const w = cv.clientWidth || 320, h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
     if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
     const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
     const T = now / 1000, e = (now - since) / 1000
