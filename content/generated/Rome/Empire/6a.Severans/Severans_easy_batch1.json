@@ -1,0 +1,111 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Easy Batch 1",
+  "chapterName": "Empire: The Severan Dynasty (AD 193-235)",
+  "difficulty": 1,
+  "batchOrder": 1,
+  "description": "AI-generated from Wikipedia (claude-opus-5-5)",
+  "questions": [
+    {
+      "question": "In which city was Septimius Severus, founder of the Severan dynasty, born?",
+      "options": [
+        "Carthage",
+        "Leptis Magna",
+        "Alexandria",
+        "Antioch"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#septimius-severus",
+      "explanation": "Severus was born in 145 at Leptis Magna, a rich port on the coast of modern Libya. His family had Libyan, Punic and Italian roots.",
+      "sourceQuote": "Septimius Severus (ruled 193–211) was born in 145 at Leptis Magna, a rich port on the coast of modern Libya, into a wealthy equestrian family, the class just below senators, with Libyan, Punic and Italian roots; the Historia Augusta claims that he spoke Latin with an African accent all his life.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Who was behind the murder of Caracalla in 217?",
+      "options": [
+        "The governor of Syria",
+        "The Parthian king",
+        "His praetorian prefect",
+        "A consul of the Senate"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 1,
+      "textReference": "#praetorian-emperor",
+      "explanation": "Caracalla's own praetorian prefect, commander of the emperor's elite bodyguard, organised his murder. Under the Severans this post became a powerful and dangerous office.",
+      "sourceQuote": "The man behind Caracalla's murder in 217 was his praetorian prefect (praefectus praetorio), commander of the Praetorian Guard.",
+      "reviewFlags": []
+    },
+    {
+      "question": "The teenage emperor remembered as Elagabalus was a priest of which deity?",
+      "options": [
+        "The Roman god Jupiter",
+        "The Syrian sun god Elagabal",
+        "The Persian god Mithras",
+        "The Egyptian goddess Isis"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#last-severans",
+      "explanation": "He was a 14-year-old priest of the Syrian sun god Elagabal and is remembered by his god's name, as Elagabalus. In 220 he even placed his god above Jupiter.",
+      "sourceQuote": "The boy, Elagabalus (ruled 218–222), was hereditary priest of the Syrian sun god Elagabal, and history remembers him by his god's name.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Which frontier fortification did Septimius Severus rebuild during his British campaigns?",
+      "options": [
+        "Hadrian's Wall",
+        "The Aurelian Walls",
+        "The Antonine Wall",
+        "The Servian Wall"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#septimius-severus",
+      "explanation": "Severus campaigned in Britain from 208 to 210 and rebuilt Hadrian's Wall. Before that he had beaten the Parthians in the east.",
+      "sourceQuote": "From 208 he campaigned in Britain, repairing Hadrian's Wall and marching deep into Scotland, and he died at Eboracum, modern York, in 211.",
+      "reviewFlags": []
+    },
+    {
+      "question": "What did Caracalla grant to every free person in the Roman Empire?",
+      "options": [
+        "Free monthly grain rations",
+        "The right to bear arms",
+        "Exemption from all taxes",
+        "Roman citizenship"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 1,
+      "textReference": "#caracalla",
+      "explanation": "Caracalla extended Roman citizenship to every free person in the empire, for reasons that are still unclear. His great public baths in Rome also still stand.",
+      "sourceQuote": "In 212 Caracalla issued the Antonine Constitution (Constitutio Antoniniana), granting Roman citizenship to almost every free person in the empire.",
+      "reviewFlags": []
+    },
+    {
+      "question": "How did Septimius Severus die in 211?",
+      "options": [
+        "Murdered by his Praetorian Guard",
+        "Killed in battle against the Parthians",
+        "Poisoned by his son in Rome",
+        "Of natural causes while in Britain"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 1,
+      "textReference": "#septimius-severus",
+      "explanation": "He died of natural causes in Britain in 211, after campaigning there and rebuilding Hadrian’s Wall.",
+      "sourceQuote": "From 208 he campaigned in Britain, repairing Hadrian's Wall and marching deep into Scotland, and he died at Eboracum, modern York, in 211.",
+      "reviewFlags": []
+    }
+  ]
+}

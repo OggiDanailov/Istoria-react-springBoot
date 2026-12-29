@@ -1,0 +1,77 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Latin words",
+  "chapterName": "Империя: Династията на Северите (193–235 г. сл.н.е.)",
+  "difficulty": 1,
+  "batchOrder": 9,
+  "description": "Written by hand from the chapter text: the Latin words it explains",
+  "questions": [
+    {
+      "question": "Какво означавала титлата Augusta, която носела Юлия Домна?",
+      "options": [
+        "Императрица",
+        "Жрица",
+        "Царица на Сирия",
+        "Майка на армията"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#julia-domna",
+      "explanation": "Тя водела голяма част от официалната кореспонденция на Каракала.",
+      "sourceQuote": "carried the title of empress (*Augusta*)",
+      "reviewFlags": []
+    },
+    {
+      "question": "Каракала дал civitas на всеки свободен човек в империята. Какво е civitas?",
+      "options": [
+        "Римско гражданство",
+        "Освобождаване от данъци",
+        "Парцел земя",
+        "Място в армията"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#caracalla",
+      "explanation": "Защо го направил, и днес не е ясно.",
+      "sourceQuote": "In 212 Caracalla issued the Antonine Constitution (Constitutio Antoniniana), granting Roman citizenship to almost every free person in the empire.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Елагабал се оженил за virgo Vestalis. Коя била тя?",
+      "options": [
+        "Весталка – жрица, заклела се в целомъдрие",
+        "Сирийска принцеса",
+        "Дъщеря на сенатор",
+        "Жрица на бога на слънцето"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#last-severans",
+      "explanation": "Монетите и надписите го потвърждават.",
+      "sourceQuote": "Coins and inscriptions confirm that in 220 he placed his god above Jupiter, and that he married a Vestal Virgin (virgo Vestalis), a priestess sworn to chastity; he married at least five times in four years.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Макрин бил *praefectus praetorio*. Какво е това?",
+      "options": [
+        "Командир на преторианската гвардия",
+        "Управител на Сирия",
+        "Адмирал на флота",
+        "Върховен жрец"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#praetorian-emperor",
+      "explanation": "Той стоял зад убийството на Каракала през 217 г.",
+      "sourceQuote": "his praetorian prefect (*praefectus praetorio*)",
+      "reviewFlags": []
+    }
+  ]
+}

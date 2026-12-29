@@ -1,0 +1,420 @@
+{
+  "chapterName": "Empire: The Crisis of the Third Century (AD 235-284)",
+  "model": "claude-opus-5-5",
+  "briefing": {
+    "title": "Rome, AD 235",
+    "paragraphs": [
+      "In 235 soldiers murder the last Severan emperor on the Rhine. For the next fifty years the armies make and unmake emperors almost every year, while Goths cross the Danube and a new Persian dynasty attacks in the East.",
+      "Coins lose their silver, plague spreads, Christians are persecuted, and by 268 the empire has split in three. Can anyone hold Rome together?"
+    ]
+  },
+  "timelines": [
+    {
+      "name": "Level 1: Half a Century of Crisis",
+      "blurb": "Six turning points from 235 to 284.",
+      "events": [
+        {
+          "label": "Maximinus, the first barracks emperor",
+          "when": "AD 235",
+          "year": 235,
+          "fact": "A Thracian who rose from the ranks, he never once visited Rome.",
+          "sectionId": "barracks-emperors",
+          "reviewFlags": []
+        },
+        {
+          "label": "Decius killed by the Goths at Abritus",
+          "when": "AD 251",
+          "year": 251,
+          "fact": "He was the first Roman emperor to die fighting a foreign enemy, near modern Razgrad.",
+          "sectionId": "barracks-emperors",
+          "reviewFlags": []
+        },
+        {
+          "label": "Valerian captured by the Persians",
+          "when": "AD 260",
+          "year": 260,
+          "fact": "Shapur I took him prisoner near Edessa, and the empire broke into three parts.",
+          "sectionId": "barracks-emperors",
+          "reviewFlags": []
+        },
+        {
+          "label": "Zenobia defeated near Emesa",
+          "when": "AD 272",
+          "year": 272,
+          "fact": "Aurelian beat her armoured horsemen; she fled on a camel and was captured.",
+          "sectionId": "aurelian",
+          "reviewFlags": []
+        },
+        {
+          "label": "The empire whole again",
+          "when": "AD 274",
+          "year": 274,
+          "fact": "Aurelian ended the Gallic Empire and was hailed as \"Restorer of the World\".",
+          "sectionId": "aurelian",
+          "reviewFlags": []
+        },
+        {
+          "label": "Diocletian chosen by the army",
+          "when": "AD 284",
+          "year": 284,
+          "fact": "After Numerian was found dead in his litter, the troops near Nicomedia hailed the officer Diocles.",
+          "sectionId": "aurelian-to-diocletian",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Level 2: Hard Times",
+      "blurb": "Plague, persecution, walls and murders: put them in order.",
+      "events": [
+        {
+          "label": "The Year of the Six Emperors",
+          "when": "AD 238",
+          "year": 238,
+          "fact": "Africa rebelled, the Senate chose its own emperors, and the Guard killed them.",
+          "sectionId": "barracks-emperors",
+          "reviewFlags": []
+        },
+        {
+          "label": "The Plague of Cyprian begins",
+          "when": "AD 249",
+          "year": 249,
+          "fact": "Possibly smallpox, it raged until 262.",
+          "sectionId": "money-plague-trade",
+          "reviewFlags": []
+        },
+        {
+          "label": "Decius orders everyone to sacrifice",
+          "when": "AD 250",
+          "year": 250,
+          "fact": "It was the first persecution across the whole empire.",
+          "sectionId": "christians-in-crisis",
+          "reviewFlags": []
+        },
+        {
+          "label": "Cyprian of Carthage beheaded",
+          "when": "AD 258",
+          "year": 258,
+          "fact": "Valerian's persecution targeted bishops, priests and Christian senators.",
+          "sectionId": "christians-in-crisis",
+          "reviewFlags": []
+        },
+        {
+          "label": "Aurelian begins Rome's new walls",
+          "when": "AD 271",
+          "year": 271,
+          "fact": "Germanic invaders had come close to Rome; the walls still ring the city centre.",
+          "sectionId": "aurelian",
+          "reviewFlags": []
+        },
+        {
+          "label": "Probus killed by his soldiers",
+          "when": "AD 282",
+          "year": 282,
+          "fact": "They were draining marshes near Sirmium on his orders.",
+          "sectionId": "aurelian-to-diocletian",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "name": "Latin Words of the Age",
+      "blurb": "Match each Latin term to its meaning.",
+      "pairs": [
+        {
+          "name": "donativum",
+          "match": "A quick cash bonus emperors paid to the troops",
+          "sectionId": "money-plague-trade",
+          "reviewFlags": []
+        },
+        {
+          "name": "coloni",
+          "match": "Tenant farmers bound to the soil, a model for medieval serfdom",
+          "sectionId": "money-plague-trade",
+          "reviewFlags": []
+        },
+        {
+          "name": "libellus",
+          "match": "Certificate proving a person had sacrificed to the gods",
+          "sectionId": "christians-in-crisis",
+          "reviewFlags": []
+        },
+        {
+          "name": "Sol Invictus",
+          "match": "The Unconquered Sun, Aurelian's chief god",
+          "sectionId": "aurelian",
+          "reviewFlags": []
+        },
+        {
+          "name": "Restitutor Orbis",
+          "match": "\"Restorer of the World\", a title of Aurelian",
+          "sectionId": "aurelian",
+          "reviewFlags": []
+        },
+        {
+          "name": "domini",
+          "match": "\"Lords\", what rulers called themselves after the crisis",
+          "sectionId": "sources-and-legacy",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Places, Peoples and Books",
+      "blurb": "Match each name to its role in the story.",
+      "pairs": [
+        {
+          "name": "Palmyra",
+          "match": "Caravan city in the Syrian desert ruled by Zenobia",
+          "sectionId": "zenobia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Naissus",
+          "match": "Where a Gothic invasion was crushed in 268 or 269",
+          "sectionId": "aurelian",
+          "reviewFlags": []
+        },
+        {
+          "name": "Sasanians",
+          "match": "New Persian dynasty that captured a Roman emperor in 260",
+          "sectionId": "barracks-emperors",
+          "reviewFlags": []
+        },
+        {
+          "name": "Historia Augusta",
+          "match": "Late Roman imperial biographies that invented events and letters",
+          "sectionId": "sources-and-legacy",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "trueFalseDecks": [
+    {
+      "name": "Crisis and Recovery",
+      "blurb": "Barracks emperors, bad money, Zenobia and Aurelian.",
+      "cards": [
+        {
+          "claim": "The Crisis of the Third Century began with the murder of the last Severan emperor in 235.",
+          "answer": true,
+          "why": "His murder opened half a century in which the empire nearly collapsed.",
+          "sectionId": "barracks-emperors",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Rome had strict, fixed rules of succession for its emperors.",
+          "answer": false,
+          "why": "Rome never fixed rules of succession, so any general with a big army could try his luck.",
+          "sectionId": "barracks-emperors",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Septimius Severus cut the silver in the denarius from 81.5% to 78.5%.",
+          "answer": true,
+          "why": "Later emperors mixed in ever more bronze and copper, until the denarius was nearly worthless.",
+          "sectionId": "money-plague-trade",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Historians stress that Egypt, Africa and Spain were ruined by the crisis.",
+          "answer": false,
+          "why": "Historians stress that Egypt, Africa and Spain seem to have prospered despite the crisis.",
+          "sectionId": "money-plague-trade",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Zenobia took power as regent for her ten-year-old son.",
+          "answer": true,
+          "why": "After her husband, Palmyra's lord, was assassinated in 267, she ruled for their son.",
+          "sectionId": "zenobia",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Zenobia declared herself empress in 270.",
+          "answer": false,
+          "why": "She declared herself empress in 272, as a Roman army approached. In 270 her general was seizing Arabia and Egypt.",
+          "sectionId": "zenobia",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Near Emesa, Zenobia's 70,000 men nearly won before breaking ranks.",
+          "answer": true,
+          "why": "Aurelian beat her army at Immae and then near Emesa, modern Homs, where her army almost won.",
+          "sectionId": "aurelian",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Aurelian died peacefully of old age in a villa at Tibur.",
+          "answer": false,
+          "why": "Aurelian was assassinated in 275. Later writers said it was Zenobia who retired to a villa at Tibur.",
+          "sectionId": "aurelian",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "oddOneOut": [
+    {
+      "items": [
+        "Gaul",
+        "Britain",
+        "Spain",
+        "Egypt"
+      ],
+      "oddIndex": 3,
+      "why": "Gaul, Britain and briefly Spain formed the breakaway Gallic Empire. Egypt was seized by Zenobia's Palmyra in the east.",
+      "sectionId": "zenobia",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Battle of Immae",
+        "Battle near Emesa",
+        "Defeat of the Gallic Empire",
+        "Victory at Naissus"
+      ],
+      "oddIndex": 3,
+      "why": "Aurelian won three as emperor. At Naissus another emperor crushed the Goths, with Aurelian only his cavalry commander.",
+      "sectionId": "aurelian",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Army enlarged by a quarter",
+        "Legionaries' pay doubled",
+        "Bonuses paid to the troops",
+        "New walls built around Rome"
+      ],
+      "oddIndex": 3,
+      "why": "Three were costs of keeping soldiers loyal, which drove the debasing of coins. Rome's new walls answered the unsafe times instead.",
+      "sectionId": "money-plague-trade",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "No political experience",
+        "No noble ancestors",
+        "No hereditary claim",
+        "Raised by the Senate"
+      ],
+      "oddIndex": 3,
+      "why": "Three describe the barracks emperors. They were raised by soldiers, not the Senate, which even backed revolts against the first one.",
+      "sectionId": "barracks-emperors",
+      "reviewFlags": []
+    }
+  ],
+  "whoAmI": [
+    {
+      "name": "Rome and the East",
+      "blurb": "Two rulers of the 270s and an emperor killed in battle.",
+      "people": [
+        {
+          "name": "Zenobia",
+          "options": [
+            "Zenobia",
+            "Julia Domna",
+            "Aurelian",
+            "Caracalla"
+          ],
+          "clues": [
+            "I kept a cultured court of philosophers and tolerated Christians, Jews and other faiths.",
+            "In 270 my general seized Arabia and then Egypt.",
+            "In 272 I declared myself empress, an open break with Rome.",
+            "I ruled Palmyra as regent for my ten-year-old son after my husband's murder."
+          ],
+          "sectionId": "zenobia",
+          "reviewFlags": []
+        },
+        {
+          "name": "Aurelian",
+          "options": [
+            "Aurelian",
+            "Caracalla",
+            "Septimius Severus",
+            "Zenobia"
+          ],
+          "clues": [
+            "I commanded the cavalry at Naissus before taking the throne in 270.",
+            "I beat an enemy army at Immae, about 40 km (25 miles) from Antioch.",
+            "By late 274 I had made the empire whole again and reformed the coinage.",
+            "I captured the queen of Palmyra and destroyed the Gallic Empire."
+          ],
+          "sectionId": "aurelian",
+          "reviewFlags": []
+        },
+        {
+          "name": "Decius",
+          "options": [
+            "Decius",
+            "Zenobia",
+            "Aurelian",
+            "Valerian"
+          ],
+          "clues": [
+            "I was born near Sirmium, on the Danube.",
+            "In 250 I ordered every inhabitant of the empire to sacrifice to the gods.",
+            "The Goths killed me and my son in the marshes at Abritus.",
+            "I was the first Roman emperor to die fighting a foreign enemy, in 251."
+          ],
+          "sectionId": "christians-in-crisis",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Palmyra",
+      "wikipediaTitle": "Palmyra",
+      "lat": 34.55138889,
+      "lon": 38.26805556,
+      "why": "Zenobia ruled from this rich caravan city in the Syrian desert until it surrendered in August 272.",
+      "sectionId": "zenobia",
+      "coordinates": "Wikipedia: Palmyra",
+      "reviewFlags": []
+    },
+    {
+      "name": "Naissus",
+      "wikipediaTitle": "Niš",
+      "lat": 43.32083333,
+      "lon": 21.89583333,
+      "why": "A Gothic invasion was crushed here in 268 or 269, with Aurelian commanding the cavalry.",
+      "sectionId": "aurelian",
+      "coordinates": "Wikipedia: Niš",
+      "reviewFlags": []
+    },
+    {
+      "name": "Emesa",
+      "wikipediaTitle": "Homs",
+      "lat": 34.73083333,
+      "lon": 36.70944444,
+      "why": "Near Emesa, modern Homs, Aurelian defeated Zenobia's 70,000 men in 272.",
+      "sectionId": "aurelian",
+      "coordinates": "Wikipedia: Homs",
+      "reviewFlags": []
+    },
+    {
+      "name": "Abritus",
+      "wikipediaTitle": "Abritus",
+      "lat": 43.52,
+      "lon": 26.52,
+      "why": "The Goths killed the emperor Decius and his son here in 251, near modern Razgrad in north-eastern Bulgaria.",
+      "sectionId": "barracks-emperors",
+      "coordinates": "Wikipedia: Abritus",
+      "reviewFlags": []
+    },
+    {
+      "name": "Sirmium",
+      "wikipediaTitle": "Sirmium",
+      "lat": 44.97,
+      "lon": 19.61,
+      "why": "This Danube city, modern Sremska Mitrovica in Serbia, was home to soldier emperors such as Probus, who was killed here in 282.",
+      "sectionId": "aurelian-to-diocletian",
+      "coordinates": "Wikipedia: Sirmium",
+      "reviewFlags": []
+    }
+  ]
+}

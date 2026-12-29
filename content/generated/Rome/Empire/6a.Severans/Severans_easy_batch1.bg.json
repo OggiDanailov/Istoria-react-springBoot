@@ -1,0 +1,111 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Easy Batch 1",
+  "chapterName": "Империя: Династията на Северите (193–235 г. сл.н.е.)",
+  "difficulty": 1,
+  "batchOrder": 1,
+  "description": "AI-generated from Wikipedia (claude-opus-5-5)",
+  "questions": [
+    {
+      "question": "В кой град е роден Септимий Север, основателят на династията на Северите?",
+      "options": [
+        "Картаген",
+        "Лептис Магна",
+        "Александрия",
+        "Антиохия"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#septimius-severus",
+      "explanation": "Север се родил през 145 г. в Лептис Магна – богато пристанище на брега на днешна Либия. Родът му имал либийски, пунически и италийски корени.",
+      "sourceQuote": "Septimius Severus (ruled 193–211) was born in 145 at Leptis Magna, a rich port on the coast of modern Libya, into a wealthy equestrian family, the class just below senators, with Libyan, Punic and Italian roots; the Historia Augusta claims that he spoke Latin with an African accent all his life.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кой стоял зад убийството на Каракала през 217 г.?",
+      "options": [
+        "Управителят на Сирия",
+        "Партският цар",
+        "Неговият преториански префект",
+        "Консул от Сената"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 1,
+      "textReference": "#praetorian-emperor",
+      "explanation": "Убийството на Каракала организирал собственият му преториански префект – командир на елитната императорска охрана. При Северите тази длъжност станала могъща и опасна.",
+      "sourceQuote": "The man behind Caracalla's murder in 217 was his praetorian prefect (praefectus praetorio), commander of the Praetorian Guard.",
+      "reviewFlags": []
+    },
+    {
+      "question": "На кое божество бил жрец младият император, известен като Елагабал?",
+      "options": [
+        "На римския бог Юпитер",
+        "На сирийския бог на слънцето Елагабал",
+        "На персийския бог Митра",
+        "На египетската богиня Изида"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#last-severans",
+      "explanation": "Той бил 14-годишен жрец на сирийския бог на слънцето Елагабал и е запомнен с името на своя бог – Елагабал. През 220 г. дори поставил бога си над Юпитер.",
+      "sourceQuote": "The boy, Elagabalus (ruled 218–222), was hereditary priest of the Syrian sun god Elagabal, and history remembers him by his god's name.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кое гранично укрепление възстановил Септимий Север по време на походите си в Британия?",
+      "options": [
+        "Адриановият вал",
+        "Аврелиановите стени",
+        "Антониновият вал",
+        "Сервиевата стена"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#septimius-severus",
+      "explanation": "Север воювал в Британия от 208 до 210 г. и възстановил Адриановия вал. Преди това бил разбил партите на изток.",
+      "sourceQuote": "From 208 he campaigned in Britain, repairing Hadrian's Wall and marching deep into Scotland, and he died at Eboracum, modern York, in 211.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво дал Каракала на всеки свободен човек в Римската империя?",
+      "options": [
+        "Безплатна месечна дажба зърно",
+        "Правото да носи оръжие",
+        "Освобождаване от всички данъци",
+        "Римско гражданство"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 1,
+      "textReference": "#caracalla",
+      "explanation": "Каракала дал римско гражданство на всеки свободен жител на империята – по причини, които и днес не са ясни. Големите му обществени бани в Рим също още стоят.",
+      "sourceQuote": "In 212 Caracalla issued the Antonine Constitution (Constitutio Antoniniana), granting Roman citizenship to almost every free person in the empire.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Как умрял Септимий Север през 211 г.?",
+      "options": [
+        "Убит от преторианската гвардия",
+        "Загинал в битка с партите",
+        "Отровен от сина си в Рим",
+        "От естествена смърт в Британия"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 1,
+      "textReference": "#septimius-severus",
+      "explanation": "Той умрял от естествена смърт в Британия през 211 г., след като воювал там и възстановил Адриановия вал.",
+      "sourceQuote": "From 208 he campaigned in Britain, repairing Hadrian's Wall and marching deep into Scotland, and he died at Eboracum, modern York, in 211.",
+      "reviewFlags": []
+    }
+  ]
+}

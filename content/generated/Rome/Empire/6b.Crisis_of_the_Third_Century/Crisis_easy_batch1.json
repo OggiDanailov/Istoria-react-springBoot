@@ -1,0 +1,77 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Easy Batch 1",
+  "chapterName": "Empire: The Crisis of the Third Century (AD 235-284)",
+  "difficulty": 1,
+  "batchOrder": 1,
+  "description": "AI-generated from Wikipedia (claude-opus-5-5)",
+  "questions": [
+    {
+      "question": "What was the Tetrarchy, set up in 293?",
+      "options": [
+        "A council of four senators",
+        "A four-legion frontier army",
+        "A team of four co-emperors",
+        "A tax on four kinds of goods"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 1,
+      "textReference": "#sources-and-legacy",
+      "explanation": "The Tetrarchy was a team of four co-emperors created by a soldier-emperor who seized power in 284. Its creation marked the end of the crisis.",
+      "sourceQuote": "The crisis ended with Diocletian, a soldier-emperor who seized power in 284 and in 293 set up the Tetrarchy, a team of four co-emperors.",
+      "reviewFlags": []
+    },
+    {
+      "question": "By the end of the third century, what had become of the denarius, Rome's standard coin?",
+      "options": [
+        "It was worth twice as much",
+        "It was made of pure gold",
+        "It was replaced by Persian coins",
+        "It was nearly worthless"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 1,
+      "textReference": "#money-plague-trade",
+      "explanation": "Emperors kept adding bronze and copper to the coin, so prices spiralled and the denarius became nearly worthless. The debasement began with Septimius Severus.",
+      "sourceQuote": "Prices spiralled, and by the century's end the denarius was nearly worthless.",
+      "reviewFlags": []
+    },
+    {
+      "question": "What were the 'barracks emperors'?",
+      "options": [
+        "Men raised by soldiers without political experience or noble birth",
+        "Generals who refused the throne out of loyalty",
+        "Senators who governed from military camps",
+        "Emperors who built new forts along the frontiers"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#barracks-emperors",
+      "explanation": "Barracks emperors were raised by soldiers and had no political experience, noble ancestors or hereditary claim. The first was a legion commander of peasant origin.",
+      "sourceQuote": "The army's new emperor, Maximinus Thrax, a legion commander of peasant origin, was the first of the barracks emperors: men raised by soldiers without political experience, noble ancestors or hereditary claim.",
+      "reviewFlags": []
+    },
+    {
+      "question": "By 268, Gaul, Britain and briefly Spain had formed which breakaway state?",
+      "options": [
+        "The Kingdom of Soissons",
+        "The Gallic Empire",
+        "The Frankish Empire",
+        "The Visigothic Kingdom"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#zenobia",
+      "explanation": "The Gallic Empire was one of three pieces the Roman Empire had split into by 268. In the east, Palmyra held power.",
+      "sourceQuote": "Gaul, Britain and briefly Spain formed a breakaway Gallic Empire.",
+      "reviewFlags": []
+    }
+  ]
+}

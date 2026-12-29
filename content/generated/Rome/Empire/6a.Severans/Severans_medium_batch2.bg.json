@@ -1,0 +1,151 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Medium Batch 2",
+  "chapterName": "Империя: Династията на Северите (193–235 г. сл.н.е.)",
+  "difficulty": 2,
+  "batchOrder": 4,
+  "description": "AI-generated from Wikipedia (claude-opus-5-5)",
+  "questions": [
+    {
+      "question": "Какво правела Юлия Домна, когато синът ѝ Каракала тръгвал на поход?",
+      "options": [
+        "Служела като върховна жрица в Сирия",
+        "Управлявала Рим сама като регентка",
+        "Командвала легион на бойното поле",
+        "Пътувала с него и водела официалната кореспонденция",
+        "Оттегляла се в семейните си имения"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#julia-domna",
+      "explanation": "Юлия Домна придружавала Каракала и сама водела голяма част от официалната кореспонденция, като предавала на него само важните въпроси. Тя носела титлата Августа.",
+      "sourceQuote": "When her elder son Caracalla ruled and went on campaign, Julia Domna travelled with him and handled much of the official correspondence herself, passing only major questions to the emperor.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Според Касий Дион и Херодиан как бабата на императора, известен като Елагабал, убедила един легион да се разбунтува?",
+      "options": [
+        "Като го оженила за дъщерята на командира на легиона",
+        "Като показала знамение от бога на слънцето",
+        "Като обещала на всеки войник парцел земя",
+        "Като твърдяла, че той е незаконен син на Каракала",
+        "Като подправила завещание на Септимий Север"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#last-severans",
+      "explanation": "Юлия Меса твърдяла, че момчето е незаконен син на Каракала, и платила щедро на войниците. Всъщност то било внук на сестрата на Юлия Домна.",
+      "sourceQuote": "According to Cassius Dio and the historian Herodian, she persuaded a legion to rebel by claiming that her 14-year-old grandson, Soaemias's son, was Caracalla's illegitimate child, and by paying the soldiers generously.",
+      "reviewFlags": []
+    },
+    {
+      "question": "След като Северите за кратко изгубили трона през 217 г., как роднините на Юлия Домна си го върнали?",
+      "options": [
+        "Наели партски наемници да нахлуят",
+        "Убедили Сената да свали узурпатора",
+        "Оженили узурпатора за принцеса от рода на Северите",
+        "Отровили новия император на пир",
+        "С пари и семейни претенции спечелили войските"
+      ],
+      "correctAnswers": [
+        4
+      ],
+      "difficulty": 2,
+      "textReference": "#julia-domna",
+      "explanation": "Сестрата и племенничките на Юлия Домна използвали богатството си и семейните претенции, за да спечелят войниците. Те поставили на трона един след друг двама от внуците на сестра ѝ.",
+      "sourceQuote": "In 218 they used their wealth and family claims to win over the troops and placed first Soaemias's son and then Mamaea's son on the throne.",
+      "reviewFlags": []
+    },
+    {
+      "question": "С какво преторианският префект, наследил Каракала, бил „пръв“ сред римските императори?",
+      "options": [
+        "Първият император, избран от Сената",
+        "Първият император не от сенаторски род",
+        "Първият император, управлявал от Антиохия",
+        "Първият император християнин",
+        "Първият император, роден в Сирия"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#praetorian-emperor",
+      "explanation": "Роден в мавърско семейство в Северна Африка, той бил първият император без сенаторски произход. Така и не стъпил в Рим.",
+      "sourceQuote": "The conspirator, Macrinus (ruled 217–218), born into a Moorish family in North Africa, became the first emperor who was not a senator, but an equestrian.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кои действия на наследника на Каракала разгневили войниците му? (изберете всички верни отговори)",
+      "options": [
+        "Плащал на новобранците по-малко, отколкото на ветераните",
+        "Отменил земите за ветераните",
+        "Отказал да тръгне на изток срещу Персия",
+        "Разпуснал преторианската гвардия",
+        "Сключил мир с партите срещу обезщетение"
+      ],
+      "correctAnswers": [
+        0,
+        4
+      ],
+      "difficulty": 2,
+      "textReference": "#praetorian-emperor",
+      "explanation": "Войниците смятали обезщетението за партите за унизително, а по-ниското заплащане на новобранците ги ядосало още повече. Скоро войските в Сирия подкрепили съперник от рода на Северите.",
+      "sourceQuote": "He made peace with the Parthians by paying compensation, terms his soldiers found humiliating, and angered them further by paying new recruits less than veterans.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво станало с престола, след като преторианската гвардия убила Пертинакс през 193 г.?",
+      "options": [
+        "Сенатът премахнал императорската власт",
+        "Гвардейците го продали на онзи, който плати най-много",
+        "Преминал към сина му по наследство",
+        "Народът избрал нов император на Форума"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#year-of-five-emperors",
+      "explanation": "Според Касий Дион Дидий Юлиан спечелил търга, като обещал на всеки войник по 25 000 сестерции. Провинциалните армии отказали да го приемат.",
+      "sourceQuote": "According to Cassius Dio, a senator who was in Rome at the time, the guardsmen offered the empire to the highest bidder.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво прикривала новата монета на Каракала от 215 г., антонинианът?",
+      "options": [
+        "Струвала два денария, но съдържала само около един и половина пъти повече сребро",
+        "Била от чисто злато",
+        "Носела портрета на убития му брат",
+        "Можела да се харчи само в Рим"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#caracalla",
+      "explanation": "Това било скрито обезценяване и по-късните императори повтаряли номера, докато сребърната монета не рухнала.",
+      "sourceQuote": "It was worth two denarii but contained only about one and a half times as much silver, a hidden devaluation that later emperors would repeat until the coinage collapsed.",
+      "reviewFlags": []
+    },
+    {
+      "question": "От деветимата императори от Пертинакс до Максимин Трак колко умрели от естествена смърт?",
+      "options": [
+        "Само един – Септимий Север",
+        "Трима",
+        "Петима",
+        "Нито един"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#soldier-emperors",
+      "explanation": "Всички останали били убити. Един император оцелявал само докато плащал на войниците си и им угаждал.",
+      "sourceQuote": "Of these nine men, only Septimius Severus died in his bed.",
+      "reviewFlags": []
+    }
+  ]
+}

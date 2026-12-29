@@ -1,0 +1,133 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Medium Batch 1",
+  "chapterName": "Empire: The Severan Dynasty (AD 193-235)",
+  "difficulty": 2,
+  "batchOrder": 3,
+  "description": "AI-generated from Wikipedia (claude-opus-5-5)",
+  "questions": [
+    {
+      "question": "In 193, the legions of which frontier province proclaimed Septimius Severus emperor?",
+      "options": [
+        "Africa",
+        "Upper Pannonia",
+        "Syria",
+        "Britain",
+        "Hispania"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#year-of-five-emperors",
+      "explanation": "As governor of Upper Pannonia on the Danube, he was hailed at Carnuntum, near modern Vienna, in 193. Four years of civil war followed.",
+      "sourceQuote": "Three frontier armies proclaimed their own generals: Septimius Severus, governor of Upper Pannonia on the Danube, hailed at Carnuntum near modern Vienna, Pescennius Niger in Syria and Clodius Albinus in Britain.",
+      "reviewFlags": []
+    },
+    {
+      "question": "To which social class did Septimius Severus's family belong?",
+      "options": [
+        "The senatorial order",
+        "The patrician nobility",
+        "The equestrian order",
+        "The Punic priesthood",
+        "The plebeian freedmen"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#septimius-severus",
+      "explanation": "His family was equestrian, the propertied class just below senators. They had Libyan, Punic and Italian roots.",
+      "sourceQuote": "Septimius Severus (ruled 193–211) was born in 145 at Leptis Magna, a rich port on the coast of modern Libya, into a wealthy equestrian family, the class just below senators, with Libyan, Punic and Italian roots; the Historia Augusta claims that he spoke Latin with an African accent all his life.",
+      "reviewFlags": []
+    },
+    {
+      "question": "How do modern historians view ancient tales that Elagabalus was depraved and bloodthirsty?",
+      "options": [
+        "As mostly invented",
+        "As drawn from his own memoirs",
+        "As describing his cousin instead",
+        "As fully confirmed by coins",
+        "As understated by his enemies"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#last-severans",
+      "explanation": "Modern historians think most of the lurid stories about him are invented. What coins and inscriptions do confirm is his religious change of 220 and his marriage to a Vestal Virgin.",
+      "sourceQuote": "The Dutch historian Martijn Icks has shown how many of these tales reflect Roman prejudice against a foreign priest-king, though even cautious historians agree that his reign shocked Romans deeply.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Where was Caracalla's younger brother killed on his orders in 211?",
+      "options": [
+        "In the Senate house",
+        "On a battlefield in Britain",
+        "At their father's funeral",
+        "In a temple of Jupiter",
+        "In their mother's apartments"
+      ],
+      "correctAnswers": [
+        4
+      ],
+      "difficulty": 2,
+      "textReference": "#caracalla",
+      "explanation": "Caracalla had his brother, Geta, killed in their mother's apartments, and the young man died clinging to Julia Domna. Caracalla then bought the army's goodwill with pay rises.",
+      "sourceQuote": "In December 211 Caracalla had Geta killed in their mother's apartments; according to Cassius Dio, the young man died clinging to Julia Domna.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Caracalla's obsession with Alexander the Great led him to do what?",
+      "options": [
+        "Move the capital to Alexandria",
+        "Invade India along Alexander's route",
+        "Found a new city named after himself",
+        "Adopt the Greek language at court",
+        "Form a phalanx of spearmen in Macedonian style"
+      ],
+      "correctAnswers": [
+        4
+      ],
+      "difficulty": 2,
+      "textReference": "#caracalla",
+      "explanation": "Caracalla formed a phalanx, a block of spearmen in the old Macedonian style. When the people of Alexandria mocked him in 215, his soldiers massacred thousands.",
+      "sourceQuote": "Obsessed with Alexander the Great, he formed a phalanx, a block of spearmen in the old Macedonian style, and when the people of Alexandria mocked him in 215, his soldiers massacred thousands of them.",
+      "reviewFlags": []
+    },
+    {
+      "question": "What did the Sasanian king Ardashir demand from Rome, according to Cassius Dio and Herodian?",
+      "options": [
+        "All the lands once ruled by Darius and Xerxes, as far as the Aegean",
+        "Only the province of Mesopotamia",
+        "A yearly tribute of gold",
+        "The hand of a Roman princess"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#sasanians",
+      "explanation": "The Sasanians claimed to be heirs of the old Persian empire, which meant the whole of Rome's East.",
+      "sourceQuote": "According to Cassius Dio and Herodian, Ardashir demanded all the lands that Darius and Xerxes had once ruled, as far as the Aegean Sea, which meant the whole of Rome's East.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Why was the rise of the Sasanians so dangerous for Rome in the 3rd century?",
+      "options": [
+        "Rome now had to fight a great power in the East while Germanic peoples pressed on the Rhine and Danube",
+        "They blocked all grain from Egypt",
+        "They converted the Roman army to Zoroastrianism",
+        "They allied with Carthage"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#sasanians",
+      "explanation": "Whenever an emperor marched east, the northern frontier was left exposed. Fighting on two fronts demanded bigger armies, heavier taxes and, in the end, several emperors at once.",
+      "sourceQuote": "Rome now faced a rival great power in the East at the same moment as growing pressure from Germanic peoples on the Rhine and Danube, and it could not be strong everywhere at once: whenever an emperor marched east, the northern frontier was left exposed, and the other way round.",
+      "reviewFlags": []
+    }
+  ]
+}

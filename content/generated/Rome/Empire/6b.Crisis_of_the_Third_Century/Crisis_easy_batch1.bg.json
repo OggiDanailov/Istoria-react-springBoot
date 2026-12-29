@@ -1,0 +1,77 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Easy Batch 1",
+  "chapterName": "Империя: Кризата на III век (235–284 г. сл.н.е.)",
+  "difficulty": 1,
+  "batchOrder": 1,
+  "description": "AI-generated from Wikipedia (claude-opus-5-5)",
+  "questions": [
+    {
+      "question": "Какво представлявала Тетрархията, създадена през 293 г.?",
+      "options": [
+        "Съвет от четирима сенатори",
+        "Гранична армия от четири легиона",
+        "Екип от четирима съимператори",
+        "Данък върху четири вида стоки"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 1,
+      "textReference": "#sources-and-legacy",
+      "explanation": "Тетрархията била екип от четирима съимператори, създаден от войник император, който завзел властта през 284 г. С нея кризата приключила.",
+      "sourceQuote": "The crisis ended with Diocletian, a soldier-emperor who seized power in 284 and in 293 set up the Tetrarchy, a team of four co-emperors.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво станало с денария, основната римска монета, към края на III век?",
+      "options": [
+        "Струвал двойно повече",
+        "Бил от чисто злато",
+        "Бил заменен с персийски монети",
+        "Почти обезценил се"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 1,
+      "textReference": "#money-plague-trade",
+      "explanation": "Императорите все повече примесвали бронз и мед в монетата, цените хвръкнали и денарият почти се обезценил. Обезценяването започнало при Септимий Север.",
+      "sourceQuote": "Prices spiralled, and by the century's end the denarius was nearly worthless.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кои били „войнишките императори“?",
+      "options": [
+        "Издигнати от войниците хора без политически опит и знатен произход",
+        "Пълководци, отказали трона от вярност",
+        "Сенатори, управлявали от военни лагери",
+        "Императори, строили нови крепости по границите"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#barracks-emperors",
+      "explanation": "Войнишките императори били издигани от войниците и нямали политически опит, знатни предци или наследствени права. Първият бил командир на легион от селски произход.",
+      "sourceQuote": "The army's new emperor, Maximinus Thrax, a legion commander of peasant origin, was the first of the barracks emperors: men raised by soldiers without political experience, noble ancestors or hereditary claim.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Каква отцепила се държава образували към 268 г. Галия, Британия и за кратко Испания?",
+      "options": [
+        "Царството на Соасон",
+        "Галската империя",
+        "Франкската империя",
+        "Вестготското царство"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#zenobia",
+      "explanation": "Галската империя била едно от трите парчета, на които се разпаднала Римската империя към 268 г. На изток властта държала Палмира.",
+      "sourceQuote": "Gaul, Britain and briefly Spain formed a breakaway Gallic Empire.",
+      "reviewFlags": []
+    }
+  ]
+}

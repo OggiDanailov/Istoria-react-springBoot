@@ -1,0 +1,117 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Medium Batch 2",
+  "chapterName": "Empire: The Crisis of the Third Century (AD 235-284)",
+  "difficulty": 2,
+  "batchOrder": 4,
+  "description": "AI-generated from Wikipedia (claude-opus-5-5)",
+  "questions": [
+    {
+      "question": "Which territories did Zenobia's general seize in 270 while Rome fought the Goths? (select all that apply)",
+      "options": [
+        "Egypt",
+        "Arabia",
+        "Dacia",
+        "Britain",
+        "Gaul"
+      ],
+      "correctAnswers": [
+        0,
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#zenobia",
+      "explanation": "Her general took Arabia and then Egypt in 270. By mid-271 her realm stretched from Ancyra to Upper Egypt.",
+      "sourceQuote": "In 270, while Rome fought the Goths, her general seized Arabia and then Egypt.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Why did later third-century emperors keep mixing more bronze and copper into the coinage?",
+      "options": [
+        "To fund new city walls",
+        "To replace silver lost to the Persians",
+        "To pay tribute to the Goths",
+        "To each pay a quick bonus to the troops",
+        "To build public baths in Rome"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#money-plague-trade",
+      "explanation": "Each new emperor needed a quick bonus (donativum) for his soldiers, so they debased the coins. Loyal soldiers were expensive.",
+      "sourceQuote": "Later emperors, each needing a quick bonus (*donativum*) for the troops, mixed in ever more bronze and copper.",
+      "reviewFlags": []
+    },
+    {
+      "question": "The Plague of Cyprian, which raged from 249 to 262, was possibly which disease?",
+      "options": [
+        "Measles",
+        "Typhus",
+        "Malaria",
+        "Smallpox",
+        "Bubonic plague"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#money-plague-trade",
+      "explanation": "The Plague of Cyprian was possibly smallpox. It may have cut the population of Alexandria by 62%.",
+      "sourceQuote": "The Plague of Cyprian, possibly smallpox, raged from 249 to 262 and may have cut Alexandria's population by 62%.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Who were the coloni that emerged during the third-century crisis?",
+      "options": [
+        "Slaves freed to serve in the legions",
+        "Tenant farmers bound to the soil for protection",
+        "Veterans settled in new frontier colonies",
+        "Tax collectors appointed by the emperor",
+        "Merchants licensed to trade with Persia"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#money-plague-trade",
+      "explanation": "Townspeople and small farmers traded their freedom for a landowner's protection, becoming coloni bound to the soil. This was an early model for medieval serfdom.",
+      "sourceQuote": "Many townspeople and small farmers traded their freedom for a landowner's protection, becoming tenant farmers bound to the soil (*coloni*), an early model for medieval serfdom.",
+      "reviewFlags": []
+    },
+    {
+      "question": "How did the first barracks emperor die in 238, the Year of the Six Emperors?",
+      "options": [
+        "Killed fighting the Goths",
+        "Died of plague in Rome",
+        "Killed by his own troops amid Senate-backed revolts",
+        "Captured by the Sasanians",
+        "Executed on the Senate's orders"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#barracks-emperors",
+      "explanation": "He was killed by his own soldiers while revolts backed by the Senate raged. 238 saw six emperors in a single year.",
+      "sourceQuote": "In 238, the Year of the Six Emperors, he was killed by his own troops amid revolts backed by the Senate.",
+      "reviewFlags": []
+    },
+    {
+      "question": "What did Decius order in 250?",
+      "options": [
+        "That every inhabitant sacrifice to the gods and obtain a certificate proving it",
+        "That all temples be closed",
+        "That Christianity become the state religion",
+        "That the Jews leave Rome"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#christians-in-crisis",
+      "explanation": "It was the first persecution across the whole empire; dozens of these certificates survive on papyrus from Egypt.",
+      "sourceQuote": "In 250 the emperor Decius ordered every inhabitant of the empire to sacrifice to the gods and to obtain a certificate (libellus) proving it; dozens of these certificates survive on papyrus from Egypt.",
+      "reviewFlags": []
+    }
+  ]
+}

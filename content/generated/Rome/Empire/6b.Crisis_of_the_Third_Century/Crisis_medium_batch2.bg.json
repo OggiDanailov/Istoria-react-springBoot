@@ -1,0 +1,117 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Medium Batch 2",
+  "chapterName": "Империя: Кризата на III век (235–284 г. сл.н.е.)",
+  "difficulty": 2,
+  "batchOrder": 4,
+  "description": "AI-generated from Wikipedia (claude-opus-5-5)",
+  "questions": [
+    {
+      "question": "Кои територии завзел пълководецът на Зенобия през 270 г., докато Рим воювал с готите? (изберете всички верни отговори)",
+      "options": [
+        "Египет",
+        "Арабия",
+        "Дакия",
+        "Британия",
+        "Галия"
+      ],
+      "correctAnswers": [
+        0,
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#zenobia",
+      "explanation": "Пълководецът ѝ завзел Арабия, а след това и Египет през 270 г. До средата на 271 г. царството ѝ се простирало от Анкира до Горен Египет.",
+      "sourceQuote": "In 270, while Rome fought the Goths, her general seized Arabia and then Egypt.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Защо императорите от втората половина на III век примесвали все повече бронз и мед в монетите?",
+      "options": [
+        "За да финансират нови градски стени",
+        "За да заменят среброто, загубено от персите",
+        "За да плащат данък на готите",
+        "За да плащат всеки бърза премия на войските",
+        "За да строят обществени бани в Рим"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#money-plague-trade",
+      "explanation": "Всеки нов император трябвало да даде бърза премия (*donativum*) на войниците си, затова влошавали монетите. Верните войници излизали скъпо.",
+      "sourceQuote": "Later emperors, each needing a quick bonus (*donativum*) for the troops, mixed in ever more bronze and copper.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Коя болест вероятно е била Чумата на Киприан, вилняла от 249 до 262 г.?",
+      "options": [
+        "Морбили",
+        "Тиф",
+        "Малария",
+        "Едра шарка",
+        "Бубонна чума"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#money-plague-trade",
+      "explanation": "Чумата на Киприан вероятно е била едра шарка. Възможно е да е намалила населението на Александрия с 62%.",
+      "sourceQuote": "The Plague of Cyprian, possibly smallpox, raged from 249 to 262 and may have cut Alexandria's population by 62%.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кои били колоните (coloni), появили се по време на кризата на III век?",
+      "options": [
+        "Роби, освободени да служат в легионите",
+        "Арендатори, обвързани със земята срещу закрила",
+        "Ветерани, заселени в нови гранични колонии",
+        "Бирници, назначени от императора",
+        "Търговци с разрешение да търгуват с Персия"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#money-plague-trade",
+      "explanation": "Гражданите и дребните земеделци заменяли свободата си срещу закрилата на някой земевладелец и ставали колони, обвързани със земята. Това бил ранен модел на средновековното крепостничество.",
+      "sourceQuote": "Many townspeople and small farmers traded their freedom for a landowner's protection, becoming tenant farmers bound to the soil (*coloni*), an early model for medieval serfdom.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Как загинал първият войнишки император през 238 г., Годината на шестимата императори?",
+      "options": [
+        "Убит в бой с готите",
+        "Починал от чума в Рим",
+        "Убит от собствените си войници сред бунтове, подкрепени от Сената",
+        "Пленен от Сасанидите",
+        "Екзекутиран по заповед на Сената"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#barracks-emperors",
+      "explanation": "Той бил убит от собствените си войници, докато бушували бунтове, подкрепени от Сената. През 238 г. имало шестима императори само за една година.",
+      "sourceQuote": "In 238, the Year of the Six Emperors, he was killed by his own troops amid revolts backed by the Senate.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво заповядал Деций през 250 г.?",
+      "options": [
+        "Всеки жител да принесе жертва на боговете и да получи удостоверение за това",
+        "Всички храмове да бъдат затворени",
+        "Християнството да стане държавна религия",
+        "Евреите да напуснат Рим"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#christians-in-crisis",
+      "explanation": "Това било първото гонение в цялата империя; десетки такива удостоверения са оцелели върху папируси от Египет.",
+      "sourceQuote": "In 250 the emperor Decius ordered every inhabitant of the empire to sacrifice to the gods and to obtain a certificate (libellus) proving it; dozens of these certificates survive on papyrus from Egypt.",
+      "reviewFlags": []
+    }
+  ]
+}

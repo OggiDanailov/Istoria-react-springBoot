@@ -1,0 +1,117 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Medium Batch 1",
+  "chapterName": "Империя: Кризата на III век (235–284 г. сл.н.е.)",
+  "difficulty": 2,
+  "batchOrder": 3,
+  "description": "AI-generated from Wikipedia (claude-opus-5-5)",
+  "questions": [
+    {
+      "question": "В качеството на какво Зенобия първоначално взела властта в Палмира през 267 г.?",
+      "options": [
+        "Като регентка на десетгодишния си син",
+        "Като управител, назначен от Рим",
+        "Като пълководец, избран от армията",
+        "Като върховна жрица на боговете на Палмира",
+        "Като царица по право на рождение"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#zenobia",
+      "explanation": "След като съпругът ѝ бил убит през 267 г., Зенобия, тогава около трийсетгодишна, управлявала като регентка на малкия им син. Дворът ѝ бил известен с философите си и с религиозната си търпимост.",
+      "sourceQuote": "When he was assassinated in 267, his widow Zenobia, then in her late twenties, took power as regent for their ten-year-old son.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Каква роля имал Аврелиан в битката при Наис, преди да стане император?",
+      "options": [
+        "Главен инженер на обсадата",
+        "Командир на конницата",
+        "Водач на готските нашественици",
+        "Управител на провинцията",
+        "Командир на преторианската гвардия"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#aurelian",
+      "explanation": "Аврелиан командвал конницата при Наис, където през 268 или 269 г. било смазано готско нашествие. Той се възкачил на трона през 270 г.",
+      "sourceQuote": "His cavalry commander there, Aurelian, took the throne in 270.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Защо „Historia Augusta“ е ненадежден извор за този период?",
+      "options": [
+        "Обхваща само Републиката",
+        "Била цензурирана от Аврелиан",
+        "Запазена е само като кратък списък с имена",
+        "Измисля събития и писма",
+        "Написана е на персийски"
+      ],
+      "correctAnswers": [
+        3
+      ],
+      "difficulty": 2,
+      "textReference": "#sources-and-legacy",
+      "explanation": "„Historia Augusta“, къснoримски сборник с императорски биографии, измисля събития и писма. Тя също преиначава образа на Зенобия, за да ласкае императора, когото възхвалява.",
+      "sourceQuote": "In 1889 the German historian Hermann Dessau showed that it was in fact the work of a single forger writing at the end of the 4th century, and it reshaped Zenobia to suit whichever emperor it praised; tales of her cowardice in defeat were probably Aurelian's propaganda.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Къде Аврелиан разбил армията на Зенобия през 272 г.? (изберете всички верни отговори)",
+      "options": [
+        "Име",
+        "Каре",
+        "Наис",
+        "Лугдунум",
+        "Емеса"
+      ],
+      "correctAnswers": [
+        0,
+        4
+      ],
+      "difficulty": 2,
+      "textReference": "#aurelian",
+      "explanation": "Аврелиан победил при Име, на около 40 km от Антиохия, а после край Емеса (Хомс). При Емеса нейните 70 000 души почти победили, преди редиците им да се разпаднат.",
+      "sourceQuote": "He beat her army at Immae, about 40 km (25 miles) from Antioch, then near Emesa, modern Homs, where her 70,000 men nearly won before breaking ranks.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Защо толкова много пълководци успявали да заграбят трона по време на кризата на III век?",
+      "options": [
+        "Персия назначавала римските императори",
+        "Императорите се избирали ежегодно с жребий",
+        "Рим никога не бил установил правила за наследяване",
+        "Преторианската гвардия избирала всеки владетел",
+        "Сенатът бил премахнат"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 2,
+      "textReference": "#barracks-emperors",
+      "explanation": "Без твърди правила за наследяване всеки пълководец с голяма армия можел да опита късмета си. Над 50 души претендирали за императорската титла.",
+      "sourceQuote": "Rome had never fixed rules of succession, so any general with a big army could try his luck.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво построил Аврелиан, за да защити Рим, след като германски нашественици нахлули в Италия?",
+      "options": [
+        "Стена, дълга почти 19 км, която и днес обгражда центъра на града",
+        "Нов флот на Тибър",
+        "Верига от крепости по По",
+        "Втори Колизеум"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#aurelian",
+      "explanation": "Аврелиановите стени показват колко несигурна била станала дори Италия по време на кризата.",
+      "sourceQuote": "Shaken by how close the invaders had come, he gave Rome a new wall almost 19 km (12 miles) long; the Aurelian Walls still ring the centre of the city today.",
+      "reviewFlags": []
+    }
+  ]
+}

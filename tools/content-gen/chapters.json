@@ -837,19 +837,37 @@
       "locked": true
     },
     {
-      "id": "severans-and-crisis",
-      "folder": "Rome/Empire/6.Severans_and_Crisis",
-      "chapterName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284)",
-      "period": "AD 193-284",
+      "id": "severans",
+      "folder": "Rome/Empire/6a.Severans",
+      "chapterName": "Empire: The Severan Dynasty (AD 193-235)",
+      "period": "AD 193-235",
       "sources": [
-        "Severan dynasty",
+        "Severan dynasty"
+      ],
+      "counts": {
+        "easy": 10,
+        "medium": 10,
+        "hard": 5
+      },
+      "short": "The Severans",
+      "era": "middle-empire",
+      "mapArea": "wide",
+      "maxNames": 8,
+      "locked": true
+    },
+    {
+      "id": "severans-and-crisis",
+      "folder": "Rome/Empire/6b.Crisis_of_the_Third_Century",
+      "chapterName": "Empire: The Crisis of the Third Century (AD 235-284)",
+      "period": "AD 235-284",
+      "sources": [
         "Crisis of the Third Century",
         "Zenobia"
       ],
       "counts": {
-        "easy": 20,
-        "medium": 20,
-        "hard": 10
+        "easy": 10,
+        "medium": 10,
+        "hard": 5
       },
       "short": "The Third-Century Crisis",
       "era": "middle-empire",

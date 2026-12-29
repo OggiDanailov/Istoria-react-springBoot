@@ -1,0 +1,121 @@
+{
+  "batchName": "Empire: The Severans and the Crisis of the Third Century (AD 193-284) - Hard Batch 1",
+  "chapterName": "Empire: The Crisis of the Third Century (AD 235-284)",
+  "difficulty": 3,
+  "batchOrder": 5,
+  "description": "AI-generated from Wikipedia (claude-opus-5-5)",
+  "questions": [
+    {
+      "question": "Septimius Severus cut the silver content of the denarius from 81.5% to what?",
+      "options": [
+        "5%",
+        "50%",
+        "78.5%",
+        "62%",
+        "70%",
+        "75.5%"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 3,
+      "textReference": "#money-plague-trade",
+      "explanation": "Severus reduced the silver from 81.5% to 78.5%. The Severans also enlarged the army by a quarter and doubled legionaries' pay.",
+      "sourceQuote": "The Severans enlarged the army by a quarter and doubled legionaries' pay; Septimius Severus cut the silver in the denarius, Rome's standard coin, from 81.5% to 78.5%.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Roughly how many men won the Senate's recognition as emperor during the Crisis of the Third Century?",
+      "options": [
+        "About 6",
+        "About 12",
+        "About 50",
+        "About 18",
+        "About 40",
+        "About 26"
+      ],
+      "correctAnswers": [
+        5
+      ],
+      "difficulty": 3,
+      "textReference": "#barracks-emperors",
+      "explanation": "About 26 men were recognised by the Senate, while over 50 claimed the title. All but one recognised emperor died violently.",
+      "sourceQuote": "About 26 men won the Senate's recognition as emperor, and over 50 claimed the title.",
+      "reviewFlags": []
+    },
+    {
+      "question": "By when had Aurelian made the Roman Empire whole again by destroying the Gallic Empire?",
+      "options": [
+        "Early 275",
+        "Spring 268",
+        "August 272",
+        "Late 284",
+        "Late 274",
+        "Late 270"
+      ],
+      "correctAnswers": [
+        4
+      ],
+      "difficulty": 3,
+      "textReference": "#aurelian",
+      "explanation": "After Palmyra surrendered in August 272, Aurelian destroyed the Gallic Empire, so by late 274 the empire was reunited. He also reformed the coinage before being assassinated in 275.",
+      "sourceQuote": "Aurelian then destroyed the Gallic Empire, so by late 274 the empire was whole, and he reformed the coinage.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Stories of Zenobia's cowardice in defeat were most likely the product of what?",
+      "options": [
+        "Aurelian's propaganda",
+        "Gallic Empire historians",
+        "Palmyrene rivals of her family",
+        "Zenobia's own memoirs",
+        "Early Christian writers",
+        "Persian court chroniclers"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 3,
+      "textReference": "#sources-and-legacy",
+      "explanation": "Tales of her cowardice were probably Aurelian's propaganda. Sources like the Historia Augusta also reshaped her image to flatter favoured emperors.",
+      "sourceQuote": "In 1889 the German historian Hermann Dessau showed that it was in fact the work of a single forger writing at the end of the 4th century, and it reshaped Zenobia to suit whichever emperor it praised; tales of her cowardice in defeat were probably Aurelian's propaganda.",
+      "reviewFlags": []
+    },
+    {
+      "question": "What did Zenobia do in 272 that marked an open break with Rome?",
+      "options": [
+        "Declared herself empress",
+        "Moved her court to Antioch",
+        "Married a Persian prince",
+        "Allied herself with the Sasanians",
+        "Minted coins of the emperor beside her son",
+        "Seized the province of Egypt"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 3,
+      "textReference": "#zenobia",
+      "explanation": "With a Roman army approaching in 272, Zenobia declared herself empress. Earlier she had minted coins showing the Roman emperor beside her son.",
+      "sourceQuote": "But in 272, with a Roman army approaching, she declared herself empress, an open break with Rome.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Where was the emperor Decius killed by the Goths in 251?",
+      "options": [
+        "At Abritus, near modern Razgrad in Bulgaria",
+        "At Naissus, modern Niš",
+        "At Aquileia in Italy",
+        "At Carrhae in Mesopotamia"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 3,
+      "textReference": "#barracks-emperors",
+      "explanation": "Decius and his son were the first Roman emperors to die fighting a foreign enemy.",
+      "sourceQuote": "In 251 the emperor Decius and his son became the first Roman emperors to die fighting a foreign enemy, killed by the Goths in the marshes at Abritus, near modern Razgrad in north-eastern Bulgaria.",
+      "reviewFlags": []
+    }
+  ]
+}
