@@ -5176,7 +5176,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 28 Dec, 22:43</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 28 Dec, 22:50</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5869,6 +5869,7 @@ const CHRONICLE_EXTRAS = {
   'five-good-emperors:parthian-war': '<div class="pantheon ship" data-provinces></div>',
   'four-emperors-and-flavians:titus': '<div class="pantheon ship" data-colosseum></div>',
   'claudius-and-nero:claudius-early-life': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
+  'five-good-emperors:five-good-emperors-debate': '<div class="pantheon ship" data-tree="antonine"></div>',
   'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
   'augustus:city-of-a-million': '<div class="pantheon ship" data-romecity></div>',
   'caesar-in-gaul:legions-and-warriors': '<div class="pantheon ship" data-legion></div>',
@@ -7258,6 +7259,35 @@ function mountRomeCard(el) {
 
 // family trees, revealed one generation per step; the last step lights up the emperors
 const TREE_SETS = {
+  antonine: {
+    title: ['Adopted heirs, but one family', 'Осиновени наследници, но едно семейство'],
+    nodes: {
+      ner: ['Nerva', 'Нерва', 'emperor', 'император', '96–98', '96–98', 80, 0, 0, 1],
+      tra: ['Trajan', 'Траян', 'emperor', 'император', '98–117', '98–117', 80, 1, 0, 1],
+      plo: ['Plotina', 'Плотина', 'his wife', 'съпругата му', '', '', 210, 1, 0],
+      mar: ['Marciana', 'Марциана', 'his sister', 'сестра му', '', '', 400, 1, 0],
+      had: ['Hadrian', 'Адриан', 'emperor', 'император', '117–138', '117–138', 80, 2, 1, 1],
+      sab: ['Sabina', 'Сабина', 'Marciana\'s', 'внучка на', 'granddaughter', 'Марциана', 220, 2, 1],
+      ant: ['Antoninus', 'Антонин', 'emperor', 'император', '138–161', '138–161', 80, 3, 2, 1],
+      fae: ['Faustina', 'Фаустина', 'the Elder', 'Старша', 'Marcus\'s aunt', 'леля на Марк', 220, 3, 2],
+      ael: ['Aelius', 'Елий', 'Caesar', 'Цезар', 'heir, died 138', 'наследник, †138', 420, 3, 2],
+      mau: ['Marcus', 'Марк', 'Aurelius', 'Аврелий', 'emperor 161–180', 'император 161–180', 80, 4, 3, 1],
+      fay: ['Faustina', 'Фаустина', 'the Younger', 'Младша', '', '', 220, 4, 3],
+      ver: ['Lucius', 'Луций', 'Verus', 'Вер', 'co-emperor', 'съимператор', 420, 4, 3, 1],
+      com: ['Commodus', 'Комод', 'emperor', 'император', '180–192', '180–192', 110, 5, 4, 1],
+      luc: ['Lucilla', 'Лучила', 'married', 'съпруга на', 'Lucius Verus', 'Луций Вер', 290, 5, 4],
+    },
+    unions: [['tra', 'plo', 0], ['had', 'sab', 1], ['ant', 'fae', 2], ['mau', 'fay', 3]],
+    kids: [['ner', ['tra'], 0, 1], ['mar', ['sab'], 1], ['tra', ['had'], 1, 1], ['had', ['ant'], 2, 1], ['had', ['ael'], 2, 1], ['ael', ['ver'], 3], ['ant', ['mau'], 3, 1], ['ant', ['ver'], 3, 1], ['ant+fae', ['fay'], 3], ['mau+fay', ['com', 'luc'], 4]],
+    steps: [
+      ['The childless Nerva adopted the general Trajan in 97 (dashed lines: adoption). Trajan and his wife Plotina had no children either; his sister Marciana was the family\'s link to the future.', 'Бездетният Нерва осиновил пълководеца Траян през 97 г. (пунктир: осиновяване). Траян и съпругата му Плотина също нямали деца; сестра му Марциана била връзката на семейството с бъдещето.'],
+      ['Hadrian was the son of Trajan\'s cousin and married Sabina, Marciana\'s granddaughter. His adoption, signed by Plotina as Trajan lay dying, was disputed.', 'Адриан бил син на братовчед на Траян и се оженил за Сабина, внучката на Марциана. Осиновяването му, подписано от Плотина, докато Траян умирал, било оспорвано.'],
+      ['Hadrian, childless, adopted Aelius Caesar, who died in 138, then Antoninus, whose wife Faustina the Elder was Marcus Aurelius\'s aunt, on condition that he adopt Marcus and Aelius\'s son Lucius Verus.', 'Бездетният Адриан осиновил Елий Цезар, който починал през 138 г., а после Антонин, чиято съпруга Фаустина Старша била леля на Марк Аврелий, при условие че той осинови Марк и сина на Елий, Луций Вер.'],
+      ['Antoninus adopted both boys, and Marcus married Antoninus\'s daughter, Faustina the Younger. In 161 Marcus made Lucius Verus his co-emperor.', 'Антонин осиновил и двете момчета, а Марк се оженил за дъщерята на Антонин, Фаустина Младша. През 161 г. Марк направил Луций Вер свой съимператор.'],
+      ['Marcus, unlike the four before him, had a son, Commodus, and his daughter Lucilla married Lucius Verus. In 180 Commodus succeeded by birth, and the chain of adoptions was broken.', 'Марк, за разлика от четиримата преди него, имал син – Комод, а дъщеря му Лучила се омъжила за Луций Вер. През 180 г. Комод наследил престола по рождение и веригата от осиновявания се прекъснала.'],
+      ['Gold: emperors. Every adopted heir was also tied to the family by blood or marriage: the "best man" was usually found inside the family, and adoption lasted only while emperors had no sons.', 'Злато: императори. Всеки осиновен наследник бил свързан със семейството и по кръв или брак: „най-достойният“ обикновено се намирал в самото семейство, а осиновяването траело само докато императорите нямали синове.'],
+    ],
+  },
   julioclaudian: {
     title: ['The family of the first emperors', 'Семейството на първите императори'],
     // id: [name en, name bg, line 2 en, line 2 bg, line 3 en, line 3 bg, x, row, step, emperor]
