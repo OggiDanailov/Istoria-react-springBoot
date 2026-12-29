@@ -395,6 +395,8 @@ html, body { overscroll-behavior-x: none; }
 .cmap .land { fill: #eadfc2; stroke: #b9a77e; stroke-width: .6; }
 .cmap .terr { fill: #d58c84; stroke: #fbf3e4; stroke-width: .4; stroke-opacity: .7; }   /* solid: where outlines overlap it doesn't show */
 .cmap .terr.new { fill: #e0a63a; }
+.cmap .terr.lost { fill: #b9ada0; fill-opacity: .55; stroke: #7a6c5d; stroke-dasharray: 2 1.5; stroke-width: .6; }
+.cmap text.terr-name.lost { fill: #5a4d40; font-style: italic; }
 .cmap text.terr-name { font-size: 7.5px; fill: #4a1a12; }
 .cmap text.terr-name.new { fill: #5a3300; font-size: 8.5px; }
 .cmap.world svg { cursor: default; }
@@ -4270,6 +4272,7 @@ const regionName = (r, short) => short && r.short ? (LANG === 'bg' ? r.shortBg :
 let empireClips = 0
 function empireMap(year, since, { all = false, zoom = false } = {}) {
   const held = EMPIRE.regions.filter(r => r.from <= year && !(r.to <= year)), isNew = r => r.from > since
+  const lost = EMPIRE.regions.filter(r => r.to > since && r.to <= year && r.from <= since)   // held at the start of the period, gone by its end
   const inItaly = held.every(r => r.pts.every(([la, lo]) => la >= ITALY_VIEW.latMin && la <= ITALY_VIEW.latMax && lo >= ITALY_VIEW.lonMin && lo <= ITALY_VIEW.lonMax))
   const b = zoom && inItaly ? ITALY_VIEW : EMPIRE.bounds, kx = Math.cos((b.latMin + b.latMax) / 2 * Math.PI / 180)
   const W = 300, H = Math.round(W * (b.latMax - b.latMin) / ((b.lonMax - b.lonMin) * kx))
@@ -4278,16 +4281,18 @@ function empireMap(year, since, { all = false, zoom = false } = {}) {
   const land = LAND.filter(l => l.pts.length > 6).map(l => path(l.pts.map(([lo, la]) => [la, lo]))).join(' ')
   const id = `empire-clip-${++empireClips}`, [rx, ry] = P(ROME.lat, ROME.lon), italy = b === ITALY_VIEW
   let art = `<rect class="sea" width="${W}" height="${H}"/><path class="land" d="${land}"/><clipPath id="${id}"><path d="${land}"/></clipPath>`
-  art += `<g clip-path="url(#${id})">${held.map(r => `<path class="terr${isNew(r) ? ' new' : ''}" d="${path(r.pts)}"/>`).join('')}</g>`
+  art += `<g clip-path="url(#${id})">${lost.map(r => `<path class="terr lost" d="${path(r.pts)}"/>`).join('')}${held.map(r => `<path class="terr${isNew(r) ? ' new' : ''}" d="${path(r.pts)}"/>`).join('')}</g>`
   art += `<circle class="rome" cx="${rx.toFixed(1)}" cy="${ry.toFixed(1)}" r="${italy ? 3.6 : 2.4}"/>`
   // names: what is new always; on the big map everything, except Italy's small pieces (too crowded at that scale)
   const named = held.filter(r => r.id !== 'rome' && (isNew(r) || (all && (italy || !r.small))))
   for (const r of named) { const [x, y] = P(...r.at); art += `<text class="terr-name${isNew(r) ? ' new' : ''}" x="${x.toFixed(1)}" y="${(y + 2.5).toFixed(1)}" text-anchor="middle">${esc(regionName(r, !italy))}</text>` }
+  for (const r of lost) { const [x, y] = P(...r.at); art += `<text class="terr-name lost" x="${x.toFixed(1)}" y="${(y + 2.5).toFixed(1)}" text-anchor="middle">${esc(regionName(r, !italy))}</text>` }
   art += `<text x="${(rx + (italy ? 6 : -4)).toFixed(1)}" y="${(ry - (italy ? 4 : 3)).toFixed(1)}" text-anchor="${italy ? 'start' : 'end'}">${LANG === 'bg' ? 'Рим' : 'Rome'}</text>`   // on the big map to the left, clear of Illyria
-  return { svg: `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${LANG === 'bg' ? 'Карта на римската територия' : 'Map of Roman territory'}">${art}</svg>`, fresh: held.filter(isNew) }
+  return { svg: `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${LANG === 'bg' ? 'Карта на римската територия' : 'Map of Roman territory'}">${art}</svg>`, fresh: held.filter(isNew), lost }
 }
+const lostText = lost => lost?.length ? `<br>${LANG === 'bg' ? 'Загубено' : 'Lost'}: ${lost.map(r => `<b>${esc(regionName(r))}</b> (${LANG === 'bg' ? 'ок. ' : 'c. '}${yearText(r.to)})`).join(', ')}.` : ''
 const freshText = fresh => fresh.length ? `${LANG === 'bg' ? 'Спечелено в тази глава' : 'Won in this chapter'}: ${fresh.map(r => `<b>${esc(regionName(r))}</b> (${yearText(r.from)})`).join(', ')}` : (LANG === 'bg' ? 'В тази глава няма спечелени земи.' : 'No land won in this chapter.')
-const worldKey = (won = true) => `<div class="world-key"><span><i style="background:#d58c84"></i>${LANG === 'bg' ? 'вече римска' : 'already Roman'}</span>${won ? `<span><i style="background:#e0a63a"></i>${LANG === 'bg' ? 'спечелена в тази глава' : 'won in this chapter'}</span>` : ''}</div>`   // the yellow key only when something yellow is on the map
+const worldKey = (won = true, lost = false) => `<div class="world-key"><span><i style="background:#d58c84"></i>${LANG === 'bg' ? 'вече римска' : 'already Roman'}</span>${won ? `<span><i style="background:#e0a63a"></i>${LANG === 'bg' ? 'спечелена в тази глава' : 'won in this chapter'}</span>` : ''}${lost ? `<span><i style="background:#cfc5ba;border:1px dashed #7a6c5d"></i>${LANG === 'bg' ? 'загубена в тази глава' : 'lost in this chapter'}</span>` : ''}</div>`   // the yellow key only when something yellow is on the map
 // at the end of each chapter's chronicle: Rome after this chapter
 function empireEnd() {
   const i = CHAPTERS.indexOf(CH), y = chapterYear(CH)
@@ -4295,7 +4300,7 @@ function empireEnd() {
   let since = -9999; for (let j = i - 1; j >= 0; j--) { const py = chapterYear(CHAPTERS[j]); if (py != null) { since = py; break } }
   const m = empireMap(y, since, { zoom: true })
   return `<section class="empire-end"><h3>${LANG === 'bg' ? 'Рим след тази глава' : 'Rome after this chapter'}</h3>
-    <figure class="cmap" tabindex="0">${m.svg}<figcaption>${worldKey(m.fresh.length > 0)}${freshText(m.fresh)} <span class="tap">${LANG === 'bg' ? 'Натиснете картата, за да я увеличите.' : 'Tap the map to enlarge it.'}</span></figcaption></figure>
+    <figure class="cmap" tabindex="0">${m.svg}<figcaption>${worldKey(m.fresh.length > 0, m.lost.length > 0)}${freshText(m.fresh)}${lostText(m.lost)} <span class="tap">${LANG === 'bg' ? 'Натиснете картата, за да я увеличите.' : 'Tap the map to enlarge it.'}</span></figcaption></figure>
     <p><button class="ghost" data-world>${LANG === 'bg' ? 'Отвори картата на римския свят' : 'Open the Roman World map'}</button></p></section>`
 }
 document.addEventListener('click', e => { if (e.target.closest('[data-world]')) { closeSheet(); go({ screen: 'world' }) } })
@@ -4310,11 +4315,11 @@ function renderWorld() {
     <header class="top"><div class="brand"><small>${LANG === 'bg' ? 'Древен Рим' : 'Ancient Rome'}</small><h1>${LANG === 'bg' ? 'Римският свят' : 'The Roman World'}</h1></div>
       <button class="ghost" id="up">${LANG === 'bg' ? 'Всички епохи' : 'All eras'}</button></header>
     <figure class="cmap world">${m.svg}</figure>
-    <div class="world-panel">${worldKey(m.fresh.length > 0)}
+    <div class="world-panel">${worldKey(m.fresh.length > 0, m.lost.length > 0)}
     <div class="world-step">
       <div class="row"><b>${esc(s.c.short)} · ${yearText(s.y)}</b><button class="ghost" id="world-play">${worldTimer ? (LANG === 'bg' ? 'Пауза' : 'Pause') : (LANG === 'bg' ? '▶ Пусни' : '▶ Play')}</button></div>
       <input type="range" id="world-step" min="0" max="${steps.length - 1}" value="${g.step}" aria-label="${LANG === 'bg' ? 'Глава' : 'Chapter'}">
-      <div class="world-new">${freshText(m.fresh)}</div>
+      <div class="world-new">${freshText(m.fresh)}${lostText(m.lost)}</div>
     </div></div>
     ${steps.length < all ? `<p class="footnote">${LANG === 'bg' ? 'Спечелете битките на следващите глави, за да видите как Рим расте по-нататък.' : 'Win the next chapters’ battles to watch Rome grow further.'}</p>` : ''}`
   app.querySelector('#up').addEventListener('click', () => { stopWorld(); go({ screen: 'rome' }) })
