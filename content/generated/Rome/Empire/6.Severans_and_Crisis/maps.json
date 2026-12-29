@@ -2,6 +2,80 @@
   "description": "Maps for the chronicle, written by hand. Coordinates from Wikipedia; each map sits at the start of its section.",
   "maps": [
     {
+      "id": "sasanian-rise",
+      "sec": "sasanians",
+      "title": "Rome and the new Persia, 224–260",
+      "caption": "Ardashir rose in Persis (Fars) and was crowned at Ctesiphon. His son Shapur I took Hatra, Nisibis and Carrhae, sacked Antioch around 253 and destroyed Dura-Europos around 256; in 260 he captured the emperor Valerian. His victories are carved in the rock at Naqsh-e Rustam. Borders not shown.",
+      "bounds": {
+        "latMin": 27.0,
+        "latMax": 41.5,
+        "lonMin": 30.0,
+        "lonMax": 56.0
+      },
+      "places": [
+        {
+          "name": "Ctesiphon",
+          "lat": 33.09,
+          "lon": 44.58,
+          "side": "r"
+        },
+        {
+          "name": "Naqsh-e Rustam",
+          "lat": 29.99,
+          "lon": 52.87,
+          "side": "l"
+        },
+        {
+          "name": "Antioch",
+          "lat": 36.2,
+          "lon": 36.16,
+          "side": "l",
+          "kind": "battle"
+        },
+        {
+          "name": "Dura-Europos",
+          "lat": 34.75,
+          "lon": 40.73,
+          "side": "l",
+          "dy": 6,
+          "kind": "battle"
+        },
+        {
+          "name": "Carrhae",
+          "lat": 36.87,
+          "lon": 39.03,
+          "side": "l",
+          "dy": -6
+        },
+        {
+          "name": "Nisibis",
+          "lat": 37.07,
+          "lon": 41.22,
+          "side": "r",
+          "dy": -6
+        },
+        {
+          "name": "Hatra",
+          "lat": 35.59,
+          "lon": 42.72,
+          "side": "r",
+          "dy": 4
+        }
+      ],
+      "peoples": [
+        {
+          "name": "Roman Empire",
+          "lat": 39.6,
+          "lon": 35.5
+        },
+        {
+          "name": "Sasanian Persia",
+          "lat": 32.0,
+          "lon": 49.0
+        }
+      ]
+    },
+    {
       "id": "three-empires",
       "sec": "zenobia",
       "title": "The empire split in three, about 271",
