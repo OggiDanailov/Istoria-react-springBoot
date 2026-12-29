@@ -1,0 +1,97 @@
+{
+  "maps": [
+    {
+      "id": "writers-map",
+      "sec": "beginnings",
+      "title": "Where Rome's writers came from",
+      "caption": "Latin literature was written by people from every corner of the empire: Spaniards such as Seneca and Martial, Africans such as Apuleius and Augustine, Greeks such as Plutarch and Epictetus, as well as Italians such as Virgil and Livy. Ovid died in exile at Tomis on the Black Sea, and Jerome translated the Bible at Bethlehem.",
+      "bounds": {
+        "latMin": 30.5,
+        "latMax": 47.0,
+        "lonMin": -9.5,
+        "lonMax": 36.0
+      },
+      "places": [
+        {
+          "name": "Rome",
+          "latin": "Roma",
+          "lat": 41.893,
+          "lon": 12.483,
+          "kind": "rome",
+          "side": "l",
+          "dy": 10
+        },
+        {
+          "name": "Mantua",
+          "lat": 45.156,
+          "lon": 10.791,
+          "side": "l",
+          "dy": -2,
+          "note": "Virgil"
+        },
+        {
+          "name": "Sulmo",
+          "lat": 42.05,
+          "lon": 13.93,
+          "side": "r",
+          "dy": -6,
+          "note": "Ovid"
+        },
+        {
+          "name": "Tarentum",
+          "lat": 40.47,
+          "lon": 17.24,
+          "side": "r",
+          "dy": 8
+        },
+        {
+          "name": "Tomis",
+          "lat": 44.17,
+          "lon": 28.64,
+          "side": "r",
+          "dy": 0
+        },
+        {
+          "name": "Corduba",
+          "lat": 37.88,
+          "lon": -4.78,
+          "side": "r",
+          "dy": 4,
+          "note": "Seneca"
+        },
+        {
+          "name": "Bilbilis",
+          "lat": 41.38,
+          "lon": -1.6,
+          "side": "r",
+          "dy": -4,
+          "note": "Martial"
+        },
+        {
+          "name": "Carthage",
+          "lat": 36.85,
+          "lon": 10.32,
+          "side": "r",
+          "dy": 10,
+          "note": "Tertullian"
+        },
+        {
+          "name": "Thagaste",
+          "lat": 36.29,
+          "lon": 7.95,
+          "side": "l",
+          "dy": 12,
+          "note": "Augustine"
+        },
+        {
+          "name": "Chaeronea",
+          "lat": 38.5,
+          "lon": 22.85,
+          "side": "r",
+          "dy": 10,
+          "note": "Plutarch"
+        }
+      ]
+    }
+  ]
+}

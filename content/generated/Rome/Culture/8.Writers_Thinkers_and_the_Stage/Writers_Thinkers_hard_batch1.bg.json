@@ -1,0 +1,94 @@
+{
+  "batchName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.) - hard_batch1",
+  "chapterName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.)",
+  "difficulty": 3,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "Коя комедия на Плавт станала „Комедия от грешки“ на Шекспир?",
+      "options": [
+        "„Гърнето“",
+        "„Самохвалният войник“",
+        "„Менехми“",
+        "„Пленниците“"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 3,
+      "textReference": "#theatre",
+      "explanation": "Пиеса за изгубени близнаци.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Къде било открито изгубеното „За държавата“ на Цицерон през 1819 г.?",
+      "options": [
+        "В пещера край Неапол",
+        "Под препис на творба на Августин във Ватиканската библиотека",
+        "В гробница в Египет",
+        "В Помпей"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 3,
+      "textReference": "#survival",
+      "explanation": "Анджело Май го открил в палимпсест.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кой историк завършил историята си с катастрофата при Адрианопол през 378 г.?",
+      "options": [
+        "Тацит",
+        "Амиан Марцелин",
+        "Ливий",
+        "Светоний"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 3,
+      "textReference": "#historians",
+      "explanation": "Грък от Антиохия и бивш войник, който писал на латински.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кой съвременен психолог посочва Епиктет като свое вдъхновение?",
+      "options": [
+        "Зигмунд Фройд",
+        "Албърт Елис",
+        "Карл Юнг",
+        "Жан Пиаже"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 3,
+      "textReference": "#philosophy",
+      "explanation": "Един от създателите на когнитивната терапия.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Коя била първата дума, разчетена в неразгънат свитък от Херкулан през 2023 г.?",
+      "options": [
+        "Рим",
+        "Пурпурен",
+        "Огън",
+        "Злато"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 3,
+      "textReference": "#survival",
+      "explanation": "Разчетена с рентгенови снимки и изкуствен интелект.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

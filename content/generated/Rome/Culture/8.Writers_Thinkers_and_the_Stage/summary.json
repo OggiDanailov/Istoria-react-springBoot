@@ -1,0 +1,463 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-literature",
+    "sec": "summary",
+    "bounds": {
+      "latMin": 34.0,
+      "latMax": 48.0,
+      "lonMin": 8.0,
+      "lonMax": 33.0
+    },
+    "regions": [],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "kind": "rome",
+        "side": "l",
+        "dy": -2
+      },
+      {
+        "name": "Tomis",
+        "lat": 44.17,
+        "lon": 28.64,
+        "side": "l"
+      }
+    ],
+    "peoples": []
+  },
+  "steps": [
+    {
+      "tick": "240",
+      "when": "240 BC",
+      "title": "It began with a translation",
+      "text": "Livius Andronicus, a Greek prisoner from Tarentum, translated the Odyssey into Latin and staged Rome's first plays. \"Captive Greece took her conqueror captive,\" wrote Horace.",
+      "scene": {
+        "tablets": [
+          "Odyssea"
+        ],
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Livius Andronicus",
+            "x": 0.3
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.62
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.76
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.9,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Stage",
+      "when": "c. 200 BC",
+      "title": "Comedy",
+      "text": "Plautus filled Greek comedies with Roman jokes: clever slaves, foolish old men, lovers, braggart soldiers. Shakespeare and Molière borrowed his plots.",
+      "scene": {
+        "notes": [
+          {
+            "text": "Plautus",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "slave",
+            "label": "clever slave",
+            "x": 0.18
+          },
+          {
+            "look": "senator",
+            "label": "old miser",
+            "x": 0.4,
+            "flip": true
+          },
+          {
+            "look": "patrician",
+            "label": "young lover",
+            "x": 0.62
+          },
+          {
+            "look": "murmillo",
+            "label": "boastful soldier",
+            "x": 0.86,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "55",
+      "when": "55 BC",
+      "title": "A theatre of stone",
+      "text": "Senators long banned permanent theatres. Pompey built the first, with a temple on top. Later, crowds preferred mime and the masked dancers of pantomime.",
+      "scene": {
+        "tablets": [
+          "mimus",
+          "pantomimus"
+        ],
+        "figures": [
+          {
+            "look": "woman",
+            "label": "mime actress",
+            "x": 0.22
+          },
+          {
+            "look": "patrician",
+            "label": "masked dancer",
+            "x": 0.5
+          },
+          {
+            "look": "plebeian",
+            "label": "audience",
+            "x": 0.76
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.9,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "63",
+      "when": "63 BC",
+      "title": "The art of persuasion",
+      "text": "Cicero thundered against Catiline in the Senate. Over 900 of his letters survive, and his long, balanced sentences became the model of good Latin.",
+      "scene": {
+        "notes": [
+          {
+            "text": "O tempora, o mores!",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "consul",
+            "label": "Cicero",
+            "x": 0.25,
+            "scale": 1.1
+          },
+          {
+            "look": "senator",
+            "label": "Senate",
+            "x": 0.6
+          },
+          {
+            "look": "senator",
+            "label": "",
+            "x": 0.78
+          },
+          {
+            "look": "senator",
+            "label": "Catiline",
+            "x": 0.92,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "19",
+      "when": "the age of Augustus",
+      "title": "The Golden Age of poetry",
+      "text": "Backed by Maecenas, Virgil wrote the Aeneid and Horace his odes (\"carpe diem\"). Dying, Virgil asked for the Aeneid to be burned; Augustus refused.",
+      "scene": {
+        "tablets": [
+          "Aeneis",
+          "carpe diem"
+        ],
+        "figures": [
+          {
+            "look": "augustus",
+            "label": "Augustus",
+            "x": 0.18
+          },
+          {
+            "look": "patrician",
+            "label": "Maecenas",
+            "x": 0.4
+          },
+          {
+            "look": "teacher",
+            "label": "Virgil",
+            "x": 0.62
+          },
+          {
+            "look": "teacher",
+            "label": "Horace",
+            "x": 0.84,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "8",
+      "when": "AD 8",
+      "title": "Ovid sent to the Black Sea",
+      "text": "The poet of the Metamorphoses was exiled to Tomis, today's Constanța, for \"a poem and a mistake\". He died there, still begging to come home.",
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            42.6,
+            20.5
+          ],
+          "scale": 1.15
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 4,
+          "path": [
+            [
+              41.9,
+              12.5
+            ],
+            [
+              41.0,
+              16.8
+            ],
+            [
+              40.6,
+              19.8
+            ],
+            [
+              41.5,
+              23.5
+            ],
+            [
+              42.6,
+              27.5
+            ],
+            [
+              44.17,
+              28.64
+            ]
+          ],
+          "t0": 0.3,
+          "t1": 4.0,
+          "spread": 0.15,
+          "keep": true,
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "tick": "History",
+      "when": "1st–4th centuries",
+      "title": "Writing history",
+      "text": "Livy told Rome's story in 142 books, Tacitus the dark tale of the emperors, Suetonius their gossip, Plutarch, in Greek, the lives that Shakespeare turned into plays.",
+      "scene": {
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Livy",
+            "x": 0.18
+          },
+          {
+            "look": "senator",
+            "label": "Tacitus",
+            "x": 0.4
+          },
+          {
+            "look": "patrician",
+            "label": "Suetonius",
+            "x": 0.62
+          },
+          {
+            "look": "teacher",
+            "label": "Plutarch",
+            "x": 0.84,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Stoics",
+      "when": "1st–2nd centuries",
+      "title": "How to live",
+      "text": "A millionaire, a freed slave and an emperor taught the same Stoic calm: Seneca, Epictetus and Marcus Aurelius, still read today.",
+      "scene": {
+        "tablets": [
+          "virtus"
+        ],
+        "figures": [
+          {
+            "look": "patrician",
+            "label": "Seneca",
+            "x": 0.22
+          },
+          {
+            "look": "slave",
+            "label": "Epictetus",
+            "x": 0.5
+          },
+          {
+            "look": "emperor",
+            "label": "Marcus Aurelius",
+            "x": 0.78,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Satire",
+      "when": "c. AD 100",
+      "title": "Bread and circuses",
+      "text": "Juvenal mocked a people who wanted only \"bread and circuses\", Martial wrote stinging epigrams, and from Africa Apuleius wrote The Golden Ass, the only Latin novel to survive complete.",
+      "scene": {
+        "setting": "arena",
+        "notes": [
+          {
+            "text": "panem et circenses",
+            "x": 0.5,
+            "y": 0.12
+          }
+        ],
+        "figures": [
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.22
+          },
+          {
+            "look": "poor",
+            "label": "",
+            "x": 0.4
+          },
+          {
+            "look": "woman",
+            "label": "",
+            "x": 0.6
+          },
+          {
+            "look": "plebeian",
+            "label": "",
+            "x": 0.8,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "430",
+      "when": "c. AD 400–430",
+      "title": "The Christian writers",
+      "text": "Jerome translated the Bible into Latin, the Vulgate. Augustine wrote his Confessions and, after the sack of Rome, The City of God. He died as the Vandals besieged Hippo.",
+      "scene": {
+        "tablets": [
+          "Vulgata",
+          "Confessiones"
+        ],
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Jerome",
+            "x": 0.3
+          },
+          {
+            "look": "pontifex",
+            "label": "Augustine",
+            "x": 0.62
+          },
+          {
+            "look": "matron",
+            "label": "Monica",
+            "x": 0.86,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Copies",
+      "when": "800–2023",
+      "title": "How the books survived",
+      "text": "Monks copied the classics around 800; Renaissance hunters found lost works in monasteries; in 2023 scientists read a word inside a burnt scroll from Herculaneum: \"purple\".",
+      "scene": {
+        "tablets": [
+          "codex",
+          "palimpsestus"
+        ],
+        "figures": [
+          {
+            "look": "pontifex",
+            "label": "monk",
+            "x": 0.3
+          },
+          {
+            "look": "teacher",
+            "label": "Petrarch",
+            "x": 0.62
+          },
+          {
+            "look": "patrician",
+            "label": "scientist",
+            "x": 0.86,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "Legacy",
+      "when": "to today",
+      "title": "Words that outlived the legions",
+      "text": "Virgil guided Dante, Ovid filled Renaissance art, Plautus and Plutarch fed Shakespeare, the Stoics are read again, and Latin phrases from carpe diem to \"bread and circuses\" are still in our mouths.",
+      "scene": {
+        "tablets": [
+          "carpe diem",
+          "homo sum"
+        ],
+        "figures": [
+          {
+            "look": "teacher",
+            "label": "Virgil",
+            "x": 0.2
+          },
+          {
+            "look": "teacher",
+            "label": "Ovid",
+            "x": 0.4
+          },
+          {
+            "look": "patrician",
+            "label": "Cicero",
+            "x": 0.6
+          },
+          {
+            "look": "pontifex",
+            "label": "Augustine",
+            "x": 0.82,
+            "flip": true
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "chapterName": "Writers, Thinkers and the Stage (c. 240 BC-AD 430)",
+  "model": "written by hand",
+  "briefing": {
+    "title": "Rome in words",
+    "paragraphs": [
+      "A pause in the story: the poets, playwrights, historians and philosophers of Rome, and how their books survived.",
+      "There is no battle here: pass the test to complete the chapter."
+    ]
+  },
+  "timelines": [
+    {
+      "name": "Six Centuries of Latin Writing",
+      "blurb": "Put the writers in order.",
+      "events": [
+        {
+          "label": "Livius Andronicus stages the first Latin plays",
+          "when": "240 BC",
+          "year": -240,
+          "fact": "A Greek prisoner from Tarentum.",
+          "sectionId": "beginnings",
+          "reviewFlags": []
+        },
+        {
+          "label": "Plautus writes his comedies",
+          "when": "c. 200 BC",
+          "year": -200,
+          "fact": "21 of about 130 survive.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "label": "Cicero's speeches against Catiline",
+          "when": "63 BC",
+          "year": -63,
+          "fact": "\"O tempora, o mores!\"",
+          "sectionId": "cicero-and-prose",
+          "reviewFlags": []
+        },
+        {
+          "label": "Virgil dies, leaving the Aeneid unfinished",
+          "when": "19 BC",
+          "year": -19,
+          "fact": "Augustus refused to burn it.",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "label": "Ovid is exiled to Tomis",
+          "when": "AD 8",
+          "year": 8,
+          "fact": "Today Constanța on the Black Sea.",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "label": "Seneca is forced to kill himself",
+          "when": "AD 65",
+          "year": 65,
+          "fact": "On the orders of Nero.",
+          "sectionId": "philosophy",
+          "reviewFlags": []
+        },
+        {
+          "label": "Augustine writes The City of God",
+          "when": "after AD 410",
+          "year": 413,
+          "fact": "After the Goths sacked Rome.",
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Lost and Found",
+      "blurb": "How Latin books reached us.",
+      "events": [
+        {
+          "label": "Vesuvius buries the library at Herculaneum",
+          "when": "AD 79",
+          "year": 79,
+          "fact": "About 1,800 papyrus rolls.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "label": "Books copied into parchment codices",
+          "when": "4th century",
+          "year": 350,
+          "fact": "They lasted far longer than papyrus.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "label": "Scribes copy the classics in Charlemagne's age",
+          "when": "c. 800",
+          "year": 800,
+          "fact": "Most classical Latin survives thanks to them.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "label": "Petrarch finds Cicero's letters to Atticus",
+          "when": "1345",
+          "year": 1345,
+          "fact": "In a library in Verona.",
+          "sectionId": "cicero-and-prose",
+          "reviewFlags": []
+        },
+        {
+          "label": "Poggio Bracciolini finds Lucretius",
+          "when": "1417",
+          "year": 1417,
+          "fact": "In a German monastery.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "label": "Angelo Mai finds Cicero's On the Republic",
+          "when": "1819",
+          "year": 1819,
+          "fact": "Hidden under a text by Augustine.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "label": "AI reads a word inside an unopened Herculaneum scroll",
+          "when": "2023",
+          "year": 2023,
+          "fact": "The word was \"purple\".",
+          "sectionId": "survival",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "name": "Writers and Their Works",
+      "blurb": "Match each writer to a famous work.",
+      "pairs": [
+        {
+          "name": "Virgil",
+          "match": "Aeneid",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "name": "Ovid",
+          "match": "Metamorphoses",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "name": "Apuleius",
+          "match": "The Golden Ass",
+          "sectionId": "silver-age",
+          "reviewFlags": []
+        },
+        {
+          "name": "Augustine",
+          "match": "Confessions",
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        },
+        {
+          "name": "Suetonius",
+          "match": "Lives of the Twelve Caesars",
+          "sectionId": "historians",
+          "reviewFlags": []
+        },
+        {
+          "name": "Lucretius",
+          "match": "On the Nature of Things",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Famous Latin Phrases",
+      "blurb": "Who said it?",
+      "pairs": [
+        {
+          "name": "Carpe diem",
+          "match": "Horace",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "name": "O tempora, o mores!",
+          "match": "Cicero",
+          "sectionId": "cicero-and-prose",
+          "reviewFlags": []
+        },
+        {
+          "name": "Panem et circenses",
+          "match": "Juvenal",
+          "sectionId": "silver-age",
+          "reviewFlags": []
+        },
+        {
+          "name": "Homo sum, humani nihil a me alienum puto",
+          "match": "Terence",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "name": "Graecia capta ferum victorem cepit",
+          "match": "Horace",
+          "sectionId": "beginnings",
+          "reviewFlags": []
+        },
+        {
+          "name": "Odi et amo",
+          "match": "Catullus",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Roman Writers and Later Works",
+      "blurb": "Who inspired what?",
+      "pairs": [
+        {
+          "name": "Plautus",
+          "match": "Shakespeare's Comedy of Errors",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "name": "Plutarch",
+          "match": "Shakespeare's Julius Caesar",
+          "sectionId": "historians",
+          "reviewFlags": []
+        },
+        {
+          "name": "Virgil",
+          "match": "Dante's Divine Comedy",
+          "sectionId": "what-changed",
+          "reviewFlags": []
+        },
+        {
+          "name": "Epictetus",
+          "match": "Modern cognitive therapy",
+          "sectionId": "philosophy",
+          "reviewFlags": []
+        },
+        {
+          "name": "Jerome",
+          "match": "The Latin Bible (Vulgate)",
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        },
+        {
+          "name": "Plautus",
+          "match": "Molière's Miser",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "trueFalseDecks": [
+    {
+      "name": "Writers and the Stage",
+      "blurb": "True or false?",
+      "cards": [
+        {
+          "claim": "Latin literature began with a translation of a Greek epic.",
+          "answer": true,
+          "why": "Livius Andronicus translated Homer's Odyssey.",
+          "sectionId": "beginnings",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Rome had permanent stone theatres from its earliest days.",
+          "answer": false,
+          "why": "The first was built by Pompey in 55 BC.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "claim": "There is a Roman theatre in Plovdiv.",
+          "answer": true,
+          "why": "Roman Philippopolis had a fine theatre.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Virgil asked for the Aeneid to be burned.",
+          "answer": true,
+          "why": "Augustus refused.",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Ovid died in Rome surrounded by admirers.",
+          "answer": false,
+          "why": "He died in exile at Tomis on the Black Sea.",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Terence had been a slave.",
+          "answer": true,
+          "why": "He came from North Africa.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Pantomime was performed by a single masked dancer.",
+          "answer": true,
+          "why": "He acted out myths to music.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Seneca's tragedies were only rediscovered in the 20th century.",
+          "answer": false,
+          "why": "They inspired Elizabethan revenge plays in Shakespeare's time.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Thinkers and Books",
+      "blurb": "True or false?",
+      "cards": [
+        {
+          "claim": "Epictetus was born a slave.",
+          "answer": true,
+          "why": "He won his freedom and became a teacher.",
+          "sectionId": "philosophy",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Stoics taught that pleasure is the goal of life.",
+          "answer": false,
+          "why": "That was the Epicureans; Stoics put virtue first.",
+          "sectionId": "philosophy",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The Golden Ass is the only Latin novel to survive complete.",
+          "answer": true,
+          "why": "Apuleius wrote it in the 2nd century.",
+          "sectionId": "silver-age",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Jerome translated the Bible into Latin in Rome.",
+          "answer": false,
+          "why": "He worked for decades in Bethlehem.",
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Augustine was born in North Africa.",
+          "answer": true,
+          "why": "At Thagaste, in today's Algeria.",
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Most of Livy's history survives.",
+          "answer": false,
+          "why": "Only 35 of his 142 books survive.",
+          "sectionId": "historians",
+          "reviewFlags": []
+        },
+        {
+          "claim": "A palimpsest is a page reused after scraping off the old writing.",
+          "answer": true,
+          "why": "Cicero's On the Republic was found under Augustine.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The word \"maecenas\" for a patron comes from a friend of Augustus.",
+          "answer": true,
+          "why": "Maecenas supported Virgil and Horace.",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "oddOneOut": [
+    {
+      "items": [
+        "Seneca",
+        "Epictetus",
+        "Marcus Aurelius",
+        "Lucretius"
+      ],
+      "oddIndex": 3,
+      "why": "Three were Stoics; Lucretius was an Epicurean.",
+      "sectionId": "philosophy",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Plautus",
+        "Terence",
+        "Tacitus",
+        "Livius Andronicus"
+      ],
+      "oddIndex": 2,
+      "why": "Three wrote plays; Tacitus wrote history.",
+      "sectionId": "theatre",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Augustine",
+        "Jerome",
+        "Tertullian",
+        "Juvenal"
+      ],
+      "oddIndex": 3,
+      "why": "Three were Christian writers; Juvenal wrote satire.",
+      "sectionId": "christian-writers",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Plutarch",
+        "Polybius",
+        "Cassius Dio",
+        "Suetonius"
+      ],
+      "oddIndex": 3,
+      "why": "Three wrote in Greek; Suetonius wrote in Latin.",
+      "sectionId": "historians",
+      "reviewFlags": []
+    }
+  ],
+  "whoAmI": [
+    {
+      "name": "Poets and Playwrights",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Virgil",
+          "options": [
+            "Virgil",
+            "Ovid",
+            "Horace",
+            "Catullus"
+          ],
+          "clues": [
+            "I was a poet of the age of Augustus.",
+            "I wrote about shepherds and farming.",
+            "I died before finishing my greatest poem.",
+            "My epic tells how Aeneas came to Italy."
+          ],
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "name": "Ovid",
+          "options": [
+            "Ovid",
+            "Virgil",
+            "Juvenal",
+            "Lucan"
+          ],
+          "clues": [
+            "I loved myths and playful verse.",
+            "I wrote a poem called the Art of Love.",
+            "Augustus sent me far away.",
+            "I died in exile at Tomis on the Black Sea."
+          ],
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "name": "Plautus",
+          "options": [
+            "Plautus",
+            "Terence",
+            "Seneca",
+            "Ennius"
+          ],
+          "clues": [
+            "I came from Umbria.",
+            "I wrote about 130 comedies.",
+            "My plays are full of clever slaves.",
+            "Shakespeare turned my lost twins into the Comedy of Errors."
+          ],
+          "sectionId": "theatre",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Thinkers and Believers",
+      "blurb": "Who is speaking?",
+      "people": [
+        {
+          "name": "Seneca",
+          "options": [
+            "Seneca",
+            "Cicero",
+            "Epictetus",
+            "Lucan"
+          ],
+          "clues": [
+            "I was born in Spain.",
+            "I wrote letters of moral advice.",
+            "I was tutor to an emperor.",
+            "Nero ordered me to kill myself."
+          ],
+          "sectionId": "philosophy",
+          "reviewFlags": []
+        },
+        {
+          "name": "Augustine",
+          "options": [
+            "Augustine",
+            "Jerome",
+            "Ambrose",
+            "Tertullian"
+          ],
+          "clues": [
+            "I was born in North Africa.",
+            "My mother was a Christian.",
+            "I wrote the story of my own soul.",
+            "After Rome was sacked I wrote The City of God."
+          ],
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        },
+        {
+          "name": "Cicero",
+          "options": [
+            "Cicero",
+            "Caesar",
+            "Sallust",
+            "Quintilian"
+          ],
+          "clues": [
+            "I was the greatest speaker in Rome.",
+            "More than 900 of my letters survive.",
+            "I coined the word qualitas.",
+            "I cried \"O tempora, o mores!\" against Catiline."
+          ],
+          "sectionId": "cicero-and-prose",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Plovdiv",
+      "wikipediaTitle": "Plovdiv",
+      "lat": 42.147,
+      "lon": 24.751,
+      "why": "Roman Philippopolis, with its theatre.",
+      "sectionId": "theatre",
+      "coordinates": "Wikipedia: Plovdiv",
+      "reviewFlags": []
+    },
+    {
+      "name": "Constanța",
+      "wikipediaTitle": "Constanța",
+      "lat": 44.173,
+      "lon": 28.638,
+      "why": "Ancient Tomis, where Ovid died in exile.",
+      "sectionId": "golden-age-poetry",
+      "coordinates": "Wikipedia: Constanța",
+      "reviewFlags": []
+    },
+    {
+      "name": "Córdoba",
+      "wikipediaTitle": "Córdoba",
+      "lat": 37.888,
+      "lon": -4.779,
+      "why": "Corduba, birthplace of Seneca and Lucan.",
+      "sectionId": "philosophy",
+      "coordinates": "Wikipedia: Córdoba",
+      "reviewFlags": []
+    },
+    {
+      "name": "Padua",
+      "wikipediaTitle": "Padua",
+      "lat": 45.406,
+      "lon": 11.877,
+      "why": "Patavium, birthplace of Livy.",
+      "sectionId": "historians",
+      "coordinates": "Wikipedia: Padua",
+      "reviewFlags": []
+    },
+    {
+      "name": "Mantua",
+      "wikipediaTitle": "Mantua",
+      "lat": 45.156,
+      "lon": 10.791,
+      "why": "Virgil was born nearby.",
+      "sectionId": "golden-age-poetry",
+      "coordinates": "Wikipedia: Mantua",
+      "reviewFlags": []
+    },
+    {
+      "name": "Carthage",
+      "wikipediaTitle": "Carthage",
+      "lat": 36.853,
+      "lon": 10.323,
+      "why": "Home of Tertullian.",
+      "sectionId": "christian-writers",
+      "coordinates": "Wikipedia: Carthage",
+      "reviewFlags": []
+    },
+    {
+      "name": "Bethlehem",
+      "wikipediaTitle": "Bethlehem",
+      "lat": 31.705,
+      "lon": 35.2,
+      "why": "Where Jerome translated the Bible.",
+      "sectionId": "christian-writers",
+      "coordinates": "Wikipedia: Bethlehem",
+      "reviewFlags": []
+    },
+    {
+      "name": "Herculaneum",
+      "wikipediaTitle": "Herculaneum",
+      "lat": 40.806,
+      "lon": 14.348,
+      "why": "The library buried by Vesuvius.",
+      "sectionId": "survival",
+      "coordinates": "Wikipedia: Herculaneum",
+      "reviewFlags": []
+    }
+  ]
+}

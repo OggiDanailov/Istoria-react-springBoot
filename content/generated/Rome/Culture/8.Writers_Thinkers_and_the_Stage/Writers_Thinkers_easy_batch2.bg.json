@@ -1,0 +1,94 @@
+{
+  "batchName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.) - easy_batch2",
+  "chapterName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.)",
+  "difficulty": 1,
+  "batchOrder": 2,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "Какво съветвал Хораций с израза „carpe diem“?",
+      "options": [
+        "Улови деня",
+        "Познай себе си",
+        "Разделяй и владей",
+        "Дойдох, видях, победих"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#golden-age-poetry",
+      "explanation": "Идва от една негова ода.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Към коя философска школа принадлежал Сенека?",
+      "options": [
+        "Епикурейство",
+        "Стоицизъм",
+        "Кинизъм",
+        "Платонизъм"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#philosophy",
+      "explanation": "Стоиците поставяли добродетелта на първо място и приемали неизбежното.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кой превел Библията на латински?",
+      "options": [
+        "Августин",
+        "Амвросий",
+        "Йероним",
+        "Тертулиан"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 1,
+      "textReference": "#christian-writers",
+      "explanation": "Неговата Вулгата била използвана повече от хиляда години.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кой римски израз означава, че народът иска само храна и зрелища?",
+      "options": [
+        "Veni, vidi, vici",
+        "Panem et circenses",
+        "Carpe diem",
+        "Odi et amo"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#silver-age",
+      "explanation": "„Хляб и зрелища“, от Ювенал.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Чии книги били извор за римските пиеси на Шекспир?",
+      "options": [
+        "Плутарх",
+        "Ливий",
+        "Ювенал",
+        "Плиний"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#historians",
+      "explanation": "Неговите „Успоредни животописи“ в английски превод.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

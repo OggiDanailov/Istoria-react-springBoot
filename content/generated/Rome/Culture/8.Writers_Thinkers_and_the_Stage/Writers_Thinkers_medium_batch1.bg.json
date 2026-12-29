@@ -1,0 +1,77 @@
+{
+  "batchName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.) - medium_batch1",
+  "chapterName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.)",
+  "difficulty": 2,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "Защо векове наред Рим нямал постоянни театри?",
+      "options": [
+        "Нямало актьори",
+        "Сенаторите се страхували от безделие и безредици",
+        "Пиесите били забранени със закон",
+        "Камъкът бил твърде скъп"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#theatre",
+      "explanation": "Пиесите се играели на временни дървени сцени.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво била римската пантомима?",
+      "options": [
+        "Ням филм",
+        "Един танцьор с маска, разиграващ мит под музика",
+        "Надбягване с колесници",
+        "Комедия с много актьори"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#theatre",
+      "explanation": "Най-добрите танцьори ставали знаменитости.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Коя дума създал Цицерон за гръцко понятие?",
+      "options": [
+        "qualitas",
+        "imperium",
+        "res publica",
+        "virtus"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#cicero-and-prose",
+      "explanation": "От нея идва думата „качество“ (квалитет).",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво обяснил Лукреций в „За природата на нещата“?",
+      "options": [
+        "Историята на Рим",
+        "Учението на Епикур, че всичко е от атоми",
+        "Как се строят пътища",
+        "Живота на императорите"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#golden-age-poetry",
+      "explanation": "И че боговете не се намесват в човешкия живот.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

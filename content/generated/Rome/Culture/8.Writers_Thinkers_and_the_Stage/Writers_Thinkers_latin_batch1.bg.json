@@ -1,0 +1,94 @@
+{
+  "batchName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.) - latin_batch1",
+  "chapterName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.)",
+  "difficulty": 2,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "Какво означава „Graecia capta ferum victorem cepit“?",
+      "options": [
+        "Гърция завладяла Рим с оръжие",
+        "Пленената Гърция плени дивия си победител",
+        "Гърция и Рим винаги били приятели",
+        "Рим унищожил Гърция"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#beginnings",
+      "explanation": "Хораций имал предвид, че гръцката култура спечелила римляните.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво означава „quis custodiet ipsos custodes“?",
+      "options": [
+        "Кой ще пази самите пазачи?",
+        "Пазете добре града",
+        "Пазачите спят",
+        "Кой ще плати на войниците?"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#silver-age",
+      "explanation": "Израз от сатирите на Ювенал.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво е палимпсест?",
+      "options": [
+        "Вид стихотворение",
+        "Страница, изстъргана и изписана отново",
+        "Римски театър",
+        "Папирусен свитък"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#survival",
+      "explanation": "Изгубени творби понякога се крият под по-късни текстове.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво е кодекс?",
+      "options": [
+        "Закон",
+        "Книга със страници",
+        "Меч",
+        "Храм"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#survival",
+      "explanation": "От IV век пергаментовите кодекси заменили папирусните свитъци.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво означава „homo sum, humani nihil a me alienum puto“?",
+      "options": [
+        "Аз съм римски гражданин",
+        "Човек съм и нищо човешко не ми е чуждо",
+        "Човек за човека е вълк",
+        "Познай себе си"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#theatre",
+      "explanation": "Реплика от комедия на Теренций.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

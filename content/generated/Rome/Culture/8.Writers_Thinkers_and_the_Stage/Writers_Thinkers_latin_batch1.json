@@ -1,0 +1,94 @@
+{
+  "batchName": "Writers, Thinkers and the Stage (c. 240 BC-AD 430) - latin_batch1",
+  "chapterName": "Writers, Thinkers and the Stage (c. 240 BC-AD 430)",
+  "difficulty": 2,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "What does \"Graecia capta ferum victorem cepit\" mean?",
+      "options": [
+        "Greece conquered Rome by arms",
+        "Captive Greece took her savage conqueror captive",
+        "Greece and Rome were always friends",
+        "Rome destroyed Greece"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#beginnings",
+      "explanation": "Horace meant that Greek culture won over the Romans.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does \"quis custodiet ipsos custodes\" mean?",
+      "options": [
+        "Who will guard the guards themselves?",
+        "Guard the city well",
+        "The guards are asleep",
+        "Who will pay the soldiers?"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#silver-age",
+      "explanation": "A phrase from Juvenal's satires.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What is a palimpsest?",
+      "options": [
+        "A type of poem",
+        "A page scraped and written on again",
+        "A Roman theatre",
+        "A papyrus roll"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#survival",
+      "explanation": "Lost works sometimes hide beneath later texts.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What is a codex?",
+      "options": [
+        "A law",
+        "A book with pages",
+        "A sword",
+        "A temple"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#survival",
+      "explanation": "From the 4th century parchment codices replaced papyrus rolls.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "What does \"homo sum, humani nihil a me alienum puto\" mean?",
+      "options": [
+        "I am a Roman citizen",
+        "I am human, and nothing human is alien to me",
+        "Man is a wolf to man",
+        "Know yourself"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 2,
+      "textReference": "#theatre",
+      "explanation": "A line from a comedy by Terence.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

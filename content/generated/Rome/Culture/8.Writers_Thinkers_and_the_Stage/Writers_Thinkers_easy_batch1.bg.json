@@ -1,0 +1,94 @@
+{
+  "batchName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.) - easy_batch1",
+  "chapterName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.)",
+  "difficulty": 1,
+  "batchOrder": 1,
+  "description": "Written by hand from the chapter text",
+  "questions": [
+    {
+      "question": "Кой поставил първите латински пиеси през 240 г. пр.н.е.?",
+      "options": [
+        "Ливий Андроник",
+        "Цицерон",
+        "Вергилий",
+        "Сенека"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#beginnings",
+      "explanation": "Гръцки пленник от Тарент, той превел и „Одисея“.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кой епос разказва как Еней стигнал до Италия?",
+      "options": [
+        "„Одисея“",
+        "„Енеида“",
+        "„Анали“",
+        "„Метаморфози“"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#golden-age-poetry",
+      "explanation": "Вергилий я написал при Август.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Къде бил заточен Овидий?",
+      "options": [
+        "Британия",
+        "Томи, днешна Констанца",
+        "Египет",
+        "Атина"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#golden-age-poetry",
+      "explanation": "На черноморския бряг на днешна Румъния.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кой български град има великолепен римски театър?",
+      "options": [
+        "Варна",
+        "Пловдив",
+        "Русе",
+        "Бургас"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#theatre",
+      "explanation": "Римският Филипопол.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кой построил първия постоянен каменен театър в Рим?",
+      "options": [
+        "Август",
+        "Нерон",
+        "Помпей",
+        "Цезар"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "difficulty": 1,
+      "textReference": "#theatre",
+      "explanation": "През 55 г. пр.н.е., с храм на Венера отгоре.",
+      "sourceQuote": "",
+      "reviewFlags": []
+    }
+  ]
+}

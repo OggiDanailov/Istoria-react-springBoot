@@ -1,0 +1,639 @@
+{
+  "chapterName": "Писатели, мислители и сцена (ок. 240 г. пр.н.е. – 430 г. сл.н.е.)",
+  "model": "written by hand",
+  "briefing": {
+    "title": "Рим в думи",
+    "paragraphs": [
+      "Пауза в разказа: поетите, драматурзите, историците и философите на Рим и как оцелели техните книги.",
+      "Тук няма битка: издържете теста, за да завършите главата."
+    ]
+  },
+  "timelines": [
+    {
+      "name": "Шест века латинско слово",
+      "blurb": "Подредете писателите по ред.",
+      "events": [
+        {
+          "label": "Ливий Андроник поставя първите латински пиеси",
+          "when": "240 г. пр.н.е.",
+          "year": -240,
+          "fact": "Гръцки пленник от Тарент.",
+          "sectionId": "beginnings",
+          "reviewFlags": []
+        },
+        {
+          "label": "Плавт пише комедиите си",
+          "when": "ок. 200 г. пр.н.е.",
+          "year": -200,
+          "fact": "Оцелели са 21 от около 130.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "label": "Речите на Цицерон срещу Катилина",
+          "when": "63 г. пр.н.е.",
+          "year": -63,
+          "fact": "„О, времена! О, нрави!“",
+          "sectionId": "cicero-and-prose",
+          "reviewFlags": []
+        },
+        {
+          "label": "Вергилий умира, оставяйки „Енеида“ незавършена",
+          "when": "19 г. пр.н.е.",
+          "year": -19,
+          "fact": "Август отказал да я изгори.",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "label": "Овидий е заточен в Томи",
+          "when": "8 г. сл.н.е.",
+          "year": 8,
+          "fact": "Днес Констанца на Черно море.",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "label": "Сенека е принуден да се самоубие",
+          "when": "65 г. сл.н.е.",
+          "year": 65,
+          "fact": "По заповед на Нерон.",
+          "sectionId": "philosophy",
+          "reviewFlags": []
+        },
+        {
+          "label": "Августин пише „За Божия град“",
+          "when": "след 410 г.",
+          "year": 413,
+          "fact": "След като готите разграбили Рим.",
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Изгубено и намерено",
+      "blurb": "Как латинските книги стигнали до нас.",
+      "events": [
+        {
+          "label": "Везувий погребва библиотеката в Херкулан",
+          "when": "79 г.",
+          "year": 79,
+          "fact": "Около 1800 папирусни свитъка.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "label": "Книгите се преписват в пергаментови кодекси",
+          "when": "IV век",
+          "year": 350,
+          "fact": "Траели много по-дълго от папируса.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "label": "Писари преписват класиците в епохата на Карл Велики",
+          "when": "ок. 800 г.",
+          "year": 800,
+          "fact": "Повечето класически латински текстове са оцелели благодарение на тях.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "label": "Петрарка открива писмата на Цицерон до Атик",
+          "when": "1345 г.",
+          "year": 1345,
+          "fact": "В библиотека във Верона.",
+          "sectionId": "cicero-and-prose",
+          "reviewFlags": []
+        },
+        {
+          "label": "Поджо Брачолини открива Лукреций",
+          "when": "1417 г.",
+          "year": 1417,
+          "fact": "В германски манастир.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "label": "Анджело Май открива „За държавата“ на Цицерон",
+          "when": "1819 г.",
+          "year": 1819,
+          "fact": "Скрито под текст на Августин.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "label": "Изкуствен интелект разчита дума в неразгънат свитък от Херкулан",
+          "when": "2023 г.",
+          "year": 2023,
+          "fact": "Думата била „пурпурен“.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "name": "Писатели и творби",
+      "blurb": "Свържете всеки писател с прочута творба.",
+      "pairs": [
+        {
+          "name": "Вергилий",
+          "match": "„Енеида“",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "name": "Овидий",
+          "match": "„Метаморфози“",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "name": "Апулей",
+          "match": "„Златното магаре“",
+          "sectionId": "silver-age",
+          "reviewFlags": []
+        },
+        {
+          "name": "Августин",
+          "match": "„Изповед“",
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        },
+        {
+          "name": "Светоний",
+          "match": "„Животът на дванадесетте цезари“",
+          "sectionId": "historians",
+          "reviewFlags": []
+        },
+        {
+          "name": "Лукреций",
+          "match": "„За природата на нещата“",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Прочути латински изрази",
+      "blurb": "Кой го е казал?",
+      "pairs": [
+        {
+          "name": "Carpe diem",
+          "match": "Хораций",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "name": "O tempora, o mores!",
+          "match": "Цицерон",
+          "sectionId": "cicero-and-prose",
+          "reviewFlags": []
+        },
+        {
+          "name": "Panem et circenses",
+          "match": "Ювенал",
+          "sectionId": "silver-age",
+          "reviewFlags": []
+        },
+        {
+          "name": "Homo sum, humani nihil a me alienum puto",
+          "match": "Теренций",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "name": "Graecia capta ferum victorem cepit",
+          "match": "Хораций",
+          "sectionId": "beginnings",
+          "reviewFlags": []
+        },
+        {
+          "name": "Odi et amo",
+          "match": "Катул",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Римски писатели и по-късни творби",
+      "blurb": "Кой какво вдъхновил?",
+      "pairs": [
+        {
+          "name": "Плавт",
+          "match": "„Комедия от грешки“ на Шекспир",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "name": "Плутарх",
+          "match": "„Юлий Цезар“ на Шекспир",
+          "sectionId": "historians",
+          "reviewFlags": []
+        },
+        {
+          "name": "Вергилий",
+          "match": "„Божествена комедия“ на Данте",
+          "sectionId": "what-changed",
+          "reviewFlags": []
+        },
+        {
+          "name": "Епиктет",
+          "match": "Съвременната когнитивна терапия",
+          "sectionId": "philosophy",
+          "reviewFlags": []
+        },
+        {
+          "name": "Йероним",
+          "match": "Латинската Библия (Вулгата)",
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        },
+        {
+          "name": "Плавт",
+          "match": "„Скъперникът“ на Молиер",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "trueFalseDecks": [
+    {
+      "name": "Писатели и сцена",
+      "blurb": "Вярно или не?",
+      "cards": [
+        {
+          "claim": "Латинската литература започнала с превод на гръцки епос.",
+          "answer": true,
+          "why": "Ливий Андроник превел „Одисея“ на Омир.",
+          "sectionId": "beginnings",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Рим имал постоянни каменни театри от най-ранните си дни.",
+          "answer": false,
+          "why": "Първият бил построен от Помпей през 55 г. пр.н.е.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "claim": "В Пловдив има римски театър.",
+          "answer": true,
+          "why": "Римският Филипопол имал великолепен театър.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Вергилий поискал „Енеида“ да бъде изгорена.",
+          "answer": true,
+          "why": "Август отказал.",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Овидий умрял в Рим, заобиколен от почитатели.",
+          "answer": false,
+          "why": "Умрял в изгнание в Томи на Черно море.",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Теренций бил роб.",
+          "answer": true,
+          "why": "Произхождал от Северна Африка.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Пантомимата се изпълнявала от един танцьор с маска.",
+          "answer": true,
+          "why": "Той разигравал митове под музика.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Трагедиите на Сенека били открити едва през XX век.",
+          "answer": false,
+          "why": "Вдъхновили английските пиеси за отмъщение по времето на Шекспир.",
+          "sectionId": "theatre",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Мислители и книги",
+      "blurb": "Вярно или не?",
+      "cards": [
+        {
+          "claim": "Епиктет се родил роб.",
+          "answer": true,
+          "why": "Извоювал свободата си и станал учител.",
+          "sectionId": "philosophy",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Стоиците учели, че удоволствието е целта на живота.",
+          "answer": false,
+          "why": "Това били епикурейците; стоиците поставяли добродетелта на първо място.",
+          "sectionId": "philosophy",
+          "reviewFlags": []
+        },
+        {
+          "claim": "„Златното магаре“ е единственият латински роман, оцелял изцяло.",
+          "answer": true,
+          "why": "Апулей го написал през II век.",
+          "sectionId": "silver-age",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Йероним превел Библията на латински в Рим.",
+          "answer": false,
+          "why": "Работил десетилетия във Витлеем.",
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Августин се родил в Северна Африка.",
+          "answer": true,
+          "why": "В Тагаста, в днешен Алжир.",
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        },
+        {
+          "claim": "По-голямата част от историята на Ливий е оцеляла.",
+          "answer": false,
+          "why": "Оцелели са само 35 от 142-те му книги.",
+          "sectionId": "historians",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Палимпсест е страница, използвана отново след изстъргване на стария текст.",
+          "answer": true,
+          "why": "„За държавата“ на Цицерон била открита под Августин.",
+          "sectionId": "survival",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Думата „меценат“ идва от приятел на Август.",
+          "answer": true,
+          "why": "Меценат подкрепял Вергилий и Хораций.",
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "oddOneOut": [
+    {
+      "items": [
+        "Сенека",
+        "Епиктет",
+        "Марк Аврелий",
+        "Лукреций"
+      ],
+      "oddIndex": 3,
+      "why": "Трима били стоици; Лукреций бил епикуреец.",
+      "sectionId": "philosophy",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Плавт",
+        "Теренций",
+        "Тацит",
+        "Ливий Андроник"
+      ],
+      "oddIndex": 2,
+      "why": "Трима писали пиеси; Тацит писал история.",
+      "sectionId": "theatre",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Августин",
+        "Йероним",
+        "Тертулиан",
+        "Ювенал"
+      ],
+      "oddIndex": 3,
+      "why": "Трима били християнски писатели; Ювенал писал сатири.",
+      "sectionId": "christian-writers",
+      "reviewFlags": []
+    },
+    {
+      "items": [
+        "Плутарх",
+        "Полибий",
+        "Касий Дион",
+        "Светоний"
+      ],
+      "oddIndex": 3,
+      "why": "Трима писали на гръцки; Светоний писал на латински.",
+      "sectionId": "historians",
+      "reviewFlags": []
+    }
+  ],
+  "whoAmI": [
+    {
+      "name": "Поети и драматурзи",
+      "blurb": "Кой говори?",
+      "people": [
+        {
+          "name": "Вергилий",
+          "options": [
+            "Вергилий",
+            "Овидий",
+            "Хораций",
+            "Катул"
+          ],
+          "clues": [
+            "Бях поет от епохата на Август.",
+            "Писах за овчари и земеделие.",
+            "Умрях, преди да завърша най-великата си поема.",
+            "Моят епос разказва как Еней стигнал до Италия."
+          ],
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "name": "Овидий",
+          "options": [
+            "Овидий",
+            "Вергилий",
+            "Ювенал",
+            "Лукан"
+          ],
+          "clues": [
+            "Обичах митовете и игривия стих.",
+            "Написах поема, наречена „Изкуство на любовта“.",
+            "Август ме изпрати далеч.",
+            "Умрях в изгнание в Томи на Черно море."
+          ],
+          "sectionId": "golden-age-poetry",
+          "reviewFlags": []
+        },
+        {
+          "name": "Плавт",
+          "options": [
+            "Плавт",
+            "Теренций",
+            "Сенека",
+            "Ений"
+          ],
+          "clues": [
+            "Бях от Умбрия.",
+            "Написах около 130 комедии.",
+            "Пиесите ми са пълни с хитри роби.",
+            "Шекспир превърна моите изгубени близнаци в „Комедия от грешки“."
+          ],
+          "sectionId": "theatre",
+          "reviewFlags": []
+        }
+      ]
+    },
+    {
+      "name": "Мислители и вярващи",
+      "blurb": "Кой говори?",
+      "people": [
+        {
+          "name": "Сенека",
+          "options": [
+            "Сенека",
+            "Цицерон",
+            "Епиктет",
+            "Лукан"
+          ],
+          "clues": [
+            "Роден съм в Испания.",
+            "Писах писма с нравствени съвети.",
+            "Бях учител на император.",
+            "Нерон ми заповяда да се самоубия."
+          ],
+          "sectionId": "philosophy",
+          "reviewFlags": []
+        },
+        {
+          "name": "Августин",
+          "options": [
+            "Августин",
+            "Йероним",
+            "Амвросий",
+            "Тертулиан"
+          ],
+          "clues": [
+            "Роден съм в Северна Африка.",
+            "Майка ми беше християнка.",
+            "Написах историята на собствената си душа.",
+            "След разграбването на Рим написах „За Божия град“."
+          ],
+          "sectionId": "christian-writers",
+          "reviewFlags": []
+        },
+        {
+          "name": "Цицерон",
+          "options": [
+            "Цицерон",
+            "Цезар",
+            "Салустий",
+            "Квинтилиан"
+          ],
+          "clues": [
+            "Бях най-великият оратор в Рим.",
+            "Оцелели са повече от 900 мои писма.",
+            "Измислих думата qualitas.",
+            "Извиках „О, времена! О, нрави!“ срещу Катилина."
+          ],
+          "sectionId": "cicero-and-prose",
+          "reviewFlags": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Пловдив",
+      "wikipediaTitle": "Plovdiv",
+      "lat": 42.147,
+      "lon": 24.751,
+      "why": "Римският Филипопол с театъра му.",
+      "sectionId": "theatre",
+      "coordinates": "Wikipedia: Plovdiv",
+      "reviewFlags": []
+    },
+    {
+      "name": "Констанца",
+      "wikipediaTitle": "Constanța",
+      "lat": 44.173,
+      "lon": 28.638,
+      "why": "Древният Томи, където Овидий умрял в изгнание.",
+      "sectionId": "golden-age-poetry",
+      "coordinates": "Wikipedia: Constanța",
+      "reviewFlags": []
+    },
+    {
+      "name": "Кордоба",
+      "wikipediaTitle": "Córdoba",
+      "lat": 37.888,
+      "lon": -4.779,
+      "why": "Кордуба, родното място на Сенека и Лукан.",
+      "sectionId": "philosophy",
+      "coordinates": "Wikipedia: Córdoba",
+      "reviewFlags": []
+    },
+    {
+      "name": "Падуа",
+      "wikipediaTitle": "Padua",
+      "lat": 45.406,
+      "lon": 11.877,
+      "why": "Патавиум, родното място на Ливий.",
+      "sectionId": "historians",
+      "coordinates": "Wikipedia: Padua",
+      "reviewFlags": []
+    },
+    {
+      "name": "Мантуа",
+      "wikipediaTitle": "Mantua",
+      "lat": 45.156,
+      "lon": 10.791,
+      "why": "Вергилий се родил наблизо.",
+      "sectionId": "golden-age-poetry",
+      "coordinates": "Wikipedia: Mantua",
+      "reviewFlags": []
+    },
+    {
+      "name": "Картаген",
+      "wikipediaTitle": "Carthage",
+      "lat": 36.853,
+      "lon": 10.323,
+      "why": "Домът на Тертулиан.",
+      "sectionId": "christian-writers",
+      "coordinates": "Wikipedia: Carthage",
+      "reviewFlags": []
+    },
+    {
+      "name": "Витлеем",
+      "wikipediaTitle": "Bethlehem",
+      "lat": 31.705,
+      "lon": 35.2,
+      "why": "Където Йероним превел Библията.",
+      "sectionId": "christian-writers",
+      "coordinates": "Wikipedia: Bethlehem",
+      "reviewFlags": []
+    },
+    {
+      "name": "Херкулан",
+      "wikipediaTitle": "Herculaneum",
+      "lat": 40.806,
+      "lon": 14.348,
+      "why": "Библиотеката, погребана от Везувий.",
+      "sectionId": "survival",
+      "coordinates": "Wikipedia: Herculaneum",
+      "reviewFlags": []
+    }
+  ]
+}
