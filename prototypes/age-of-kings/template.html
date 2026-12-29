@@ -961,6 +961,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-romecity]').forEach(mountRomeCard)
   body.querySelectorAll('[data-tree]').forEach(mountTreeCard)
   body.querySelectorAll('[data-colosseum]').forEach(mountColosseumCard)
+  body.querySelectorAll('[data-provinces]').forEach(mountProvincesCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -1025,6 +1026,7 @@ const CHRONICLE_EXTRAS = {
   'end-of-the-republic:after-caesars-murder': '<div class="pantheon ship" data-who="late40s"></div>',
   'caesars-civil-war:road-to-war': '<div class="pantheon ship" data-who="road49"></div>',
   'cicero-and-the-triumvirate:alliance-formed': '<div class="pantheon ship" data-who="late60s"></div>',
+  'five-good-emperors:parthian-war': '<div class="pantheon ship" data-provinces></div>',
   'four-emperors-and-flavians:titus': '<div class="pantheon ship" data-colosseum></div>',
   'claudius-and-nero:claudius-early-life': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
   'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
@@ -2676,6 +2678,91 @@ function mountColosseumCard(el) {
     const step = cur < 0 ? 3 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW)
     if (steps[step][1] === 'plan') plan(c, step, f); else wall(c, step, f)
     stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur][0]}` : t('The Colosseum, opened by Titus in AD 80. Press play to watch it being built.', 'Колизеумът, открит от Тит през 80 г. Натиснете „Пусни“, за да видите как е построен.')
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+
+// Rome's provinces, one by one: the territory map played era by era, each new land flashing in gold with its name and year
+function mountProvincesCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const ERAS = [
+    [-510, -264, t('Rome conquers Italy, town by town, from the founding of the Republic to the eve of the wars with Carthage.', 'Рим завладява Италия град след град – от основаването на Републиката до навечерието на войните с Картаген.')],
+    [-264, -146, t('The wars with Carthage and the Greek kingdoms bring the first provinces overseas: Sicily, Sardinia, Spain, Africa, Macedonia.', 'Войните с Картаген и гръцките царства донасят първите провинции отвъд морето: Сицилия, Сардиния, Испания, Африка, Македония.')],
+    [-146, -27, t('The Late Republic: generals such as Pompey and Caesar win the East and Gaul, and the empire doubles.', 'Късната република: пълководци като Помпей и Цезар завладяват Изтока и Галия и империята се удвоява.')],
+    [-27, 14, t('Augustus adds northern Spain, Galatia, the Alps, the lands up to the Danube and Judea.', 'Август добавя Северна Испания, Галатия, Алпите, земите до Дунав и Юдея.')],
+    [14, 96, t('From Tiberius to Domitian: Cappadocia, Mauretania, Britain, Thrace and more.', 'От Тиберий до Домициан: Кападокия, Мавретания, Британия, Тракия и други.')],
+    [96, 117, t('Trajan takes Dacia and Arabia, then Armenia and Mesopotamia. In AD 117 the empire is at its greatest: about 5 million km², by the estimate of the Estonian-American scholar Rein Taagepera.', 'Траян завладява Дакия и Арабия, после Армения и Месопотамия. През 117 г. империята е най-голяма: около 5 милиона км² по оценката на естонско-американския учен Рейн Таагепера.')],
+    [117, 118, t('Hadrian gives up Armenia and Mesopotamia as too costly to hold. The empire settles behind fixed frontiers.', 'Адриан се отказва от Армения и Месопотамия като твърде скъпи за удържане. Империята се установява зад неподвижни граници.')],
+  ]
+  const N = ERAS.length
+  el.innerHTML = `<div class="pn-head"><b>${t('Rome\'s provinces, one by one', 'Римските провинции една по една')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A map of Rome\'s growth', 'Карта на разрастването на Рим')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 10, GROW = 6
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Watch Rome grow', 'Вижте как расте Рим') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const b = EMPIRE.bounds, kx = Math.cos((b.latMin + b.latMax) / 2 * Math.PI / 180)
+  const VW = 640, VH = Math.round(VW * (b.latMax - b.latMin) / ((b.lonMax - b.lonMin) * kx))
+  const P = (la, lo) => [(lo - b.lonMin) / (b.lonMax - b.lonMin) * VW, (b.latMax - la) / (b.latMax - b.latMin) * VH]
+  const poly = (c, pts) => { pts.forEach(([la, lo], i) => { const [x, y] = P(la, lo); i ? c.lineTo(x, y) : c.moveTo(x, y) }); c.closePath() }
+  const land = LAND.filter(l => l.pts.length > 6).map(l => l.pts.map(([lo, la]) => [la, lo]))
+  const regs = EMPIRE.regions.filter(r => r.from <= 118)
+  const held = (r, y) => r.from <= y && !(r.to != null && r.to <= y)
+  const name = r => LANG === 'bg' ? (r.shortBg || r.bg) : (r.short || r.name)
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? N - 2 : cur, [y0, y1] = ERAS[step], f = cur < 0 ? 1 : Math.min(1, e / GROW)
+    const year = Math.round(y0 + (y1 - y0) * f), yr = year === 0 ? 1 : year
+    // sea, land, then the Roman lands cut to the coast
+    c.fillStyle = '#a9c6de'; c.fillRect(0, 0, VW, VH)
+    c.fillStyle = '#efe3c8'; c.beginPath(); for (const p of land) poly(c, p); c.fill()
+    c.save(); c.beginPath(); for (const p of land) poly(c, p); c.clip()
+    for (const r of regs) {
+      if (!held(r, yr)) continue
+      const age = (yr - r.from) / Math.max(1, (y1 - y0) * 0.25)   // how long ago in this era it was won: fresh land flashes gold
+      const fresh = r.from > y0 && age < 1
+      c.fillStyle = fresh ? '#e0a63a' : r.from > y0 ? '#d9846e' : '#d58c84'
+      c.beginPath(); poly(c, r.pts); c.fill()
+      c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 1; c.stroke()
+    }
+    c.restore()
+    // Rome
+    const [rx, ry] = P(41.9, 12.5); c.fillStyle = '#8e2b22'; c.beginPath(); c.arc(rx, ry, 4, 0, Math.PI * 2); c.fill()
+    // names: what was won in this era, with its year; the newest ones in bold
+    c.textAlign = 'center'
+    for (const r of regs) {
+      if (!held(r, yr) || !(r.from > y0) || r.id === 'rome') continue
+      const [x, yy] = P(...r.at), fresh = (yr - r.from) / Math.max(1, (y1 - y0) * 0.25) < 1
+      const txt = `${name(r)} ${r.from < 0 ? -r.from + (LANG === 'bg' ? ' пр.н.е.' : ' BC') : (LANG === 'bg' ? r.from + ' г.' : 'AD ' + r.from)}`
+      c.font = `${fresh ? 900 : 700} ${fresh ? 13 : 11}px system-ui, sans-serif`
+      const tw = c.measureText(txt).width, lx = Math.max(tw / 2 + 5, Math.min(VW - tw / 2 - 5, x))   // keep names inside the map
+      c.fillStyle = fresh ? 'rgba(255,248,230,.95)' : 'rgba(251,243,228,.8)'; c.fillRect(lx - tw / 2 - 3, yy - 11, tw + 6, 15)
+      c.fillStyle = '#2a211c'; c.fillText(txt, lx, yy)
+    }
+    // Hadrian's retreat: the lost eastern lands shown as dashed outlines
+    if (step === N - 1) {
+      for (const r of regs) if (r.to === 118) { c.save(); c.setLineDash([5, 4]); c.strokeStyle = '#8e2b22'; c.lineWidth = 2; c.beginPath(); poly(c, r.pts); c.stroke(); c.restore() }
+      const gs = t('given up by Hadrian', 'изоставени от Адриан'), [gx, gy] = P(36.6, 43.5); c.font = '800 12px system-ui, sans-serif'; c.textAlign = 'center'; const gw = c.measureText(gs).width, gl = Math.min(VW - gw / 2 - 5, gx)
+      c.fillStyle = 'rgba(251,243,228,.92)'; c.fillRect(gl - gw / 2 - 3, gy - 11, gw + 6, 15); c.fillStyle = '#8e2b22'; c.fillText(gs, gl, gy)
+    }
+    // the year
+    const ys = LANG === 'bg' ? (yr < 0 ? `${-yr} г. пр.н.е.` : `${yr} г. сл.н.е.`) : (yr < 0 ? `${-yr} BC` : `AD ${yr}`)
+    c.font = '900 26px system-ui, sans-serif'; c.textAlign = 'left'; const yw = c.measureText(ys).width
+    c.fillStyle = 'rgba(251,243,228,.92)'; c.fillRect(10, VH - 44, yw + 20, 36); c.fillStyle = '#8e2b22'; c.fillText(ys, 20, VH - 17)
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${ERAS[cur][2]}` : t('Rome\'s lands from the Republic to Trajan. Press play to watch them added, with the year each was won.', 'Земите на Рим от Републиката до Траян. Натиснете „Пусни“, за да видите как се добавят, с годината на завладяването им.')
     requestAnimationFrame(draw)
   }
   requestAnimationFrame(draw)

@@ -1,8 +1,8 @@
 {
   "description": "Rome's territory over time, for the Roman World map. Drawn by hand from Wikipedia's maps: each outline is rough inland and is clipped to the real coastline when drawn, so only land borders matter. 'from' is the year it became Roman (negative = BC); 'to' (optional) the year it was lost. Points are [lat, lon]. 'at' is where the name goes.",
-  "until": 96,
+  "until": 192,
   "skip": ["roman-religion", "society-and-daily-life", "neighbours-republic", "law-and-government", "neighbours-empire", "roman-art", "rome-legacy"],
-  "bounds": { "latMin": 27.5, "latMax": 57.5, "lonMin": -10.5, "lonMax": 41.5 },
+  "bounds": { "latMin": 27.5, "latMax": 57.5, "lonMin": -10.5, "lonMax": 47.0 },
   "regions": [
     { "id": "rome", "small": true, "name": "Rome", "bg": "Рим", "from": -509, "at": [41.9, 12.5], "pts": [[42.15, 12.25], [42.15, 12.85], [41.75, 12.95], [41.6, 12.5], [41.75, 12.2]] },
     { "id": "veii", "small": true, "name": "Veii", "bg": "Вейи", "from": -396, "at": [42.1, 12.1], "pts": [[42.45, 11.85], [42.35, 12.55], [42.12, 12.5], [42.05, 11.9]] },
@@ -45,6 +45,10 @@
     { "id": "commagene", "name": "Commagene", "bg": "Комагена", "small": true, "from": 72, "at": [37.15, 37.0], "pts": [[38.2, 37.4], [38.0, 39.0], [37.0, 38.7], [37.1, 37.3]] },
     { "id": "armenia-minor", "name": "Lesser Armenia", "bg": "Малка Армения", "short": "L. Armenia", "shortBg": "М. Армения", "small": true, "from": 72, "at": [40.85, 36.5], "pts": [[40.3, 39.8], [40.7, 41.4], [39.6, 41.0], [38.9, 39.0]] },
     { "id": "britain-north", "name": "Wales and northern Britain", "bg": "Уелс и Северна Британия", "short": "N. Britain", "shortBg": "С. Британия", "from": 84, "at": [54.4, -2.6], "pts": [[55.0, -5.0], [55.1, -1.5], [54.0, 0.0], [53.9, -3.1], [53.4, -3.0], [52.4, -3.0], [51.5, -3.1], [51.4, -5.4], [52.5, -4.8], [53.4, -4.8], [54.2, -3.6], [54.8, -5.2]] },
-    { "id": "agri-decumates", "name": "Agri Decumates", "bg": "Декуматски полета", "small": true, "from": 83, "at": [48.9, 9.5], "pts": [[49.0, 8.2], [50.0, 8.35], [50.4, 8.8], [49.9, 10.5], [48.9, 11.6], [48.4, 10.5], [47.7, 9.6], [47.6, 7.6]] }
+    { "id": "agri-decumates", "name": "Agri Decumates", "bg": "Декуматски полета", "small": true, "from": 83, "at": [48.9, 9.5], "pts": [[49.0, 8.2], [50.0, 8.35], [50.4, 8.8], [49.9, 10.5], [48.9, 11.6], [48.4, 10.5], [47.7, 9.6], [47.6, 7.6]] },
+    { "id": "dacia", "name": "Dacia", "bg": "Дакия", "from": 106, "to": 271, "at": [46.2, 24.0], "pts": [[48.0, 22.5], [48.2, 25.0], [47.0, 26.5], [45.6, 26.0], [44.6, 25.5], [44.3, 23.0], [44.7, 21.5], [45.8, 20.9], [47.0, 21.5]] },
+    { "id": "arabia", "name": "Arabia", "bg": "Арабия", "from": 106, "at": [30.6, 36.6], "pts": [[33.0, 36.5], [32.8, 38.0], [31.0, 37.8], [29.5, 36.0], [28.0, 35.5], [29.5, 34.9], [30.5, 35.2], [31.5, 35.55], [32.6, 35.9]] },
+    { "id": "armenia-trajan", "name": "Armenia", "bg": "Армения", "from": 114, "to": 118, "at": [39.9, 43.6], "pts": [[41.2, 41.6], [41.3, 44.5], [40.6, 46.5], [39.0, 46.5], [38.4, 44.0], [38.9, 41.0], [40.3, 39.8], [40.7, 41.4]] },
+    { "id": "mesopotamia-trajan", "name": "Mesopotamia and Assyria", "bg": "Месопотамия и Асирия", "short": "Mesopotamia", "shortBg": "Месопотамия", "from": 116, "to": 118, "at": [35.0, 43.2], "pts": [[37.5, 38.8], [38.0, 40.5], [38.4, 44.0], [36.5, 45.0], [34.0, 46.9], [31.5, 46.9], [32.5, 44.5], [34.0, 42.0], [35.0, 40.0], [36.3, 38.4]] }
   ]
 }
