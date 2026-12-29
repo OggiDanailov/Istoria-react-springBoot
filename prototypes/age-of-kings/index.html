@@ -5169,7 +5169,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 28 Dec, 20:26</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 28 Dec, 21:18</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5793,6 +5793,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-legion]').forEach(mountLegionCard)
   body.querySelectorAll('[data-romecity]').forEach(mountRomeCard)
   body.querySelectorAll('[data-tree]').forEach(mountTreeCard)
+  body.querySelectorAll('[data-colosseum]').forEach(mountColosseumCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -5857,6 +5858,7 @@ const CHRONICLE_EXTRAS = {
   'end-of-the-republic:after-caesars-murder': '<div class="pantheon ship" data-who="late40s"></div>',
   'caesars-civil-war:road-to-war': '<div class="pantheon ship" data-who="road49"></div>',
   'cicero-and-the-triumvirate:alliance-formed': '<div class="pantheon ship" data-who="late60s"></div>',
+  'four-emperors-and-flavians:titus': '<div class="pantheon ship" data-colosseum></div>',
   'claudius-and-nero:claudius-early-life': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
   'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
   'augustus:city-of-a-million': '<div class="pantheon ship" data-romecity></div>',
@@ -7351,6 +7353,162 @@ function mountTreeCard(el) {
     }
     c.globalAlpha = 1; delete c.fillText
     stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur]}` : t('Gold: emperors. Double line: marriage. Dashed: adoption. Press play to follow the family generation by generation.', 'Злато: императори. Двойна линия: брак. Пунктир: осиновяване. Натиснете „Пусни“, за да проследите семейството поколение по поколение.')
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+
+// the Colosseum, from Nero's lake to Domitian's top storey: a plan view (from above) and a view of the outer wall
+function mountColosseumCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const steps = [
+    [t('The site: an artificial lake in the gardens of Nero\'s Golden House, beside a giant bronze statue of Nero, the Colossus. Vespasian drained the lake and gave the land back to the people of Rome.', 'Мястото: изкуствено езеро в градините на Златния дом на Нерон, до гигантска бронзова статуя на Нерон – Колоса. Веспасиан пресушил езерото и върнал земята на римския народ.'), 'plan'],
+    [t('Around AD 72 building began on an oval 189 metres long and 156 wide. An inscription, reconstructed by the Hungarian-born German epigraphist Géza Alföldy, says it was paid for with the spoils of war, probably the treasure of Jerusalem.', 'Около 72 г. започнал строежът на овал, дълъг 189 и широк 156 метра. Надпис, възстановен от родения в Унгария германски епиграф Геза Алфьолди, казва, че е платен с военна плячка – вероятно съкровищата на Йерусалим.'), 'plan'],
+    [t('The outer wall rose in three storeys of 80 arches each, faced with travertine stone and framed by three styles of column: plain Tuscan, scrolled Ionic, leafy Corinthian. Vespasian died in 79 before it was finished.', 'Външната стена се издигнала на три етажа с по 80 арки, облицовани с травертин и обрамчени с три вида колони: обикновени тоскански, с волути йонийски и с листа коринтски. Веспасиан умрял през 79 г., преди строежът да завърши.'), 'wall'],
+    [t('In AD 80 Titus opened it with 100 days of games. Some 50,000 spectators sat by rank: senators at the front, then knights, citizens, and women and the poor at the very top. Eighty numbered entrances let the crowd in and out quickly.', 'През 80 г. Тит го открил със сто дни игри. Около 50 000 зрители седели според положението си: сенаторите най-отпред, после конниците, гражданите, а жените и бедните – най-горе. Осемдесет номерирани входа позволявали на тълпата бързо да влиза и излиза.'), 'plan'],
+    [t('To shade the crowd, sailors from the fleet worked a huge awning, the velarium, hung from masts around the top.', 'За да пазят тълпата от слънцето, моряци от флота управлявали огромен навес – веларий, окачен на мачти около горния край.'), 'plan'],
+    [t('Domitian added a fourth storey, and beneath the arena a maze of tunnels and cages, the hypogeum, with lifts that raised animals and scenery through trapdoors.', 'Домициан добавил четвърти етаж, а под арената – лабиринт от тунели и клетки, хипогея, с подемници, които изкарвали животни и декори през капаци в пода.'), 'wall'],
+    [t('Games went on for four centuries. Later, earthquakes brought down part of the outer wall and its stone was reused across Rome. Its name comes from Nero\'s Colossus next door; the Romans called it the Flavian Amphitheatre.', 'Игрите продължили четири века. По-късно земетресения срутили част от външната стена, а камъкът ѝ бил използван из цял Рим. Името му идва от съседния Колос на Нерон; римляните го наричали Флавиев амфитеатър.'), 'wall'],
+  ]
+  const N = steps.length
+  el.innerHTML = `<div class="pn-head"><b>${t('Building the Colosseum', 'Как бил построен Колизеумът')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('How the Colosseum was built', 'Как бил построен Колизеумът')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 8, GROW = 2.2
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Build it', 'Построй го') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const VW = 600, VH = 440, STONE = '#e6d6b4', STONE2 = '#cdb98f', INK = '#2a211c', SHADE = '#a8916a'
+  const txt = (c, s, x, y, size = 15, col = INK, align = 'center', w = 800) => { c.font = `${w} ${size}px system-ui, sans-serif`; c.textAlign = align; c.fillStyle = col; c.fillText(s, x, y) }
+  const tag = (c, s, x, y, size = 13) => { c.font = `800 ${size}px system-ui, sans-serif`; const w = c.measureText(s).width; c.fillStyle = 'rgba(251,243,228,.9)'; c.fillRect(x - w / 2 - 5, y - size, w + 10, size + 6); txt(c, s, x, y, size) }
+  // the crowd: dots placed once, in the seating rings
+  const crowd = []; { let k = 7; const r = () => (k = (k * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 1400; i++) crowd.push([r() * Math.PI * 2, 0.47 + r() * 0.5, r()]) }
+  function plan(c, step, f) {
+    const cx = 300, cy = 225, RX = 230, RY = 190
+    c.fillStyle = '#d9e4c8'; c.fillRect(0, 0, VW, VH)   // grass and gardens
+    if (step === 0) {
+      c.fillStyle = '#a9c6de'; c.beginPath(); c.ellipse(cx, cy, RX * 0.8, RY * 0.7, 0, 0, Math.PI * 2); c.fill()
+      c.strokeStyle = '#7fa8c9'; c.lineWidth = 3; c.stroke()
+      txt(c, t('Nero\'s lake', 'Езерото на Нерон'), cx, cy + 6, 18, '#3f6a8a')
+      // the Colossus, a statue seen from above as a small square on a base
+      c.fillStyle = '#b08d57'; c.fillRect(518, 60, 26, 26); tag(c, t('Colossus of Nero', 'Колосът на Нерон'), 531, 112)
+      if (f > 0.4) { c.globalAlpha = Math.min(1, (f - 0.4) * 2); c.fillStyle = '#d9e4c8'; c.beginPath(); c.ellipse(cx, cy, RX * 0.8, RY * 0.7, 0, 0, Math.PI * 2); c.fill(); c.globalAlpha = 1; txt(c, t('drained, AD 70s', 'пресушено, 70-те години'), cx, cy + 6, 18, '#5a6a3a') }
+      return
+    }
+    // footprint: the outer oval drawn as it is laid out
+    const g = step === 1 ? f : 1
+    c.fillStyle = STONE; c.beginPath(); c.ellipse(cx, cy, RX, RY, 0, 0, Math.PI * 2 * g); if (g >= 1) c.fill()
+    c.strokeStyle = SHADE; c.lineWidth = 3; c.beginPath(); c.ellipse(cx, cy, RX, RY, 0, 0, Math.PI * 2 * g); c.stroke()
+    if (step === 1) {
+      c.setLineDash([6, 5]); c.strokeStyle = INK; c.lineWidth = 1.5
+      c.beginPath(); c.moveTo(cx - RX, cy); c.lineTo(cx + RX, cy); c.stroke(); c.beginPath(); c.moveTo(cx, cy - RY); c.lineTo(cx, cy + RY); c.stroke(); c.setLineDash([])
+      tag(c, '189 m', cx + RX / 2, cy - 8, 15); tag(c, '156 m', cx + 30, cy - RY / 2, 15)
+      c.fillStyle = '#b08d57'; c.fillRect(548, 30, 22, 22); return
+    }
+    // seating rings and the arena
+    const rings = [[1, STONE], [0.86, '#d8c59c'], [0.72, '#e2d2ae'], [0.6, '#d8c59c'], [0.47, '#efe3c8']]
+    for (const [k, col] of rings) { c.fillStyle = col; c.beginPath(); c.ellipse(cx, cy, RX * k, RY * k, 0, 0, Math.PI * 2); c.fill(); c.strokeStyle = SHADE; c.lineWidth = 1.2; c.stroke() }
+    c.fillStyle = '#e8cf95'; c.beginPath(); c.ellipse(cx, cy, RX * 0.36, RY * 0.3, 0, 0, Math.PI * 2); c.fill(); c.stroke()   // the sand (arena = 'sand' in Latin)
+    txt(c, t('arena', 'арена'), cx, cy + 5, 15, '#7a5a2a')
+    // 80 entrances, small gaps round the edge
+    c.fillStyle = INK; for (let i = 0; i < 80; i++) { const a = i / 80 * Math.PI * 2; c.fillRect(cx + Math.cos(a) * RX - 1.5, cy + Math.sin(a) * RY - 1.5, 3, 3) }
+    if (step >= 3) {   // the crowd fills the rings from the front
+      const n = Math.floor(crowd.length * (step === 3 ? Math.min(1, f * 1.2) : 1))
+      for (let i = 0; i < n; i++) { const [a, r, h] = crowd[i]; c.fillStyle = r < 0.6 ? '#f7f3ea' : r < 0.72 ? '#c9a46a' : r < 0.86 ? '#a07848' : '#7a5a3a'; c.fillRect(cx + Math.cos(a) * RX * r - 1.4, cy + Math.sin(a) * RY * r - 1.4, 2.8, 2.8) }
+      if (step === 3) {
+        const lab = [[0.53, t('senators', 'сенатори')], [0.66, t('knights', 'конници')], [0.79, t('citizens', 'граждани')], [0.93, t('women and the poor', 'жени и бедни')]]
+        lab.forEach(([r, s], i) => { if (f > 0.3 + i * 0.12) tag(c, s, cx, cy - RY * r + 5, 12) })
+        if (f > 0.85) tag(c, t('≈ 50,000 spectators', '≈ 50 000 зрители'), cx, cy + RY * 0.18, 14)
+      }
+    }
+    if (step === 4) {   // the awning: canvas strips from the top towards the arena, with masts on the rim
+      const k = Math.min(1, f * 1.3)
+      for (let i = 0; i < 40; i++) {
+        const a0 = i / 40 * Math.PI * 2, a1 = (i + 0.8) / 40 * Math.PI * 2, rin = 1 - 0.6 * k
+        c.fillStyle = i % 2 ? 'rgba(214,74,58,.55)' : 'rgba(245,236,214,.75)'
+        c.beginPath(); c.moveTo(cx + Math.cos(a0) * RX, cy + Math.sin(a0) * RY); c.lineTo(cx + Math.cos(a1) * RX, cy + Math.sin(a1) * RY)
+        c.lineTo(cx + Math.cos(a1) * RX * rin, cy + Math.sin(a1) * RY * rin); c.lineTo(cx + Math.cos(a0) * RX * rin, cy + Math.sin(a0) * RY * rin); c.fill()
+      }
+      c.fillStyle = INK; for (let i = 0; i < 40; i++) { const a = i / 40 * Math.PI * 2; c.beginPath(); c.arc(cx + Math.cos(a) * RX * 1.02, cy + Math.sin(a) * RY * 1.02, 2.4, 0, Math.PI * 2); c.fill() }
+      tag(c, t('velarium', 'веларий'), cx, cy + 5, 15)
+    }
+  }
+  function wall(c, step, f) {
+    c.fillStyle = '#cfe0ea'; c.fillRect(0, 0, VW, VH)   // sky
+    const g0 = 400, x0 = 40, W = 520, bays = 7, bw = W / bays, TH = [80, 74, 74], ATT = 62
+    c.fillStyle = '#bfae86'; c.fillRect(0, g0, VW, VH - g0)
+    // how much is built: step 2 grows the three storeys; 5 adds the attic; 6 is the ruin of today
+    const grow = step === 2 ? f * 3 : 3, attic = step >= 5 ? (step === 5 ? Math.min(1, f * 1.4) : 1) : 0
+    if (step === 6) {   // behind the fallen outer ring, the inner wall still stands, darker and set back
+      const ih = TH[0] + TH[1] + TH[2] - 20
+      c.fillStyle = '#c9b48a'; c.fillRect(x0 + 5 * bw, g0 - ih, 2 * bw - 10, ih)
+      c.fillStyle = '#6b5a42'; for (let s = 0; s < 3; s++) for (let b = 0; b < 3; b++) { const ax = x0 + 5 * bw + 14 + b * (2 * bw - 30) / 3, ay = g0 - (s + 1) * (ih / 3) + 14; c.beginPath(); c.moveTo(ax, ay + 40); c.lineTo(ax, ay + 12); c.arc(ax + 12, ay + 12, 12, Math.PI, 0); c.lineTo(ax + 24, ay + 40); c.fill() }
+    }
+    let y = g0
+    const orders = [t('Tuscan', 'тоскански'), t('Ionic', 'йонийски'), t('Corinthian', 'коринтски')]
+    for (let s = 0; s < 3; s++) {
+      const k = Math.max(0, Math.min(1, grow - s)); if (!k) break
+      const h = TH[s] * k, top = y - h
+      for (let b = 0; b < bays; b++) {
+        const bx = x0 + b * bw
+        if (step === 6 && b >= 5 && s >= 0 && !(s === 0 && b === 5)) continue   // the fallen part of the outer ring
+        c.fillStyle = STONE; c.fillRect(bx, top, bw, h)
+        // the arch
+        const aw = bw * 0.56, ah = TH[s] * 0.62, ax = bx + (bw - aw) / 2, ay = y - Math.min(h, ah)
+        if (h > TH[s] * 0.25) { c.fillStyle = '#5b4a36'; c.beginPath(); c.moveTo(ax, y); c.lineTo(ax, ay + aw / 2); c.arc(ax + aw / 2, ay + aw / 2, aw / 2, Math.PI, 0); c.lineTo(ax + aw, y); c.fill() }
+        // half-columns between the arches
+        c.fillStyle = STONE2; c.fillRect(bx - 4, top, 8, h)
+      }
+      const cw = step === 6 ? (s === 0 ? 6 : 5) * bw : W
+      if (step !== 6) { c.fillStyle = STONE2; c.fillRect(x0 + W - 4, top, 8, h) }
+      c.fillStyle = SHADE; c.fillRect(x0 - 6, top - 5, cw + (step === 6 ? 6 : 12), 6)   // the cornice
+      if (k >= 1 && step === 2) tag(c, orders[s], x0 + W + 0, top + TH[s] / 2, 12)
+      y = top - 5
+    }
+    if (attic) {
+      const h = ATT * attic, top = y - h
+      for (let b = 0; b < bays; b++) {
+        if (step === 6 && b >= 4) continue
+        const bx = x0 + b * bw
+        c.fillStyle = STONE; c.fillRect(bx, top, bw, h)
+        if (attic > 0.7) { c.fillStyle = '#5b4a36'; c.fillRect(bx + bw * 0.38, top + h * 0.35, bw * 0.24, h * 0.3) }   // small square windows
+        c.fillStyle = STONE2; c.fillRect(bx - 3, top, 6, h)
+        if (attic >= 1 && step === 5) { c.fillStyle = '#6a5a44'; c.fillRect(bx + bw / 2 - 1.5, top - 26, 3, 26) }   // masts for the awning
+      }
+      if (step === 6) { c.fillStyle = STONE2; c.fillRect(x0 + 4 * bw - 3, top, 6, h) }
+      c.fillStyle = SHADE; c.fillRect(x0 - 6, top - 5, (step === 6 ? 4 * bw : W) + 12, 6)
+      if (step === 5 && attic >= 1) { tag(c, t('4th storey (Domitian)', '4-ти етаж (Домициан)'), x0 + W / 2, top - 32, 13) }
+      y = top - 5
+    }
+    if (step === 6) {   // rubble where the wall fell, and the inner wall that still stands
+      c.fillStyle = '#c4ad84'; for (let i = 0; i < 26; i++) c.fillRect(x0 + 5 * bw + (i * 37) % (2 * bw), g0 - 6 - (i * 13) % 18, 14, 8)
+      tag(c, t('fallen in earthquakes', 'срутено от земетресения'), x0 + 6 * bw, g0 - 150, 12)
+    }
+    // the height, in metres
+    const H = g0 - y
+    if (H > 30) { c.strokeStyle = INK; c.lineWidth = 2; c.beginPath(); c.moveTo(22, g0); c.lineTo(22, y); c.stroke(); txt(c, `${Math.round(48 * H / (TH[0] + TH[1] + TH[2] + ATT + 20))} m`, 22, y - 8, 13) }
+    if (step === 5) {   // the hypogeum, drawn under the ground
+      c.fillStyle = '#8f7b58'; c.fillRect(x0 + 60, g0 + 8, W - 120, VH - g0 - 14)
+      c.fillStyle = '#5b4a36'; for (let i = 0; i < 9; i++) c.fillRect(x0 + 72 + i * ((W - 150) / 8), g0 + 14, 14, VH - g0 - 26)
+      tag(c, t('hypogeum: tunnels, cages and lifts', 'хипогей: тунели, клетки и подемници'), x0 + W / 2, g0 + 30, 12)
+    }
+  }
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? 3 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW)
+    if (steps[step][1] === 'plan') plan(c, step, f); else wall(c, step, f)
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur][0]}` : t('The Colosseum, opened by Titus in AD 80. Press play to watch it being built.', 'Колизеумът, открит от Тит през 80 г. Натиснете „Пусни“, за да видите как е построен.')
     requestAnimationFrame(draw)
   }
   requestAnimationFrame(draw)
