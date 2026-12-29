@@ -6,10 +6,10 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "През 193 г. легионите в коя гранична провинция провъзгласили Септимий Север за император?",
+      "question": "През 193 г. легионите на коя гранична провинция провъзгласили Септимий Север за император?",
       "options": [
         "Африка",
-        "Норик",
+        "Горна Панония",
         "Сирия",
         "Британия",
         "Испания"
@@ -18,9 +18,9 @@
         1
       ],
       "difficulty": 2,
-      "textReference": "#septimius-severus",
-      "explanation": "Легионите му в Норик, приблизително днешна Австрия, го провъзгласили за император през 193 г. – Годината на петимата императори. Последвали четири години гражданска война.",
-      "sourceQuote": "In 193 his legions in Noricum, a frontier province roughly in modern Austria, proclaimed him emperor.",
+      "textReference": "#year-of-five-emperors",
+      "explanation": "Като управител на Горна Панония по Дунав той бил провъзгласен в Карнунтум, край днешна Виена, през 193 г. Последвали четири години гражданска война.",
+      "sourceQuote": "Three frontier armies proclaimed their own generals: Septimius Severus, governor of Upper Pannonia on the Danube, hailed at Carnuntum near modern Vienna, Pescennius Niger in Syria and Clodius Albinus in Britain.",
       "reviewFlags": []
     },
     {
@@ -38,7 +38,7 @@
       "difficulty": 2,
       "textReference": "#septimius-severus",
       "explanation": "Семейството му било от конническото съсловие – заможната класа точно под сенаторите. Корените му били либийски, пунически и италийски.",
-      "sourceQuote": "His family belonged to the equestrian order, the propertied class just below senators, and had Libyan, Punic and Italian roots.",
+      "sourceQuote": "Septimius Severus (ruled 193–211) was born in 145 at Leptis Magna, a rich port on the coast of modern Libya, into a wealthy equestrian family, the class just below senators, with Libyan, Punic and Italian roots; the Historia Augusta claims that he spoke Latin with an African accent all his life.",
       "reviewFlags": []
     },
     {
@@ -92,7 +92,7 @@
       "difficulty": 2,
       "textReference": "#last-severans",
       "explanation": "Днешните историци смятат, че повечето скандални истории за него са измислени. Монетите и надписите потвърждават религиозната му промяна от 220 г. и брака му с весталка.",
-      "sourceQuote": "Ancient writers called him depraved and bloodthirsty, but modern historians think most such tales are invented.",
+      "sourceQuote": "The Dutch historian Martijn Icks has shown how many of these tales reflect Roman prejudice against a foreign priest-king, though even cautious historians agree that his reign shocked Romans deeply.",
       "reviewFlags": []
     },
     {
@@ -110,7 +110,7 @@
       "difficulty": 2,
       "textReference": "#caracalla",
       "explanation": "Каракала заповядал да убият брат му Гета в покоите на майка им и младежът умрял, вкопчен в Юлия Домна. След това Каракала купил благоволението на армията с увеличения на заплатите.",
-      "sourceQuote": "Soon after their father died in 211, Caracalla had his brother, Geta, killed in their mother's apartments; the young man died clinging to Julia Domna.",
+      "sourceQuote": "In December 211 Caracalla had Geta killed in their mother's apartments; according to Cassius Dio, the young man died clinging to Julia Domna.",
       "reviewFlags": []
     },
     {
@@ -127,8 +127,8 @@
       ],
       "difficulty": 2,
       "textReference": "#caracalla",
-      "explanation": "Каракала създал фаланга – строй от копиеносци в стария македонски стил. Той също екзекутирал хора, които му се подигравали.",
-      "sourceQuote": "Obsessed with the Macedonian conqueror Alexander, he formed a phalanx, a block of spearmen in the old Macedonian style, and executed people who mocked him.",
+      "explanation": "Каракала създал фаланга – блок от копиеносци в стария македонски стил. Когато жителите на Александрия му се подиграли през 215 г., войниците му избили хиляди.",
+      "sourceQuote": "Obsessed with Alexander the Great, he formed a phalanx, a block of spearmen in the old Macedonian style, and when the people of Alexandria mocked him in 215, his soldiers massacred thousands of them.",
       "reviewFlags": []
     },
     {
@@ -146,7 +146,7 @@
       "difficulty": 2,
       "textReference": "#sources-and-legacy",
       "explanation": "„Historia Augusta“, къснoримски сборник с императорски биографии, измисля събития и писма. Тя също преиначава образа на Зенобия, за да ласкае императора, когото възхвалява.",
-      "sourceQuote": "The Historia Augusta, a late Roman collection of imperial biographies, invented events and letters, and reshaped Zenobia to suit whichever emperor it praised.",
+      "sourceQuote": "In 1889 the German historian Hermann Dessau showed that it was in fact the work of a single forger writing at the end of the 4th century, and it reshaped Zenobia to suit whichever emperor it praised; tales of her cowardice in defeat were probably Aurelian's propaganda.",
       "reviewFlags": []
     },
     {

@@ -53,7 +53,7 @@
       "difficulty": 1,
       "textReference": "#julia-domna",
       "explanation": "Юлия Домна била знатна сирийка, която се омъжила за Север през 187 г. Родила му двама сина и носела титлата императрица (Augusta).",
-      "sourceQuote": "The first was Julia Domna, a Syrian noblewoman who married Septimius Severus in 187 and bore him two sons.",
+      "sourceQuote": "The first was Julia Domna, who married Septimius Severus in 187 and bore him two sons.",
       "reviewFlags": []
     },
     {
@@ -102,9 +102,9 @@
         0
       ],
       "difficulty": 1,
-      "textReference": "#last-severans",
+      "textReference": "#severus-alexander",
       "explanation": "Докато зимувал на Рейн, той платил на германските нашественици, вместо да се бие с тях, и войниците убили него и майка му. Управлявал от около 14-годишна възраст под нейно ръководство.",
-      "sourceQuote": "In 235, wintering on the Rhine, he paid off German raiders instead of punishing them, and his soldiers murdered him and his mother.",
+      "sourceQuote": "Then Germanic raiders crossed the Rhine, and in 235, at Mogontiacum, modern Mainz, Alexander tried to buy peace instead of fighting.",
       "reviewFlags": []
     },
     {
@@ -172,7 +172,24 @@
       "difficulty": 1,
       "textReference": "#caracalla",
       "explanation": "Каракала получил името си от галската туника с качулка, която обичал да носи. Той бил по-големият син на Септимий Север и Юлия Домна, роден през 188 г.",
-      "sourceQuote": "Caracalla, the elder son of Septimius Severus and Julia Domna, was born in 188 and named after the hooded Gallic tunic he liked to wear.",
+      "sourceQuote": "Caracalla (ruled 198–217, alone from 211), the elder son of Septimius Severus and Julia Domna, was born in 188 and named after the hooded Gallic tunic he liked to wear.",
+      "reviewFlags": []
+    },
+    {
+      "question": "През коя година Каракала дал римско гражданство на почти всеки свободен човек в империята?",
+      "options": [
+        "193",
+        "212",
+        "235",
+        "284"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#caracalla",
+      "explanation": "Антониновата конституция от 212 г. направила милиони провинциалисти граждани. Касий Дион твърди, че причината бил данъкът върху наследството, плащан само от гражданите.",
+      "sourceQuote": "In 212 Caracalla issued the Antonine Constitution (Constitutio Antoniniana), granting Roman citizenship to almost every free person in the empire.",
       "reviewFlags": []
     }
   ]

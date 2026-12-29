@@ -6,10 +6,10 @@
   "description": "AI-generated from Wikipedia (claude-opus-5-5)",
   "questions": [
     {
-      "question": "In 193, legions in which frontier province proclaimed Septimius Severus emperor?",
+      "question": "In 193, the legions of which frontier province proclaimed Septimius Severus emperor?",
       "options": [
         "Africa",
-        "Noricum",
+        "Upper Pannonia",
         "Syria",
         "Britain",
         "Hispania"
@@ -18,9 +18,9 @@
         1
       ],
       "difficulty": 2,
-      "textReference": "#septimius-severus",
-      "explanation": "His legions in Noricum, roughly modern Austria, hailed him emperor in 193, the Year of the Five Emperors. Four years of civil war followed.",
-      "sourceQuote": "In 193 his legions in Noricum, a frontier province roughly in modern Austria, proclaimed him emperor.",
+      "textReference": "#year-of-five-emperors",
+      "explanation": "As governor of Upper Pannonia on the Danube, he was hailed at Carnuntum, near modern Vienna, in 193. Four years of civil war followed.",
+      "sourceQuote": "Three frontier armies proclaimed their own generals: Septimius Severus, governor of Upper Pannonia on the Danube, hailed at Carnuntum near modern Vienna, Pescennius Niger in Syria and Clodius Albinus in Britain.",
       "reviewFlags": []
     },
     {
@@ -38,7 +38,7 @@
       "difficulty": 2,
       "textReference": "#septimius-severus",
       "explanation": "His family was equestrian, the propertied class just below senators. They had Libyan, Punic and Italian roots.",
-      "sourceQuote": "His family belonged to the equestrian order, the propertied class just below senators, and had Libyan, Punic and Italian roots.",
+      "sourceQuote": "Septimius Severus (ruled 193–211) was born in 145 at Leptis Magna, a rich port on the coast of modern Libya, into a wealthy equestrian family, the class just below senators, with Libyan, Punic and Italian roots; the Historia Augusta claims that he spoke Latin with an African accent all his life.",
       "reviewFlags": []
     },
     {
@@ -92,7 +92,7 @@
       "difficulty": 2,
       "textReference": "#last-severans",
       "explanation": "Modern historians think most of the lurid stories about him are invented. What coins and inscriptions do confirm is his religious change of 220 and his marriage to a Vestal Virgin.",
-      "sourceQuote": "Ancient writers called him depraved and bloodthirsty, but modern historians think most such tales are invented.",
+      "sourceQuote": "The Dutch historian Martijn Icks has shown how many of these tales reflect Roman prejudice against a foreign priest-king, though even cautious historians agree that his reign shocked Romans deeply.",
       "reviewFlags": []
     },
     {
@@ -110,7 +110,7 @@
       "difficulty": 2,
       "textReference": "#caracalla",
       "explanation": "Caracalla had his brother, Geta, killed in their mother's apartments, and the young man died clinging to Julia Domna. Caracalla then bought the army's goodwill with pay rises.",
-      "sourceQuote": "Soon after their father died in 211, Caracalla had his brother, Geta, killed in their mother's apartments; the young man died clinging to Julia Domna.",
+      "sourceQuote": "In December 211 Caracalla had Geta killed in their mother's apartments; according to Cassius Dio, the young man died clinging to Julia Domna.",
       "reviewFlags": []
     },
     {
@@ -127,8 +127,8 @@
       ],
       "difficulty": 2,
       "textReference": "#caracalla",
-      "explanation": "Caracalla formed a phalanx, a block of spearmen in the old Macedonian style. He also executed people who mocked him.",
-      "sourceQuote": "Obsessed with the Macedonian conqueror Alexander, he formed a phalanx, a block of spearmen in the old Macedonian style, and executed people who mocked him.",
+      "explanation": "Caracalla formed a phalanx, a block of spearmen in the old Macedonian style. When the people of Alexandria mocked him in 215, his soldiers massacred thousands.",
+      "sourceQuote": "Obsessed with Alexander the Great, he formed a phalanx, a block of spearmen in the old Macedonian style, and when the people of Alexandria mocked him in 215, his soldiers massacred thousands of them.",
       "reviewFlags": []
     },
     {
@@ -146,7 +146,7 @@
       "difficulty": 2,
       "textReference": "#sources-and-legacy",
       "explanation": "The Historia Augusta, a late Roman collection of imperial biographies, invented events and letters. It also reshaped Zenobia to flatter whichever emperor it praised.",
-      "sourceQuote": "The Historia Augusta, a late Roman collection of imperial biographies, invented events and letters, and reshaped Zenobia to suit whichever emperor it praised.",
+      "sourceQuote": "In 1889 the German historian Hermann Dessau showed that it was in fact the work of a single forger writing at the end of the 4th century, and it reshaped Zenobia to suit whichever emperor it praised; tales of her cowardice in defeat were probably Aurelian's propaganda.",
       "reviewFlags": []
     },
     {

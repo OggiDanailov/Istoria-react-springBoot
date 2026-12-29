@@ -14,10 +14,10 @@
       "blurb": "Four turning points from Severus to Aurelian.",
       "events": [
         {
-          "label": "Severus proclaimed emperor in Noricum",
+          "label": "Severus proclaimed emperor at Carnuntum",
           "when": "AD 193",
           "year": 193,
-          "fact": "His legions in Noricum, a frontier province roughly in modern Austria, hailed him during the Year of the Five Emperors.",
+          "fact": "His legions in Upper Pannonia hailed him at Carnuntum, near modern Vienna, during the Year of the Five Emperors.",
           "sectionId": "septimius-severus",
           "reviewFlags": []
         },
@@ -244,6 +244,54 @@
           "reviewFlags": []
         }
       ]
+    },
+    {
+      "name": "How Did Their Reigns End?",
+      "blurb": "Match each emperor to the end of his reign.",
+      "pairs": [
+        {
+          "name": "Pertinax",
+          "match": "Killed by the Praetorian Guard after 87 days",
+          "sectionId": "year-of-five-emperors",
+          "reviewFlags": []
+        },
+        {
+          "name": "Didius Julianus",
+          "match": "Bought the throne at auction, killed after 66 days",
+          "sectionId": "year-of-five-emperors",
+          "reviewFlags": []
+        },
+        {
+          "name": "Septimius Severus",
+          "match": "The only one to die in his bed, at York",
+          "sectionId": "soldier-emperors",
+          "reviewFlags": []
+        },
+        {
+          "name": "Geta",
+          "match": "Killed in his mother's arms on his brother's orders",
+          "sectionId": "caracalla",
+          "reviewFlags": []
+        },
+        {
+          "name": "Caracalla",
+          "match": "Stabbed by the roadside near Carrhae",
+          "sectionId": "caracalla",
+          "reviewFlags": []
+        },
+        {
+          "name": "Elagabalus",
+          "match": "Killed with his mother, body thrown into the Tiber",
+          "sectionId": "last-severans",
+          "reviewFlags": []
+        },
+        {
+          "name": "Severus Alexander",
+          "match": "Killed with his mother by mutinous soldiers at Mainz",
+          "sectionId": "severus-alexander",
+          "reviewFlags": []
+        }
+      ]
     }
   ],
   "trueFalseDecks": [
@@ -261,7 +309,7 @@
         {
           "claim": "Severus's legions in Britain proclaimed him emperor in 193.",
           "answer": false,
-          "why": "It was his legions in Noricum, a frontier province roughly in modern Austria. He campaigned in Britain later, from 208 to 210.",
+          "why": "It was his legions in Upper Pannonia, on the Danube near modern Vienna. He campaigned in Britain later, from 208 to 210.",
           "sectionId": "septimius-severus",
           "reviewFlags": []
         },
@@ -474,7 +522,7 @@
           "clues": [
             "My family belonged to the equestrian order, with Libyan, Punic and Italian roots.",
             "I beat the Parthians and later rebuilt Hadrian's Wall in Britain.",
-            "My legions in Noricum, a frontier province, proclaimed me emperor in 193.",
+            "My legions on the Danube proclaimed me emperor in 193.",
             "I was born at Leptis Magna in Africa and founded a new dynasty."
           ],
           "sectionId": "septimius-severus",

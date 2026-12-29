@@ -1054,6 +1054,7 @@ const CHRONICLE_EXTRAS = {
   'roman-art:portraits-and-ancestors': '<div class="pantheon ship" data-bust></div>',
   'roman-art:painted-walls': '<div class="pantheon ship" data-palette></div><div class="pantheon ship" data-house></div>',
   'roman-art:city-of-marble': '<div class="pantheon ship" data-templebuild></div>',
+  'severans-and-crisis:julia-domna': '<div class="pantheon ship" data-tree="severan"></div>',
   'five-good-emperors:five-good-emperors-debate': '<div class="pantheon ship" data-tree="antonine"></div>',
   'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
   'augustus:city-of-a-million': '<div class="pantheon ship" data-romecity></div>',
@@ -2444,6 +2445,32 @@ function mountRomeCard(el) {
 
 // family trees, revealed one generation per step; the last step lights up the emperors
 const TREE_SETS = {
+  severan: {
+    title: ['The Severan family', 'Семейството на Северите'],
+    nodes: {
+      bas: ['Julius', 'Юлий', 'Bassianus', 'Басиан', 'priest at Emesa', 'жрец в Емеса', 330, 0, 0],
+      sev: ['Septimius', 'Септимий', 'Severus', 'Север', 'emperor 193–211', 'император 193–211', 80, 1, 1, 1],
+      dom: ['Julia', 'Юлия', 'Domna', 'Домна', 'empress', 'императрица', 220, 1, 0],
+      mae: ['Julia', 'Юлия', 'Maesa', 'Меса', 'her sister', 'сестра ѝ', 440, 1, 0],
+      car: ['Caracalla', 'Каракала', 'emperor', 'император', '211–217', '211–217', 80, 2, 2, 1],
+      get: ['Geta', 'Гета', 'co-emperor', 'съимператор', 'killed 211', 'убит 211', 210, 2, 2, 1],
+      soa: ['Julia', 'Юлия', 'Soaemias', 'Соемида', 'killed 222', 'убита 222', 360, 2, 3],
+      mam: ['Julia', 'Юлия', 'Mamaea', 'Мамея', 'killed 235', 'убита 235', 470, 2, 3],
+      mac: ['Macrinus', 'Макрин', 'guard commander,', 'командир на гвардията,', 'not family', 'не от рода', 120, 3, 3, 1],
+      ela: ['Elagabalus', 'Елагабал', 'emperor', 'император', '218–222', '218–222', 330, 3, 4, 1],
+      ale: ['Severus', 'Север', 'Alexander', 'Александър', 'emperor 222–235', 'император 222–235', 470, 3, 4, 1],
+    },
+    unions: [['sev', 'dom', 1]],
+    kids: [['bas', ['dom', 'mae'], 0], ['sev+dom', ['car', 'get'], 2], ['mae', ['soa', 'mam'], 3], ['soa', ['ela'], 4], ['mam', ['ale'], 4]],
+    steps: [
+      ['The family came from Emesa (Homs) in Syria. Julius Bassianus was high priest of the sun god Elagabal; his daughters were Julia Domna and Julia Maesa.', 'Семейството произхождало от Емеса (Хомс) в Сирия. Юлий Басиан бил върховен жрец на слънчевия бог Елагабал; дъщерите му били Юлия Домна и Юлия Меса.'],
+      ['In 187 Julia Domna married the African general Septimius Severus, who seized the empire in 193 and founded the dynasty.', 'През 187 г. Юлия Домна се омъжила за африканския пълководец Септимий Север, който завзел империята през 193 г. и основал династията.'],
+      ['Their sons Caracalla and Geta were made joint emperors in 211. Within a year Caracalla had Geta killed in their mother\'s arms.', 'Синовете им Каракала и Гета станали съимператори през 211 г. До година Каракала наредил Гета да бъде убит в ръцете на майка им.'],
+      ['In 217 Caracalla was murdered and his guard commander Macrinus, not of the family, took the throne. But Julia Maesa had two daughters, Soaemias and Mamaea, each with a son.', 'През 217 г. Каракала бил убит и командирът на гвардията му Макрин, който не бил от рода, взел престола. Но Юлия Меса имала две дъщери, Соемида и Мамея, всяка със син.'],
+      ['In 218 Maesa won the legions for Soaemias\'s son Elagabalus, killed with his mother in 222. Mamaea\'s son Severus Alexander ruled until 235, when soldiers killed him and his mother too.', 'През 218 г. Меса спечелила легионите за сина на Соемида, Елагабал, убит заедно с майка си през 222 г. Синът на Мамея, Север Александър, управлявал до 235 г., когато войниците убили и него, и майка му.'],
+      ['Gold: emperors. Of the six men who ruled in these 42 years, only Septimius Severus died a natural death; the women who made them rulers were killed beside them.', 'Злато: императори. От шестимата мъже, управлявали през тези 42 години, само Септимий Север умрял от естествена смърт; жените, които ги направили владетели, били убити заедно с тях.'],
+    ],
+  },
   antonine: {
     title: ['Adopted heirs, but one family', 'Осиновени наследници, но едно семейство'],
     nodes: {

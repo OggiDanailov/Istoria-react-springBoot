@@ -1,46 +1,84 @@
 # Empire: The Severans and the Crisis of the Third Century (AD 193-284)
 
-## Septimius Severus Seizes the Empire {#septimius-severus}
+## The Year of the Five Emperors {#year-of-five-emperors}
 
-When Commodus, the last emperor of the previous dynasty, was murdered on the last day of 192, Rome plunged into the Year of the Five Emperors, a scramble for the throne in 193 that grew into four years of civil war. The winner was Septimius Severus, the general from Africa who founded a new dynasty.
+When Commodus, the last emperor of the previous dynasty, was murdered on the last day of 192, Rome plunged into the Year of the Five Emperors, a scramble for the throne in 193 that grew into four years of civil war. The senators chose Pertinax (ruled January–March 193), the respected city prefect, a freedman's son who had risen through the army. He tried to restore discipline and refill the empty treasury, and after only 87 days the Praetorian Guard (*cohortes praetoriae*), the emperor's bodyguard in Rome, murdered him in the palace.
 
-Severus was born in 145 at Leptis Magna, a rich port on the coast of modern Libya. His family belonged to the equestrian order, the propertied class just below senators, and had Libyan, Punic and Italian roots. In 193 his legions in Noricum, a frontier province roughly in modern Austria, proclaimed him emperor. His last rival fell at Lugdunum, modern Lyon, in 197.
+What followed shocked even the Romans. According to Cassius Dio, a senator who was in Rome at the time, the guardsmen offered the empire to the highest bidder. Two men bid against each other outside the Guard's camp, and the rich senator Didius Julianus won by promising each soldier 25,000 sesterces. The people of Rome jeered him in the streets, and the armies in the provinces refused to accept a ruler bought by the Guard.
 
-Severus then beat the Parthians, the rulers of Persia and Mesopotamia, and from 208 to 210 he campaigned in Britain and rebuilt Hadrian's Wall. The Senate (*senatus*) disliked him, but ordinary Romans and the army loved him, not least because he raised soldiers' pay. He died of natural causes in Britain in 211.
+Three frontier armies proclaimed their own generals: Septimius Severus, governor of Upper Pannonia on the Danube, hailed at Carnuntum near modern Vienna, Pescennius Niger in Syria and Clodius Albinus in Britain. Severus, closest to Italy, marched on Rome; the Senate condemned Didius Julianus, who was killed in the palace after 66 days. Severus disbanded the Praetorian Guard and replaced it with his own loyal Danube legionaries. He bought time by naming Albinus his "Caesar", or junior partner, while he crushed Niger in the East in 194; Byzantium, which held out for Niger, was besieged for two years and its walls torn down. Then he turned on Albinus and defeated him in 197 near Lugdunum, modern Lyon, in one of the largest battles Romans ever fought against Romans.
 
-## Julia Domna and the Syrian Women {#julia-domna}
+Tacitus had written after the civil war of 69 that an emperor could be made elsewhere than in Rome. After 193 this became the rule rather than the exception: from now on the great provincial armies, not the Senate or the people, decided who ruled.
 
-Behind the Severan emperors stood a remarkable group of women. The first was Julia Domna, a Syrian noblewoman who married Septimius Severus in 187 and bore him two sons. She held a prominent political role, carried the title of empress (*Augusta*), and tried to keep peace between her quarrelling boys.
+## Septimius Severus: Soldier, Founder, Builder {#septimius-severus}
 
-When her elder son Caracalla ruled and went on campaign, Julia Domna travelled with him and handled much of the official correspondence herself, passing only major questions to the emperor.
+Septimius Severus (ruled 193–211) was born in 145 at Leptis Magna, a rich port on the coast of modern Libya, into a wealthy equestrian family, the class just below senators, with Libyan, Punic and Italian roots; the Historia Augusta claims that he spoke Latin with an African accent all his life. He rose through the Senate to govern Upper Pannonia on the Danube, the post that gave him his army. In 187 he married Julia Domna, a Syrian noblewoman, and with her he founded a new dynasty, the Severans, which ruled for 42 years.
 
-Her family's power outlived her. Her wealthy sister and that sister's two daughters were also mighty empresses. After the dynasty briefly lost the throne in 217, these women used money and family claims to win over the troops and place two of Julia Domna's great-nephews on the throne in turn. Decades later, the Syrian queen Zenobia would model her coin portraits on these Severan empresses.
+Having no link to the old imperial families, Severus invented one. In 195 he declared himself the adopted son of Marcus Aurelius, who had died fifteen years earlier, and renamed his elder son Marcus Aurelius Antoninus; history knows the boy by his nickname, Caracalla. He then beat the Parthians, sacked their capital Ctesiphon and created a new province of Mesopotamia in 198, celebrating with the triumphal arch that still stands in the Roman Forum. He lavished buildings on his home town of Leptis Magna, whose ruins are among the finest in Africa.
+
+Severus ruled through the army. He raised soldiers' pay, allowed them to marry legally for the first time, and stationed a legion near Rome itself, at Albanum, something no emperor had done before. His reign was also a golden age of Roman law: the great jurists Papinian, Ulpian and Paul served at his court, and their writings later formed the core of Justinian's law code. From 208 he campaigned in Britain, repairing Hadrian's Wall and marching deep into Scotland, and he died at Eboracum, modern York, in 211. Cassius Dio reports his last advice to his sons: "Be harmonious, enrich the soldiers, and scorn everyone else."
+
+## Julia Domna and the Syrian Empresses {#julia-domna}
+
+Behind the Severan emperors stood a remarkable group of women from Emesa, modern Homs in Syria, the daughters and granddaughters of Julius Bassianus, high priest of the city's sun god, Elagabal. The first was Julia Domna, who married Septimius Severus in 187 and bore him two sons. She carried the title of empress (*Augusta*) and was honoured as "Mother of the Camps" (*mater castrorum*), the army's mother, a title that showed where real power lay. She gathered philosophers and writers around her; at her request the Greek writer Philostratus wrote a life of the wandering sage Apollonius of Tyana.
+
+When her elder son Caracalla ruled and went on campaign, Julia Domna travelled with him and handled much of the official correspondence herself, passing only major questions to the emperor. After his murder in 217 she starved herself to death, ill and unwilling to live as a private woman.
+
+Her sister Julia Maesa and Maesa's two daughters, Julia Soaemias and Julia Mamaea, carried the family's power on. In 218 they used their wealth and family claims to win over the troops and placed first Soaemias's son and then Mamaea's son on the throne. No Roman women before them had held such open power, and they paid for it: Soaemias and Mamaea were both murdered beside their sons. Ancient writers, all men and mostly senators, portrayed them as scheming, ambitious and immoral; modern historians such as the British scholar Barbara Levick, in her biography of Julia Domna, see able politicians doing what the men around them could not. Decades later the Syrian queen Zenobia would model her coin portraits on these Severan empresses.
 
 ## Caracalla: Murder, Citizenship and Baths {#caracalla}
 
-Caracalla, the elder son of Septimius Severus and Julia Domna, was born in 188 and named after the hooded Gallic tunic he liked to wear. His father made him co-emperor, and later raised his younger brother too. The brothers loathed each other.
+Caracalla (ruled 198–217, alone from 211), the elder son of Septimius Severus and Julia Domna, was born in 188 and named after the hooded Gallic tunic he liked to wear. His father made him co-emperor, and later raised his younger brother Geta too. The brothers loathed each other, and ignored their father's dying plea for harmony.
 
-Soon after their father died in 211, Caracalla had his brother, Geta, killed in their mother's apartments; the young man died clinging to Julia Domna. Caracalla bought the army's goodwill with lavish pay rises and purged his brother's supporters.
+In December 211 Caracalla had Geta killed in their mother's apartments; according to Cassius Dio, the young man died clinging to Julia Domna. Thousands of Geta's supporters were killed, and his face was chiselled off statues and paintings across the empire. Caracalla bought the army's goodwill with lavish pay rises. Obsessed with Alexander the Great, he formed a phalanx, a block of spearmen in the old Macedonian style, and when the people of Alexandria mocked him in 215, his soldiers massacred thousands of them.
 
-Obsessed with the Macedonian conqueror Alexander, he formed a phalanx, a block of spearmen in the old Macedonian style, and executed people who mocked him. For reasons still unclear, he granted Roman citizenship (*civitas*) to every free person in the empire. His great public baths in Rome still stand.
+In 212 Caracalla issued the Antonine Constitution (*Constitutio Antoniniana*), granting Roman citizenship to almost every free person in the empire. Citizenship, once a privilege fought over in the Social War, now belonged to millions of provincials from Britain to Syria, and so many new citizens took the emperor's family name, Aurelius, that it became one of the commonest names in the empire. A copy of the decree survives on a papyrus found in Egypt. Cassius Dio claimed the real motive was money, since only citizens paid the inheritance tax, which Caracalla also doubled; historians still debate how much it was about taxes, religion or the emperor's own vanity.
 
-In April 217, heading to fight the Parthians, he was murdered near Carrhae, a town in modern south-eastern Turkey, on the orders of one of his own guard commanders.
+Money was a growing worry. In 215 Caracalla introduced a new silver coin, now called the antoninianus. It was worth two denarii but contained only about one and a half times as much silver, a hidden devaluation that later emperors would repeat until the coinage collapsed. His great public baths in Rome still stand.
+
+In April 217, heading to fight the Parthians, he was murdered near Carrhae, in modern south-eastern Turkey. Cassius Dio says an officer named Martialis stabbed him while he stopped by the roadside to relieve himself, on the orders of one of his own guard commanders.
 
 ## The Guard Commander Who Became Emperor {#praetorian-emperor}
 
-The man behind Caracalla's murder in 217 was his praetorian prefect (*praefectus praetorio*), commander of the Praetorian Guard (*cohortes praetoriae*), the emperor's elite bodyguard. Under the Severans this post grew into a powerful advisory office, and its holders became dangerous.
+The man behind Caracalla's murder in 217 was his praetorian prefect (*praefectus praetorio*), commander of the Praetorian Guard. Under the Severans this post grew into the most powerful office after the emperor, combining command of the Guard with justice and administration, and its holders became dangerous: Severus's prefect Plautianus, a fellow townsman from Leptis Magna, grew so powerful that he was killed in the palace in 205.
 
-The conspirator, Macrinus, born into a Moorish family in North Africa, became the first emperor not from a senatorial family. He made peace with the Parthians by paying compensation, terms his soldiers found humiliating, and angered them further by paying new recruits less than veterans. He never set foot in Rome.
+The conspirator, Macrinus (ruled 217–218), born into a Moorish family in North Africa, became the first emperor who was not a senator, but an equestrian. He made peace with the Parthians by paying compensation, terms his soldiers found humiliating, and angered them further by paying new recruits less than veterans. He never set foot in Rome as emperor.
 
-In May 218, troops in Syria, won over by Julia Domna's relatives, hailed a teenage member of her family as emperor. The usurper was defeated near Antioch, the great city of Roman Syria, caught as he fled, and killed by his guards.
+In May 218, troops in Syria, won over by Julia Domna's relatives, hailed a teenage member of her family as emperor. Macrinus was defeated near Antioch, the great city of Roman Syria, caught as he fled, and killed by his guards.
 
-## Two Boy Emperors {#last-severans}
+## Elagabalus, the Priest Emperor {#last-severans}
 
-The Severans returned in 218 through two cousins, great-nephews of Julia Domna, placed on the throne by her sister, their grandmother.
+The Severans returned in 218 through Julia Maesa, Julia Domna's sister. According to Cassius Dio and the historian Herodian, she persuaded a legion to rebel by claiming that her 14-year-old grandson, Soaemias's son, was Caracalla's illegitimate child, and by paying the soldiers generously.
 
-The first, a 14-year-old priest of the Syrian sun god Elagabal, is remembered by his god's name, as Elagabalus. According to one account, his grandmother persuaded a legion to rebel by claiming he was Caracalla's illegitimate son. Coins and inscriptions confirm that in 220 he placed his god above Jupiter, and that he married a Vestal Virgin (*virgo Vestalis*), a priestess sworn to chastity. Ancient writers called him depraved and bloodthirsty, but modern historians think most such tales are invented. He tried to kill his cousin and heir, the troops turned on him, and in 222 his body was thrown into a sewer.
+The boy, Elagabalus (ruled 218–222), was hereditary priest of the Syrian sun god Elagabal, and history remembers him by his god's name. He brought his god's sacred black stone from Emesa to Rome and built it a temple on the Palatine. Coins and inscriptions confirm that in 220 he placed his god above Jupiter, and that he married a Vestal Virgin (*virgo Vestalis*), a priestess sworn to chastity; he married at least five times in four years. Dio and Herodian describe extravagant banquets, favourites such as the charioteer Hierocles promoted to high office, and an emperor who dressed and lived as a woman. Later the Historia Augusta added wilder stories, such as guests smothered under rose petals, which are almost certainly invented. The Dutch historian Martijn Icks has shown how many of these tales reflect Roman prejudice against a foreign priest-king, though even cautious historians agree that his reign shocked Romans deeply.
 
-The cousin, Severus Alexander, ruled from about 14 under his mother's guidance. In 235, wintering on the Rhine, he paid off German raiders instead of punishing them, and his soldiers murdered him and his mother.
+Fearing a rival, he tried to kill his popular cousin and heir. In March 222 the Praetorian Guard killed Elagabalus and his mother Soaemias, dragged their bodies through the streets and threw them into the Tiber. The Senate condemned his memory.
+
+## Severus Alexander and His Mother {#severus-alexander}
+
+The cousin, Severus Alexander (ruled 222–235), was only 13 when he became emperor, and in practice his grandmother Maesa and, after her death, his mother Julia Mamaea governed for him, with a council of senators. Mamaea was hailed on inscriptions as "mother of the emperor, of the camps, of the Senate and of the fatherland". Ancient writers admired Alexander as gentle and dutiful but complained that he obeyed his mother in everything.
+
+The Guard showed who really held power. Around 223 the guardsmen murdered their own commander, the great jurist Ulpian, in the palace, in front of the emperor and his mother. Cassius Dio, consul alongside Alexander in 229, was advised to spend his consulship outside Rome because the Guard hated him for his strictness as a governor.
+
+Meanwhile a dangerous new enemy rose in the East. Around 224 Ardashir I overthrew the Parthian kings and founded the Sasanian dynasty, which claimed all the old Persian lands. Alexander's campaign against Persia (231–233) ended without a clear victory. Then Germanic raiders crossed the Rhine, and in 235, at Mogontiacum, modern Mainz, Alexander tried to buy peace instead of fighting. His soldiers, led by the officer Maximinus, murdered him and his mother in their tent. The Severan dynasty was over.
+
+## Emperors Made and Unmade by Soldiers {#soldier-emperors}
+
+By now, violent death had become the normal end of a reign. The table shows every emperor from the murder of Commodus to the end of the Severans and the first soldier emperor:
+
+| Emperor | Ruled | How his reign ended |
+|---|---|---|
+| Pertinax | 193 | killed by the Praetorian Guard |
+| Didius Julianus | 193 | killed on the orders of the Senate |
+| Septimius Severus | 193–211 | died of illness at York |
+| Geta | 211 | murdered on his brother's orders |
+| Caracalla | 211–217 | stabbed on the orders of his guard commander |
+| Macrinus | 217–218 | killed after losing a battle |
+| Elagabalus | 218–222 | killed by the Praetorian Guard |
+| Severus Alexander | 222–235 | killed by his own soldiers |
+| Maximinus Thrax | 235–238 | killed by his own soldiers |
+
+Of these nine men, only Septimius Severus died in his bed. The Praetorian Guard had shown in 193 that the throne could be sold; the provincial armies had shown that it could be won; and the prefects of the Guard had become the emperor's most dangerous servants. An emperor survived only as long as he paid and pleased his soldiers, exactly the lesson of Severus's last words. The Guard itself lasted until 312, when Constantine disbanded it for ever.
 
 ## The Age of the Barracks Emperors {#barracks-emperors}
 
@@ -74,9 +112,13 @@ Aurelian, the tough soldier-emperor who reunited Rome, marched east against Zeno
 
 Aurelian then destroyed the Gallic Empire, so by late 274 the empire was whole, and he reformed the coinage. Zenobia was most likely paraded in his triumph (*triumphus*), the victory parade through Rome, and later writers said she retired to a villa at Tibur, modern Tivoli. Aurelian was assassinated in 275.
 
-## Hostile Sources and the End of an Era {#sources-and-legacy}
+## How Do We Know? The Sources of a Dark Century {#sources-and-legacy}
 
-Much of our evidence comes from biased writers. The Historia Augusta, a late Roman collection of imperial biographies, invented events and letters, and reshaped Zenobia to suit whichever emperor it praised. Tales of her cowardice in defeat were probably Aurelian's propaganda.
+For the Severans we have two eyewitnesses. Cassius Dio, a Greek senator from Bithynia who was twice consul, wrote a history of Rome in 80 books down to 229; he knew Severus personally and saw many of these events, though his later books survive mainly in shortened summaries made by Byzantine scholars. Herodian, a Greek official of lower rank, wrote a lively history from the death of Marcus Aurelius in 180 to 238, vivid but less reliable on facts and figures.
+
+For the rest of the century the evidence thins out. The Historia Augusta, a collection of imperial biographies claiming to be by six authors of the early 4th century, invented events, letters and documents. In 1889 the German historian Hermann Dessau showed that it was in fact the work of a single forger writing at the end of the 4th century, and it reshaped Zenobia to suit whichever emperor it praised; tales of her cowardice in defeat were probably Aurelian's propaganda. Short 4th-century histories by Aurelius Victor and Eutropius, the Greek historian Zosimus around 500, and Christian writers such as Lactantius and Eusebius, who were interested above all in the persecutions, fill some gaps.
+
+Much of what we know comes from objects rather than books. Coins show which emperor ruled where and how fast the silver vanished; inscriptions and Egyptian papyri preserve laws, prices and careers. At Dura-Europos, a frontier town on the Euphrates destroyed by the Persians around 256, excavations led by the Belgian scholar Franz Cumont and the Russian-American historian Michael Rostovtzeff uncovered a whole Roman garrison town, with a painted synagogue and one of the oldest known Christian house-churches.
 
 The crisis ended with Diocletian, a soldier-emperor who seized power in 284 and in 293 set up the Tetrarchy, a team of four co-emperors. The first emperors had posed as 'leading citizen' (*princeps*); rulers now called themselves 'lords' (*domini*).
 

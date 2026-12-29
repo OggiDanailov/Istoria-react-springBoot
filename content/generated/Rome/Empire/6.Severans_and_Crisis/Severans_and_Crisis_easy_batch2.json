@@ -53,7 +53,7 @@
       "difficulty": 1,
       "textReference": "#julia-domna",
       "explanation": "Julia Domna was a Syrian noblewoman who married Severus in 187. She bore him two sons and held the title of empress (Augusta).",
-      "sourceQuote": "The first was Julia Domna, a Syrian noblewoman who married Septimius Severus in 187 and bore him two sons.",
+      "sourceQuote": "The first was Julia Domna, who married Septimius Severus in 187 and bore him two sons.",
       "reviewFlags": []
     },
     {
@@ -102,9 +102,9 @@
         0
       ],
       "difficulty": 1,
-      "textReference": "#last-severans",
+      "textReference": "#severus-alexander",
       "explanation": "While wintering on the Rhine, he paid off German raiders rather than fighting them, and his soldiers killed him and his mother. He had ruled from about age 14 under her guidance.",
-      "sourceQuote": "In 235, wintering on the Rhine, he paid off German raiders instead of punishing them, and his soldiers murdered him and his mother.",
+      "sourceQuote": "Then Germanic raiders crossed the Rhine, and in 235, at Mogontiacum, modern Mainz, Alexander tried to buy peace instead of fighting.",
       "reviewFlags": []
     },
     {
@@ -172,7 +172,24 @@
       "difficulty": 1,
       "textReference": "#caracalla",
       "explanation": "Caracalla was named after the hooded Gallic tunic he liked to wear. He was the elder son of Septimius Severus and Julia Domna, born in 188.",
-      "sourceQuote": "Caracalla, the elder son of Septimius Severus and Julia Domna, was born in 188 and named after the hooded Gallic tunic he liked to wear.",
+      "sourceQuote": "Caracalla (ruled 198–217, alone from 211), the elder son of Septimius Severus and Julia Domna, was born in 188 and named after the hooded Gallic tunic he liked to wear.",
+      "reviewFlags": []
+    },
+    {
+      "question": "In which year did Caracalla grant Roman citizenship to almost every free person in the empire?",
+      "options": [
+        "193",
+        "212",
+        "235",
+        "284"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "difficulty": 1,
+      "textReference": "#caracalla",
+      "explanation": "The Antonine Constitution of 212 made millions of provincials citizens. Cassius Dio claimed the motive was the inheritance tax, paid only by citizens.",
+      "sourceQuote": "In 212 Caracalla issued the Antonine Constitution (Constitutio Antoniniana), granting Roman citizenship to almost every free person in the empire.",
       "reviewFlags": []
     }
   ]
