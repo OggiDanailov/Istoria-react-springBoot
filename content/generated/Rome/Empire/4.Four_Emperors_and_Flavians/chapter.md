@@ -60,7 +60,7 @@ The destruction also reshaped two religions. Without the Temple and its sacrific
 
 Vespasian, the general who emerged victorious from the civil war of 69, reached Rome in 70 to find an empty treasury. He raised the tribute paid by the provinces, revived old taxes and invented new ones, including a tax on urine collected from public toilets. Suetonius tells how Vespasian's elder son Titus objected that such a tax was beneath an emperor, and Vespasian held a coin from the first payment under his son's nose and asked whether it smelled, the origin of the saying "money does not smell" (*pecunia non olet*).
 
-He rewarded loyal soldiers, punished Vitellius's supporters, and packed the Senate with allies. Power stayed in the family: Titus held seven consulships and commanded the Praetorian Guard, effectively ruling beside him.
+He rewarded loyal soldiers, punished Vitellius's supporters, and packed the Senate with allies. In the East he annexed the client kingdoms of Commagene and Lesser Armenia, bringing the frontier up to the Euphrates. Power stayed in the family: Titus held seven consulships and commanded the Praetorian Guard, effectively ruling beside him.
 
 Unable to claim descent from the first emperors, Vespasian launched a propaganda campaign presenting his rule as willed by the gods and himself as a bringer of peace. Nearly a third of the coins minted in Rome celebrated victory or peace. He built a Temple of Peace (*Templum Pacis*) and began the Flavian Amphitheatre (*Amphitheatrum Flavium*), better known as the Colosseum. He was remembered for mildness; "I will not kill a dog that barks at me," he told the philosopher Demetrius, who had insulted him, according to Cassius Dio. He died of natural causes on 23 June 79.
 
@@ -76,9 +76,17 @@ In 80 a three-day fire swept Rome, destroying the rebuilt temple of Jupiter and 
 
 Domitian (ruled 81–96), Vespasian's younger son, who had escaped Rome disguised as a worshipper of Isis in 69, became emperor the day after his brother Titus died in 81. He ruled for fifteen years and dropped all pretence, governing openly as a monarch from his court and sidelining the Senate.
 
-He raised the silver content of the denarius, Rome's standard silver coin, by 12%, and built or restored around fifty structures, including a vast palace on the Palatine Hill. He added a fourth level to the Colosseum. On the frontiers he preferred defence, lining the Rhine with roads, forts and watchtowers. Against the Dacians, a people north of the Danube in modern Romania led by their king Decebalus, he lost an army under his guard commander Cornelius Fuscus, and later made a peace that Cassius Dio called disgraceful, since Rome paid Decebalus money and lent him engineers.
+He raised the silver content of the denarius, Rome's standard silver coin, by 12%, and built or restored around fifty structures, including a vast palace on the Palatine Hill. He added a fourth level to the Colosseum. On the frontiers he preferred defence, lining the Rhine with roads, forts and watchtowers. In 83 he fought the Chatti, a Germanic people, and secured the land between the upper Rhine and the Danube, the Agri Decumates. In Britain the governor Agricola, Tacitus's father-in-law, completed the conquest of Wales and northern England and in 83 or 84 defeated the Caledonians at Mons Graupius in Scotland, though the far north was soon given up. Against the Dacians, a people north of the Danube in modern Romania led by their king Decebalus, he lost an army under his guard commander Cornelius Fuscus, and later made a peace that Cassius Dio called disgraceful, since Rome paid Decebalus money and lent him engineers.
 
 In 89 Lucius Antonius Saturninus, governor of Upper Germany, rebelled; the revolt was crushed within 24 days. Executions of senators followed, and on 18 September 96 court officials led by his chamberlain Parthenius had him stabbed by a steward named Stephanus, ending the dynasty. The Senate condemned his memory (*damnatio memoriae*), and senatorial writers such as Tacitus, Pliny the Younger and Suetonius portrayed a cruel, paranoid tyrant. Modern historians, such as Brian Jones in his 1992 biography *The Emperor Domitian*, see instead a ruthless but efficient ruler who laid the foundations for the peaceful 2nd century.
+
+## What This Era Changed {#what-changed}
+
+The year 69 broke the spell of Augustus's family. Four emperors were made by four different armies, and, as Tacitus put it, the secret of empire was out: an emperor could be made far from Rome, by soldiers. From now on every emperor needed the loyalty of the legions above all else.
+
+Vespasian also proved that birth no longer decided who could rule. The grandson of a centurion from the Sabine hills, with no link to the Julio-Claudians, he founded a dynasty and restored order, money and confidence. The Flavians gave Rome its greatest arena, crushed the Jewish revolt, pushed the frontier into Wales and northern Britain and between the Rhine and the Danube, and fortified the borders.
+
+But the Flavians fell into the same trap as the family of Augustus. With no rule of succession, power passed by blood to Domitian, whose quarrel with the Senate ended in murder. The Senate then chose one of its own, the elderly Nerva, and he in turn would adopt a successor for his merit rather than his birth: the system that gave Rome its next century of peace.
 
 ---
 Based on Wikipedia:

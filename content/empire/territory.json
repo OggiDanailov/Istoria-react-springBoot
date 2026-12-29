@@ -1,8 +1,8 @@
 {
   "description": "Rome's territory over time, for the Roman World map. Drawn by hand from Wikipedia's maps: each outline is rough inland and is clipped to the real coastline when drawn, so only land borders matter. 'from' is the year it became Roman (negative = BC); 'to' (optional) the year it was lost. Points are [lat, lon]. 'at' is where the name goes.",
-  "until": 68,
+  "until": 96,
   "skip": ["roman-religion", "society-and-daily-life", "neighbours-republic", "law-and-government", "neighbours-empire", "roman-art", "rome-legacy"],
-  "bounds": { "latMin": 27.5, "latMax": 56.0, "lonMin": -10.5, "lonMax": 41.5 },
+  "bounds": { "latMin": 27.5, "latMax": 57.5, "lonMin": -10.5, "lonMax": 41.5 },
   "regions": [
     { "id": "rome", "small": true, "name": "Rome", "bg": "Рим", "from": -509, "at": [41.9, 12.5], "pts": [[42.15, 12.25], [42.15, 12.85], [41.75, 12.95], [41.6, 12.5], [41.75, 12.2]] },
     { "id": "veii", "small": true, "name": "Veii", "bg": "Вейи", "from": -396, "at": [42.1, 12.1], "pts": [[42.45, 11.85], [42.35, 12.55], [42.12, 12.5], [42.05, 11.9]] },
@@ -41,6 +41,10 @@
     { "id": "britannia", "name": "Britannia", "bg": "Британия", "from": 43, "at": [52.3, -1.2], "pts": [[53.9, -3.1], [54.0, 0.0], [53.5, 0.5], [52.9, 1.9], [51.5, 1.6], [50.8, 1.4], [50.6, -1.0], [50.2, -3.5], [49.9, -5.8], [50.6, -5.0], [51.2, -4.2], [51.5, -3.1], [52.4, -3.0], [53.4, -3.0]] },
     { "id": "lycia", "name": "Lycia", "bg": "Ликия", "small": true, "from": 43, "at": [36.0, 29.6], "pts": [[36.9, 28.9], [37.0, 30.4], [36.7, 30.6], [36.2, 30.3], [36.2, 29.1], [36.6, 28.9]] },
     { "id": "thrace", "name": "Thrace", "bg": "Тракия", "from": 46, "at": [42.1, 25.6], "pts": [[42.25, 22.8], [42.7, 22.8], [42.8, 25.5], [43.2, 27.9], [42.0, 28.1], [41.2, 29.1], [40.9, 28.0], [40.6, 26.5], [40.8, 24.8], [41.55, 24.7]] },
-    { "id": "pontus-east", "name": "Eastern Pontus", "bg": "Източен Понт", "short": "Pontus", "shortBg": "Понт", "small": true, "from": 64, "at": [40.0, 39.4], "pts": [[41.05, 38.2], [41.0, 40.0], [41.5, 41.5], [40.7, 41.4], [40.3, 39.8]] }
+    { "id": "pontus-east", "name": "Eastern Pontus", "bg": "Източен Понт", "short": "Pontus", "shortBg": "Понт", "small": true, "from": 64, "at": [40.0, 39.4], "pts": [[41.05, 38.2], [41.0, 40.0], [41.5, 41.5], [40.7, 41.4], [40.3, 39.8]] },
+    { "id": "commagene", "name": "Commagene", "bg": "Комагена", "small": true, "from": 72, "at": [37.15, 37.0], "pts": [[38.2, 37.4], [38.0, 39.0], [37.0, 38.7], [37.1, 37.3]] },
+    { "id": "armenia-minor", "name": "Lesser Armenia", "bg": "Малка Армения", "short": "L. Armenia", "shortBg": "М. Армения", "small": true, "from": 72, "at": [40.85, 36.5], "pts": [[40.3, 39.8], [40.7, 41.4], [39.6, 41.0], [38.9, 39.0]] },
+    { "id": "britain-north", "name": "Wales and northern Britain", "bg": "Уелс и Северна Британия", "short": "N. Britain", "shortBg": "С. Британия", "from": 84, "at": [54.4, -2.6], "pts": [[55.0, -5.0], [55.1, -1.5], [54.0, 0.0], [53.9, -3.1], [53.4, -3.0], [52.4, -3.0], [51.5, -3.1], [51.4, -5.4], [52.5, -4.8], [53.4, -4.8], [54.2, -3.6], [54.8, -5.2]] },
+    { "id": "agri-decumates", "name": "Agri Decumates", "bg": "Декуматски полета", "small": true, "from": 83, "at": [48.9, 9.5], "pts": [[49.0, 8.2], [50.0, 8.35], [50.4, 8.8], [49.9, 10.5], [48.9, 11.6], [48.4, 10.5], [47.7, 9.6], [47.6, 7.6]] }
   ]
 }
