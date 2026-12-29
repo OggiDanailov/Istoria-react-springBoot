@@ -330,6 +330,13 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .pn-head b { font-family: var(--display); font-weight: 400; font-size: 20px; }
 .pn-count { font-size: 12px; font-weight: 800; color: #8e2b22; font-variant-numeric: tabular-nums; }
 .pn-stage { position: relative; }
+.prov-list { list-style: none; margin: .5em 0 0; padding: .4em; max-height: 9.5em; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: .15em .8em; font-size: .88em; background: rgba(0,0,0,.03); border-radius: 10px; }
+.prov-list li { padding: .1em .35em; border-radius: 6px; cursor: pointer; line-height: 1.35; }
+.prov-list li b { color: #8e2b22; font-variant-numeric: tabular-nums; margin-right: .2em; }
+.prov-list li.new { background: #f3d98a; font-weight: 700; }
+.prov-list li.lost { text-decoration: line-through; opacity: .6; }
+.prov-list li.pick { outline: 2px solid #1f1a1a; }
+@media (min-width: 700px) { .prov-list { grid-template-columns: 1fr 1fr 1fr; max-height: 12em; } }
 .pn-stage canvas { display: block; width: 100%; height: 190px; border-radius: 12px; touch-action: pan-y; cursor: pointer; }
 .pn-tip { position: absolute; left: 10px; top: 8px; font-size: 11.5px; font-weight: 800; color: #3b2a1c; background: rgba(251, 243, 228, .85); border-radius: 999px; padding: 3px 9px; pointer-events: none; }
 .pn-text p { margin: 0 0 4px; }
@@ -2698,9 +2705,12 @@ function mountProvincesCard(el) {
   const N = ERAS.length
   el.innerHTML = `<div class="pn-head"><b>${t('Rome\'s provinces, one by one', 'Римските провинции една по една')}</b></div>
     <div class="pn-stage"><canvas aria-label="${t('A map of Rome\'s growth', 'Карта на разрастването на Рим')}"></canvas></div>
+    <ol class="prov-list" aria-label="${t('Provinces in the order they were won', 'Провинциите по реда на завладяването им')}"></ol>
     <p class="sh-step" aria-live="polite"></p>
     <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
-  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step'), list = el.querySelector('.prov-list')
+  let pick = null, listKey = ''   // pick: the province tapped in the list, outlined on the map
+  list.addEventListener('click', e => { const li = e.target.closest('li'); if (li) { pick = pick === li.dataset.id ? null : li.dataset.id; listKey = '' } })
   const STEP = 10, GROW = 6
   let cur = -1, since = 0, playing = false
   const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Watch Rome grow', 'Вижте как расте Рим') : t('Play', 'Пусни')) }
@@ -2751,6 +2761,17 @@ function mountProvincesCard(el) {
       const tw = c.measureText(txt).width, lx = Math.max(tw / 2 + 5, Math.min(VW - tw / 2 - 5, x))   // keep names inside the map
       c.fillStyle = fresh ? 'rgba(255,248,230,.95)' : 'rgba(251,243,228,.8)'; c.fillRect(lx - tw / 2 - 3, yy - 11, tw + 6, 15)
       c.fillStyle = '#2a211c'; c.fillText(txt, lx, yy)
+    }
+    if (pick) { const r = regs.find(x => x.id === pick); if (r) { c.save(); c.strokeStyle = '#1f1a1a'; c.lineWidth = 3; c.setLineDash([]); c.beginPath(); poly(c, r.pts); c.stroke(); const [x, yy] = P(...r.at); c.font = '900 14px system-ui, sans-serif'; c.textAlign = 'center'; const nm = name(r), tw = c.measureText(nm).width, lx = Math.max(tw / 2 + 5, Math.min(VW - tw / 2 - 5, x)); c.fillStyle = '#1f1a1a'; c.fillRect(lx - tw / 2 - 4, yy - 13, tw + 8, 18); c.fillStyle = '#fff'; c.fillText(nm, lx, yy); c.restore() } }
+    // the list beside the map: every land won so far, in order, the newest in gold
+    const won = regs.filter(r => r.id !== 'rome' && r.from <= yr).sort((a, b) => a.from - b.from)
+    const isFresh = r => r.from > y0 && (yr - r.from) / Math.max(1, (y1 - y0) * 0.25) < 1
+    const key = won.length + '|' + won.filter(isFresh).length + '|' + (yr >= 118) + '|' + pick + '|' + LANG
+    if (key !== listKey) {
+      listKey = key
+      const yt = y => y < 0 ? (LANG === 'bg' ? `${-y} г. пр.н.е.` : `${-y} BC`) : (LANG === 'bg' ? `${y} г.` : `AD ${y}`)
+      list.innerHTML = won.map(r => `<li data-id="${r.id}" class="${isFresh(r) ? 'new' : ''}${r.to != null && r.to <= yr ? ' lost' : ''}${pick === r.id ? ' pick' : ''}"><b>${yt(r.from)}</b> ${esc(LANG === 'bg' ? r.bg : r.name)}${r.to != null && r.to <= yr ? ` <small>(${t('lost', 'изгубена')} ${yt(r.to)})</small>` : ''}</li>`).join('')
+      list.scrollTop = list.scrollHeight
     }
     // Hadrian's retreat: the lost eastern lands shown as dashed outlines
     if (step === N - 1) {
