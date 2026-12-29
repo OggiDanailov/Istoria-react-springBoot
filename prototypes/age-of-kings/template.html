@@ -3110,10 +3110,10 @@ function mountHouseCard(el) {
       const a = ph(f, i * 0.2, i * 0.2 + 0.3); if (!a) return
       c.globalAlpha = a; c.fillStyle = col
       for (const [x, y] of pts) { c.beginPath(); c.arc(x, y, 7, 0, Math.PI * 2); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 2; c.stroke() }
-      c.beginPath(); c.arc(16, 236 + i * 40, 8, 0, Math.PI * 2); c.fill(); c.globalAlpha = 1
+      c.beginPath(); c.arc(16, 206 + i * 50, 7, 0, Math.PI * 2); c.fill(); c.globalAlpha = 1
       c.font = '800 11px system-ui, sans-serif'; c.textAlign = 'left'; c.fillStyle = INK
-      const words = name.split(' '), l1 = words.slice(0, 2).join(' '), l2 = words.slice(2).join(' ')
-      c.globalAlpha = a; c.fillText(l1, 28, 240 + i * 40); if (l2) c.fillText(l2, 28, 254 + i * 40); c.globalAlpha = 1
+      const lines = []; for (const wd of name.split(' ')) { const last = lines[lines.length - 1]; if (last && c.measureText(last + ' ' + wd).width < 82) lines[lines.length - 1] = last + ' ' + wd; else lines.push(wd) }   // wrap to fit left of the house
+      c.globalAlpha = a; lines.forEach((ln, j) => c.fillText(ln, 28, 210 + i * 50 + j * 13)); c.globalAlpha = 1
     })
   }
   function insula(c, f) {
