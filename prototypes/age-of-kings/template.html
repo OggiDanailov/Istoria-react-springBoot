@@ -415,6 +415,7 @@ html, body { overscroll-behavior-x: none; }
 .cmap .river.big { stroke-width: 9; stroke: #8fb7cf; }
 .cmap .river.big.small { stroke-width: 4; }
 .cmap .river-name { font-size: 7.5px; font-style: italic; fill: #3f6f8f; }
+.cmap .road-name { font: italic 700 7.5px Nunito, system-ui, sans-serif; fill: #6b3a1e; paint-order: stroke; stroke: rgba(251,243,228,.9); stroke-width: 2.4px; }
 .cmap .hill { fill: #d6bd8c; stroke: #a8895a; stroke-width: .8; }
 .cmap .area { fill: none; stroke: #8e2b22; stroke-width: 1; stroke-dasharray: 2.5 2; }
 .cmap .island { fill: #d6bd8c; stroke: #a8895a; stroke-width: .6; }
@@ -980,6 +981,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-spouses]').forEach(mountSpousesCard)
   body.querySelectorAll('[data-palette]').forEach(mountPaletteCard)
   body.querySelectorAll('[data-bust]').forEach(mountBustCard)
+  body.querySelectorAll('[data-road]').forEach(mountRoadCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -1048,6 +1050,7 @@ const CHRONICLE_EXTRAS = {
   'four-emperors-and-flavians:titus': '<div class="pantheon ship" data-colosseum></div>',
   'claudius-and-nero:claudius-early-life': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
   'roman-art:greek-roots': '<div class="pantheon ship" data-spouses></div>',
+  'roman-art:aqueducts-roads-bridges': '<div class="pantheon ship" data-road></div>',
   'roman-art:portraits-and-ancestors': '<div class="pantheon ship" data-bust></div>',
   'roman-art:painted-walls': '<div class="pantheon ship" data-palette></div><div class="pantheon ship" data-house></div>',
   'roman-art:city-of-marble': '<div class="pantheon ship" data-templebuild></div>',
@@ -3425,6 +3428,87 @@ function mountBustCard(el) {
   requestAnimationFrame(draw)
 }
 
+// how a Roman road was built: a cut through it, layer by layer, then the finished road with its kerbs, ditches, milestone and traffic
+function mountRoadCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const steps = [
+    [t('Surveyors laid out a line as straight as the ground allowed, using a sighting cross called the groma. Workers, often soldiers, dug a trench down to firm ground, about 4 m wide: room for two carts to pass.', 'Землемерите очертавали линия, колкото позволявал теренът права, с мерителен кръст, наречен грома. Работници – често войници – изкопавали изкоп до твърда почва, широк около 4 м: място за разминаване на две каруци.'), 1],
+    [t('First a bed of large stones, the statumen, for a solid foundation that let water drain away.', 'Първо легло от големи камъни – статумен, – за здрава основа, която да отвежда водата.'), 2],
+    [t('Then a layer of smaller rubble bound with lime mortar, the rudus, rammed down hard.', 'После пласт от по-дребни камъни, свързани с варов разтвор – рудус, – силно утъпкан.'), 3],
+    [t('Then the nucleus: fine gravel, sand and lime, packed and shaped so that the middle stood higher than the sides.', 'После нуклеусът: дребен чакъл, пясък и вар, утъпкани и оформени така, че средата да е по-висока от краищата.'), 4],
+    [t('On top, the paving: hard volcanic stone cut into many-sided blocks and fitted together like a puzzle. The curved surface sent rain to ditches at the sides, and kerbstones held the paving in place. Not every road got every layer: away from towns many were simply gravel.', 'Отгоре – настилката: твърд вулканичен камък, издялан на многоъгълни блокове, наместени като пъзел. Извитата повърхност отвеждала дъжда към канавките отстрани, а бордюрите държали настилката на място. Не всеки път имал всички пластове: далеч от градовете мнозина били просто чакълени.'), 5],
+    [t('Footpaths ran alongside, and a stone milestone stood every Roman mile, a thousand paces (mille passus) or about 1.48 km, which gave us the word "mile". Many stretches, such as parts of the Via Appia outside Rome, can still be walked on today.', 'Отстрани минавали пътеки за пешеходци, а на всяка римска миля – хиляда крачки (mille passus), или около 1,48 км – стоял каменен милевик; оттам идва думата „миля“. Много участъци, като части от Апиевия път извън Рим, и днес могат да се извървят.'), 6],
+  ]
+  const N = steps.length
+  el.innerHTML = `<div class="pn-head"><b>${t('How a Roman road was built', 'Как бил построен римският път')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A cut through a Roman road', 'Разрез на римски път')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 8, GROW = 2
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Build a road', 'Построй път') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const VW = 600, VH = 420, INK = '#2a211c'
+  const X0 = 40, X1 = 370, G = 250   // the road's edges and the ground level, in the cut
+  const tag = (c, s, x, y, size = 12) => { c.font = `800 ${size}px system-ui, sans-serif`; c.textAlign = 'left'; const w = c.measureText(s).width; c.fillStyle = 'rgba(251,243,228,.95)'; c.fillRect(x - 4, y - size, w + 8, size + 6); c.fillStyle = INK; c.fillText(s, x, y) }
+  const rnd = (k => () => (k = (k * 16807) % 2147483647) / 2147483647)
+  // the layers, from the bottom: [top y at the middle, top y at the edges, colour, name, latin]
+  const LAYERS = [[316, 322, '#8f8172', t('large stones', 'едри камъни'), 'statumen'], [290, 298, '#b3a48c', t('rubble and lime', 'камъни и вар'), 'rudus'], [268, 278, '#d2c39f', t('gravel, sand, lime', 'чакъл, пясък, вар'), 'nucleus'], [240, 252, '#5e6266', t('paving stones', 'настилка'), 'pavimentum']]
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? 5 : cur + 1, f = cur < 0 ? 1 : Math.min(1, e / GROW)
+    // sky and the cut through the earth
+    c.fillStyle = '#dfe9ef'; c.fillRect(0, 0, VW, G); c.fillStyle = '#9c7a52'; c.fillRect(0, G, VW, VH - G)
+    c.fillStyle = '#86683f'; for (let i = 0; i < 40; i++) c.fillRect((i * 97) % VW, G + 20 + (i * 53) % (VH - G - 30), 6, 3)
+    c.fillStyle = '#7fa35a'; c.fillRect(0, G - 6, X0 - 40, 6); c.fillRect(X1 + 40, G - 6, VW - X1 - 40, 6)   // grass beyond the road
+    // the trench, dug out
+    if (step >= 1) { const d = step === 1 ? f : 1; c.fillStyle = '#dfe9ef'; c.fillRect(X0, G, X1 - X0, 112 * d); c.fillStyle = '#6f5838'; c.fillRect(X0 - 3, G, 3, 112 * d); c.fillRect(X1, G, 3, 112 * d) }
+    if (step === 1) { c.strokeStyle = INK; c.lineWidth = 2; c.beginPath(); c.moveTo(X0, 220); c.lineTo(X1, 220); c.stroke(); for (const x of [X0, X1]) { c.beginPath(); c.moveTo(x, 214); c.lineTo(x, 226); c.stroke() } tag(c, t('≈ 4 m', '≈ 4 м'), (X0 + X1) / 2 - 16, 212, 13)
+      c.strokeStyle = '#5b4a36'; c.lineWidth = 3; c.beginPath(); c.moveTo(X1 + 60, 245); c.lineTo(X1 + 60, 150); c.moveTo(X1 + 38, 160); c.lineTo(X1 + 82, 160); c.stroke(); tag(c, 'groma', X1 + 40, 132, 12) }
+    // the layers, laid one by one
+    for (let i = 0; i < 4; i++) {
+      if (step < i + 2) break
+      const a = step === i + 2 ? f : 1, [ym, ye, col] = LAYERS[i], bottom = i === 0 ? 362 : LAYERS[i - 1][0]
+      const top = (x) => { const u = (x - X0) / (X1 - X0); return ye + (ym - ye) * (1 - Math.pow(2 * u - 1, 2)) }   // the curved camber
+      const yy = x => bottom - (bottom - top(x)) * a
+      c.fillStyle = col; c.beginPath(); c.moveTo(X0, 362 > bottom ? bottom + (i === 0 ? 0 : 0) : bottom); for (let x = X0; x <= X1; x += 6) c.lineTo(x, yy(x)); c.lineTo(X1, bottom); c.lineTo(X1, i === 0 ? 362 : LAYERS[i - 1][1]); c.lineTo(X0, i === 0 ? 362 : LAYERS[i - 1][1]); c.closePath(); c.fill()
+      // texture: big stones, rubble, fine gravel, or the fitted paving blocks
+      const r = rnd(7 + i)
+      if (i === 0) { c.fillStyle = '#6f6253'; for (let n = 0; n < 26; n++) { const x = X0 + 8 + r() * (X1 - X0 - 16), y = yy(x) + 6 + r() * 18; if (y < bottom) { c.beginPath(); c.ellipse(x, y, 10, 6, r(), 0, Math.PI * 2); c.fill() } } }
+      if (i === 1) { c.fillStyle = '#8f8172'; for (let n = 0; n < 70; n++) { const x = X0 + 4 + r() * (X1 - X0 - 8), y = yy(x) + 3 + r() * 20; if (y < bottom - 1) c.fillRect(x, y, 4, 3) } }
+      if (i === 2) { c.fillStyle = '#b3a48c'; for (let n = 0; n < 160; n++) { const x = X0 + 2 + r() * (X1 - X0 - 4), y = yy(x) + 2 + r() * 16; if (y < bottom - 1) c.fillRect(x, y, 1.6, 1.6) } }
+      if (i === 3) { c.strokeStyle = '#3a3d40'; c.lineWidth = 1.6; for (let x = X0 + 18; x < X1; x += 26 + (x % 7)) { c.beginPath(); c.moveTo(x, yy(x)); c.lineTo(x + 5, bottom); c.stroke() } }
+      if (a >= 1) tag(c, `${LAYERS[i][3]} (${LAYERS[i][4]})`, X1 + 52, (top(X1) + (i === 0 ? 362 : LAYERS[i - 1][1])) / 2 + 5, 11)
+    }
+    if (step >= 5) {   // kerbs, side ditches and the rain running off
+      c.fillStyle = '#7a7d80'; c.fillRect(X0 - 12, 236, 12, 46); c.fillRect(X1, 236, 12, 46)
+      c.fillStyle = '#9c7a52'; for (const x of [X0 - 40, X1 + 14]) { c.fillStyle = '#6f5838'; c.beginPath(); c.moveTo(x, G); c.lineTo(x + 8, G + 18); c.lineTo(x + 22, G + 18); c.lineTo(x + 30, G); c.fill() }
+      if (step === 5) { c.strokeStyle = '#4f86b0'; c.lineWidth = 2; const ph = (now / 400) % 1; for (const sgn of [-1, 1]) { const x0 = (X0 + X1) / 2 + sgn * (40 + ph * 120); c.beginPath(); c.moveTo(x0, 232 + ph * 8); c.lineTo(x0 + sgn * 14, 236 + ph * 10); c.stroke() } tag(c, t('kerb', 'бордюр'), X0 - 32, 300, 11); tag(c, t('ditch', 'канавка'), X1 + 4, 236, 11) }
+    }
+    if (step >= 6) {   // footpaths, a milestone, and two carts passing
+      c.fillStyle = '#c9b48a'; c.fillRect(X0 - 40, G - 8, 28, 8); c.fillRect(X1 + 12, G - 8, 34, 8)
+      c.fillStyle = '#d9cfbd'; c.fillRect(X1 + 70, 150, 26, 96); c.beginPath(); c.ellipse(X1 + 83, 150, 13, 6, 0, 0, Math.PI * 2); c.fill()
+      c.fillStyle = '#6b5a44'; c.font = '800 9px Georgia, serif'; c.textAlign = 'center'; c.fillText('M·P', X1 + 83, 180); c.fillText('XII', X1 + 83, 194)
+      const pos = ((now / 30) % 260)
+      for (const [x, col] of [[110 + pos * 0.2, '#8a6a3a'], [330 - pos * 0.2, '#6f5838']]) { c.fillStyle = col; c.fillRect(x - 38, 184, 76, 38); c.fillStyle = '#3a2a1a'; c.beginPath(); c.arc(x - 24, 228, 12, 0, Math.PI * 2); c.arc(x + 24, 228, 12, 0, Math.PI * 2); c.fill() }
+      tag(c, t('milestone', 'милевик'), X1 + 50, 136, 11)
+    }
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur][0]}` : t('A cut through a Roman road. Press play to build one, layer by layer.', 'Разрез на римски път. Натиснете „Пусни“, за да го построите пласт по пласт.')
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+
 function mountLegionCard(el) {
   const t = (en, bg) => LANG === 'bg' ? bg : en
   const steps = [
@@ -4279,6 +4363,7 @@ function chronicleMap(m) {
     for (const r of m.rivers ?? []) { art += `<path class="river" d="${path(r.pts)}"/>`; if (r.name) { const [x, y] = P(...r.pts[Math.floor(r.pts.length / 2)]); art += `<text class="river-name" x="${(x + 5).toFixed(1)}" y="${y.toFixed(1)}">${esc(r.name)}</text>` } }
     // roads: a solid paved line; later extensions dashed
     for (const r of m.roads ?? []) art += `<path class="road${r.later ? ' later' : ''}" d="${path(r.pts)}"/>`
+    for (const r of m.roads ?? []) if (r.name && r.at) { const [x, y] = P(...r.at); art += `<text class="road-name" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle">${esc(r.name)}</text>` }   // a road's name, small, beside it
     // routes: a dashed line with an arrowhead at the end
     for (const r of m.routes ?? []) {
       const pts = r.pts.map(([la, lo]) => P(la, lo)), [x1, y1] = pts.at(-2), [x2, y2] = pts.at(-1), a = Math.atan2(y2 - y1, x2 - x1)

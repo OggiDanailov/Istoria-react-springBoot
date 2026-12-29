@@ -103,6 +103,424 @@
           "ly": 8
         }
       ]
+    },
+    {
+      "id": "roman-roads",
+      "sec": "aqueducts-roads-bridges",
+      "title": "The great Roman roads",
+      "caption": "Some of the most famous of the empire's roads, many still followed by modern highways: the Via Aemilia by Italy's main northern road, the Via Egnatia by Greece's Egnatia motorway, the Via Militaris, through Serdica (today's Sofia), by the highway from Belgrade through Sofia to Istanbul, Watling Street by England's A2 and A5. Trajan's Bridge crossed the Danube between today's Drobeta-Turnu Severin (Romania) and Kladovo (Serbia). Routes are simplified.",
+      "bounds": {
+        "latMin": 35.5,
+        "latMax": 54.5,
+        "lonMin": -10.0,
+        "lonMax": 35.0
+      },
+      "places": [
+        {
+          "name": "Rome",
+          "latin": "Roma",
+          "lat": 41.893,
+          "lon": 12.483,
+          "kind": "rome",
+          "side": "l",
+          "dy": 8
+        },
+        {
+          "name": "Trajan's Bridge",
+          "lat": 44.62,
+          "lon": 22.67,
+          "side": "r",
+          "dy": -6
+        },
+        {
+          "name": "Brundisium",
+          "lat": 40.63,
+          "lon": 17.94,
+          "side": "r"
+        },
+        {
+          "name": "Byzantium",
+          "lat": 41.01,
+          "lon": 28.98,
+          "side": "r",
+          "dy": 12
+        },
+        {
+          "name": "Serdica",
+          "lat": 42.7,
+          "lon": 23.32,
+          "side": "r",
+          "dy": -2
+        },
+        {
+          "name": "Gades",
+          "lat": 36.53,
+          "lon": -6.29,
+          "side": "r"
+        },
+        {
+          "name": "Londinium",
+          "lat": 51.51,
+          "lon": -0.13,
+          "side": "l"
+        },
+        {
+          "name": "Lugdunum",
+          "lat": 45.76,
+          "lon": 4.84,
+          "side": "l"
+        }
+      ],
+      "peoples": [],
+      "roads": [
+        {
+          "pts": [
+            [
+              41.89,
+              12.48
+            ],
+            [
+              41.29,
+              13.25
+            ],
+            [
+              41.08,
+              14.25
+            ],
+            [
+              41.13,
+              14.78
+            ],
+            [
+              40.47,
+              17.24
+            ],
+            [
+              40.63,
+              17.94
+            ]
+          ],
+          "name": "Via Appia",
+          "at": [
+            39.95,
+            15.3
+          ]
+        },
+        {
+          "pts": [
+            [
+              41.89,
+              12.48
+            ],
+            [
+              42.56,
+              12.65
+            ],
+            [
+              43.1,
+              12.9
+            ],
+            [
+              43.84,
+              13.02
+            ],
+            [
+              44.06,
+              12.57
+            ]
+          ],
+          "name": "Via Flaminia",
+          "at": [
+            43.4,
+            14.5
+          ]
+        },
+        {
+          "pts": [
+            [
+              44.06,
+              12.57
+            ],
+            [
+              44.49,
+              11.34
+            ],
+            [
+              44.65,
+              10.93
+            ],
+            [
+              44.8,
+              10.33
+            ],
+            [
+              45.05,
+              9.69
+            ]
+          ],
+          "name": "Via Aemilia",
+          "at": [
+            45.4,
+            11.2
+          ]
+        },
+        {
+          "pts": [
+            [
+              41.89,
+              12.48
+            ],
+            [
+              42.1,
+              11.8
+            ],
+            [
+              42.76,
+              11.1
+            ],
+            [
+              43.72,
+              10.4
+            ],
+            [
+              44.41,
+              8.93
+            ],
+            [
+              43.7,
+              7.27
+            ]
+          ],
+          "name": "Via Aurelia",
+          "at": [
+            42.95,
+            9.4
+          ]
+        },
+        {
+          "pts": [
+            [
+              44.93,
+              6.72
+            ],
+            [
+              43.84,
+              4.36
+            ],
+            [
+              43.18,
+              3.0
+            ],
+            [
+              42.43,
+              2.87
+            ]
+          ],
+          "name": "Via Domitia",
+          "at": [
+            42.3,
+            4.3
+          ]
+        },
+        {
+          "pts": [
+            [
+              42.43,
+              2.87
+            ],
+            [
+              41.12,
+              1.25
+            ],
+            [
+              39.47,
+              -0.38
+            ],
+            [
+              38.9,
+              -2.0
+            ],
+            [
+              37.88,
+              -4.78
+            ],
+            [
+              37.39,
+              -5.98
+            ],
+            [
+              36.53,
+              -6.29
+            ]
+          ],
+          "name": "Via Augusta",
+          "at": [
+            38.3,
+            -2.9
+          ]
+        },
+        {
+          "pts": [
+            [
+              43.68,
+              4.63
+            ],
+            [
+              45.76,
+              4.84
+            ],
+            [
+              47.86,
+              5.33
+            ],
+            [
+              49.25,
+              4.03
+            ],
+            [
+              49.9,
+              2.3
+            ],
+            [
+              50.72,
+              1.61
+            ]
+          ],
+          "name": "Via Agrippa",
+          "at": [
+            48.7,
+            2.6
+          ]
+        },
+        {
+          "pts": [
+            [
+              45.55,
+              12.4
+            ],
+            [
+              46.07,
+              11.12
+            ],
+            [
+              46.9,
+              10.5
+            ],
+            [
+              48.37,
+              10.9
+            ]
+          ],
+          "name": "Via Claudia Augusta",
+          "at": [
+            47.7,
+            13.6
+          ]
+        },
+        {
+          "pts": [
+            [
+              41.32,
+              19.45
+            ],
+            [
+              41.11,
+              20.8
+            ],
+            [
+              40.64,
+              22.94
+            ],
+            [
+              40.82,
+              23.85
+            ],
+            [
+              41.01,
+              24.29
+            ],
+            [
+              40.85,
+              25.87
+            ],
+            [
+              41.01,
+              28.98
+            ]
+          ],
+          "name": "Via Egnatia",
+          "at": [
+            38.6,
+            22.0
+          ]
+        },
+        {
+          "pts": [
+            [
+              44.82,
+              20.46
+            ],
+            [
+              44.74,
+              21.21
+            ],
+            [
+              43.32,
+              21.9
+            ],
+            [
+              42.7,
+              23.32
+            ],
+            [
+              42.15,
+              24.75
+            ],
+            [
+              41.68,
+              26.56
+            ],
+            [
+              41.01,
+              28.98
+            ]
+          ],
+          "name": "Via Militaris",
+          "at": [
+            43.75,
+            25.3
+          ]
+        },
+        {
+          "pts": [
+            [
+              51.13,
+              1.31
+            ],
+            [
+              51.28,
+              1.08
+            ],
+            [
+              51.51,
+              -0.13
+            ],
+            [
+              51.75,
+              -0.34
+            ],
+            [
+              52.67,
+              -2.64
+            ]
+          ],
+          "name": "Watling Street",
+          "at": [
+            52.5,
+            0.2
+          ]
+        }
+      ]
     }
   ]
 }
