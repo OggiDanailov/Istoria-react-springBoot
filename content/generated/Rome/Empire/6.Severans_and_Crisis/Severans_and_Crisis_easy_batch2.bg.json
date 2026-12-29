@@ -87,7 +87,7 @@
       "difficulty": 1,
       "textReference": "#barracks-emperors",
       "explanation": "Сасанидите, нова персийска династия, пленили римски император през 260 г. и той умрял в плен. Междувременно готи и други племена нахлували през Рейн и Дунав.",
-      "sourceQuote": "Goths and other peoples raided across the Rhine and Danube, and in 260 the emperor Valerian was captured by the Sasanians, a new Persian dynasty, and died a prisoner.",
+      "sourceQuote": "In 260 the emperor Valerian was captured by the Sasanian Persians and died a prisoner, and the empire broke into three parts.",
       "reviewFlags": []
     },
     {
@@ -190,6 +190,23 @@
       "textReference": "#caracalla",
       "explanation": "Антониновата конституция от 212 г. направила милиони провинциалисти граждани. Касий Дион твърди, че причината бил данъкът върху наследството, плащан само от гражданите.",
       "sourceQuote": "In 212 Caracalla issued the Antonine Constitution (Constitutio Antoniniana), granting Roman citizenship to almost every free person in the empire.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво направил Аврелиан с Дакия, провинцията на Траян на север от Дунав?",
+      "options": [
+        "Изтеглил армията и заселниците на юг от Дунав и създал там нова Дакия",
+        "Удвоил гарнизона ѝ",
+        "Дал я на персите",
+        "Направил я своя столица"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#aurelian",
+      "explanation": "Новата Дакия се намирала в днешна Северозападна България и Източна Сърбия; една от по-късните ѝ провинции се управлявала от Сердика, днешна София.",
+      "sourceQuote": "Dacia, Trajan's conquest north of the Danube, could no longer be defended, and around 271–275 Aurelian withdrew the army and many settlers south of the river.",
       "reviewFlags": []
     }
   ]

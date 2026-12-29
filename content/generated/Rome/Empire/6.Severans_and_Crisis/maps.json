@@ -76,6 +76,88 @@
       ]
     },
     {
+      "id": "soldier-emperors-map",
+      "sec": "barracks-emperors",
+      "title": "Where the soldier emperors came from",
+      "caption": "Many emperors of the crisis were officers from the Danube and Balkan provinces (Illyricum), such as Decius and Probus from Sirmium and, later, Diocletian from Salona. Others came from Africa, Arabia and Gaul. Philip the Arab rebuilt his home village in southern Syria as a city named Philippopolis. Decius was killed by the Goths at Abritus in 251; Claudius II beat them at Naissus. Borders not shown.",
+      "bounds": {
+        "latMin": 30.5,
+        "latMax": 50.0,
+        "lonMin": -2.0,
+        "lonMax": 39.0
+      },
+      "places": [
+        {
+          "name": "Rome",
+          "lat": 41.893,
+          "lon": 12.483,
+          "side": "l",
+          "kind": "rome"
+        },
+        {
+          "name": "Sirmium (Decius, Probus)",
+          "lat": 44.97,
+          "lon": 19.61,
+          "side": "r",
+          "dy": -4
+        },
+        {
+          "name": "Naissus",
+          "lat": 43.32,
+          "lon": 21.9,
+          "side": "r",
+          "dy": 8,
+          "kind": "battle"
+        },
+        {
+          "name": "Abritus",
+          "lat": 43.52,
+          "lon": 26.52,
+          "side": "r",
+          "kind": "battle"
+        },
+        {
+          "name": "Salona (Diocletian)",
+          "lat": 43.54,
+          "lon": 16.48,
+          "side": "l",
+          "dy": -8
+        },
+        {
+          "name": "Aquileia",
+          "lat": 45.77,
+          "lon": 13.37,
+          "side": "l",
+          "dy": -4
+        },
+        {
+          "name": "Narbo (Carus)",
+          "lat": 43.18,
+          "lon": 3.0,
+          "side": "l"
+        },
+        {
+          "name": "Thysdrus (Gordians)",
+          "lat": 35.3,
+          "lon": 10.71,
+          "side": "r"
+        },
+        {
+          "name": "Philippopolis (Philip the Arab)",
+          "lat": 32.75,
+          "lon": 36.62,
+          "side": "l"
+        }
+      ],
+      "peoples": [
+        {
+          "name": "Goths",
+          "lat": 47.3,
+          "lon": 30.5
+        }
+      ]
+    },
+    {
       "id": "three-empires",
       "sec": "zenobia",
       "title": "The empire split in three, about 271",
