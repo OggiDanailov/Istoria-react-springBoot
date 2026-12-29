@@ -44,6 +44,16 @@ Vespasian himself never marched on Rome. He stayed in Alexandria, holding Egypt 
 
 Rome itself saw savage fighting. Vespasian's brother Flavius Sabinus was the city prefect, the official in charge of Rome, who had served Nero, Otho and Vitellius in turn; Vespasian's younger son Domitian, aged 18, was also in the city. In practice both were hostages. On 18 December Vitellius, beaten, agreed with Sabinus to give up the throne, but his own soldiers refused to accept it and attacked Sabinus, who took refuge on the Capitoline Hill with Domitian. The Vitellians stormed the hill, the temple of Jupiter, Rome's holiest shrine, burned, and Sabinus was killed. Domitian escaped disguised as a worshipper of the goddess Isis. Two days later Primus's troops fought their way into Rome and killed Vitellius on 20 December, and the next day the Senate proclaimed Vespasian emperor. He reached Rome only in the autumn of 70.
 
+## Titus and the Fall of Jerusalem {#siege-of-jerusalem}
+
+The most dramatic campaign of the Flavian era was the destruction of Jerusalem in AD 70. While Vespasian waited in Alexandria in 69 to claim the throne, he left his elder son Titus, then about 30 and not yet emperor, to finish the war against the Jewish revolt that had broken out in 66. He led at least 48,200 soldiers against a city crowded with refugees and Passover pilgrims, where three rival rebel factions had fought each other and burned their own food stores.
+
+The Romans broke through the walls one by one and sealed the city to starve it. Famine killed many, and captured fugitives were crucified in sight of the defenders. In the summer the Second Temple, the centre of Jewish worship, burned. Josephus, a Jewish commander turned historian, watching from the Roman side, claimed Titus tried to save it. But Josephus wrote under Titus's protection, and the 4th-century Christian chronicler Sulpicius Severus, probably drawing on a lost part of Tacitus's Histories, says Titus ordered the Temple destroyed. Most modern scholars think the destruction was deliberate.
+
+The city was then razed. Josephus's figure of 1.1 million dead is considered greatly exaggerated. In 71 Titus and Vespasian celebrated a triumph (*triumphus*), a victory parade through Rome, displaying the Temple's seven-branched lampstand. Jews still mourn the destruction each year on the fast of Tisha B'Av.
+
+The destruction also reshaped two religions. Without the Temple and its sacrifices, Judaism re-formed around rabbis, synagogues and the study of scripture. The Christians, who had begun as a Jewish movement, increasingly went their own way. Rome now made every Jew in the empire pay a special "Jewish tax" to the temple of Jupiter in Rome, and under Domitian, Suetonius says, it was collected harshly, even from people who merely lived "like Jews", which may have included Christians. Later Christian writers, such as Eusebius, remembered Domitian as their second persecutor after Nero, though the evidence for this is thin.
+
 ## Vespasian Rebuilds Rome {#vespasian-reign}
 
 Vespasian, the general who emerged victorious from the civil war of 69, reached Rome in 70 to find an empty treasury. He raised the tribute paid by the provinces, revived old taxes and invented new ones, including a tax on urine collected from public toilets. Suetonius tells how Vespasian's elder son Titus objected that such a tax was beneath an emperor, and Vespasian held a coin from the first payment under his son's nose and asked whether it smelled, the origin of the saying "money does not smell" (*pecunia non olet*).
@@ -51,16 +61,6 @@ Vespasian, the general who emerged victorious from the civil war of 69, reached 
 He rewarded loyal soldiers, punished Vitellius's supporters, and packed the Senate with allies. Power stayed in the family: Titus held seven consulships and commanded the Praetorian Guard, effectively ruling beside him.
 
 Unable to claim descent from the first emperors, Vespasian launched a propaganda campaign presenting his rule as willed by the gods and himself as a bringer of peace. Nearly a third of the coins minted in Rome celebrated victory or peace. He built a Temple of Peace (*Templum Pacis*) and began the Flavian Amphitheatre (*Amphitheatrum Flavium*), better known as the Colosseum. He was remembered for mildness; "I will not kill a dog that barks at me," he told the philosopher Demetrius, who had insulted him, according to Cassius Dio. He died of natural causes on 23 June 79.
-
-## Titus and the Fall of Jerusalem {#siege-of-jerusalem}
-
-The most dramatic campaign of the Flavian era was the destruction of Jerusalem in AD 70. When Vespasian left to claim the throne, his elder son Titus took over the war against the Jewish revolt that had broken out in 66. He led at least 48,200 soldiers against a city crowded with refugees and Passover pilgrims, where three rival rebel factions had fought each other and burned their own food stores.
-
-The Romans broke through the walls one by one and sealed the city to starve it. Famine killed many, and captured fugitives were crucified in sight of the defenders. In the summer the Second Temple, the centre of Jewish worship, burned. Josephus, a Jewish commander turned historian, watching from the Roman side, claimed Titus tried to save it. But Josephus wrote under Titus's protection, and the 4th-century Christian chronicler Sulpicius Severus, probably drawing on a lost part of Tacitus's Histories, says Titus ordered the Temple destroyed. Most modern scholars think the destruction was deliberate.
-
-The city was then razed. Josephus's figure of 1.1 million dead is considered greatly exaggerated. In 71 Titus and Vespasian celebrated a triumph (*triumphus*), a victory parade through Rome, displaying the Temple's seven-branched lampstand. Jews still mourn the destruction each year on the fast of Tisha B'Av.
-
-The destruction also reshaped two religions. Without the Temple and its sacrifices, Judaism re-formed around rabbis, synagogues and the study of scripture. The Christians, who had begun as a Jewish movement, increasingly went their own way. Rome now made every Jew in the empire pay a special "Jewish tax" to the temple of Jupiter in Rome, and under Domitian, Suetonius says, it was collected harshly, even from people who merely lived "like Jews", which may have included Christians. Later Christian writers, such as Eusebius, remembered Domitian as their second persecutor after Nero, though the evidence for this is thin.
 
 ## Titus: A Short Reign of Disasters {#titus}
 
