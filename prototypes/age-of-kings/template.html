@@ -979,6 +979,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-house]').forEach(mountHouseCard)
   body.querySelectorAll('[data-spouses]').forEach(mountSpousesCard)
   body.querySelectorAll('[data-palette]').forEach(mountPaletteCard)
+  body.querySelectorAll('[data-bust]').forEach(mountBustCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -1047,6 +1048,7 @@ const CHRONICLE_EXTRAS = {
   'four-emperors-and-flavians:titus': '<div class="pantheon ship" data-colosseum></div>',
   'claudius-and-nero:claudius-early-life': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
   'roman-art:greek-roots': '<div class="pantheon ship" data-spouses></div>',
+  'roman-art:portraits-and-ancestors': '<div class="pantheon ship" data-bust></div>',
   'roman-art:painted-walls': '<div class="pantheon ship" data-palette></div><div class="pantheon ship" data-house></div>',
   'roman-art:city-of-marble': '<div class="pantheon ship" data-templebuild></div>',
   'five-good-emperors:five-good-emperors-debate': '<div class="pantheon ship" data-tree="antonine"></div>',
@@ -3301,6 +3303,128 @@ function mountPaletteCard(el) {
     <div class="palette">${P.map(([hex, en, bg, lat, se, sb, fl]) => `<div class="sw"><span class="chip" style="background:${hex}"></span><div><b>${esc(t(en, bg))}</b>${lat ? ` <i>${lat}</i>` : ''}<br><small>${esc(t(se, sb))}</small><br><span class="cost ${fl ? 'fl' : ''}">${fl ? t('costly ("florid")', 'скъп („цветист“)') : t('cheap ("austere")', 'евтин („строг“)')}</span> <code>${hex}</code></div></div>`).join('')}</div>
     <p class="sh-step">${t('Colours are approximate: a pigment\'s shade depends on how finely it was ground, what it was mixed with and how it has aged, and every screen shows colour a little differently. Bowls of unused pigment found in a shop at Pompeii show what painters actually bought. "Florid" and "austere" are Pliny the Elder\'s terms.', 'Цветовете са приблизителни: нюансът на пигмента зависи от това колко фино е смлян, с какво е смесен и как е остарял, а всеки екран показва цветовете малко различно. Купички с неизползван пигмент, намерени в магазин в Помпей, показват какво всъщност купували художниците. „Цветисти“ и „строги“ са понятия на Плиний Стари.')}</p>`
 }
+// one marble bust that changes through seven periods of Roman portraiture: hair, beard, wrinkles, eyes and face shape
+function mountBustCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  // age 0..1, hair, beard, eyes, frown, face, dress
+  const P = [
+    { age: 1, hair: 'receding', beard: 0, eyes: 'blank', face: 'oval', dress: 'toga', name: t('The Republic: "verism"', 'Републиката: „веризъм“'), when: t('1st century BC', 'I в. пр.н.е.'), text: t('Old men shown warts and all, with wrinkles, sagging cheeks and receding hair: age meant experience and authority. Example: the bust known as the "Patrician Torlonia".', 'Старци, показани без разкрасяване – с бръчки, увиснали бузи и оредяла коса: възрастта означавала опит и авторитет. Пример: бюстът, известен като „Патрицият Торлония“.') },
+    { age: 0, hair: 'comma', beard: 0, eyes: 'blank', face: 'oval', dress: 'cuirass', name: t('Augustus: calm and ageless', 'Август: спокоен и вечно млад'), when: t('27 BC – AD 14', '27 г. пр.н.е. – 14 г. сл.н.е.'), text: t('Idealised on Greek models, with neat comma-shaped locks over the forehead. Augustus never looks older than about 30, even in statues made when he was 70. Example: the Augustus of Prima Porta.', 'Идеализиран по гръцки образци, с подредени кичури като запетаи над челото. Август никога не изглежда по-възрастен от около 30 години, дори в статуи, правени, когато е на 70. Пример: Август от Прима Порта.') },
+    { age: 0.15, hair: 'honeycomb', beard: 0, eyes: 'blank', face: 'woman', dress: 'stola', name: t('The Flavians: towering curls', 'Флавиите: високи къдрици'), when: t('AD 69–96', '69–96 г. сл.н.е.'), text: t('Realism returned for men, like the wrinkled Vespasian, while fashionable women wore towering "honeycomb" curls built over a frame. Example: the "Fonseca bust" in Rome\'s Capitoline Museums.', 'При мъжете се върнал реализмът – като набръчкания Веспасиан, – а модните жени носели високи прически от къдрици като „пчелна пита“, изградени върху рамка. Пример: „бюстът Фонсека“ в Капитолийските музеи в Рим.') },
+    { age: 0.3, hair: 'curls', beard: 'short', eyes: 'carved', face: 'oval', dress: 'cuirass', name: t('Hadrian: the beard arrives', 'Адриан: идва брадата'), when: t('AD 117–138', '117–138 г. сл.н.е.'), text: t('Hadrian was the first emperor to wear a full beard, like a Greek philosopher, and almost all his successors copied him. Sculptors now carved the pupils of the eyes instead of painting them.', 'Адриан бил първият император с пълна брада, като гръцки философ, и почти всички наследници го последвали. Скулпторите вече издълбавали зениците на очите, вместо да ги рисуват.') },
+    { age: 0.45, hair: 'bigcurls', beard: 'full', eyes: 'carved', face: 'oval', dress: 'cloak', name: t('The Antonines: drilled curls', 'Антонините: пробити къдрици'), when: t('AD 138–192', '138–192 г. сл.н.е.'), text: t('Thick hair and beards cut deep with the drill, playing light against shadow. Example: the bronze horseman of Marcus Aurelius, which survived the Middle Ages only because people thought it showed Constantine, the Christian emperor.', 'Гъсти коси и бради, дълбоко издълбани със свредел, в игра на светлина и сянка. Пример: бронзовият конник на Марк Аврелий, оцелял през Средновековието само защото хората смятали, че изобразява Константин, християнския император.') },
+    { age: 0.5, hair: 'cropped', beard: 'stubble', eyes: 'carved', frown: 1, face: 'oval', dress: 'cuirass', name: t('Soldier emperors: the crisis in stone', 'Войнишките императори: кризата в камъка'), when: t('3rd century AD', 'III в. сл.н.е.'), text: t('Cropped hair, stubble and anxious, frowning faces: generals made emperor by their troops, in an age of war. Example: the scowling portraits of Caracalla.', 'Късо подстригана коса, набола брада и тревожни, смръщени лица: пълководци, издигнати за императори от войските си, в епоха на войни. Пример: намръщените портрети на Каракала.') },
+    { age: 0, hair: 'cap', beard: 0, eyes: 'huge', face: 'block', dress: 'chlamys', name: t('Late Rome: power, not a person', 'Късен Рим: власт, а не човек'), when: t('about AD 300–400', 'около 300–400 г. сл.н.е.'), text: t('Blocky, symmetrical faces with huge eyes gazing upwards, towards God: a symbol of power rather than a likeness. Examples: the Tetrarchs carved in purple stone, now in Venice, and the colossal head of Constantine, 2.5 m high.', 'Масивни, симетрични лица с огромни очи, вперени нагоре, към Бога: символ на властта, а не прилика. Примери: тетрарсите, изваяни от пурпурен камък, днес във Венеция, и колосалната глава на Константин, висока 2,5 м.') },
+  ]
+  const N = P.length
+  el.innerHTML = `<div class="pn-head"><b>${t('Seven ages of the Roman portrait', 'Седем епохи на римския портрет')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A marble bust changing through the periods', 'Мраморен бюст, който се променя през епохите')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 8, GROW = 1.2
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Through the ages', 'През епохите') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const VW = 600, VH = 420, M = '#ece6da', M2 = '#d6cdbd', L = '#a3988a', D = '#6f665a'
+  function bust(c, p) {
+    const cx = 300, cy = 190
+    // pedestal and shoulders
+    c.fillStyle = '#4a433d'; c.fillRect(220, 382, 160, 38); c.fillStyle = '#5a524b'; c.fillRect(205, 374, 190, 10)
+    c.fillStyle = M; c.beginPath(); c.moveTo(170, 372); c.quadraticCurveTo(180, 300, 250, 285); c.lineTo(350, 285); c.quadraticCurveTo(420, 300, 430, 372); c.closePath(); c.fill()
+    c.strokeStyle = L; c.lineWidth = 1.6
+    if (p.dress === 'toga' || p.dress === 'stola') for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(200 + i * 18, 372); c.quadraticCurveTo(250 + i * 12, 320, 330 + i * 8, 292); c.stroke() }
+    if (p.dress === 'cuirass') { c.beginPath(); c.moveTo(250, 300); c.quadraticCurveTo(300, 330, 350, 300); c.stroke(); c.beginPath(); c.moveTo(240, 340); c.quadraticCurveTo(300, 362, 360, 340); c.stroke(); c.fillStyle = M2; c.beginPath(); c.arc(300, 350, 10, 0, Math.PI * 2); c.fill() }
+    if (p.dress === 'cloak' || p.dress === 'chlamys') { c.beginPath(); c.moveTo(190, 360); c.quadraticCurveTo(260, 300, 350, 300); c.stroke(); c.fillStyle = M2; c.beginPath(); c.arc(352, 300, 11, 0, Math.PI * 2); c.fill(); c.strokeStyle = L; c.stroke() }
+    // neck
+    c.fillStyle = M2; c.fillRect(cx - 24, cy + 60, 48, 40); c.fillStyle = M; c.fillRect(cx - 20, cy + 60, 40, 38)
+    // head shape
+    const woman = p.face === 'woman', block = p.face === 'block'
+    c.fillStyle = M; c.beginPath()
+    if (block) { c.roundRect(cx - 58, cy - 74, 116, 150, 26) } else c.ellipse(cx, cy, woman ? 54 : 60, woman ? 74 : 78, 0, 0, Math.PI * 2)
+    c.fill(); c.strokeStyle = L; c.lineWidth = 1.2; c.stroke()
+    // ears
+    c.fillStyle = M2; for (const s of [-1, 1]) { c.beginPath(); c.ellipse(cx + s * (block ? 60 : 58), cy + 4, 8, 15, 0, 0, Math.PI * 2); c.fill() }
+    // age: forehead lines, crow's feet, folds by the nose and mouth, sagging cheeks
+    if (p.age > 0.2) {
+      c.strokeStyle = 'rgba(111,102,90,' + Math.min(0.9, p.age) + ')'; c.lineWidth = 1.5
+      const n = Math.round(p.age * 3)
+      for (let i = 0; i < n; i++) { c.beginPath(); c.moveTo(cx - 32, cy - 40 + i * 7); c.quadraticCurveTo(cx, cy - 46 + i * 7, cx + 32, cy - 40 + i * 7); c.stroke() }
+      for (const s of [-1, 1]) {
+        c.beginPath(); c.moveTo(cx + s * 12, cy + 16); c.quadraticCurveTo(cx + s * 28, cy + 30, cx + s * 22, cy + 48); c.stroke()
+        if (p.age > 0.6) { c.beginPath(); c.moveTo(cx + s * 44, cy - 8); c.lineTo(cx + s * 52, cy - 12); c.moveTo(cx + s * 44, cy - 4); c.lineTo(cx + s * 52, cy - 2); c.stroke(); c.beginPath(); c.moveTo(cx + s * 40, cy + 30); c.quadraticCurveTo(cx + s * 44, cy + 50, cx + s * 32, cy + 64); c.stroke() }
+      }
+    }
+    // brows and eyes
+    const ey = block ? cy - 10 : cy - 6, ew = p.eyes === 'huge' ? 15 : 11, eh = p.eyes === 'huge' ? 9 : 5
+    c.strokeStyle = D; c.lineWidth = 2
+    for (const s of [-1, 1]) {
+      c.beginPath(); if (p.frown) { c.moveTo(cx + s * 34, ey - 18); c.lineTo(cx + s * 8, ey - 12) } else { c.moveTo(cx + s * 34, ey - 16); c.quadraticCurveTo(cx + s * 22, ey - 22, cx + s * 8, ey - 15) } c.stroke()
+      const ex = cx + s * 21
+      c.fillStyle = '#f4efe6'; c.beginPath(); c.ellipse(ex, ey, ew, eh, 0, 0, Math.PI * 2); c.fill(); c.strokeStyle = L; c.lineWidth = 1.4; c.stroke()
+      if (p.eyes === 'carved') { c.strokeStyle = D; c.lineWidth = 1.6; c.beginPath(); c.arc(ex, ey, 3.6, 0, Math.PI * 2); c.stroke(); c.fillStyle = D; c.beginPath(); c.arc(ex - 1, ey - 1, 1.3, 0, Math.PI * 2); c.fill() }
+      if (p.eyes === 'huge') { c.fillStyle = D; c.beginPath(); c.arc(ex, ey - 4, 5, 0, Math.PI * 2); c.fill() }
+    }
+    if (p.frown) { c.strokeStyle = D; c.lineWidth = 1.5; for (const d of [-3, 3]) { c.beginPath(); c.moveTo(cx + d, ey - 22); c.lineTo(cx + d * 0.6, ey - 10); c.stroke() } }
+    // nose and mouth
+    c.strokeStyle = L; c.lineWidth = 2; c.beginPath(); c.moveTo(cx, ey + 2); c.lineTo(cx - 4, cy + 28); c.lineTo(cx + 6, cy + 30); c.stroke()
+    c.strokeStyle = D; c.lineWidth = 2.2; c.beginPath()
+    if (p.age > 0.6) { c.moveTo(cx - 13, cy + 46); c.quadraticCurveTo(cx, cy + 44, cx + 13, cy + 46) } else if (p.frown) { c.moveTo(cx - 12, cy + 47); c.quadraticCurveTo(cx, cy + 43, cx + 12, cy + 47) } else { c.moveTo(cx - 11, cy + 44); c.quadraticCurveTo(cx, cy + 48, cx + 11, cy + 44) }
+    c.stroke()
+    // beards
+    if (p.beard === 'short' || p.beard === 'full') {
+      const len = p.beard === 'full' ? 34 : 14
+      c.fillStyle = M2; c.beginPath(); c.moveTo(cx - 54, cy + 4); c.quadraticCurveTo(cx - 50, cy + 60 + len, cx, cy + 76 + len); c.quadraticCurveTo(cx + 50, cy + 60 + len, cx + 54, cy + 4); c.quadraticCurveTo(cx + 40, cy + 40, cx + 20, cy + 54); c.quadraticCurveTo(cx, cy + 58, cx - 20, cy + 54); c.quadraticCurveTo(cx - 40, cy + 40, cx - 54, cy + 4); c.fill()
+      c.fillStyle = M2; c.beginPath(); c.ellipse(cx, cy + 38, 20, 6, 0, Math.PI, 0); c.fill()   // the moustache
+      { // curls inside the beard, each with a drilled centre
+        c.save(); c.beginPath(); c.moveTo(cx - 54, cy + 4); c.quadraticCurveTo(cx - 50, cy + 60 + len, cx, cy + 76 + len); c.quadraticCurveTo(cx + 50, cy + 60 + len, cx + 54, cy + 4); c.quadraticCurveTo(cx + 40, cy + 40, cx + 20, cy + 54); c.quadraticCurveTo(cx, cy + 58, cx - 20, cy + 54); c.quadraticCurveTo(cx - 40, cy + 40, cx - 54, cy + 4); c.clip()
+        const rr = p.beard === 'full' ? 7 : 5
+        for (let y = cy + 8; y < cy + 80 + len; y += rr * 1.6) for (let x = cx - 56; x < cx + 60; x += rr * 1.8) { const xx = x + ((y / (rr * 1.6)) % 2 ? rr * 0.9 : 0); c.fillStyle = M2; c.beginPath(); c.arc(xx, y, rr, 0, Math.PI * 2); c.fill(); c.strokeStyle = L; c.lineWidth = 1; c.stroke(); c.fillStyle = D; c.beginPath(); c.arc(xx, y, rr * 0.28, 0, Math.PI * 2); c.fill() }
+        c.restore()
+      }
+      c.strokeStyle = D; c.lineWidth = 2.2; c.beginPath(); c.moveTo(cx - 10, cy + 46); c.quadraticCurveTo(cx, cy + 49, cx + 10, cy + 46); c.stroke()
+    }
+    if (p.beard === 'stubble') { c.fillStyle = 'rgba(111,102,90,.7)'; let k = 3; const r = () => (k = (k * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 260; i++) { const a = Math.PI * (0.05 + 0.9 * r()), rr = 30 + r() * 30; const x = cx + Math.cos(a) * rr * 0.95, y = cy + 20 + Math.sin(a) * rr * 0.9; if (Math.abs(x - cx) < 12 && y < cy + 52 && y > cy + 40) continue; c.fillRect(x, y, 1.6, 1.6) } }
+    // hair
+    c.fillStyle = M2; c.strokeStyle = L; c.lineWidth = 1.2
+    if (p.hair === 'receding') { for (const s of [-1, 1]) { c.beginPath(); c.moveTo(cx + s * 58, cy - 6); c.quadraticCurveTo(cx + s * 62, cy - 50, cx + s * 34, cy - 70); c.quadraticCurveTo(cx + s * 44, cy - 44, cx + s * 50, cy - 4); c.fill() } c.strokeStyle = L; c.beginPath(); c.moveTo(cx - 20, cy - 66); c.quadraticCurveTo(cx, cy - 74, cx + 20, cy - 66); c.stroke() }
+    if (p.hair === 'comma' || p.hair === 'curls' || p.hair === 'cropped' || p.hair === 'bigcurls') {
+      const big = p.hair === 'bigcurls', top = big ? 26 : p.hair === 'cropped' ? 4 : 12
+      c.beginPath(); c.moveTo(cx - 60, cy - 2); c.quadraticCurveTo(cx - 66, cy - 80 - top, cx, cy - 82 - top); c.quadraticCurveTo(cx + 66, cy - 80 - top, cx + 60, cy - 2); c.quadraticCurveTo(cx + 50, cy - 46, cx + 30, cy - 50); c.quadraticCurveTo(cx, cy - 56, cx - 30, cy - 50); c.quadraticCurveTo(cx - 50, cy - 46, cx - 60, cy - 2); c.fill()
+      if (p.hair === 'comma') { c.strokeStyle = D; c.lineWidth = 1.6; for (let i = 0; i < 9; i++) { const x = cx - 40 + i * 10; c.beginPath(); c.moveTo(x, cy - 66); c.quadraticCurveTo(x + 6, cy - 58, x + 2, cy - 50); c.stroke() } }
+      if (p.hair === 'curls' || p.hair === 'bigcurls') { const rr = big ? 9 : 6; for (let row = 0; row < (big ? 4 : 3); row++) for (let i = 0; i < 9; i++) { const x = cx - 52 + i * 13 + (row % 2) * 6, y = cy - 58 - row * (big ? 14 : 10) - Math.abs(i - 4) * -1; c.fillStyle = M2; c.beginPath(); c.arc(x, y, rr, 0, Math.PI * 2); c.fill(); c.strokeStyle = L; c.stroke(); c.fillStyle = D; c.beginPath(); c.arc(x, y, big ? 2.4 : 1.4, 0, Math.PI * 2); c.fill() } }
+      if (p.hair === 'cropped') { c.fillStyle = 'rgba(111,102,90,.6)'; let k = 9; const r = () => (k = (k * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 220; i++) { const a = Math.PI * (1.05 + 0.9 * r()), rr = 50 + r() * 30; c.fillRect(cx + Math.cos(a) * rr * 0.95, cy - 6 + Math.sin(a) * rr, 1.5, 1.5) } }
+    }
+    if (p.hair === 'honeycomb') {
+      for (let row = 0; row < 4; row++) for (let i = 0; i < 7 - (row > 2 ? 1 : 0); i++) { const x = cx - 42 + i * 14 + (row % 2) * 7, y = cy - 66 - row * 14; c.fillStyle = M2; c.beginPath(); c.arc(x, y, 8, 0, Math.PI * 2); c.fill(); c.strokeStyle = L; c.stroke(); c.fillStyle = D; c.beginPath(); c.arc(x, y, 2, 0, Math.PI * 2); c.fill() }
+      c.fillStyle = M2; for (const s of [-1, 1]) { c.beginPath(); c.ellipse(cx + s * 50, cy - 30, 8, 18, 0, 0, Math.PI * 2); c.fill() }   // hair drawn back behind the ears
+    }
+    if (p.hair === 'cap') { c.beginPath(); c.moveTo(cx - 58, cy - 6); c.lineTo(cx - 58, cy - 60); c.quadraticCurveTo(cx, cy - 92, cx + 58, cy - 60); c.lineTo(cx + 58, cy - 6); c.lineTo(cx + 50, cy - 6); c.lineTo(cx + 50, cy - 44); c.lineTo(cx - 50, cy - 44); c.lineTo(cx - 50, cy - 6); c.closePath(); c.fill(); c.strokeStyle = D; c.lineWidth = 1.4; for (let i = 0; i < 10; i++) { const x = cx - 45 + i * 10; c.beginPath(); c.moveTo(x, cy - 44); c.lineTo(x, cy - 54); c.stroke() } }
+  }
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? 4 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW), p = P[step]
+    const g = c.createLinearGradient(0, 0, 0, VH); g.addColorStop(0, '#3a3430'); g.addColorStop(1, '#241f1c'); c.fillStyle = g; c.fillRect(0, 0, VW, VH)
+    c.globalAlpha = f; bust(c, p); c.globalAlpha = 1
+    // the period, and a timeline of dots along the bottom
+    c.font = '900 20px system-ui, sans-serif'; c.textAlign = 'center'; c.fillStyle = '#f3e7cf'; c.fillText(p.name, VW / 2, 38)
+    c.font = '700 14px system-ui, sans-serif'; c.fillStyle = '#c9b48a'; c.fillText(p.when, VW / 2, 60)
+    for (let i = 0; i < N; i++) { c.fillStyle = i === step ? '#f3d98a' : '#6a5f55'; c.beginPath(); c.arc(VW / 2 - (N - 1) * 14 + i * 28, 404, i === step ? 7 : 5, 0, Math.PI * 2); c.fill() }
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${p.text}` : t('One marble bust, seven periods: watch the hair, the beard, the wrinkles and the eyes change.', 'Един мраморен бюст, седем епохи: вижте как се променят косата, брадата, бръчките и очите.')
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+
 function mountLegionCard(el) {
   const t = (en, bg) => LANG === 'bg' ? bg : en
   const steps = [
