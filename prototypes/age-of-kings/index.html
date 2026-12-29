@@ -5176,7 +5176,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 28 Dec, 23:50</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 29 Dec, 14:08</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5804,6 +5804,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-provinces]').forEach(mountProvincesCard)
   body.querySelectorAll('[data-templebuild]').forEach(mountTempleBuildCard)
   body.querySelectorAll('[data-house]').forEach(mountHouseCard)
+  body.querySelectorAll('[data-spouses]').forEach(mountSpousesCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -5871,6 +5872,7 @@ const CHRONICLE_EXTRAS = {
   'five-good-emperors:parthian-war': '<div class="pantheon ship" data-provinces></div>',
   'four-emperors-and-flavians:titus': '<div class="pantheon ship" data-colosseum></div>',
   'claudius-and-nero:claudius-early-life': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
+  'roman-art:greek-roots': '<div class="pantheon ship" data-spouses></div>',
   'roman-art:painted-walls': '<div class="pantheon ship" data-house></div>',
   'roman-art:city-of-marble': '<div class="pantheon ship" data-templebuild></div>',
   'five-good-emperors:five-good-emperors-debate': '<div class="pantheon ship" data-tree="antonine"></div>',
@@ -7983,6 +7985,122 @@ function mountHouseCard(el) {
     else if (view === 'people') people(c, f)
     else insula(c, f)
     stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur][0]}` : t('A town house as excavated at Pompeii and Herculaneum. Press play to walk through it.', 'Градска къща, каквито са разкопани в Помпей и Херкулан. Натиснете „Пусни“, за да я разгледате.')
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+
+// the Etruscan Sarcophagus of the Spouses, drawn simply in terracotta colours and explained step by step
+function mountSpousesCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const steps = [
+    [t('It starts as a couch, the kind Etruscans lay on at a banquet, with a mattress and cushions, all modelled in clay. The lid of a coffin made into a dining couch.', 'Започва като ложе – от онези, на които етруските лежали по време на угощение, с дюшек и възглавници, изцяло изваяно от глина. Капакът на ковчег, превърнат в ложе за угощение.'), 0],
+    [t('On it a husband and wife recline together, leaning on their left elbows, as at a dinner party. She lies in front; he lies behind her, his arm around her shoulder. Their legs share one cover.', 'Върху него съпруг и съпруга лежат заедно, облегнати на левите си лакти, като на угощение. Тя е отпред; той лежи зад нея, с ръка на рамото ѝ. Краката им са под едно покривало.'), 1],
+    [t('Look closer: the almond-shaped eyes, the calm "archaic smile", her long braids and his pointed beard, their pointed shoes. Their hands once held something, now lost: perhaps perfume, wine or bread.', 'Вгледайте се: бадемовидните очи, спокойната „архаична усмивка“, дългите ѝ плитки и острата му брада, заострените им обувки. Ръцете им някога държали нещо, днес изгубено: може би благовоние, вино или хляб.'), 2],
+    [t('It shows a banquet for eternity, and husband and wife as equals. Etruscan women dined beside men, something Greek men found shocking: the 4th-century BC Greek historian Theopompus wrote scandalised accounts of it. Rome, too, would give women more freedom than Greece.', 'Той показва угощение във вечността и съпруг и съпруга като равни. Етруските жени се хранели редом с мъжете – нещо, което шокирало гърците: гръцкият историк от IV в. пр.н.е. Теопомп пише възмутени разкази за това. Рим също щял да даде на жените повече свобода от Гърция.'), 3],
+    [t('Made around 520 BC of painted terracotta, about 1.9 m long, it was found in 1881 in the cemetery of Cerveteri, north-west of Rome, broken into hundreds of pieces. It probably held the couple\'s ashes. Today it is in Rome\'s National Etruscan Museum; a similar one is in the Louvre in Paris.', 'Изработен около 520 г. пр.н.е. от изрисувана теракота, дълъг около 1,9 м, той е открит през 1881 г. в некропола на Черветери, северозападно от Рим, счупен на стотици парчета. Вероятно в него е бил прахът на двойката. Днес е в Националния етруски музей в Рим; подобен има и в Лувъра в Париж.'), 4],
+  ]
+  const N = steps.length
+  el.innerHTML = `<div class="pn-head"><b>${t('The Sarcophagus of the Spouses', 'Саркофагът на съпрузите')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A drawing of the Sarcophagus of the Spouses', 'Рисунка на Саркофага на съпрузите')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 8, GROW = 2
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Look closer', 'Разгледайте') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const VW = 600, VH = 420, TC = '#b9744f', TC2 = '#8e4f35', TC3 = '#d49a72', HAIR = '#2b1a12', MAN = '#a35c3c', WOMAN = '#d9a882'
+  const tag = (c, s, x, y, size = 12) => { c.font = `800 ${size}px system-ui, sans-serif`; c.textAlign = 'center'; const w = c.measureText(s).width; c.fillStyle = 'rgba(251,243,228,.95)'; c.fillRect(x - w / 2 - 5, y - size, w + 10, size + 7); c.fillStyle = '#2a211c'; c.fillText(s, x, y) }
+  const pointer = (c, x0, y0, x1, y1) => { c.strokeStyle = 'rgba(251,243,228,.9)'; c.lineWidth = 1.5; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke(); c.fillStyle = 'rgba(251,243,228,.9)'; c.beginPath(); c.arc(x1, y1, 3, 0, Math.PI * 2); c.fill() }
+  const ell = (c, x, y, rx, ry, col, rot = 0) => { c.fillStyle = col; c.beginPath(); c.ellipse(x, y, rx, ry, rot, 0, Math.PI * 2); c.fill() }
+  function couch(c) {
+    // the base and legs, carved like Ionic scrolls at the corners
+    c.fillStyle = TC2; c.fillRect(110, 265, 380, 70)
+    for (const x of [118, 452]) { c.fillStyle = TC; c.fillRect(x, 300, 30, 90); c.fillStyle = TC2; c.beginPath(); c.arc(x + 8, 305, 11, 0, Math.PI * 2); c.arc(x + 22, 305, 11, 0, Math.PI * 2); c.fill(); c.fillStyle = TC3; c.beginPath(); c.arc(x + 8, 305, 4, 0, Math.PI * 2); c.arc(x + 22, 305, 4, 0, Math.PI * 2); c.fill() }
+    c.fillStyle = TC3; c.fillRect(110, 262, 380, 6)
+    // the mattress, with painted stripes, and the cushions at the left
+    c.fillStyle = TC; c.beginPath(); c.moveTo(105, 262); c.quadraticCurveTo(100, 235, 120, 230); c.lineTo(485, 230); c.quadraticCurveTo(500, 235, 495, 262); c.closePath(); c.fill()
+    c.strokeStyle = TC2; c.lineWidth = 2; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(150 + i * 75, 233); c.lineTo(145 + i * 75, 260); c.stroke() }
+    ell(c, 150, 222, 46, 18, TC3, -0.15); c.strokeStyle = TC2; c.lineWidth = 1.5; c.beginPath(); c.ellipse(150, 222, 46, 18, -0.15, 0, Math.PI * 2); c.stroke()
+    ell(c, 182, 214, 30, 13, TC, -0.25)
+  }
+  function couple(c, a) {
+    c.globalAlpha = a
+    const face = (x, y) => {   // almond eyes with dark irises, long nose line, the archaic smile
+      c.strokeStyle = '#4a2617'; c.lineWidth = 1.6; c.fillStyle = '#f1dcc4'
+      for (const d of [-7, 7]) { c.beginPath(); c.moveTo(x + d - 5, y - 3); c.quadraticCurveTo(x + d, y - 8, x + d + 5, y - 3); c.quadraticCurveTo(x + d, y, x + d - 5, y - 3); c.fill(); c.stroke(); c.fillStyle = '#2b1a12'; c.beginPath(); c.arc(x + d, y - 3.6, 1.7, 0, Math.PI * 2); c.fill(); c.fillStyle = '#f1dcc4' }
+      c.beginPath(); c.moveTo(x - 12, y - 10); c.quadraticCurveTo(x - 7, y - 13, x - 2, y - 10); c.moveTo(x + 2, y - 10); c.quadraticCurveTo(x + 7, y - 13, x + 12, y - 10); c.stroke()   // brows
+      c.beginPath(); c.moveTo(x, y - 6); c.lineTo(x - 1, y + 4); c.lineTo(x + 2, y + 5); c.stroke()   // nose
+      c.strokeStyle = '#7a2e1c'; c.lineWidth = 2.2; c.beginPath(); c.moveTo(x - 6, y + 9); c.quadraticCurveTo(x, y + 13, x + 6, y + 9); c.stroke()
+    }
+    // their legs under one cover, stretching to two pairs of pointed shoes
+    c.fillStyle = '#c4825c'; c.beginPath(); c.moveTo(262, 252); c.quadraticCurveTo(370, 214, 458, 220); c.quadraticCurveTo(480, 236, 462, 254); c.closePath(); c.fill()
+    c.strokeStyle = TC2; c.lineWidth = 1.5; for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(300 + i * 38, 242 - i * 4); c.quadraticCurveTo(318 + i * 38, 234 - i * 4, 336 + i * 38, 240 - i * 4); c.stroke() }
+    for (const [x, y] of [[462, 220], [472, 236]]) { c.fillStyle = '#6b3a24'; c.beginPath(); c.moveTo(x - 6, y - 8); c.quadraticCurveTo(x + 18, y - 16, x + 22, y - 26); c.quadraticCurveTo(x + 14, y - 2, x - 6, y + 6); c.closePath(); c.fill() }
+    // the husband, behind her: bare chest, long hair, pointed beard
+    c.fillStyle = MAN; c.beginPath(); c.moveTo(268, 248); c.quadraticCurveTo(262, 196, 276, 170); c.quadraticCurveTo(304, 156, 336, 168); c.quadraticCurveTo(352, 200, 346, 244); c.closePath(); c.fill()
+    c.strokeStyle = '#7f4129'; c.lineWidth = 1.5; c.beginPath(); c.moveTo(290, 196); c.quadraticCurveTo(306, 204, 322, 196); c.stroke()   // the line of the chest
+    c.strokeStyle = MAN; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(338, 176); c.quadraticCurveTo(362, 196, 354, 212); c.stroke()   // his left arm, raised forward
+    c.fillStyle = MAN; c.beginPath(); c.ellipse(352, 214, 8, 6, 0, 0, Math.PI * 2); c.fill()
+    c.fillStyle = MAN; c.fillRect(298, 140, 16, 20); c.beginPath(); c.ellipse(306, 124, 19, 23, 0, 0, Math.PI * 2); c.fill()
+    c.fillStyle = HAIR; c.beginPath(); c.ellipse(306, 111, 21, 15, 0, Math.PI, 0); c.fill()
+    for (const x of [286, 322]) { c.beginPath(); c.moveTo(x, 110); c.quadraticCurveTo(x + (x < 300 ? -5 : 5), 140, x + (x < 300 ? -2 : 2), 168); c.lineTo(x + (x < 300 ? 6 : -6), 168); c.quadraticCurveTo(x + (x < 300 ? 2 : -2), 140, x + (x < 300 ? 4 : -4), 112); c.fill() }
+    c.beginPath(); c.moveTo(291, 134); c.quadraticCurveTo(306, 166, 321, 134); c.quadraticCurveTo(306, 146, 291, 134); c.fill()
+    face(306, 122)
+    // the wife, in front and a little lower, leaning her left elbow on the cushion
+    c.strokeStyle = WOMAN; c.lineWidth = 12; c.beginPath(); c.moveTo(214, 186); c.quadraticCurveTo(186, 200, 176, 214); c.stroke()   // left arm down to the cushion
+    c.fillStyle = WOMAN; c.beginPath(); c.moveTo(206, 250); c.quadraticCurveTo(200, 200, 214, 178); c.quadraticCurveTo(242, 166, 268, 180); c.quadraticCurveTo(282, 212, 276, 250); c.closePath(); c.fill()
+    c.strokeStyle = '#c08561'; c.lineWidth = 1.5; for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(222 + i * 12, 200); c.lineTo(218 + i * 12, 248); c.stroke() }   // folds of her dress
+    c.fillStyle = '#7a3e28'; c.fillRect(204, 176, 70, 6)   // the edge of her cloak
+    c.fillStyle = WOMAN; c.fillRect(234, 150, 14, 22); c.beginPath(); c.ellipse(241, 140, 17, 21, 0, 0, Math.PI * 2); c.fill()
+    c.fillStyle = '#7a3e28'; c.beginPath(); c.moveTo(223, 126); c.quadraticCurveTo(241, 86, 259, 126); c.closePath(); c.fill()   // her rounded cap
+    c.fillStyle = HAIR; c.beginPath(); c.ellipse(241, 126, 18, 5, 0, 0, Math.PI); c.fill()
+    for (const x of [224, 254]) { c.beginPath(); c.moveTo(x, 134); c.lineTo(x - 2, 196); c.lineTo(x + 4, 196); c.lineTo(x + 5, 134); c.fill() }   // the long braids
+    face(241, 140)
+    // his right arm around her shoulder, drawn over her
+    c.strokeStyle = MAN; c.lineWidth = 11; c.lineCap = 'round'; c.beginPath(); c.moveTo(282, 176); c.quadraticCurveTo(272, 170, 262, 178); c.stroke()
+    c.fillStyle = MAN; c.beginPath(); c.ellipse(259, 181, 7, 5, 0.4, 0, Math.PI * 2); c.fill()
+    // her hands held up in front of her, as if holding something small
+    c.strokeStyle = WOMAN; c.lineWidth = 9; c.beginPath(); c.moveTo(270, 190); c.quadraticCurveTo(272, 206, 256, 208); c.stroke()
+    c.fillStyle = WOMAN; c.beginPath(); c.ellipse(252, 208, 7, 5, 0, 0, Math.PI * 2); c.fill()
+    c.fillStyle = '#e2b796'; c.beginPath(); c.ellipse(176, 216, 7, 5, 0, 0, Math.PI * 2); c.fill()
+    c.globalAlpha = 1
+  }
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? 2 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW)
+    // a museum wall and plinth
+    const g = c.createLinearGradient(0, 0, 0, VH); g.addColorStop(0, '#3a3430'); g.addColorStop(1, '#241f1c'); c.fillStyle = g; c.fillRect(0, 0, VW, VH)
+    c.fillStyle = '#4a433d'; c.fillRect(80, 388, 440, 32)
+    c.globalAlpha = step === 0 ? f : 1; couch(c); c.globalAlpha = 1
+    if (step >= 1) couple(c, step === 1 ? f : 1)
+    if (step === 2 && f > .3) {
+      tag(c, t('almond eyes, archaic smile', 'бадемовидни очи, архаична усмивка'), 140, 70); pointer(c, 160, 76, 234, 137)
+      tag(c, t('long braids', 'дълги плитки'), 120, 175); pointer(c, 150, 180, 222, 182)
+      tag(c, t('pointed beard', 'остра брада'), 400, 100); pointer(c, 370, 104, 312, 146)
+      tag(c, t('pointed shoes', 'заострени обувки'), 490, 170); pointer(c, 486, 178, 478, 208)
+      tag(c, t('hands that once held something', 'ръце, които са държали нещо'), 220, 300); pointer(c, 222, 290, 252, 210)
+    }
+    if (step === 3) {   // the wife lit as an equal at the banquet
+      c.globalAlpha = 0.25 + 0.2 * Math.sin(now / 500); c.strokeStyle = '#f3d98a'; c.lineWidth = 4; c.beginPath(); c.ellipse(270, 180, 110, 80, 0, 0, Math.PI * 2); c.stroke(); c.globalAlpha = 1
+      tag(c, t('husband and wife, side by side', 'съпруг и съпруга, един до друг'), 300, 60, 14)
+    }
+    if (step === 4) {
+      c.strokeStyle = '#f3e7cf'; c.lineWidth = 2; c.beginPath(); c.moveTo(110, 405); c.lineTo(490, 405); c.stroke(); tag(c, t('≈ 1.9 m', '≈ 1,9 м'), 300, 412, 12)
+      c.beginPath(); c.moveTo(540, 390); c.lineTo(540, 112); c.stroke(); tag(c, t('≈ 1.14 m', '≈ 1,14 м'), 540, 104, 12)
+      tag(c, t('c. 520 BC · painted terracotta · Cerveteri', 'ок. 520 г. пр.н.е. · изрисувана теракота · Черветери'), 300, 50, 13)
+    }
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur][0]}` : t('An Etruscan couple on their coffin lid, about 520 BC (a simplified drawing). Press play to look closer.', 'Етруска двойка върху капака на ковчега си, около 520 г. пр.н.е. (опростена рисунка). Натиснете „Пусни“, за да разгледате.')
     requestAnimationFrame(draw)
   }
   requestAnimationFrame(draw)
