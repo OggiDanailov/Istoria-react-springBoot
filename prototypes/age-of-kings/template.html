@@ -970,6 +970,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-colosseum]').forEach(mountColosseumCard)
   body.querySelectorAll('[data-provinces]').forEach(mountProvincesCard)
   body.querySelectorAll('[data-templebuild]').forEach(mountTempleBuildCard)
+  body.querySelectorAll('[data-house]').forEach(mountHouseCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -1037,6 +1038,7 @@ const CHRONICLE_EXTRAS = {
   'five-good-emperors:parthian-war': '<div class="pantheon ship" data-provinces></div>',
   'four-emperors-and-flavians:titus': '<div class="pantheon ship" data-colosseum></div>',
   'claudius-and-nero:claudius-early-life': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
+  'roman-art:painted-walls': '<div class="pantheon ship" data-house></div>',
   'roman-art:city-of-marble': '<div class="pantheon ship" data-templebuild></div>',
   'five-good-emperors:five-good-emperors-debate': '<div class="pantheon ship" data-tree="antonine"></div>',
   'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
@@ -2976,6 +2978,178 @@ function mountTempleBuildCard(el) {
     else if (view === 'inside') inside(c, f)
     else { front(c, f, 'corinthian', 'C · CAESARI · AVGVSTI · F'); if (f >= 1) tag(c, t('Maison Carrée, Nîmes', 'Мезон Каре, Ним'), 300, 30, 15) }
     stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur][0]}` : t('A Roman temple: Etruscan in plan, Greek in its columns. Press play to build one.', 'Римски храм: етруски по план, гръцки по колоните. Натиснете „Пусни“, за да построите един.')
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+
+// a house at Pompeii, room by room, and who lived in it: from the rich owner to the slaves, the shopkeepers and the tenants upstairs
+function mountHouseCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const steps = [
+    [t('From the street a rich house showed almost nothing: a plain wall, a narrow doorway, sometimes a mosaic warning "beware of the dog" (cave canem). On either side, rooms facing the street were rented out as shops, bars and workshops.', 'От улицата богатата къща не показвала почти нищо: гола стена, тесен вход, понякога мозайка с предупреждение „пази се от кучето“ (cave canem). От двете страни стаите към улицата се давали под наем като магазини, кръчми и работилници.'), 'street'],
+    [t('The entrance passage led into the atrium, a tall hall open to the sky in the middle, with a pool below to catch rainwater. Here stood the household shrine, the lararium, where the family honoured its guardian spirits. Small bedrooms opened off the sides.', 'Входният коридор водел към атриума – висока зала, открита към небето в средата, с басейн отдолу за събиране на дъждовната вода. Тук стоял домашният олтар, ларарият, където семейството почитало духовете закрилници. Отстрани се отваряли малки спални.'), 'plan', 1],
+    [t('Beyond the atrium was the tablinum, the owner\'s office. Every morning his clients, people who depended on his favours, lined up to greet him. Guests dined in the triclinium, lying on couches set around three sides of a table.', 'Отвъд атриума се намирал таблинумът – кабинетът на собственика. Всяка сутрин клиентите му – хора, зависещи от неговите услуги – се нареждали да го поздравят. Гостите вечеряли в триклиния, излегнати на ложета, поставени около три страни на маса.'), 'plan', 2],
+    [t('At the back lay the peristyle, a garden surrounded by columns, with flowers, fountains and statues, the pride of the house. The kitchen was small and dark, and the toilet was often right next to it.', 'Отзад се намирал перистилът – градина, заобиколена от колони, с цветя, фонтани и статуи, гордостта на къщата. Кухнята била малка и тъмна, а тоалетната често се намирала точно до нея.'), 'plan', 3],
+    [t('The walls were painted. In 1882 the German archaeologist August Mau sorted Pompeii\'s paintings into four styles: imitation marble blocks, then painted architecture with views into the distance, then delicate panels with small pictures, and finally rich fantasy mixing them all.', 'Стените били изписани. През 1882 г. германският археолог Аугуст Мау разделил стенописите на Помпей на четири стила: имитация на мраморни блокове, после изрисувана архитектура с изгледи в далечината, после изящни пана с малки картини и накрая богата фантазия, смесваща всичко.'), 'walls'],
+    [t('Who lived here? The owner\'s family, a handful of rich people; household slaves, who slept in corridors and corners (slaves were perhaps one in ten people in the empire, by the estimate of the Austrian historian Walter Scheidel, and more in Italy); clients visiting each morning; and, in the shops at the front, freedmen and craftsmen who often lived in a back room or a loft.', 'Кой живеел тук? Семейството на собственика – шепа богати хора; домашните роби, които спели по коридорите и ъглите (робите вероятно били около един на всеки десет души в империята по оценката на австрийския историк Валтер Шайдел, а в Италия – повече); клиенти, идващи всяка сутрин; и в магазините отпред – освободени роби и занаятчии, които често живеели в задна стаичка или на таван.'), 'people'],
+    [t('Most people never lived in a house like this. In Rome and Ostia they rented flats in apartment blocks (insulae). The best flat was on the first floor; the higher you climbed, the cheaper and more dangerous it got. The poor rented single rooms under the roof, with no water, no kitchen and little chance of escape from fire, and ate at street bars: Pompeii has dozens.', 'Повечето хора никога не живеели в такава къща. В Рим и Остия те наемали жилища в жилищни блокове (insulae). Най-хубавото жилище било на първия етаж; колкото по-нагоре се качвал човек, толкова по-евтино и по-опасно ставало. Бедните наемали единични стаи под покрива – без вода, без кухня и с малък шанс да избягат от пожар – и се хранели в улични заведения: в Помпей има десетки.'), 'insula'],
+  ]
+  const N = steps.length
+  el.innerHTML = `<div class="pn-head"><b>${t('A house in Pompeii, and who lived in it', 'Къща в Помпей и кой живеел в нея')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('A Roman house', 'Римска къща')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 9, GROW = 2.4
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Walk in', 'Влезте') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const VW = 600, VH = 420, INK = '#2a211c', WALL = '#cdb48c', FLOOR = '#efe3c8'
+  const ph = (f, a, b) => Math.max(0, Math.min(1, (f - a) / (b - a)))
+  const tag = (c, s, x, y, size = 12, col = INK) => { c.font = `800 ${size}px system-ui, sans-serif`; c.textAlign = 'center'; const w = c.measureText(s).width; c.fillStyle = 'rgba(251,243,228,.93)'; c.fillRect(x - w / 2 - 4, y - size, w + 8, size + 6); c.fillStyle = col; c.fillText(s, x, y) }
+  const room = (c, x, y, w, h, fill = FLOOR) => { c.fillStyle = fill; c.fillRect(x, y, w, h); c.strokeStyle = WALL; c.lineWidth = 5; c.strokeRect(x, y, w, h) }
+  // the plan, drawn up to a given stage: 1 atrium and bedrooms, 2 office and dining room, 3 garden and kitchen
+  function plan(c, stage, f) {
+    c.fillStyle = '#d8ccb0'; c.fillRect(0, 0, VW, VH)
+    c.fillStyle = '#bfb39a'; c.fillRect(0, 400, VW, 20); tag(c, t('street', 'улица'), 300, 416, 11)
+    // shops and the entrance at the front
+    room(c, 120, 340, 80, 60, '#e6dcc6'); room(c, 400, 340, 80, 60, '#e6dcc6'); room(c, 280, 340, 40, 60)
+    tag(c, t('shop', 'магазин'), 160, 375); tag(c, t('shop', 'магазин'), 440, 375)
+    const a = stage === 1 ? f : 1
+    c.globalAlpha = a
+    room(c, 200, 200, 200, 140)   // the atrium
+    c.fillStyle = '#8fb6d2'; c.fillRect(270, 250, 60, 40); c.strokeStyle = '#6a93b2'; c.lineWidth = 2; c.strokeRect(270, 250, 60, 40)
+    room(c, 120, 200, 80, 70); room(c, 120, 270, 80, 70); room(c, 400, 200, 80, 70); room(c, 400, 270, 80, 70)   // bedrooms
+    c.fillStyle = '#b8322a'; c.fillRect(206, 206, 14, 14)   // the shrine
+    tag(c, t('atrium', 'атриум'), 300, 232, 13); tag(c, t('rain pool', 'басейн'), 300, 314, 11); tag(c, t('shrine', 'олтар'), 240, 220, 10)
+    tag(c, t('bedroom', 'спалня'), 160, 240, 10); tag(c, t('bedroom', 'спалня'), 440, 310, 10)
+    c.globalAlpha = 1
+    if (stage >= 2) {
+      const b = stage === 2 ? f : 1; c.globalAlpha = b
+      room(c, 255, 130, 90, 70); room(c, 345, 130, 135, 70)
+      c.fillStyle = '#b08d57'; c.fillRect(360, 142, 104, 10); c.fillRect(360, 142, 10, 46); c.fillRect(454, 142, 10, 46)   // three couches
+      tag(c, t('office', 'кабинет'), 300, 172, 11); tag(c, t('dining room', 'трапезария'), 412, 186, 11)
+      if (stage === 2) { c.fillStyle = '#7d7a72'; for (let i = 0; i < 6; i++) { const q = Math.min(1, Math.max(0, f * 1.6 - i * 0.12)); c.globalAlpha = q; c.beginPath(); c.arc(300, 384 - i * 22, 6, 0, Math.PI * 2); c.fill() } c.globalAlpha = 1; if (f > .7) tag(c, t('clients queuing', 'клиенти на опашка'), 300, 304 - 70, 11) }
+      c.globalAlpha = 1
+    }
+    if (stage >= 3) {
+      const d = stage === 3 ? f : 1; c.globalAlpha = d
+      room(c, 120, 130, 135, 70, '#e2d6bd'); tag(c, t('kitchen, toilet', 'кухня, тоалетна'), 187, 172, 10)
+      room(c, 120, 30, 360, 100, '#b9cf96')   // the garden
+      c.fillStyle = '#8f7b58'; for (let i = 0; i < 9; i++) { c.beginPath(); c.arc(132 + i * 42, 42, 5, 0, Math.PI * 2); c.fill(); c.beginPath(); c.arc(132 + i * 42, 118, 5, 0, Math.PI * 2); c.fill() }
+      c.fillStyle = '#8fb6d2'; c.beginPath(); c.arc(300, 80, 14, 0, Math.PI * 2); c.fill()
+      c.fillStyle = '#6f9a4a'; for (let i = 0; i < 6; i++) { c.beginPath(); c.arc(170 + i * 50 + (i > 2 ? 40 : 0), 80, 9, 0, Math.PI * 2); c.fill() }
+      tag(c, t('garden (peristyle)', 'градина (перистил)'), 300, 64, 12)
+      c.globalAlpha = 1
+    }
+  }
+  function street(c, f) {
+    c.fillStyle = '#dfe9ef'; c.fillRect(0, 0, VW, VH)
+    c.fillStyle = '#bfb39a'; c.fillRect(0, 380, VW, 40); c.fillStyle = '#a99c80'; for (let i = 0; i < 3; i++) c.fillRect(150 + i * 140, 392, 60, 14)   // stepping stones across the street
+    c.fillStyle = '#e4d3ad'; c.fillRect(40, 150, 520, 230)   // the plastered front
+    c.fillStyle = '#b5543f'; c.beginPath(); c.moveTo(30, 150); c.lineTo(570, 150); c.lineTo(550, 128); c.lineTo(50, 128); c.closePath(); c.fill()
+    c.fillStyle = '#7a6448'; for (let i = 0; i < 4; i++) c.fillRect(90 + i * 130, 172, 26, 18)   // small high windows
+    // shops: wide openings with counters and storage jars
+    const s = ph(f, 0, .6)
+    for (const x of [60, 400]) {
+      c.fillStyle = '#5b4a36'; c.fillRect(x, 240, 140, 140)
+      c.globalAlpha = s; c.fillStyle = '#d9c39a'; c.fillRect(x + 6, 330, 128, 50); c.fillStyle = '#b07a4a'; for (let i = 0; i < 4; i++) { c.beginPath(); c.arc(x + 26 + i * 30, 330, 9, Math.PI, 0); c.fill() }
+      c.globalAlpha = 1
+    }
+    c.fillStyle = '#4a3a2a'; c.fillRect(276, 250, 48, 130)   // the narrow door
+    c.fillStyle = '#8a6a3a'; c.fillRect(280, 254, 40, 126)
+    if (f > .5) { tag(c, t('bar', 'кръчма'), 130, 232, 12); tag(c, t('workshop', 'работилница'), 470, 232, 12); tag(c, t('the owner\'s door', 'вратата на собственика'), 300, 242, 12) }
+    if (f > .8) tag(c, 'CAVE CANEM', 300, 372, 11, '#8e2b22')
+  }
+  function walls(c, f) {
+    c.fillStyle = '#f3ead6'; c.fillRect(0, 0, VW, VH)
+    const W = 135, top = 60, H = 280
+    const names = [[t('1st style', '1-ви стил'), '200–80 BC'], [t('2nd style', '2-ри стил'), '80–20 BC'], [t('3rd style', '3-ти стил'), '20 BC–AD 50'], [t('4th style', '4-ти стил'), 'AD 50–79']]
+    const yr = s => LANG === 'bg' ? s.replace(/(\d+) BC/g, '$1 пр.н.е.').replace(/BC/g, 'пр.н.е.').replace(/AD (\d+)/g, '$1 сл.н.е.') : s
+    for (let i = 0; i < 4; i++) {
+      const a = ph(f, i * 0.22, i * 0.22 + 0.3); if (!a) continue
+      const x = 15 + i * (W + 10); c.globalAlpha = a
+      if (i === 0) {   // painted marble blocks
+        const cols = ['#c9a27a', '#9c4f3f', '#d8c59c', '#6f7f5a', '#b88a5a']
+        for (let r = 0; r < 6; r++) for (let k = 0; k < 2; k++) { c.fillStyle = cols[(r * 2 + k) % 5]; c.fillRect(x + k * W / 2 + (r % 2 ? 10 : 0) - (r % 2 && k ? 10 : 0), top + r * H / 6, W / 2 - (r % 2 && !k ? -10 : 0), H / 6); c.strokeStyle = '#f3ead6'; c.lineWidth = 2; c.strokeRect(x + k * W / 2, top + r * H / 6, W / 2, H / 6) }
+      }
+      if (i === 1) {   // painted architecture with a view
+        c.fillStyle = '#8e2b22'; c.fillRect(x, top, W, H); c.fillStyle = '#a9c6de'; c.fillRect(x + 25, top + 40, W - 50, 150)
+        c.fillStyle = '#e8d9b8'; c.fillRect(x + 50, top + 120, W - 100, 70); c.fillStyle = '#c9b48a'; c.beginPath(); c.moveTo(x + 45, top + 120); c.lineTo(x + W / 2, top + 95); c.lineTo(x + W - 45, top + 120); c.fill()
+        c.fillStyle = '#e8d9b8'; c.fillRect(x + 10, top + 20, 14, H - 40); c.fillRect(x + W - 24, top + 20, 14, H - 40)
+      }
+      if (i === 2) {   // flat black panels with a small picture and thin candelabra
+        c.fillStyle = '#1f1a1a'; c.fillRect(x, top, W, H); c.fillStyle = '#9c4f3f'; c.fillRect(x, top + H - 50, W, 50)
+        c.strokeStyle = '#c9a24a'; c.lineWidth = 1.5; for (const lx of [x + 18, x + W - 18]) { c.beginPath(); c.moveTo(lx, top + 20); c.lineTo(lx, top + H - 60); c.stroke() }
+        c.fillStyle = '#d8c59c'; c.fillRect(x + 40, top + 90, W - 80, 60); c.fillStyle = '#6f9a4a'; c.fillRect(x + 46, top + 120, W - 92, 24)
+      }
+      if (i === 3) {   // rich fantasy: architecture, colour and a big myth picture
+        c.fillStyle = '#c9a24a'; c.fillRect(x, top, W, H); c.fillStyle = '#9c4f3f'; c.fillRect(x + 10, top + 10, W - 20, H - 20)
+        c.fillStyle = '#e8d9b8'; c.fillRect(x + 25, top + 60, W - 50, 110); c.fillStyle = '#5b7f9a'; c.fillRect(x + 30, top + 65, W - 60, 60)
+        c.fillStyle = '#7a4a3a'; for (let k = 0; k < 3; k++) { c.beginPath(); c.arc(x + 45 + k * 22, top + 140, 6, 0, Math.PI * 2); c.fill(); c.fillRect(x + 40 + k * 22, top + 146, 10, 22) }
+        c.fillStyle = '#e8d9b8'; for (const lx of [x + 14, x + W - 22]) c.fillRect(lx, top + 20, 8, H - 40)
+      }
+      c.globalAlpha = 1
+      tag(c, names[i][0], x + W / 2, top + H + 30, 13); tag(c, yr(names[i][1]), x + W / 2, top + H + 52, 11)
+    }
+  }
+  function people(c, f) {
+    plan(c, 3, 1)
+    const groups = [
+      ['#6b3fa0', t('owner\'s family', 'семейството на собственика'), [[320, 145], [412, 162], [270, 100], [345, 100], [140, 212]]],
+      ['#8a5a2a', t('slaves', 'роби'), [[140, 147], [232, 150], [215, 330], [385, 330], [440, 230], [200, 110]]],
+      ['#7d7a72', t('clients at the door', 'клиенти на вратата'), [[300, 386], [300, 364], [292, 345]]],
+      ['#2f6f9a', t('shopkeepers and their families', 'търговци и семействата им'), [[136, 352], [186, 390], [416, 352], [466, 390]]],
+    ]
+    groups.forEach(([col, name, pts], i) => {
+      const a = ph(f, i * 0.2, i * 0.2 + 0.3); if (!a) return
+      c.globalAlpha = a; c.fillStyle = col
+      for (const [x, y] of pts) { c.beginPath(); c.arc(x, y, 7, 0, Math.PI * 2); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 2; c.stroke() }
+      c.beginPath(); c.arc(16, 236 + i * 40, 8, 0, Math.PI * 2); c.fill(); c.globalAlpha = 1
+      c.font = '800 11px system-ui, sans-serif'; c.textAlign = 'left'; c.fillStyle = INK
+      const words = name.split(' '), l1 = words.slice(0, 2).join(' '), l2 = words.slice(2).join(' ')
+      c.globalAlpha = a; c.fillText(l1, 28, 240 + i * 40); if (l2) c.fillText(l2, 28, 254 + i * 40); c.globalAlpha = 1
+    })
+  }
+  function insula(c, f) {
+    c.fillStyle = '#dfe9ef'; c.fillRect(0, 0, VW, VH); c.fillStyle = '#bfb39a'; c.fillRect(0, 380, VW, 40)
+    const x0 = 60, x1 = 330
+    const floors = [[320, 380, '#c98a5a', t('shops, bars, workshops', 'магазини, кръчми, работилници')], [255, 320, '#d9a06e', t('the best flat: well-off families', 'най-хубавото жилище: заможни семейства')], [205, 255, '#d9a877', t('smaller flats: craftsmen, clerks', 'по-малки жилища: занаятчии, писари')], [160, 205, '#dcb284', t('cheaper rooms: poorer families', 'по-евтини стаи: по-бедни семейства')], [125, 160, '#dfbc93', t('attic rooms: the poor', 'таванските стаи: бедните')]]
+    floors.forEach(([y0, y1, col, name], i) => {
+      const a = ph(f, i * 0.16, i * 0.16 + 0.25); if (!a) return
+      c.globalAlpha = a; c.fillStyle = col; c.fillRect(x0, y0, x1 - x0, y1 - y0); c.strokeStyle = '#8a6a4a'; c.lineWidth = 1.5; c.strokeRect(x0, y0, x1 - x0, y1 - y0)
+      const n = i === 0 ? 3 : i === 1 ? 4 : 6, ww = i === 0 ? 60 : i === 1 ? 34 : 16
+      c.fillStyle = i === 0 ? '#4a3a2a' : '#5b4a36'
+      for (let k = 0; k < n; k++) { const wx = x0 + (k + 0.5) * (x1 - x0) / n - ww / 2; i === 0 ? c.fillRect(wx, y0 + 12, ww, y1 - y0 - 12) : c.fillRect(wx, y0 + (y1 - y0) * 0.3, ww, (y1 - y0) * 0.4) }
+      if (i === 1) { c.fillStyle = '#8a6a4a'; c.fillRect(x0 - 6, y0 + 4, x1 - x0 + 12, 5) }   // a balcony
+      c.globalAlpha = 1
+      c.font = '800 12px system-ui, sans-serif'; c.textAlign = 'left'; c.fillStyle = INK; c.globalAlpha = a; c.fillText(name, x1 + 16, (y0 + y1) / 2 + 4); c.globalAlpha = 1
+    })
+    if (f > .85) {
+      c.fillStyle = '#b5543f'; c.beginPath(); c.moveTo(x0 - 8, 125); c.lineTo(x1 + 8, 125); c.lineTo(x1 - 10, 108); c.lineTo(x0 + 10, 108); c.closePath(); c.fill()
+      c.strokeStyle = '#8e2b22'; c.lineWidth = 3; c.beginPath(); c.moveTo(36, 360); c.lineTo(36, 140); c.stroke(); c.beginPath(); c.moveTo(28, 150); c.lineTo(36, 136); c.lineTo(44, 150); c.fill()
+      c.save(); c.translate(24, 250); c.rotate(-Math.PI / 2); c.font = '800 12px system-ui, sans-serif'; c.textAlign = 'center'; c.fillStyle = '#8e2b22'; c.fillText(t('cheaper, more dangerous', 'по-евтино, по-опасно'), 0, 0); c.restore()
+    }
+  }
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? 3 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW), [, view, stage] = steps[step]
+    if (view === 'street') street(c, f)
+    else if (view === 'plan') plan(c, stage, f)
+    else if (view === 'walls') walls(c, f)
+    else if (view === 'people') people(c, f)
+    else insula(c, f)
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur][0]}` : t('A town house as excavated at Pompeii and Herculaneum. Press play to walk through it.', 'Градска къща, каквито са разкопани в Помпей и Херкулан. Натиснете „Пусни“, за да я разгледате.')
     requestAnimationFrame(draw)
   }
   requestAnimationFrame(draw)
