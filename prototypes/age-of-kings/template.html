@@ -1044,6 +1044,7 @@ const CHRONICLE_EXTRAS = {
   'claudius-and-nero:boudica-revolt': '<div class="pantheon allia" data-replay="boudica"></div>',
   'four-emperors-and-flavians:siege-of-jerusalem': '<div class="pantheon allia" data-replay="jerusalem"></div>',
   'five-good-emperors:dacian-wars': '<div class="pantheon allia" data-replay="dacia"></div>',
+  'severans:year-of-five-emperors': '<div class="pantheon allia" data-replay="lugdunum"></div>',
   'first-punic-war:rome-builds-a-fleet': '<div class="pantheon ship" data-ship></div>',
   'end-of-the-republic:after-caesars-murder': '<div class="pantheon ship" data-who="late40s"></div>',
   'caesars-civil-war:road-to-war': '<div class="pantheon ship" data-who="road49"></div>',
@@ -1168,7 +1169,7 @@ if (Listen.ok) speechSynthesis.getVoices()   // (some browsers load their voices
 // groups of dots with where they are at each moment (a line, or a cluster) and what befalls them (some fall, they
 // waver in panic, they drown with a splash), and five captions. Times are in "story seconds"; it plays SLOW times
 // slower so each caption can be read (the user found 8 seconds too fast). Positions are parts of the width and height.
-const RCOL = { dacian: '#7a6a8a', german: '#8a5a2a', briton: '#3f6fa8', zealot: '#8a6a3a', antony: '#2f6f8a', cleopatra: '#7a3b8a', pompey: '#7a3b5e', pomcav: '#b5728f', civilian: '#a89f8e', parthian: '#5b4a9a', cataphract: '#6f7884', camel: '#c9a46a', rebel: '#3f7d6a', teuton: '#3f6a8f', ambron: '#9a6a2a', deserter: '#8a8278', patrician: '#d9a520', linen: '#f4eedd', carthage: '#33509a', macedon: '#6b4a8a', rome: '#b8322a', gaul: '#2f5f9a', samnite: '#c27a1e', etruscan: '#8a7f75', epirus: '#6b4a8a', elephant: '#76716b' }
+const RCOL = { albinus: '#c9a03a', laetus: '#d9774a', dacian: '#7a6a8a', german: '#8a5a2a', briton: '#3f6fa8', zealot: '#8a6a3a', antony: '#2f6f8a', cleopatra: '#7a3b8a', pompey: '#7a3b5e', pomcav: '#b5728f', civilian: '#a89f8e', parthian: '#5b4a9a', cataphract: '#6f7884', camel: '#c9a46a', rebel: '#3f7d6a', teuton: '#3f6a8f', ambron: '#9a6a2a', deserter: '#8a8278', patrician: '#d9a520', linen: '#f4eedd', carthage: '#33509a', macedon: '#6b4a8a', rome: '#b8322a', gaul: '#2f5f9a', samnite: '#c27a1e', etruscan: '#8a7f75', epirus: '#6b4a8a', elephant: '#76716b' }
 const REPLAYS = {
   // chapter 4: the Allia (Livy), as the chronicle tells it
   allia: {
@@ -1538,6 +1539,34 @@ const REPLAYS = {
       [7.2, 'The city is razed. In AD 71 Titus and Vespasian celebrate a triumph in Rome, displaying the Temple’s seven-branched lampstand.', 'Градът е сринат. През 71 г. Тит и Веспасиан празнуват триумф в Рим и показват седемсвещника от Храма.'],
     ], end: 9.6,
   },  // chapter 24 (the Five Good Emperors): Trajan's Dacian Wars
+  // the Severans: Lugdunum, after Cassius Dio
+  lugdunum: {
+    title: ['Lugdunum, step by step', 'Лугдунум, стъпка по стъпка'],
+    key: [['rome', 'Severus', 'Север'], ['albinus', 'Albinus', 'Албин'], ['laetus', 'Laetus’s cavalry', 'конницата на Лет']],
+    ground: [
+      { text: [0.97, 0.04], t: ['to Lugdunum →', 'към Лугдунум →'], right: true },
+      { barrier: [0.08, 0.37, 0.42, 0.37], from: 1.8 }, { tag: [0.25, 0.31], t: ['hidden pits', 'скрити ями'], from: 1.8, to: 4.6 },
+      { tag: [0.3, 0.86], t: ['Severus is unhorsed', 'Север пада от коня'], from: 3.6, to: 4.8 },
+    ],
+    groups: [
+      { side: 'albinus', n: 18, keys: [[0, 'line', 0.08, 0.26, 0.42, 0.26, 0.03], [1.6, 'line', 0.08, 0.22, 0.42, 0.22, 0.03], [5.0, 'line', 0.08, 0.22, 0.42, 0.22, 0.03], [5.8, 'blob', 0.25, 0.05, 0.12, 0.04], [6.6, 'blob', 0.3, -0.25, 0.1, 0.04]], jitter: [5.0, 5.8], fall: [5.0, 5.8, 0.4] },
+      { side: 'albinus', n: 18, keys: [[0, 'line', 0.58, 0.26, 0.92, 0.26, 0.03], [1.6, 'line', 0.58, 0.2, 0.92, 0.2, 0.03], [2.4, 'blob', 0.78, 0.06, 0.1, 0.04], [3.0, 'blob', 0.85, -0.25, 0.1, 0.04]], jitter: [1.6, 2.4], fall: [1.8, 2.4, 0.3] },
+      { side: 'albinus', n: 1, r: 5, ring: true, keys: [[0, 'blob', 0.5, 0.14, 0, 0], [5.8, 'blob', 0.5, 0.14, 0, 0], [6.6, 'blob', 0.62, -0.2, 0, 0]] },
+      { side: 'rome', n: 18, keys: [[0, 'line', 0.08, 0.62, 0.42, 0.62, 0.03], [1.8, 'line', 0.08, 0.44, 0.42, 0.44, 0.03], [2.4, 'line', 0.08, 0.4, 0.42, 0.4, 0.03], [3.0, 'line', 0.08, 0.66, 0.42, 0.66, 0.04], [4.8, 'line', 0.08, 0.6, 0.42, 0.6, 0.03], [5.6, 'line', 0.08, 0.36, 0.42, 0.36, 0.03], [6.6, 'line', 0.1, 0.22, 0.44, 0.22, 0.03]], jitter: [2.4, 4.2], fall: [2.4, 3.0, 0.3] },
+      { side: 'rome', n: 18, keys: [[0, 'line', 0.58, 0.62, 0.92, 0.62, 0.03], [1.6, 'line', 0.58, 0.32, 0.92, 0.32, 0.03], [2.6, 'blob', 0.78, 0.1, 0.1, 0.04], [5.0, 'blob', 0.78, 0.1, 0.1, 0.04], [6.2, 'blob', 0.62, 0.12, 0.1, 0.04]] },
+      { side: 'rome', n: 1, r: 5, ring: true, keys: [[0, 'blob', 0.5, 0.8, 0, 0], [3.0, 'blob', 0.5, 0.8, 0, 0], [3.6, 'blob', 0.3, 0.74, 0, 0], [5.6, 'blob', 0.28, 0.5, 0, 0]] },
+      { side: 'rome', n: 8, keys: [[0, 'blob', 0.5, 0.88, 0.05, 0.02], [3.0, 'blob', 0.5, 0.88, 0.05, 0.02], [3.6, 'blob', 0.3, 0.8, 0.06, 0.02], [5.6, 'blob', 0.28, 0.46, 0.06, 0.03]] },
+      { side: 'laetus', n: 12, keys: [[0, 'blob', -0.2, 0.5, 0.03, 0.05], [4.8, 'blob', -0.2, 0.5, 0.03, 0.05], [5.6, 'blob', 0.05, 0.24, 0.03, 0.05], [6.4, 'blob', 0.2, 0.06, 0.04, 0.04]] },
+    ],
+    steps: [
+      [0, '19 February 197, near Lugdunum (Lyon). Cassius Dio says 150,000 men fought on each side. Severus (with the gold ring, below) faces Clodius Albinus (ringed, above).', '19 февруари 197 г., край Лугдунум (Лион). Касий Дион пише, че от всяка страна се били по 150 000 души. Север (със златния пръстен, долу) е изправен срещу Клодий Албин (с пръстен, горе).'],
+      [1.6, 'Severus’s right wing routs Albinus’s left and chases it back to its camp. But on the other wing Albinus’s men have dug pits and covered them with earth.', 'Дясното крило на Север разбива лявото крило на Албин и го гони до лагера му. Но на другото крило хората на Албин са изкопали ями и са ги покрили с пръст.'],
+      [2.4, 'Severus’s left charges straight into the pits. The front ranks go down, and the rest fall back in panic.', 'Лявото крило на Север атакува право в ямите. Предните редици пропадат, а останалите отстъпват в паника.'],
+      [3.6, 'Severus rides up with his guard. His horse falls under him; according to Dio, he tore off his cloak, drew his sword and rallied his men.', 'Север идва с гвардията си. Конят пада под него; според Дион той разкъсал наметалото си, извадил меча и събрал хората си.'],
+      [4.8, 'Then Laetus arrives with the cavalry. He had held back, some said to see who would win. He strikes Albinus’s flank, and the army breaks.', 'Тогава пристига Лет с конницата. Той се бил забавил – според някои, за да види кой ще победи. Удря фланга на Албин и армията се разпада.'],
+      [6.6, 'Albinus flees and kills himself. Lugdunum is sacked, and Severus is sole ruler of the empire.', 'Албин бяга и се самоубива. Лугдунум е разграбен, а Север остава единствен владетел на империята.'],
+    ], end: 8.6,
+  },
   dacia: {
     title: ['The Dacian Wars, step by step', 'Дакийските войни, стъпка по стъпка'],
     key: [['rome', 'Romans', 'римляни'], ['dacian', 'Dacians', 'даки']],

@@ -853,7 +853,15 @@
       "era": "middle-empire",
       "mapArea": "wide",
       "maxNames": 8,
-      "locked": true
+      "locked": true,
+      "battle": {
+        "name": "Lugdunum",
+        "year": "AD 197",
+        "enemy": "Clodius Albinus’s legions",
+        "sec": "year-of-five-emperors",
+        "level": "lugdunum",
+        "intro": "Severus marches into Gaul to fight Clodius Albinus for the throne."
+      }
     },
     {
       "id": "severans-and-crisis",
