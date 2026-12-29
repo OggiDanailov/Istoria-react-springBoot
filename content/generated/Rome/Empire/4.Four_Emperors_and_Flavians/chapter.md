@@ -46,9 +46,9 @@ Rome itself saw savage fighting. Vespasian's brother Flavius Sabinus was the cit
 
 ## Vespasian Rebuilds Rome {#vespasian-reign}
 
-Vespasian, the general who emerged victorious from the civil war of 69, reached Rome in 70 to find an empty treasury. He raised the tribute paid by the provinces, revived old taxes and invented new ones, including a tax on urine collected from public toilets. Suetonius tells how Titus objected, and Vespasian held a coin under his son's nose and asked whether it smelled, the origin of the saying "money does not smell" (*pecunia non olet*).
+Vespasian, the general who emerged victorious from the civil war of 69, reached Rome in 70 to find an empty treasury. He raised the tribute paid by the provinces, revived old taxes and invented new ones, including a tax on urine collected from public toilets. Suetonius tells how Vespasian's elder son Titus objected that such a tax was beneath an emperor, and Vespasian held a coin from the first payment under his son's nose and asked whether it smelled, the origin of the saying "money does not smell" (*pecunia non olet*).
 
-He rewarded loyal soldiers, punished Vitellius's supporters, and packed the Senate with allies. Power stayed in the family: his elder son Titus held seven consulships and commanded the Praetorian Guard, effectively ruling beside him.
+He rewarded loyal soldiers, punished Vitellius's supporters, and packed the Senate with allies. Power stayed in the family: Titus held seven consulships and commanded the Praetorian Guard, effectively ruling beside him.
 
 Unable to claim descent from the first emperors, Vespasian launched a propaganda campaign presenting his rule as willed by the gods and himself as a bringer of peace. Nearly a third of the coins minted in Rome celebrated victory or peace. He built a Temple of Peace (*Templum Pacis*) and began the Flavian Amphitheatre (*Amphitheatrum Flavium*), better known as the Colosseum. He was remembered for mildness; "I will not kill a dog that barks at me," he told the philosopher Demetrius, who had insulted him, according to Cassius Dio. He died of natural causes on 23 June 79.
 
