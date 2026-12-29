@@ -330,6 +330,12 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .pn-head b { font-family: var(--display); font-weight: 400; font-size: 20px; }
 .pn-count { font-size: 12px; font-weight: 800; color: #8e2b22; font-variant-numeric: tabular-nums; }
 .pn-stage { position: relative; }
+.palette { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .6em; margin: .6em 0; }
+.palette .sw { display: flex; gap: .6em; align-items: flex-start; font-size: .88em; line-height: 1.3; }
+.palette .chip { flex: 0 0 3.2em; height: 3.2em; border-radius: 10px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }
+.palette .cost { font-size: .85em; font-weight: 700; color: #6a5a44; }
+.palette .cost.fl { color: #8e2b22; }
+.palette code { font-size: .8em; opacity: .7; }
 .prov-list { list-style: none; margin: .5em 0 0; padding: .4em; max-height: 9.5em; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: .15em .8em; font-size: .88em; background: rgba(0,0,0,.03); border-radius: 10px; }
 .prov-list li { padding: .1em .35em; border-radius: 6px; cursor: pointer; line-height: 1.35; }
 .prov-list li b { color: #8e2b22; font-variant-numeric: tabular-nums; margin-right: .2em; }
@@ -972,6 +978,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-templebuild]').forEach(mountTempleBuildCard)
   body.querySelectorAll('[data-house]').forEach(mountHouseCard)
   body.querySelectorAll('[data-spouses]').forEach(mountSpousesCard)
+  body.querySelectorAll('[data-palette]').forEach(mountPaletteCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -1040,7 +1047,7 @@ const CHRONICLE_EXTRAS = {
   'four-emperors-and-flavians:titus': '<div class="pantheon ship" data-colosseum></div>',
   'claudius-and-nero:claudius-early-life': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
   'roman-art:greek-roots': '<div class="pantheon ship" data-spouses></div>',
-  'roman-art:painted-walls': '<div class="pantheon ship" data-house></div>',
+  'roman-art:painted-walls': '<div class="pantheon ship" data-palette></div><div class="pantheon ship" data-house></div>',
   'roman-art:city-of-marble': '<div class="pantheon ship" data-templebuild></div>',
   'five-good-emperors:five-good-emperors-debate': '<div class="pantheon ship" data-tree="antonine"></div>',
   'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
@@ -3273,6 +3280,27 @@ function mountSpousesCard(el) {
   requestAnimationFrame(draw)
 }
 
+// the Roman painter's palette: approximate swatches of the main pigments, with their Latin names, sources and cost
+function mountPaletteCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  // [hex, name en, name bg, latin, source en, source bg, florid (costly)]
+  const P = [
+    ['#9E3B26', 'Red ochre', 'Червена охра', 'rubrica', 'iron-rich earth, the everyday red', 'богата на желязо пръст – всекидневното червено', 0],
+    ['#9B2D20', 'Pompeian red', 'Помпейско червено', '', 'red ochre walls, some of them once yellow, reddened by Vesuvius', 'стени от червена охра, някои някога жълти, почервенели от Везувий', 0],
+    ['#D1402A', 'Cinnabar', 'Цинобър', 'minium', 'mercury ore from Almadén in Spain; price set by the state', 'живачна руда от Алмаден в Испания; цената се определяла от държавата', 1],
+    ['#C9962E', 'Yellow ochre', 'Жълта охра', 'sil', 'yellow earth; roasted, it turns red', 'жълта пръст; изпечена, става червена', 0],
+    ['#7C8A5A', 'Green earth', 'Зелена пръст', 'creta viridis', 'soft green clay from near Verona and from Cyprus', 'мека зелена глина от района на Верона и от Кипър', 0],
+    ['#3E8E5E', 'Malachite', 'Малахит', 'chrysocolla', 'ground copper mineral, a brighter green', 'смлян меден минерал – по-ярко зелено', 1],
+    ['#2D5DA1', 'Egyptian blue', 'Египетско синьо', 'caeruleum', 'the first artificial pigment: sand, lime, copper and natron fired at about 850°C', 'първият изкуствен пигмент: пясък, вар, мед и натрон, изпечени при около 850°C', 0],
+    ['#2E3A6B', 'Indigo', 'Индиго', 'indicum', 'plant dye imported from India', 'растителна боя, внасяна от Индия', 1],
+    ['#66023C', 'Purple', 'Пурпур', 'purpurissum', 'from murex sea snails; fabulously expensive', 'от морски охлюви мурекс; баснословно скъп', 1],
+    ['#1F1C1A', 'Black', 'Черно', 'atramentum', 'soot from lamps or burnt bone', 'сажди от лампи или изгорени кости', 0],
+    ['#F2EDE1', 'White', 'Бяло', 'paraetonium', 'lime, chalk or white clay', 'вар, креда или бяла глина', 0],
+  ]
+  el.innerHTML = `<div class="pn-head"><b>${t('The Roman painter\'s palette', 'Палитрата на римския художник')}</b></div>
+    <div class="palette">${P.map(([hex, en, bg, lat, se, sb, fl]) => `<div class="sw"><span class="chip" style="background:${hex}"></span><div><b>${esc(t(en, bg))}</b>${lat ? ` <i>${lat}</i>` : ''}<br><small>${esc(t(se, sb))}</small><br><span class="cost ${fl ? 'fl' : ''}">${fl ? t('costly ("florid")', 'скъп („цветист“)') : t('cheap ("austere")', 'евтин („строг“)')}</span> <code>${hex}</code></div></div>`).join('')}</div>
+    <p class="sh-step">${t('Colours are approximate: a pigment\'s shade depends on how finely it was ground, what it was mixed with and how it has aged, and every screen shows colour a little differently. Bowls of unused pigment found in a shop at Pompeii show what painters actually bought. "Florid" and "austere" are Pliny the Elder\'s terms.', 'Цветовете са приблизителни: нюансът на пигмента зависи от това колко фино е смлян, с какво е смесен и как е остарял, а всеки екран показва цветовете малко различно. Купички с неизползван пигмент, намерени в магазин в Помпей, показват какво всъщност купували художниците. „Цветисти“ и „строги“ са понятия на Плиний Стари.')}</p>`
+}
 function mountLegionCard(el) {
   const t = (en, bg) => LANG === 'bg' ? bg : en
   const steps = [
