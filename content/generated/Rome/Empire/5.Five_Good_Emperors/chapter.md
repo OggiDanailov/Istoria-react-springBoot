@@ -78,7 +78,15 @@ Marcus Aurelius (ruled 161–180), born in Rome in 121 and the adopted heir of A
 
 Troubles followed. Parthia invaded Armenia, and Roman armies struck back, burning the palace in the Parthian capital, Ctesiphon, in 165. Returning troops brought a plague, probably smallpox, that killed five to ten million people. From 166 the Marcomanni, a Germanic people from Bohemia, and their allies crossed the Danube, and Marcus spent much of his reign fighting on the northern frontier. His co-emperor died in 169, probably of the plague.
 
-In camp between 170 and 180 Marcus wrote, in Greek, the private notes now called the Meditations, still widely read. He died on 17 March 180 near the Danube. His own son, Commodus (ruled 180–192), succeeded him, breaking the run of adopted heirs. Cassius Dio, a senator who lived through it, wrote that Rome now fell 'from a kingdom of gold to one of iron and rust'. Commodus ruled until 192.
+In camp between 170 and 180 Marcus wrote, in Greek, the private notes now called the Meditations, still widely read. He died on 17 March 180 near the Danube. His own son, Commodus (ruled 180–192), succeeded him, breaking the run of adopted heirs. Cassius Dio, a senator who lived through it, wrote that Rome now fell 'from a kingdom of gold to one of iron and rust'.
+
+## Commodus: The Emperor in the Arena {#commodus}
+
+Commodus was 18 when his father died. He quickly made peace with the Marcomanni and the other Danube peoples and hurried back to Rome, abandoning whatever plans Marcus had for conquering their lands. In Rome he left the government to a series of favourites, first the guard commander Perennis and then the freedman Cleander, who sold offices to the highest bidder, while plots multiplied. In 182 his own sister Lucilla organised an attempt on his life; it failed, and she was exiled and later killed. In 190 a grain shortage set off a riot, and Commodus gave the crowd Cleander's head.
+
+He came to see himself as the hero Hercules reborn, dressing in a lion skin and carrying a club, and he even renamed Rome the "Colony of Commodus". Above all he loved the arena. He fought as a gladiator hundreds of times and killed wild animals before the crowds. Cassius Dio, who sat among the senators, remembered how the emperor once killed an ostrich, cut off its head and waved it at them, grinning; Dio and his neighbours chewed laurel leaves from their wreaths to keep from laughing.
+
+On the last day of 192 his mistress Marcia, his chamberlain Eclectus and the guard commander Laetus decided he had to die. Poison failed, so they sent in Narcissus, the wrestler he trained with, who strangled him in his bath. The Senate condemned his memory, and the following year the empire slid into civil war.
 
 ## The 'Five Good Emperors': What Historians Think {#five-good-emperors-debate}
 

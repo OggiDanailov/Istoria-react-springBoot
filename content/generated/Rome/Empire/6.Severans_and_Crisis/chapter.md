@@ -2,7 +2,7 @@
 
 ## Septimius Severus Seizes the Empire {#septimius-severus}
 
-When the last emperor of the previous dynasty was murdered, Rome plunged into the Year of the Five Emperors, a scramble for the throne in 193 that grew into four years of civil war. The winner was Septimius Severus, the general from Africa who founded a new dynasty.
+When Commodus, the last emperor of the previous dynasty, was murdered on the last day of 192, Rome plunged into the Year of the Five Emperors, a scramble for the throne in 193 that grew into four years of civil war. The winner was Septimius Severus, the general from Africa who founded a new dynasty.
 
 Severus was born in 145 at Leptis Magna, a rich port on the coast of modern Libya. His family belonged to the equestrian order, the propertied class just below senators, and had Libyan, Punic and Italian roots. In 193 his legions in Noricum, a frontier province roughly in modern Austria, proclaimed him emperor. His last rival fell at Lugdunum, modern Lyon, in 197.
 
