@@ -5176,7 +5176,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 28 Dec, 23:35</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 28 Dec, 23:38</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5802,6 +5802,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-tree]').forEach(mountTreeCard)
   body.querySelectorAll('[data-colosseum]').forEach(mountColosseumCard)
   body.querySelectorAll('[data-provinces]').forEach(mountProvincesCard)
+  body.querySelectorAll('[data-templebuild]').forEach(mountTempleBuildCard)
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
@@ -5869,6 +5870,7 @@ const CHRONICLE_EXTRAS = {
   'five-good-emperors:parthian-war': '<div class="pantheon ship" data-provinces></div>',
   'four-emperors-and-flavians:titus': '<div class="pantheon ship" data-colosseum></div>',
   'claudius-and-nero:claudius-early-life': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
+  'roman-art:city-of-marble': '<div class="pantheon ship" data-templebuild></div>',
   'five-good-emperors:five-good-emperors-debate': '<div class="pantheon ship" data-tree="antonine"></div>',
   'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
   'augustus:city-of-a-million': '<div class="pantheon ship" data-romecity></div>',
@@ -7647,6 +7649,166 @@ function mountProvincesCard(el) {
     c.font = '900 26px system-ui, sans-serif'; c.textAlign = 'left'; const yw = c.measureText(ys).width
     c.fillStyle = 'rgba(251,243,228,.92)'; c.fillRect(10, VH - 44, yw + 20, 36); c.fillStyle = '#8e2b22'; c.fillText(ys, 20, VH - 17)
     stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${ERAS[cur][2]}` : t('Rome\'s lands from the Republic to Trajan. Press play to watch them added, with the year each was won.', 'Земите на Рим от Републиката до Траян. Натиснете „Пусни“, за да видите как се добавят, с годината на завладяването им.')
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+
+// a Roman temple, step by step: how it differed from a Greek one, how its front was built, the column styles, the plan, and a real example
+function mountTempleBuildCard(el) {
+  const t = (en, bg) => LANG === 'bg' ? bg : en
+  const steps = [
+    [t('A Greek temple (top) sat on a low base with steps all round and columns on every side, to be walked round. A Roman temple (bottom) followed the Etruscans: a high platform, the podium, with steps only at the front and a deep porch. It was meant to be seen from the front, often at the end of a forum.', 'Гръцкият храм (горе) стоял на ниска основа със стъпала от всички страни и колони наоколо – за да бъде обикалян. Римският храм (долу) следвал етруските: висока площадка, подиум, със стъпала само отпред и дълбок портик. Той бил предназначен да се гледа отпред, често в края на форум.'), 'compare'],
+    [t('From the front: the podium, the stairs, a row of columns, the beam above them carrying an inscription that named the builder and the god, and the triangular gable, the pediment, often filled with sculpture.', 'Отпред: подиумът, стълбите, редица колони, гредата над тях с надпис, назоваващ строителя и бога, и триъгълният фронтон, често изпълнен със скулптури.'), 'front'],
+    [t('The columns used Greek styles, recognisable by the top, the capital: plain Doric (the Romans often used the simpler Tuscan version, inherited from the Etruscans), Ionic with its scrolls, and Corinthian with its acanthus leaves, the Romans\' favourite.', 'Колоните следвали гръцки стилове, които се разпознават по горната част – капитела: обикновен дорийски (римляните често използвали по-простия тоскански вариант, наследен от етруските), йонийски с волутите и коринтски с листата на акант – любимият на римляните.'), 'orders'],
+    [t('Seen from above: a porch of free-standing columns, then the main room, the cella, which held the god\'s statue. Along the sides the columns were often only half-columns attached to the cella walls, for looks rather than support.', 'Отгоре: портик със свободно стоящи колони, после главното помещение – целата, в която се намирала статуята на бога. Отстрани колоните често били само полуколони, прилепени към стените на целата – за красота, а не за опора.'), 'plan'],
+    [t('A temple was the god\'s house, not a hall for worshippers. Only priests went into the cella. The people gathered outside, where sacrifices were made at an altar in front of the steps, in the open air.', 'Храмът бил домът на бога, а не зала за вярващите. В целата влизали само жреците. Хората се събирали отвън, където жертвоприношенията се извършвали на олтар пред стъпалата, на открито.'), 'inside'],
+    [t('A real one still stands complete: the Maison Carrée, the "square house", in Nîmes in southern France, built around the time of Augustus and dedicated to his grandsons Gaius and Lucius. Eighteen centuries later it inspired Thomas Jefferson\'s design for the Virginia State Capitol in the United States.', 'Един истински храм стои непокътнат и до днес: Мезон Каре, „квадратната къща“, в Ним в Южна Франция, построен по времето на Август и посветен на внуците му Гай и Луций. Осемнадесет века по-късно той вдъхновил проекта на Томас Джеферсън за Капитолия на щата Вирджиния в САЩ.'), 'example'],
+  ]
+  const N = steps.length
+  el.innerHTML = `<div class="pn-head"><b>${t('Anatomy of a Roman temple', 'Устройството на римския храм')}</b></div>
+    <div class="pn-stage"><canvas aria-label="${t('How a Roman temple was built', 'Как бил устроен римският храм')}"></canvas></div>
+    <p class="sh-step" aria-live="polite"></p>
+    <div class="pn-nav"><button class="ghost" data-pw="prev" aria-label="${t('Previous step', 'Предишна стъпка')}">◀</button><button class="ghost pn-play" data-pw="play"></button><button class="ghost" data-pw="next" aria-label="${t('Next step', 'Следваща стъпка')}">▶</button></div>`
+  const cv = el.querySelector('canvas'), btn = el.querySelector('[data-pw="play"]'), stepEl = el.querySelector('.sh-step')
+  const STEP = 8, GROW = 2.4
+  let cur = -1, since = 0, playing = false
+  const label = () => { btn.textContent = playing ? '❚❚ ' + t('Pause', 'Пауза') : '▶ ' + (cur < 0 ? t('Build a temple', 'Построй храм') : t('Play', 'Пусни')) }
+  const go = k => { cur = Math.max(0, Math.min(N - 1, k)); since = performance.now() }
+  btn.addEventListener('click', () => { if (playing) playing = false; else { playing = true; if (cur < 0 || cur === N - 1) go(0); else since = performance.now() - GROW * 1000 } label() })
+  el.querySelector('[data-pw="prev"]').addEventListener('click', () => { playing = false; go(cur - 1); label() })
+  el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
+  label()
+  const VW = 600, VH = 420, ST = '#ece2c9', ST2 = '#d6c7a4', LN = '#9c8a6a', INK = '#2a211c', SKY = '#dfe9ef'
+  const ph = (f, a, b) => Math.max(0, Math.min(1, (f - a) / (b - a)))   // how far a phase between a and b has got
+  const tag = (c, s, x, y, size = 13, col = INK) => { c.font = `800 ${size}px system-ui, sans-serif`; c.textAlign = 'center'; const w = c.measureText(s).width; c.fillStyle = 'rgba(251,243,228,.92)'; c.fillRect(x - w / 2 - 5, y - size, w + 10, size + 7); c.fillStyle = col; c.fillText(s, x, y) }
+  const box = (c, x, y, w, h, fill = ST) => { c.fillStyle = fill; c.fillRect(x, y, w, h); c.strokeStyle = LN; c.lineWidth = 1.2; c.strokeRect(x + .5, y + .5, w - 1, h - 1) }
+  // a column with its capital; type: tuscan, ionic, corinthian
+  function column(c, x, top, bottom, w, type, flutes = true) {
+    const capH = type === 'corinthian' ? w * 1.1 : w * 0.55
+    box(c, x - w / 2, top + capH, w, bottom - top - capH)
+    if (flutes) { c.strokeStyle = 'rgba(156,138,106,.5)'; c.lineWidth = 1; for (let i = 1; i < 4; i++) { const fx = x - w / 2 + i * w / 4; c.beginPath(); c.moveTo(fx, top + capH + 3); c.lineTo(fx, bottom - 3); c.stroke() } }
+    if (type !== 'tuscan') box(c, x - w * 0.65, bottom - w * 0.25, w * 1.3, w * 0.25, ST2)   // a base
+    const ab = w * 0.22
+    if (type === 'tuscan') { c.fillStyle = ST2; c.beginPath(); c.moveTo(x - w / 2, top + capH); c.quadraticCurveTo(x - w * 0.75, top + ab, x - w * 0.7, top + ab); c.lineTo(x + w * 0.7, top + ab); c.quadraticCurveTo(x + w * 0.75, top + ab, x + w / 2, top + capH); c.fill(); c.stroke(); box(c, x - w * 0.75, top, w * 1.5, ab, ST2) }
+    if (type === 'ionic') {
+      box(c, x - w * 0.8, top + ab, w * 1.6, capH - ab, ST2); box(c, x - w * 0.7, top, w * 1.4, ab, ST2)
+      for (const s of [-1, 1]) { const vx = x + s * w * 0.8, vy = top + ab + (capH - ab) / 2; c.strokeStyle = LN; c.lineWidth = Math.max(1.2, w / 28); c.beginPath(); for (let a = 0; a < Math.PI * 4; a += 0.15) { const r = (capH - ab) * 0.5 * (1 - a / (Math.PI * 4.4)); const px = vx + Math.cos(a) * r * s, py = vy + Math.sin(a) * r; a ? c.lineTo(px, py) : c.moveTo(px, py) } c.stroke() }
+    }
+    if (type === 'corinthian') {
+      c.fillStyle = ST2; c.beginPath(); c.moveTo(x - w / 2, top + capH); c.lineTo(x - w * 0.7, top + ab); c.lineTo(x + w * 0.7, top + ab); c.lineTo(x + w / 2, top + capH); c.fill()
+      c.fillStyle = '#b9c79a'   // two rows of acanthus leaves
+      for (let row = 0; row < 2; row++) for (let i = -1; i <= 1; i++) { const lx = x + i * w * 0.38, ly = top + capH - row * capH * 0.38; c.beginPath(); c.moveTo(lx - w * 0.18, ly); c.quadraticCurveTo(lx, ly - capH * 0.6, lx + w * 0.18, ly); c.fill(); c.strokeStyle = '#7f9064'; c.lineWidth = 1; c.stroke() }
+      box(c, x - w * 0.8, top, w * 1.6, ab, ST2)
+      for (const s of [-1, 1]) { c.strokeStyle = LN; c.beginPath(); c.arc(x + s * w * 0.62, top + ab + w * 0.12, w * 0.1, 0, Math.PI * 2); c.stroke() }
+    }
+  }
+  function ground(c) { c.fillStyle = SKY; c.fillRect(0, 0, VW, VH); c.fillStyle = '#cdbd95'; c.fillRect(0, 380, VW, 40) }
+  // the front of a Roman temple, built up as f goes from 0 to 1
+  function front(c, f, type, insc) {
+    ground(c)
+    const x0 = 130, x1 = 470, top = 300, base = 380
+    const pod = ph(f, 0, .22), stp = ph(f, .22, .4), col = ph(f, .4, .7), ent = ph(f, .7, .82), ped = ph(f, .82, 1)
+    if (pod) { const h = (base - top) * pod; box(c, x0, base - h, 60, h); box(c, x1 - 60, base - h, 60, h); c.fillStyle = ST2; c.fillRect(x0 - 6, base - h - 6, 72, 6); c.fillRect(x1 - 66, base - h - 6, 72, 6) }
+    if (stp) { const n = Math.round(10 * stp); for (let i = 0; i < n; i++) { const y = base - (i + 1) * 8; c.fillStyle = i % 2 ? '#e4d8bd' : '#efe6d0'; c.fillRect(x0 + 60, y, x1 - x0 - 120, 8); c.fillStyle = 'rgba(0,0,0,.08)'; c.fillRect(x0 + 60, y + 7, x1 - x0 - 120, 1) } }
+    const colTop = 150, cols = 6, cw = 24
+    if (col) for (let i = 0; i < cols; i++) { const cx = x0 + 20 + i * (x1 - x0 - 40) / (cols - 1); const h = (top - colTop) * col; column(c, cx, top - h, top, cw, type) }
+    if (ent) { c.globalAlpha = ent; box(c, x0 - 4, colTop - 34, x1 - x0 + 8, 34); box(c, x0 - 10, colTop - 40, x1 - x0 + 20, 8, ST2); c.font = '800 13px Georgia, serif'; c.textAlign = 'center'; c.fillStyle = '#6a5a44'; c.fillText(insc, VW / 2, colTop - 12); c.globalAlpha = 1 }
+    if (ped) {
+      c.globalAlpha = ped; c.fillStyle = ST; c.beginPath(); c.moveTo(x0 - 10, colTop - 40); c.lineTo(VW / 2, colTop - 40 - 72); c.lineTo(x1 + 10, colTop - 40); c.closePath(); c.fill(); c.strokeStyle = LN; c.lineWidth = 2; c.stroke()
+      c.fillStyle = ST2; c.beginPath(); c.moveTo(x0 + 22, colTop - 46); c.lineTo(VW / 2, colTop - 40 - 60); c.lineTo(x1 - 22, colTop - 46); c.closePath(); c.fill()
+      c.fillStyle = '#b8a47e'; for (let i = 0; i < 5; i++) { const fx = VW / 2 - 80 + i * 40, fh = 14 + (2 - Math.abs(i - 2)) * 10; c.fillRect(fx - 5, colTop - 46 - fh, 10, fh) }   // figures in the gable
+      c.globalAlpha = 1
+    }
+    return { colTop, top, base }
+  }
+  function compare(c, f) {
+    c.fillStyle = SKY; c.fillRect(0, 0, VW, VH)
+    // the Greek temple: three low steps all round, columns on every side
+    const g = ph(f, 0, .45), r = ph(f, .5, 1)
+    c.fillStyle = '#cdbd95'; c.fillRect(0, 190, VW, 8); c.fillRect(0, 392, VW, 28)
+    if (g) {
+      c.globalAlpha = g
+      for (let i = 0; i < 3; i++) box(c, 70 + i * 8, 190 - (i + 1) * 7, 460 - i * 16, 7, '#e4d8bd')
+      for (let i = 0; i < 11; i++) column(c, 100 + i * 40, 90, 169, 15, 'tuscan', false)
+      box(c, 86, 70, 428, 20); c.fillStyle = '#b5543f'; c.beginPath(); c.moveTo(80, 70); c.lineTo(520, 70); c.lineTo(500, 52); c.lineTo(100, 52); c.closePath(); c.fill()
+      tag(c, t('Greek: steps and columns all round', 'Гръцки: стъпала и колони отвсякъде'), 300, 30, 14)
+      c.globalAlpha = 1
+    }
+    if (r) {
+      c.globalAlpha = r
+      box(c, 150, 330, 380, 62)   // the podium
+      for (let i = 0; i < 9; i++) { c.fillStyle = i % 2 ? '#e4d8bd' : '#efe6d0'; c.fillRect(150 - (9 - i) * 9, 392 - (i + 1) * 6.9, 9, (i + 1) * 6.9) }   // steps up to the front
+      for (let i = 0; i < 3; i++) column(c, 170 + i * 42, 245, 330, 17, 'corinthian', false)   // the deep porch
+      box(c, 280, 245, 250, 85)   // the cella wall, with half-columns
+      for (let i = 0; i < 6; i++) column(c, 296 + i * 44, 245, 330, 12, 'corinthian', false)
+      box(c, 150, 225, 380, 20); c.fillStyle = '#b5543f'; c.beginPath(); c.moveTo(144, 225); c.lineTo(536, 225); c.lineTo(516, 205); c.lineTo(164, 205); c.closePath(); c.fill()
+      tag(c, t('Roman: high podium, steps only at the front', 'Римски: висок подиум, стъпала само отпред'), 340, 198 - 10 + 14, 14)
+      c.globalAlpha = 1
+      if (r > .8) { tag(c, t('podium', 'подиум'), 340, 368, 12); tag(c, t('porch', 'портик'), 212, 286, 12); tag(c, t('front', 'отпред'), 80, 360, 12) }
+    }
+  }
+  function orders(c, f) {
+    c.fillStyle = SKY; c.fillRect(0, 0, VW, VH)
+    const L = [['tuscan', t('Doric / Tuscan', 'Дорийски / тоскански')], ['ionic', t('Ionic', 'Йонийски')], ['corinthian', t('Corinthian', 'Коринтски')]]
+    L.forEach(([type, name], i) => {
+      const a = ph(f, i * 0.28, i * 0.28 + 0.35); if (!a) return
+      c.globalAlpha = a; const x = 110 + i * 190
+      column(c, x, 90, 370, 64, type); c.fillStyle = '#cdbd95'; c.fillRect(x - 70, 370, 140, 10)
+      tag(c, name, x, 405, 15); c.globalAlpha = 1
+    })
+  }
+  function plan(c, f) {
+    c.fillStyle = '#e3dcc6'; c.fillRect(0, 0, VW, VH)
+    const a = ph(f, 0, .3), b = ph(f, .3, .6), d = ph(f, .6, 1)
+    const X0 = 190, X1 = 410, Y0 = 40, Y1 = 330
+    if (a) { c.globalAlpha = a; box(c, X0, Y0, X1 - X0, Y1 - Y0, '#efe6d0'); for (let i = 0; i < 8; i++) { c.fillStyle = i % 2 ? '#e4d8bd' : '#efe6d0'; c.fillRect(X0 + 30, Y1 + i * 7, X1 - X0 - 60, 7) } tag(c, t('steps', 'стъпала'), 300, Y1 + 50, 12); c.globalAlpha = 1 }
+    if (b) {   // the cella at the back, with the statue
+      c.globalAlpha = b; c.fillStyle = '#cdbf9f'; c.fillRect(X0 + 20, Y0 + 20, X1 - X0 - 40, 150); c.fillStyle = '#f6efdf'; c.fillRect(X0 + 32, Y0 + 32, X1 - X0 - 64, 126)
+      c.fillStyle = '#f6efdf'; c.fillRect(300 - 22, Y0 + 150, 44, 22)   // the door
+      c.fillStyle = '#b08d57'; c.beginPath(); c.arc(300, Y0 + 62, 13, 0, Math.PI * 2); c.fill(); tag(c, t('god\'s statue', 'статуя на бога'), 300, Y0 + 100, 12)
+      tag(c, t('cella', 'цела'), 300, Y0 + 140, 13); c.globalAlpha = 1
+    }
+    if (d) {   // columns: free in the porch, half-columns along the walls
+      c.globalAlpha = d; c.fillStyle = '#8f7b58'
+      for (let i = 0; i < 6; i++) { c.beginPath(); c.arc(X0 + 18 + i * (X1 - X0 - 36) / 5, Y1 - 22, 8, 0, Math.PI * 2); c.fill() }
+      for (let i = 0; i < 2; i++) for (const x of [X0 + 18, X1 - 18]) { c.beginPath(); c.arc(x, Y1 - 62 - i * 40, 8, 0, Math.PI * 2); c.fill() }
+      for (let i = 0; i < 4; i++) for (const x of [X0 + 20, X1 - 20]) { c.beginPath(); c.arc(x, Y0 + 30 + i * 38, 6, 0, Math.PI * 2); c.fill() }
+      tag(c, t('porch', 'портик'), 300, Y1 - 50, 13); tag(c, t('half-columns', 'полуколони'), X1 + 70, Y0 + 90, 12)
+      c.globalAlpha = 1
+    }
+  }
+  function inside(c, f) {
+    ground(c)
+    // a cut-away from the side: the cella with its statue, and the altar outside
+    box(c, 260, 300, 300, 80); for (let i = 0; i < 10; i++) { c.fillStyle = i % 2 ? '#e4d8bd' : '#efe6d0'; c.fillRect(260 - (10 - i) * 8, 380 - (i + 1) * 8, 8, (i + 1) * 8) }
+    for (let i = 0; i < 3; i++) column(c, 280 + i * 36, 170, 300, 14, 'corinthian', false)
+    c.fillStyle = '#5b4a36'; c.fillRect(370, 170, 190, 130)   // the dark interior of the cella
+    c.fillStyle = '#c9a24a'; c.fillRect(498, 268, 34, 32); c.beginPath(); c.arc(515, 214, 10, 0, Math.PI * 2); c.fill(); c.fillRect(506, 224, 18, 44)   // the god's statue on its base
+    box(c, 258, 150, 304, 20); c.fillStyle = '#b5543f'; c.beginPath(); c.moveTo(252, 150); c.lineTo(568, 150); c.lineTo(548, 130); c.lineTo(272, 130); c.closePath(); c.fill()
+    tag(c, t('cella: only priests', 'цела: само жреци'), 465, 190, 12)
+    // the altar and the crowd in the open air
+    const a = ph(f, .2, .7)
+    box(c, 120, 344, 50, 36, '#e2d4b2'); c.fillStyle = '#e8862e'; for (let i = 0; i < 3; i++) { c.beginPath(); c.moveTo(130 + i * 12, 344); c.quadraticCurveTo(136 + i * 12, 330 - 10 * Math.sin(performance.now() / 200 + i), 142 + i * 12, 344); c.fill() }
+    tag(c, t('altar', 'олтар'), 145, 404, 12)
+    c.globalAlpha = a; c.fillStyle = '#7a5a3a'; for (let i = 0; i < 9; i++) { const px = 30 + (i % 5) * 18, py = 352 + Math.floor(i / 5) * 14; c.beginPath(); c.arc(px, py - 10, 5, 0, Math.PI * 2); c.fill(); c.fillRect(px - 5, py - 5, 10, 18) }
+    c.globalAlpha = 1
+  }
+  function draw(now) {
+    if (!el.isConnected) return
+    const w = fitCanvas(cv, VW, VH), h = Math.round(w * VH / VW), k = Math.min(3, devicePixelRatio || 2)
+    if (cv.width !== Math.round(w * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); cv.style.height = h + 'px' }
+    const c = cv.getContext('2d'), s = cv.width / VW; c.setTransform(s, 0, 0, s, 0, 0)
+    const e = (now - since) / 1000
+    if (playing && e > STEP) { if (cur < N - 1) go(cur + 1); else { playing = false; label() } }
+    const step = cur < 0 ? 1 : cur, f = cur < 0 ? 1 : Math.min(1, e / GROW), view = steps[step][1]
+    if (view === 'compare') compare(c, f)
+    else if (view === 'front') { front(c, f, 'corinthian', 'IOVI · OPTIMO · MAXIMO'); if (f >= 1) { tag(c, t('pediment', 'фронтон'), 300, 86, 12); tag(c, t('inscription', 'надпис'), 545, 138, 12); tag(c, t('columns', 'колони'), 545, 230, 12); tag(c, t('podium and steps', 'подиум и стъпала'), 300, 410, 12) } }
+    else if (view === 'orders') orders(c, f)
+    else if (view === 'plan') plan(c, f)
+    else if (view === 'inside') inside(c, f)
+    else { front(c, f, 'corinthian', 'C · CAESARI · AVGVSTI · F'); if (f >= 1) tag(c, t('Maison Carrée, Nîmes', 'Мезон Каре, Ним'), 300, 30, 15) }
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur][0]}` : t('A Roman temple: Etruscan in plan, Greek in its columns. Press play to build one.', 'Римски храм: етруски по план, гръцки по колоните. Натиснете „Пусни“, за да построите един.')
     requestAnimationFrame(draw)
   }
   requestAnimationFrame(draw)
