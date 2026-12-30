@@ -70,7 +70,7 @@
       "difficulty": 1,
       "textReference": "#persian-campaign",
       "explanation": "Legend gives his last words as \"You have won, Galilean\" (Vicisti, Galilaee). The phrase is considered an invention.",
-      "sourceQuote": "Legend says his last words were \"You have won, Galilean\" (*Vicisti, Galilaee*), \"the Galilean\" being his scornful name for Jesus, but this is considered invented.",
+      "sourceQuote": "The church historian Theodoret, writing some eighty years later, reported his last words as \"You have won, Galilean\" (Vicisti, Galilaee), \"the Galilean\" being Julian's scornful name for Jesus, but this is almost certainly a Christian invention.",
       "reviewFlags": []
     },
     {
@@ -173,6 +173,23 @@
       "textReference": "#theodosius-legacy",
       "explanation": "His two young sons divided the empire into eastern and western courts. That division lasted until the west fell in the late 5th century.",
       "sourceQuote": "His two young sons, Arcadius and Honorius, split the empire into eastern and western courts, a division that lasted until the west fell in the late 5th century.",
+      "reviewFlags": []
+    },
+    {
+      "question": "How did Valens become emperor of the East?",
+      "options": [
+        "His elder brother, the emperor Valentinian I, made him co-emperor in 364",
+        "He was Julian's son",
+        "He won a civil war against Jovian",
+        "The Senate elected him"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#valentinian-and-valens",
+      "explanation": "After Jovian died in 364, the army chose Valentinian I, who gave the East to his younger brother Valens.",
+      "sourceQuote": "A month later, pressed by the army to share the burden, he made his younger brother Valens (ruled 364–378) emperor of the East.",
       "reviewFlags": []
     }
   ]

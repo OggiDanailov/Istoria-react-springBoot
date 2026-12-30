@@ -68,7 +68,23 @@ After a prickly nine-month stay in Antioch, the great city of Roman Syria, where
 
 By May he reached Ctesiphon, the Persian capital on the Tigris near modern Baghdad. The Romans won a battle before its gates but did not take the city. His generals advised against a siege, so Julian burned his fleet and pushed inland. It was a fatal mistake. The Persians burned the crops in his path and flooded the land behind him, forcing a retreat.
 
-In late June, during a Persian raid, Julian rushed into the fight without his armour. A spear pierced his liver, and despite his doctor's efforts he died. Legend says his last words were "You have won, Galilean" (*Vicisti, Galilaee*), "the Galilean" being his scornful name for Jesus, but this is considered invented. Who threw the spear was disputed: a Christian soldier, an Arab fighting for Persia, or, in later Christian legend, a saint. His successor, Jovian, a guard officer, had to surrender territory to save the trapped army, including the fortress city of Nisibis.
+In late June, during a Persian raid, Julian rushed into the fight without his armour. A spear pierced his liver, and despite the efforts of his doctor, the famous Greek physician Oribasius, he died that night, talking philosophy with his friends to the end. The church historian Theodoret, writing some eighty years later, reported his last words as "You have won, Galilean" (*Vicisti, Galilaee*), "the Galilean" being Julian's scornful name for Jesus, but this is almost certainly a Christian invention. Who threw the spear was never known. Ammianus Marcellinus, who was in the army, admits that nobody could tell; Julian's friend Libanius claimed it was a Christian in his own ranks; others said an Arab fighting for Persia; and later Christian legend credited Saint Mercurius, sent down from heaven.
+
+## After Julian: Jovian, Valentinian and Valens {#valentinian-and-valens}
+
+With Julian dead and the army trapped deep in Persia, the generals chose Jovian (ruled 363–364), a Christian officer of the imperial guard, as emperor. To bring the army home he made a humiliating peace with the Persian king Shapur II: Rome gave up the five regions beyond the Tigris that Galerius had won in 299, and the fortress city of Nisibis, whose people were forced to leave their homes. Ammianus Marcellinus, who marched in that army, called it a shameful treaty. Jovian brought Christianity back into favour, but he reigned only eight months: in February 364 he was found dead in his bedroom at Dadastana in Asia Minor, probably poisoned by the fumes of a charcoal brazier.
+
+Meeting at Nicaea, the officers then chose Valentinian I (ruled 364–375), a tough soldier from Cibalae, modern Vinkovci in Croatia. A month later, pressed by the army to share the burden, he made his younger brother Valens (ruled 364–378) emperor of the East. The empire was divided again, this time between two brothers who were Christians but left the pagans in peace: Valentinian ruled the West from Milan and Trier and fought the Germanic peoples on the Rhine and the upper Danube, while Valens ruled the East from Constantinople and Antioch. In 375, receiving envoys of the Quadi, a Germanic people, at Brigetio on the Danube in modern Hungary, Valentinian flew into such a rage at their insolence that he burst a blood vessel and died. The West passed to his sons, Gratian, then 16, and Valentinian II, a child of four.
+
+| Emperor | Ruled | Where | How his reign ended |
+|---|---|---|---|
+| Julian | 361–363 | the whole empire | killed in battle in Persia |
+| Jovian | 363–364 | the whole empire | died in his sleep, probably from charcoal fumes |
+| Valentinian I | 364–375 | the West | died of a stroke in a fit of rage |
+| Valens | 364–378 | the East | killed by the Goths at Adrianople |
+| Gratian | 367–383 | the West | killed by the men of a usurper |
+| Valentinian II | 375–392 | the West, mainly Italy | found hanged, perhaps murdered |
+| Theodosius I | 379–395 | the East, then the whole empire | died of illness in Milan |
 
 ## Catastrophe at Adrianople {#battle-of-adrianople}
 

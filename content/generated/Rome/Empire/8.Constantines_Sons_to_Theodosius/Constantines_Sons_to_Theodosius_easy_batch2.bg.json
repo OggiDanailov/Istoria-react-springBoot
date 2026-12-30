@@ -70,7 +70,7 @@
       "difficulty": 1,
       "textReference": "#persian-campaign",
       "explanation": "Според легендата последните му думи били „Ти победи, Галилеецо“ (Vicisti, Galilaee). Смята се, че фразата е измислица.",
-      "sourceQuote": "Legend says his last words were \"You have won, Galilean\" (*Vicisti, Galilaee*), \"the Galilean\" being his scornful name for Jesus, but this is considered invented.",
+      "sourceQuote": "The church historian Theodoret, writing some eighty years later, reported his last words as \"You have won, Galilean\" (Vicisti, Galilaee), \"the Galilean\" being Julian's scornful name for Jesus, but this is almost certainly a Christian invention.",
       "reviewFlags": []
     },
     {
@@ -173,6 +173,23 @@
       "textReference": "#theodosius-legacy",
       "explanation": "Двамата му малки сина разделили империята на източен и западен двор. Това разделение траяло до падането на Запада в края на V в.",
       "sourceQuote": "His two young sons, Arcadius and Honorius, split the empire into eastern and western courts, a division that lasted until the west fell in the late 5th century.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Как Валент станал император на Изтока?",
+      "options": [
+        "По-големият му брат, император Валентиниан I, го направил съимператор през 364 г.",
+        "Бил син на Юлиан",
+        "Спечелил гражданска война срещу Йовиан",
+        "Сенатът го избрал"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 1,
+      "textReference": "#valentinian-and-valens",
+      "explanation": "След смъртта на Йовиан през 364 г. армията избрала Валентиниан I, който дал Изтока на по-малкия си брат Валент.",
+      "sourceQuote": "A month later, pressed by the army to share the burden, he made his younger brother Valens (ruled 364–378) emperor of the East.",
       "reviewFlags": []
     }
   ]
