@@ -10,11 +10,20 @@ The emperor Carus had left the empire to his two sons: Carinus ruled the West, a
 
 ## The Tetrarchy: Rule by Four {#tetrarchy}
 
-Diocletian knew no single man could defend an empire stretching from Britain to Syria. In 285 he made his fellow officer Maximian his partner. On 1 April 286 Maximian became a full co-emperor with the title Augustus, ruling the West, while Diocletian remained senior partner in the East. Diocletian styled himself *Iovius*, after Jupiter, king of the gods. Maximian became *Herculius*, after Jupiter's heroic helper Hercules.
+Diocletian knew that no single man could defend an empire stretching from Britain to Syria against the Persians, the Goths and the Germanic peoples all at once. He had also seen, again and again, what happened when a distant army felt neglected: it made its own emperor. His answer was to share power. In 285 he made his fellow officer Maximian his partner, and on 1 April 286 Maximian became a full co-emperor with the title Augustus, ruling the West, while Diocletian remained senior partner in the East. Diocletian styled himself *Iovius*, after Jupiter, king of the gods. Maximian became *Herculius*, after Jupiter's heroic helper Hercules.
 
-In 293 two junior emperors with the title Caesar joined them. Galerius, Diocletian's tough son-in-law, took the East. Constantius, a veteran general married into Maximian's family and father of the future emperor Constantine, took Gaul and Britain. This arrangement is called the Tetrarchy, from a Greek word meaning “rule by four”. When the senior pair retired, the Caesars were to step up.
+In 293 two junior emperors with the title Caesar joined them. Galerius, Diocletian's tough son-in-law, became Diocletian's Caesar, and Constantius, a veteran general, became Maximian's; to seal the bond, Constantius set aside Helena, the mother of his son Constantine, and married Maximian's stepdaughter Theodora. Each Caesar was adopted into his senior emperor's family and was meant to succeed him: when the two Augusti retired, the Caesars would step up and choose two new Caesars. Power would pass to proven officers, not to emperors' sons.
 
-The emperors also raised themselves above ordinary mortals. Diocletian wore a gold crown and jewels, and visitors had to lie face down before him (*adoratio*). The four ruled from cities near the frontiers, such as Milan and Trier in western Germany, leaving Rome a ceremonial capital.
+Historians call this system the Tetrarchy, from the Greek *tetrarchia* (τετραρχία), "rule by four", from *tetra*, "four", and *archē*, "rule". The Romans did not use the word for it themselves; it is a modern label. It was still one empire, not four: laws were issued in the names of all four rulers, and Diocletian's word was final. But each ruler had his own court, army and territory, and lived in a city near the frontier he guarded, so that he could reach trouble quickly:
+
+| Ruler | Title | Territory | Main seat |
+|---|---|---|---|
+| Diocletian | Augustus, the senior emperor | the East: Thrace, Asia Minor, Syria, Egypt | Nicomedia, in north-western Turkey |
+| Maximian | Augustus | Italy, Africa and Spain | Milan (*Mediolanum*) |
+| Galerius | Caesar under Diocletian | the Danube and Balkan provinces | Sirmium in Serbia, later Thessalonica in Greece |
+| Constantius | Caesar under Maximian | Gaul and Britain | Trier (*Augusta Treverorum*) in western Germany |
+
+The division changed over the years; this is roughly how it looked around 300. Rome was left as a ceremonial capital, the home of the Senate, which the emperors seldom visited; Diocletian probably saw it only once, in 303. The emperors also raised themselves above ordinary mortals. Diocletian wore a gold crown and jewels, and visitors had to lie face down before him (*adoratio*). A famous statue of the four tetrarchs, carved in hard purple stone called porphyry, shows them embracing in pairs, almost identical, like one ruler in four bodies. The Venetians carried it off from Constantinople in 1204, and it now stands at a corner of St Mark's Basilica in Venice. The German historian Frank Kolb has argued that the Tetrarchy was no master plan, but grew step by step as Diocletian met each new crisis.
 
 ## Wars on Every Frontier {#wars-and-persia}
 

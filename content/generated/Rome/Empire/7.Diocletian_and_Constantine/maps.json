@@ -4,73 +4,424 @@
     {
       "id": "tetrarchy-map",
       "sec": "tetrarchy",
-      "title": "The empire of the four rulers",
-      "caption": "The tetrarchs ruled from cities near the frontiers, such as Nicomedia, Milan and Trier, leaving Rome a ceremonial capital. Constantine was born at Naissus, proclaimed at York, and founded Constantinople; Diocletian retired to Split.",
+      "title": "The four rulers and their seats, about 300",
+      "caption": "Each tetrarch guarded part of the empire from a city near its frontier: Diocletian from Nicomedia, Maximian from Milan, Galerius from Sirmium and Constantius from Trier. Rome kept the Senate but was no longer where the emperors lived. Borders are approximate and changed over the years.",
       "bounds": {
-        "latMin": 34.0,
-        "latMax": 56.0,
-        "lonMin": -6.0,
-        "lonMax": 38.0
+        "latMin": 28.0,
+        "latMax": 56.5,
+        "lonMin": -10.0,
+        "lonMax": 44.0
       },
       "places": [
         {
           "name": "Rome",
-          "latin": "Roma",
           "lat": 41.893,
           "lon": 12.483,
-          "kind": "rome",
           "side": "l",
-          "dy": 8
-        },
-        {
-          "name": "Milan",
-          "latin": "Mediolanum",
-          "lat": 45.46,
-          "lon": 9.19,
-          "side": "l"
+          "latin": "Roma",
+          "dy": 8,
+          "kind": "rome"
         },
         {
           "name": "Trier",
-          "latin": "Augusta Treverorum",
           "lat": 49.75,
           "lon": 6.64,
           "side": "r"
         },
         {
-          "name": "York",
-          "latin": "Eboracum",
-          "lat": 53.96,
-          "lon": -1.08,
-          "side": "r"
+          "name": "Milan",
+          "lat": 45.46,
+          "lon": 9.19,
+          "side": "l"
         },
         {
-          "name": "Split",
-          "lat": 43.51,
-          "lon": 16.44,
+          "name": "Sirmium",
+          "lat": 44.97,
+          "lon": 19.61,
           "side": "r",
-          "dy": -14
-        },
-        {
-          "name": "Naissus",
-          "lat": 43.32,
-          "lon": 21.9,
-          "side": "r"
-        },
-        {
-          "name": "Constantinople",
-          "lat": 41.01,
-          "lon": 28.98,
-          "side": "l",
-          "dy": 18
+          "dy": -4
         },
         {
           "name": "Nicomedia",
           "lat": 40.77,
           "lon": 29.92,
-          "side": "r",
-          "dy": 10
+          "side": "l",
+          "dy": 12
         }
-      ]
+      ],
+      "regions": [
+        {
+          "name": "Constantius",
+          "color": "#7f9cc0",
+          "label": [
+            47.6,
+            1.5
+          ],
+          "parts": [
+            [
+              [
+                55.0,
+                -7.0
+              ],
+              [
+                55.0,
+                -1.4
+              ],
+              [
+                53.0,
+                1.0
+              ],
+              [
+                51.4,
+                2.0
+              ],
+              [
+                50.5,
+                1.0
+              ],
+              [
+                49.8,
+                -6.0
+              ]
+            ],
+            [
+              [
+                51.2,
+                2.4
+              ],
+              [
+                51.8,
+                6.2
+              ],
+              [
+                50.5,
+                6.5
+              ],
+              [
+                49.0,
+                8.3
+              ],
+              [
+                47.6,
+                7.6
+              ],
+              [
+                46.4,
+                6.4
+              ],
+              [
+                45.0,
+                7.0
+              ],
+              [
+                43.8,
+                7.6
+              ],
+              [
+                43.0,
+                6.0
+              ],
+              [
+                43.3,
+                3.5
+              ],
+              [
+                42.4,
+                3.1
+              ],
+              [
+                43.3,
+                -1.8
+              ],
+              [
+                46.0,
+                -2.0
+              ],
+              [
+                48.6,
+                -5.5
+              ],
+              [
+                49.8,
+                -1.5
+              ],
+              [
+                50.2,
+                1.5
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Maximian",
+          "color": "#8fb070",
+          "label": [
+            33.2,
+            4.0
+          ],
+          "parts": [
+            [
+              [
+                46.6,
+                6.8
+              ],
+              [
+                47.6,
+                9.6
+              ],
+              [
+                47.6,
+                13.0
+              ],
+              [
+                46.5,
+                14.2
+              ],
+              [
+                45.6,
+                13.8
+              ],
+              [
+                44.0,
+                13.5
+              ],
+              [
+                37.0,
+                16.5
+              ],
+              [
+                36.5,
+                12.0
+              ],
+              [
+                38.8,
+                7.8
+              ],
+              [
+                41.5,
+                8.0
+              ],
+              [
+                43.8,
+                7.4
+              ]
+            ],
+            [
+              [
+                43.9,
+                -9.6
+              ],
+              [
+                43.5,
+                -1.8
+              ],
+              [
+                42.5,
+                3.3
+              ],
+              [
+                36.0,
+                -1.0
+              ],
+              [
+                35.8,
+                -6.5
+              ],
+              [
+                37.0,
+                -9.8
+              ]
+            ],
+            [
+              [
+                37.6,
+                -6.5
+              ],
+              [
+                37.6,
+                11.4
+              ],
+              [
+                33.2,
+                12.5
+              ],
+              [
+                30.4,
+                19.5
+              ],
+              [
+                29.5,
+                19.5
+              ],
+              [
+                29.5,
+                -6.5
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Galerius",
+          "color": "#e0a63a",
+          "label": [
+            42.6,
+            21.0
+          ],
+          "parts": [
+            [
+              [
+                48.3,
+                14.2
+              ],
+              [
+                48.3,
+                19.2
+              ],
+              [
+                46.0,
+                21.0
+              ],
+              [
+                44.8,
+                22.6
+              ],
+              [
+                44.2,
+                26.0
+              ],
+              [
+                41.0,
+                26.0
+              ],
+              [
+                36.0,
+                26.0
+              ],
+              [
+                36.0,
+                22.5
+              ],
+              [
+                38.5,
+                20.0
+              ],
+              [
+                40.5,
+                19.0
+              ],
+              [
+                42.5,
+                18.0
+              ],
+              [
+                45.3,
+                13.7
+              ],
+              [
+                46.5,
+                14.2
+              ],
+              [
+                47.6,
+                13.0
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Diocletian",
+          "color": "#c77d74",
+          "label": [
+            38.9,
+            33.5
+          ],
+          "parts": [
+            [
+              [
+                44.0,
+                26.0
+              ],
+              [
+                44.4,
+                29.2
+              ],
+              [
+                42.3,
+                33.0
+              ],
+              [
+                41.9,
+                40.5
+              ],
+              [
+                40.6,
+                42.5
+              ],
+              [
+                38.2,
+                43.6
+              ],
+              [
+                37.2,
+                42.4
+              ],
+              [
+                36.0,
+                41.0
+              ],
+              [
+                34.5,
+                40.8
+              ],
+              [
+                33.0,
+                38.8
+              ],
+              [
+                31.0,
+                37.5
+              ],
+              [
+                29.5,
+                35.3
+              ],
+              [
+                28.0,
+                34.6
+              ],
+              [
+                24.0,
+                35.6
+              ],
+              [
+                24.0,
+                29.0
+              ],
+              [
+                30.5,
+                25.0
+              ],
+              [
+                31.8,
+                20.0
+              ],
+              [
+                33.5,
+                20.0
+              ],
+              [
+                35.5,
+                26.0
+              ],
+              [
+                41.0,
+                26.0
+              ]
+            ]
+          ]
+        }
+      ],
+      "peoples": []
     },
     {
       "id": "milvian-plan",
@@ -226,6 +577,104 @@
             ]
           ],
           "dashed": true
+        }
+      ]
+    },
+    {
+      "id": "constantine-road",
+      "sec": "constantine-rise",
+      "title": "Constantine's road to power",
+      "caption": "Constantine was born at Naissus (Niš), grew up at Diocletian's court in Nicomedia, was proclaimed emperor by his father's troops at York in 306 and ruled the West from Trier. He took Rome at the Milvian Bridge in 312 and, after defeating Licinius in 324, founded Constantinople on the site of Byzantium. The arrows show the order, not exact routes.",
+      "bounds": {
+        "latMin": 36.0,
+        "latMax": 56.5,
+        "lonMin": -8.0,
+        "lonMax": 44.0
+      },
+      "places": [
+        {
+          "name": "Naissus, born c. 272",
+          "lat": 43.32,
+          "lon": 21.9,
+          "side": "l",
+          "dy": -10
+        },
+        {
+          "name": "York, proclaimed 306",
+          "lat": 53.96,
+          "lon": -1.08,
+          "side": "r"
+        },
+        {
+          "name": "Trier, his capital",
+          "lat": 49.75,
+          "lon": 6.64,
+          "side": "r"
+        },
+        {
+          "name": "Milvian Bridge, 312",
+          "lat": 41.94,
+          "lon": 12.47,
+          "side": "l",
+          "kind": "battle"
+        },
+        {
+          "name": "Constantinople, founded 330",
+          "lat": 41.01,
+          "lon": 28.98,
+          "side": "r",
+          "dy": 12
+        }
+      ],
+      "peoples": [],
+      "routes": [
+        {
+          "pts": [
+            [
+              43.6,
+              21.6
+            ],
+            [
+              48.0,
+              12.0
+            ],
+            [
+              53.6,
+              -0.6
+            ]
+          ]
+        },
+        {
+          "pts": [
+            [
+              49.4,
+              6.9
+            ],
+            [
+              45.8,
+              9.3
+            ],
+            [
+              42.3,
+              12.4
+            ]
+          ]
+        },
+        {
+          "pts": [
+            [
+              41.7,
+              13.2
+            ],
+            [
+              40.8,
+              20.0
+            ],
+            [
+              40.9,
+              28.5
+            ]
+          ]
         }
       ]
     }
