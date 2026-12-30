@@ -127,9 +127,9 @@
         1
       ],
       "difficulty": 2,
-      "textReference": "#constantine-sole-ruler",
+      "textReference": "#nicaea",
       "explanation": "The bishops gathered at Nicaea in north-western Turkey and produced the Nicene Creed, a statement of Christian belief. Constantine also funded great churches such as the Church of the Holy Sepulchre.",
-      "sourceQuote": "In 325 he summoned bishops to Nicaea, a town in north-western Turkey, where they produced the Nicene Creed, a statement of Christian belief.",
+      "sourceQuote": "The council declared that the Son was \"of one substance\" with the Father (in Greek homoousios, ὁμοούσιος) and produced the Nicene Creed, a statement of belief that, in a form revised in 381, is still recited by Orthodox, Catholic and many Protestant Christians around the world.",
       "reviewFlags": []
     },
     {
@@ -184,6 +184,23 @@
       "textReference": "#milvian-bridge",
       "explanation": "The Sibylline Books said that 'the enemy of the Romans' would die on 28 October, and Maxentius took this as a promise. He had twice beaten invaders before by holding out behind the walls.",
       "sourceQuote": "The Sibylline Books, ancient prophecies kept in Rome, said that on 28 October “the enemy of the Romans” would die, and he took this as a promise.",
+      "reviewFlags": []
+    },
+    {
+      "question": "What did the priest Arius teach, which led to the Council of Nicaea?",
+      "options": [
+        "That Christ the Son had been created by God the Father, and so was not fully his equal",
+        "That Christians should worship the emperor",
+        "That bishops who handed over holy books were no longer bishops",
+        "That Easter should be on a Sunday"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#nicaea",
+      "explanation": "The council declared the Son \"of one substance\" with the Father and exiled Arius.",
+      "sourceQuote": "A priest named Arius taught that Christ, the Son of God, had been created by God the Father, and so was not fully his equal; his bishop condemned him, and the quarrel spread across the East.",
       "reviewFlags": []
     }
   ]

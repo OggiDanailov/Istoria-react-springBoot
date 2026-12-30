@@ -127,9 +127,9 @@
         1
       ],
       "difficulty": 2,
-      "textReference": "#constantine-sole-ruler",
+      "textReference": "#nicaea",
       "explanation": "Епископите се събрали в Никея в Северозападна Турция и създали Никейския символ на вярата – изложение на християнското вероучение. Константин финансирал и големи църкви като храма „Божи гроб“.",
-      "sourceQuote": "In 325 he summoned bishops to Nicaea, a town in north-western Turkey, where they produced the Nicene Creed, a statement of Christian belief.",
+      "sourceQuote": "The council declared that the Son was \"of one substance\" with the Father (in Greek homoousios, ὁμοούσιος) and produced the Nicene Creed, a statement of belief that, in a form revised in 381, is still recited by Orthodox, Catholic and many Protestant Christians around the world.",
       "reviewFlags": []
     },
     {
@@ -184,6 +184,23 @@
       "textReference": "#milvian-bridge",
       "explanation": "Сибилинските книги гласели, че „врагът на римляните“ ще загине на 28 октомври, и Максенций приел това като обещание. Преди това той два пъти побеждавал нашественици, като се отбранявал зад стените.",
       "sourceQuote": "The Sibylline Books, ancient prophecies kept in Rome, said that on 28 October “the enemy of the Romans” would die, and he took this as a promise.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Какво учел презвитерът Арий, което довело до Никейския събор?",
+      "options": [
+        "Че Христос, Синът, е сътворен от Бог Отец и затова не му е напълно равен",
+        "Че християните трябва да почитат императора",
+        "Че епископите, предали свещените книги, вече не са епископи",
+        "Че Великден трябва да е в неделя"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#nicaea",
+      "explanation": "Съборът обявил Сина за „единосъщен“ с Отца и заточил Арий.",
+      "sourceQuote": "A priest named Arius taught that Christ, the Son of God, had been created by God the Father, and so was not fully his equal; his bishop condemned him, and the quarrel spread across the East.",
       "reviewFlags": []
     }
   ]

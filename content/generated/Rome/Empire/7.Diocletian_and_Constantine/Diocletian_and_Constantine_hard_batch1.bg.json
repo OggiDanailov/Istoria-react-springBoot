@@ -116,9 +116,9 @@
         0
       ],
       "difficulty": 3,
-      "textReference": "#constantine-sole-ruler",
+      "textReference": "#constantine-legacy",
       "explanation": "Солидът запазил теглото и чистотата си седем века – необичайно стабилна монета. По-ранният опит на Диоклециан да обуздае инфлацията със замразяване на цените се провалил.",
-      "sourceQuote": "His new gold coin, the *solidus*, kept its weight and purity for seven centuries.",
+      "sourceQuote": "His new gold coin, the solidus, struck at 72 to a Roman pound, kept its weight and purity for seven centuries and ended the chaos of the coinage, at least in gold.",
       "reviewFlags": []
     },
     {
@@ -194,9 +194,26 @@
         3
       ],
       "difficulty": 3,
-      "textReference": "#constantine-sole-ruler",
+      "textReference": "#constantine-legacy",
       "explanation": "През 326 г. Константин заповядал да убият най-големия му син и съпругата му, без да бъде посочена причина. Той бил кръстен едва на смъртния си одър и починал край Никомедия през 337 г.",
-      "sourceQuote": "In 326 he had his eldest son, Crispus, and his wife, Fausta, executed, for reasons never explained.",
+      "sourceQuote": "Ancient writers guessed at a love affair or a false accusation; the truth is unknown.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Кой швейцарски историк описва през 1853 г. Константин като студен политик, използвал християнството, за да спечели власт?",
+      "options": [
+        "Якоб Буркхарт",
+        "Теодор Момзен",
+        "Едуард Гибън",
+        "Пол Вен"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 3,
+      "textReference": "#constantine-legacy",
+      "explanation": "Други, като Андраш Алфьолди, Тимъти Барнс и Пол Вен, твърдят, че вярата му е била искрена.",
+      "sourceQuote": "In 1853 the Swiss historian Jacob Burckhardt portrayed him as a cold politician who used Christianity to win power, while the Hungarian Andreas Alföldi, the British historian Timothy Barnes and the French historian Paul Veyne argued that his faith was sincere, whatever his methods.",
       "reviewFlags": []
     }
   ]

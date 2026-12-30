@@ -30,6 +30,21 @@
       "name": "Licinius",
       "text": "Constantine’s eastern co-emperor, defeated in 324.",
       "sec": "constantine-sole-ruler"
+    },
+    {
+      "name": "Licinius",
+      "text": "Emperor in the East 308–324, married Constantine's half-sister; defeated in 324.",
+      "sec": "constantine-sole-ruler"
+    },
+    {
+      "name": "Helena",
+      "text": "Constantine's mother, an empress and a Christian; built churches in the Holy Land.",
+      "sec": "christian-emperor"
+    },
+    {
+      "name": "Arius",
+      "text": "Priest of Alexandria whose teaching about Christ led to the Council of Nicaea.",
+      "sec": "nicaea"
     }
   ],
   "dates": [
@@ -66,6 +81,16 @@
     {
       "when": "313",
       "text": "The Edict of Milan: freedom of worship.",
+      "sec": "constantine-sole-ruler"
+    },
+    {
+      "when": "321",
+      "text": "Sunday made a day of rest.",
+      "sec": "christian-emperor"
+    },
+    {
+      "when": "324",
+      "text": "Constantine defeats Licinius at Adrianople and Chrysopolis and rules alone.",
       "sec": "constantine-sole-ruler"
     },
     {
@@ -149,6 +174,16 @@
       "latin": "solidus",
       "english": "Constantine’s gold coin",
       "sec": "constantine-sole-ruler"
+    },
+    {
+      "latin": "homoousios (ὁμοούσιος)",
+      "english": "\"Of one substance\": the Son equal to the Father, the key word of Nicaea",
+      "sec": "nicaea"
+    },
+    {
+      "latin": "comitatenses / limitanei",
+      "english": "Constantine's mobile field army / frontier troops",
+      "sec": "constantine-legacy"
     }
   ]
 }

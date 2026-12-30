@@ -1057,6 +1057,7 @@ const CHRONICLE_EXTRAS = {
   'roman-art:portraits-and-ancestors': '<div class="pantheon ship" data-bust></div>',
   'roman-art:painted-walls': '<div class="pantheon ship" data-palette></div><div class="pantheon ship" data-house></div>',
   'roman-art:city-of-marble': '<div class="pantheon ship" data-templebuild></div>',
+  'diocletian-and-constantine:constantine-rise': '<div class="pantheon ship" data-tree="tetrarchs"></div>',
   'severans:julia-domna': '<div class="pantheon ship" data-tree="severan"></div>',
   'five-good-emperors:five-good-emperors-debate': '<div class="pantheon ship" data-tree="antonine"></div>',
   'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
@@ -2476,6 +2477,35 @@ function mountRomeCard(el) {
 
 // family trees, revealed one generation per step; the last step lights up the emperors
 const TREE_SETS = {
+  tetrarchs: {
+    title: ['The tetrarchs and Constantine\'s family', 'Тетрарсите и семейството на Константин'],
+    nodes: {
+      dio: ['Diocletian', 'Диоклециан', 'Augustus', 'Август', '284–305', '284–305', 50, 0, 0, 1],
+      max: ['Maximian', 'Максимиан', 'Augustus', 'Август', '286–305', '286–305', 212, 0, 0, 1],
+      gal: ['Galerius', 'Галерий', 'Caesar 293,', 'Цезар 293,', 'married', 'женен за дъщерята', 50, 1, 1, 1, 'Diocletian\'s daughter', 'на Диоклециан'],
+      mxt: ['Maxentius', 'Максенций', 'Maximian\'s son', 'син на Максимиан', 'ruled Rome', 'управлявал Рим', 152, 1, 2, 1, '306–312', '306–312'],
+      cos: ['Constantius', 'Констанций', 'Caesar 293,', 'Цезар 293,', 'Augustus', 'Август', 330, 1, 1, 1, '305–306', '305–306'],
+      hel: ['Helena', 'Елена', 'his partner,', 'съпругата му,', 'later a saint', 'по-късно светица', 460, 1, 1],
+      lic: ['Licinius', 'Лициний', 'Galerius\'s friend', 'другар на Галерий', 'Augustus', 'Август', 75, 2, 3, 1, '308–324', '308–324'],
+      fau: ['Fausta', 'Фауста', 'Maximian\'s', 'дъщеря на', 'daughter', 'Максимиан', 315, 2, 3],
+      cst: ['Constantine', 'Константин', 'emperor', 'император', '306–337', '306–337', 430, 2, 2, 1],
+      c2: ['Constantine', 'Константин', 'II', 'II', 'emperor 337–340', 'император 337–340', 150, 3, 4, 1],
+      cs2: ['Constantius', 'Констанций', 'II', 'II', 'emperor 337–361', 'император 337–361', 260, 3, 4, 1],
+      cns: ['Constans', 'Констанс', 'emperor', 'император', '337–350', '337–350', 370, 3, 4, 1],
+      cri: ['Crispus', 'Крисп', 'eldest son,', 'най-големият син,', 'executed 326', 'екзекутиран 326', 475, 3, 4],
+    },
+    unions: [['cos', 'hel', 1], ['fau', 'cst', 3]],
+    kids: [['max', ['mxt'], 2], ['cos+hel', ['cst'], 2], ['max', ['fau'], 3], ['fau+cst', ['c2', 'cs2', 'cns'], 4], ['cst', ['cri'], 4],
+      ['dio', ['gal'], 1, 1], ['max', ['cos'], 1, 1]],
+    steps: [
+      ['Diocletian and Maximian, two officers from the Balkans, ruled together as Augusti from 286. They were not related.', 'Диоклециан и Максимиан, двама офицери от Балканите, управлявали заедно като Августи от 286 г. Те не били роднини.'],
+      ['In 293 each adopted a Caesar (dashed lines). Galerius married Diocletian\'s daughter Valeria; Constantius left Helena, the mother of his son, to marry Maximian\'s stepdaughter Theodora.', 'През 293 г. всеки от тях осиновил Цезар (пунктирните линии). Галерий се оженил за дъщерята на Диоклециан, Валерия; Констанций оставил Елена, майката на сина си, за да се ожени за доведената дъщеря на Максимиан, Теодора.'],
+      ['In 305 the sons were left out: Maximian\'s son Maxentius and Constantius\'s son Constantine. In 306 both seized power anyway.', 'През 305 г. синовете били пренебрегнати: синът на Максимиан, Максенций, и синът на Констанций, Константин. През 306 г. и двамата все пак взели властта.'],
+      ['In 307 Constantine married Maximian\'s daughter Fausta, so at the Milvian Bridge he fought his own brother-in-law, Maxentius. Licinius, Galerius\'s old friend, married Constantine\'s half-sister Constantia: another brother-in-law, defeated in 324.', 'През 307 г. Константин се оженил за дъщерята на Максимиан, Фауста, така че при Милвийския мост се сражавал със собствения си шурей Максенций. Лициний, старият другар на Галерий, се оженил за полусестрата на Константин, Констанция: още един шурей, разбит през 324 г.'],
+      ['Constantine\'s eldest son Crispus, born of an earlier partner, was executed in 326, and Fausta died soon after. In 337 the empire passed to Fausta\'s three sons.', 'Най-големият син на Константин, Крисп, роден от по-ранна връзка, бил екзекутиран през 326 г., а Фауста умряла скоро след това. През 337 г. империята преминала към тримата сина на Фауста.'],
+      ['Gold: emperors. A system meant to choose the best men by adoption ended as the rule of one family, the house of Constantine.', 'Злато: императори. Системата, която трябвало да избира най-добрите чрез осиновяване, завършила като власт на един род – династията на Константин.'],
+    ],
+  },
   severan: {
     title: ['The Severan family', 'Семейството на Северите'],
     nodes: {

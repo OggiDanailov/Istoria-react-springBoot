@@ -1,6 +1,6 @@
 {
   "description": "Rome's territory over time, for the Roman World map. Drawn by hand from Wikipedia's maps: each outline is rough inland and is clipped to the real coastline when drawn, so only land borders matter. 'from' is the year it became Roman (negative = BC); 'to' (optional) the year it was lost; a chapter's map shows what was lost during it in grey. Points are [lat, lon]. 'at' is where the name goes.",
-  "until": 284,
+  "until": 337,
   "skip": ["roman-religion", "society-and-daily-life", "neighbours-republic", "law-and-government", "neighbours-empire", "roman-art", "rome-legacy", "roman-literature"],
   "bounds": { "latMin": 27.5, "latMax": 57.5, "lonMin": -10.5, "lonMax": 47.0 },
   "regions": [
@@ -50,6 +50,7 @@
     { "id": "arabia", "name": "Arabia", "bg": "Арабия", "from": 106, "at": [30.6, 36.6], "pts": [[33.0, 36.5], [32.8, 38.0], [31.0, 37.8], [29.5, 36.0], [28.0, 35.5], [29.5, 34.9], [30.5, 35.2], [31.5, 35.55], [32.6, 35.9]] },
     { "id": "armenia-trajan", "name": "Armenia", "bg": "Армения", "from": 114, "to": 118, "at": [39.9, 43.6], "pts": [[41.2, 41.6], [41.3, 44.5], [40.6, 46.5], [39.0, 46.5], [38.4, 44.0], [38.9, 41.0], [40.3, 39.8], [40.7, 41.4]] },
     { "id": "mesopotamia-trajan", "name": "Mesopotamia and Assyria", "bg": "Месопотамия и Асирия", "short": "Mesopotamia", "shortBg": "Месопотамия", "from": 116, "to": 118, "at": [35.0, 43.2], "pts": [[37.5, 38.8], [38.0, 40.5], [38.4, 44.0], [36.5, 45.0], [34.0, 46.9], [31.5, 46.9], [32.5, 44.5], [34.0, 42.0], [35.0, 40.0], [36.3, 38.4]] },
-    { "id": "mesopotamia", "name": "Mesopotamia", "bg": "Месопотамия", "from": 198, "at": [36.6, 40.4], "pts": [[37.6, 38.6], [37.5, 40.5], [37.4, 42.2], [36.3, 42.2], [35.6, 40.9], [35.15, 40.45], [36.0, 38.6], [36.9, 38.3]] }
+    { "id": "mesopotamia", "name": "Mesopotamia", "bg": "Месопотамия", "from": 198, "at": [36.6, 40.4], "pts": [[37.6, 38.6], [37.5, 40.5], [37.4, 42.2], [36.3, 42.2], [35.6, 40.9], [35.15, 40.45], [36.0, 38.6], [36.9, 38.3]] },
+    { "id": "transtigritania", "name": "Lands beyond the Tigris", "bg": "Земите отвъд Тигър", "short": "Beyond the Tigris", "shortBg": "Отвъд Тигър", "from": 299, "to": 363, "at": [40.4, 38.6], "pts": [[38.8, 40.8], [38.7, 43.0], [38.1, 44.7], [37.2, 44.3], [37.2, 42.3], [37.7, 41.2]] }
   ]
 }

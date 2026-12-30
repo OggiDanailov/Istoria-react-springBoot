@@ -116,9 +116,9 @@
         0
       ],
       "difficulty": 3,
-      "textReference": "#constantine-sole-ruler",
+      "textReference": "#constantine-legacy",
       "explanation": "The solidus kept its weight and purity for seven centuries, an unusually stable coin. Diocletian's earlier attempt to curb inflation with a price freeze had failed.",
-      "sourceQuote": "His new gold coin, the *solidus*, kept its weight and purity for seven centuries.",
+      "sourceQuote": "His new gold coin, the solidus, struck at 72 to a Roman pound, kept its weight and purity for seven centuries and ended the chaos of the coinage, at least in gold.",
       "reviewFlags": []
     },
     {
@@ -194,9 +194,26 @@
         3
       ],
       "difficulty": 3,
-      "textReference": "#constantine-sole-ruler",
+      "textReference": "#constantine-legacy",
       "explanation": "In 326 Constantine had his eldest son and his wife put to death, and no reason was ever given. He was baptised only on his deathbed and died near Nicomedia in 337.",
-      "sourceQuote": "In 326 he had his eldest son, Crispus, and his wife, Fausta, executed, for reasons never explained.",
+      "sourceQuote": "Ancient writers guessed at a love affair or a false accusation; the truth is unknown.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Which Swiss historian portrayed Constantine in 1853 as a cold politician who used Christianity to win power?",
+      "options": [
+        "Jacob Burckhardt",
+        "Theodor Mommsen",
+        "Edward Gibbon",
+        "Paul Veyne"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 3,
+      "textReference": "#constantine-legacy",
+      "explanation": "Others, such as Andreas Alföldi, Timothy Barnes and Paul Veyne, argued that his faith was sincere.",
+      "sourceQuote": "In 1853 the Swiss historian Jacob Burckhardt portrayed him as a cold politician who used Christianity to win power, while the Hungarian Andreas Alföldi, the British historian Timothy Barnes and the French historian Paul Veyne argued that his faith was sincere, whatever his methods.",
       "reviewFlags": []
     }
   ]
