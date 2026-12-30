@@ -6,7 +6,7 @@ Diocletian, the soldier-emperor who pulled Rome back from the brink, was born ar
 
 He rose through the army at a desperate time. Since 235 the empire had suffered the Crisis of the Third Century, an age of invasions, revolts and short-lived emperors. By 282 Diocles commanded the cavalry that guarded the emperor's household.
 
-In 284 the young emperor in the East was found dead in his closed coach as the army marched home from Persia. On a hill about 5 km (three miles) outside Nicomedia, a city in north-western Turkey, the troops hailed Diocles as emperor. He swore he was innocent, blamed the dead man's father-in-law, and killed him with his own sword in front of the army. Renamed Diocletian, he defeated the western emperor in 285 near the river Margus in modern Serbia.
+The emperor Carus had left the empire to his two sons: Carinus ruled the West, and his younger brother Numerian led the army in the East. In 284 Numerian was found dead in his closed coach as the army marched home from Persia. On a hill about 5 km (three miles) outside Nicomedia, a city in north-western Turkey, the troops hailed Diocles as emperor. He swore he was innocent, blamed the dead man's father-in-law, the guard commander Aper, and killed him with his own sword in front of the army. Renamed Diocletian, he defeated Carinus, the western emperor, in 285 near the river Margus, the modern Morava in Serbia; Carinus was killed by his own officers.
 
 ## The Tetrarchy: Rule by Four {#tetrarchy}
 
