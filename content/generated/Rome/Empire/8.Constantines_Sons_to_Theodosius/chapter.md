@@ -2,11 +2,21 @@
 
 ## A Family Massacre and Three Brothers {#sons-of-constantine}
 
-When Rome's first Christian emperor died in AD 337, his three sons were proclaimed joint emperors and divided the Roman world between them. First, though, the family was thinned out. Soldiers murdered most of the old emperor's other male relatives, a purge that ancient writers blamed on the middle son, Constantius II, the brother who would outlast them all.
+When Constantine, Rome's first Christian emperor, died on 22 May 337, he left three sons by his wife Fausta, with confusingly similar names: Constantine II, the eldest, then about 20; Constantius II, about 19; and Constans, the youngest, about 14. He had also given power to two nephews: Dalmatius, a Caesar governing the Balkans, and Hannibalianus, made "king of kings" over Armenia. For more than three months no new emperor was named.
 
-Only two boys survived from the rival branch of the family: Julian, then about six, and his older half-brother. They were probably spared because they were so young. Julian's own father was among the dead. Years later Julian claimed that Constantius was tormented by guilt over the killings.
+First, the family was thinned out. In the summer of 337 soldiers in Constantinople murdered almost all of the old emperor's other male relatives: his two half-brothers, Julius Constantius and Flavius Dalmatius, and their sons, among them the Caesar Dalmatius and Hannibalianus, together with some of his chief ministers. Ancient writers blamed the middle son, Constantius II, who was the only son near Constantinople at the time. The historian Eutropius says he allowed the killings rather than ordered them; Julian, whose father was among the dead, and the bishop Athanasius said plainly that he was guilty. On 9 September 337 the three brothers took the title Augustus and divided the Roman world between them:
 
-The brothers soon destroyed one another. The eldest was killed in 340 while attacking the youngest. The youngest, Constans, fell in 350 fighting a usurper, a general who had seized power in the west. That left Constantius as sole emperor. He crushed the usurper in 351, but he needed a relative to share the burden of government. So he made Julian's half-brother, Gallus, his deputy in the east. The young man ruled by terror and was executed in 354. Julian, now the last male of his line, was summoned to court at Milan (*Mediolanum*) and held for a year under suspicion of treason.
+| Brother | Ruled | Territory | How it ended |
+|---|---|---|---|
+| Constantine II | 337–340 | Gaul, Britain and Spain, from Trier | killed near Aquileia while invading his brother's lands |
+| Constans | 337–350 | Italy, Africa and the Balkans; from 340 the whole West | killed fleeing the usurper Magnentius |
+| Constantius II | 337–361 | the East, from Constantinople and Antioch; from 353 the whole empire | died of fever on his way to fight Julian |
+
+Only two boys survived from the rival branch of the family, the sons of Julius Constantius: Gallus, about 12, who was said to be so ill that he was expected to die anyway, and his half-brother Julian, about six. Years later Julian claimed that Constantius was tormented by guilt over the killings.
+
+The brothers soon destroyed one another. In 340 Constantine II, who felt he had been cheated in the division, invaded Italy, the land of his youngest brother Constans; he was ambushed and killed near Aquileia, and Constans took the whole West. Ten years later, on 18 January 350, an army officer named Magnentius, of part-barbarian birth, was proclaimed emperor at Augustodunum, modern Autun in Gaul. Constans, unpopular with his soldiers, fled towards Spain and was caught and killed near the Pyrenees. That left Constantius as the last of the three brothers. On 28 September 351 he defeated Magnentius at Mursa, modern Osijek in Croatia, one of the bloodiest battles of the century, and in 353 Magnentius killed himself at Lugdunum. Constantius was sole emperor.
+
+He needed a relative to share the burden, so in 351 he made Julian's half-brother Gallus his Caesar in the East. Gallus ruled Antioch by terror, according to the historian Ammianus Marcellinus, and was recalled and executed in 354. Julian, now the last male of his line apart from the emperor, was summoned to court at Milan (*Mediolanum*) and held for a year under suspicion of treason.
 
 ## Julian's Secret Conversion {#julian-the-philosopher}
 

@@ -627,7 +627,7 @@ new MutationObserver(ms => {
 function applyLang() {
   document.documentElement.lang = LANG
   for (const c of CHAPTERS) {
-    c.en ??= { title: c.title, short: c.short, period: c.period, sections: c.sections, keyFacts: c.keyFacts, chronicleMaps: c.chronicleMaps, summary: c.summary, briefing: c.briefing, timelines: c.timelines, matches: c.matches, decks: c.decks, odds: c.odds, whos: c.whos, maps: c.maps, quizPool: c.quizPool }
+    c.en ??= { title: c.title, short: c.short, period: c.period, sections: c.sections, keyFacts: c.keyFacts, chronicleMaps: c.chronicleMaps, summary: c.summary, cards: c.cards, briefing: c.briefing, timelines: c.timelines, matches: c.matches, decks: c.decks, odds: c.odds, whos: c.whos, maps: c.maps, quizPool: c.quizPool }
     const bg = LANG === 'bg' && c.bg ? c.bg : {}
     for (const k of Object.keys(c.en)) c[k] = bg[k] ?? c.en[k]
   }
@@ -1058,6 +1058,7 @@ const CHRONICLE_EXTRAS = {
   'roman-art:painted-walls': '<div class="pantheon ship" data-palette></div><div class="pantheon ship" data-house></div>',
   'roman-art:city-of-marble': '<div class="pantheon ship" data-templebuild></div>',
   'diocletian-and-constantine:constantine-rise': '<div class="pantheon ship" data-tree="tetrarchs"></div>',
+  'constantines-sons-to-theodosius:sons-of-constantine': '<div class="pantheon ship" data-tree="constantinians"></div><div class="pantheon summary" data-summary="brothers"></div>',
   'severans:julia-domna': '<div class="pantheon ship" data-tree="severan"></div>',
   'five-good-emperors:five-good-emperors-debate': '<div class="pantheon ship" data-tree="antonine"></div>',
   'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
@@ -2477,6 +2478,36 @@ function mountRomeCard(el) {
 
 // family trees, revealed one generation per step; the last step lights up the emperors
 const TREE_SETS = {
+  constantinians: {
+    title: ['Constantine\'s family after 337', 'Родът на Константин след 337 г.'], vw: 640,
+    // the 13th field: the step at which this person is killed (red cross)
+    nodes: {
+      hel: ['Helena', 'Елена', 'first wife', 'първа съпруга', '', '', 115, 0, 0],
+      cos: ['Constantius I', 'Констанций I', 'emperor', 'император', '293–306', '293–306', 250, 0, 0, 1],
+      the: ['Theodora', 'Теодора', 'second wife', 'втора съпруга', '', '', 390, 0, 0],
+      fau: ['Fausta', 'Фауста', 'his wife', 'съпругата му', 'died 326', 'умряла 326', 55, 1, 1],
+      cst: ['Constantine', 'Константин', 'the Great', 'Велики', 'died 337', 'умрял 337', 160, 1, 1, 1],
+      dal: ['Dalmatius', 'Далмаций', 'half-brother', 'полубрат', '', '', 375, 1, 2, 0, null, null, 3],
+      jcs: ['Julius', 'Юлий', 'Constantius', 'Констанций', 'half-brother', 'полубрат', 530, 1, 2, 0, null, null, 3],
+      c2: ['Constantine', 'Константин', 'II', 'II', 'West 337–340', 'Запад 337–340', 55, 2, 1, 1, null, null, 4],
+      cs2: ['Constantius', 'Констанций', 'II', 'II', 'East 337–361', 'Изток 337–361', 160, 2, 1, 1],
+      cns: ['Constans', 'Констанс', 'Italy, Balkans', 'Италия, Балкани', '337–350', '337–350', 265, 2, 1, 1, null, null, 4],
+      dh: ['Dalmatius,', 'Далмаций,', 'Hannibalianus', 'Ханибалиан', 'Caesar, king', 'Цезар, цар', 375, 2, 2, 0, null, null, 3],
+      gal: ['Gallus', 'Гал', 'Caesar', 'Цезар', '351–354', '351–354', 480, 2, 2, 0, null, null, 5],
+      jul: ['Julian', 'Юлиан', 'emperor', 'император', '361–363', '361–363', 585, 2, 2, 1],
+    },
+    unions: [['hel', 'cos', 0], ['cos', 'the', 0], ['fau', 'cst', 1]],
+    kids: [['hel+cos', ['cst'], 1], ['cos+the', ['dal', 'jcs'], 2], ['fau+cst', ['c2', 'cs2', 'cns'], 1], ['dal', ['dh'], 2], ['jcs', ['gal', 'jul'], 2]],
+    steps: [
+      ['Constantius I had two wives: Helena, the mother of Constantine, and Theodora, Maximian\'s stepdaughter.', 'Констанций I имал две съпруги: Елена, майката на Константин, и Теодора, доведената дъщеря на Максимиан.'],
+      ['Constantine and Fausta had three sons with almost the same names: Constantine II, Constantius II and Constans.', 'Константин и Фауста имали трима сина с почти еднакви имена: Константин II, Констанций II и Констанс.'],
+      ['Theodora\'s line: Constantine\'s half-brothers Dalmatius and Julius Constantius, and their sons, the Caesar Dalmatius, King Hannibalianus, Gallus and Julian.', 'Линията на Теодора: полубратята на Константин, Далмаций и Юлий Констанций, и техните синове – Цезарят Далмаций, цар Ханибалиан, Гал и Юлиан.'],
+      ['Summer 337: soldiers kill Theodora\'s line, the half-brothers and their grown sons. Only Gallus, thought too ill to live, and little Julian are spared.', 'Лятото на 337 г.: войници избиват линията на Теодора – полубратята и техните пораснали синове. Пощадени са само Гал, смятан за твърде болен, за да оживее, и малкият Юлиан.'],
+      ['The brothers fight: Constantine II is killed in 340 attacking Constans; Constans is killed in 350 by the usurper Magnentius. Constantius II is left alone.', 'Братята воюват: Константин II е убит през 340 г., докато напада Констанс; Констанс е убит през 350 г. от узурпатора Магненций. Констанций II остава сам.'],
+      ['Gallus, made Caesar, is executed in 354. When Constantius dies of fever in 361, Julian, the boy spared in 337, is the last of the family, and emperor.', 'Гал, направен Цезар, е екзекутиран през 354 г. Когато Констанций умира от треска през 361 г., Юлиан – момчето, пощадено през 337 г. – е последният от рода и император.'],
+      ['Gold: emperors. Red cross: killed. Of the nine men in this family who might have ruled after 337, only Constantius II died in his bed; Julian fell in battle in Persia in 363.', 'Злато: императори. Червен кръст: убит. От деветимата мъже в този род, които биха могли да управляват след 337 г., само Констанций II умрял в леглото си; Юлиан загинал в битка в Персия през 363 г.'],
+    ],
+  },
   tetrarchs: {
     title: ['The tetrarchs and Constantine\'s family', 'Тетрарсите и семейството на Константин'],
     nodes: {
@@ -2612,7 +2643,7 @@ function mountTreeCard(el) {
   el.querySelector('[data-pw="next"]').addEventListener('click', () => { playing = false; go(cur + 1); label() })
   label()
   const rows = 1 + Math.max(...Object.values(T.nodes).map(n => n[7]))
-  const VW = 520, BW = 98, BH = 72, GAP = 120, VH = 24 + rows * GAP
+  const VW = T.vw ?? 520, BW = 98, BH = 72, GAP = 120, VH = 24 + rows * GAP   // a wider family can ask for more room (vw)
   const pos = id => { const n = T.nodes[id]; return [n[6], 20 + n[7] * GAP] }   // box centre x, box top y
   const from = p => { if (!p.includes('+')) { const [x, y] = pos(p); return [x, y + BH] } const [a, b] = p.split('+').map(pos); return [(a[0] + b[0]) / 2, a[1] + BH / 2] }
   function draw(now) {
@@ -2662,9 +2693,13 @@ function mountTreeCard(el) {
       if (n[10]) { c.fillText(l2, x, y + 38); c.fillText(t(n[4], n[5]), x, y + 52); c.fillText(t(n[10], n[11]), x, y + 65) }
       else { c.fillText(l2, x, y + 42); if (l3) c.fillText(l3, x, y + 58) }
       delete c.fillText
+      if (n[12] != null && step >= n[12]) {   // killed: a red cross in the corner from the step it happens
+        c.globalAlpha = A * (n[12] === step && cur >= 0 ? f : 1); c.strokeStyle = '#b8322a'; c.lineWidth = 3.5
+        const cx = x + BW / 2 - 11, cy = y + BH - 11; c.beginPath(); c.moveTo(cx - 7, cy - 7); c.lineTo(cx + 7, cy + 7); c.moveTo(cx + 7, cy - 7); c.lineTo(cx - 7, cy + 7); c.stroke()
+      }
     }
     c.globalAlpha = 1; delete c.fillText
-    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur]}` : t('Gold: emperors. Double line: marriage. Dashed: adoption. Press play to follow the family generation by generation.', 'Злато: императори. Двойна линия: брак. Пунктир: осиновяване. Натиснете „Пусни“, за да проследите семейството поколение по поколение.')
+    stepEl.textContent = cur >= 0 ? `${cur + 1}/${N} · ${steps[cur]}` : (Object.values(T.nodes).some(n => n[12] != null) ? t('Red cross: killed. ', 'Червен кръст: убит. ') : '') + t('Gold: emperors. Double line: marriage. Dashed: adoption. Press play to follow the family generation by generation.', 'Злато: императори. Двойна линия: брак. Пунктир: осиновяване. Натиснете „Пусни“, за да проследите семейството поколение по поколение.')
     requestAnimationFrame(draw)
   }
   requestAnimationFrame(draw)
@@ -4133,7 +4168,9 @@ function drawScene(cv, sc, W, H, t, T = 0) {
   }
 }
 function mountSummary(el) {
-  const S = CH.summary, n = S.steps.length, t = (en, bg) => LANG === 'bg' ? bg : en
+  const S = el.dataset.summary ? CH.cards?.[el.dataset.summary] : CH.summary   // the chapter's closing card, or a step card of a section
+  if (!S) return
+  const n = S.steps.length, t = (en, bg) => LANG === 'bg' ? bg : en
   let i = 0, timer = null
   const W = 300, x = k => 16 + k * (W - 32) / Math.max(1, n - 1)
   const mapSvg = S.map ? chronicleMap(S.map).replace(/^[\s\S]*?(<svg[\s\S]*?<\/svg>)[\s\S]*$/, '$1') : ''
