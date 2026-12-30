@@ -50,6 +50,8 @@ The Christian communities kept growing through these hard years. The American so
 
 The crisis changed this. Romans believed that the safety of the state depended on the goodwill of the gods, the "peace of the gods" (*pax deorum*), and plague, invasion and defeat seemed to show that the gods were angry. In 250 the emperor Decius ordered every inhabitant of the empire to sacrifice to the gods and to obtain a certificate (*libellus*) proving it; dozens of these certificates survive on papyrus from Egypt. It was the first persecution across the whole empire. Many Christians obeyed or bought false certificates, others hid, and some, like Fabian, bishop of Rome, were killed. Valerian struck again in 257–258, targeting bishops, priests and Christian senators; Cyprian, bishop of Carthage, was beheaded in 258. After his father's capture in 260, Gallienus ended the persecution and returned the churches' property, giving Christians some forty years of peace, until Diocletian's Great Persecution.
 
+How could a persecuted religion have bishops? The word comes from the Greek *episkopos* (ἐπίσκοπος), "overseer". By the 200s each city's Christian community had one bishop at its head, chosen by its clergy and people, with priests (*presbyteroi*, "elders", the origin of the word "priest") and deacons, "helpers", serving under him. This was not an official Roman title: the state did not recognise it, and Christianity was not a legal religion. But between the waves of persecution, communities lived quite openly. They met in houses converted into churches, buried their dead in their own cemeteries, such as the catacombs of Rome, and fed their poor. In 251 Cornelius, bishop of Rome, wrote in a letter later quoted by the church historian Eusebius that his church had 46 priests and more than 1,500 widows and poor people in its care. The authorities knew all this, which is why Valerian aimed at the bishops: strike the shepherd, and the flock would scatter. Cyprian claimed that Decius would rather have heard of a rival emperor than of a new bishop of Rome. And in 272 Christians in Antioch even asked the emperor Aurelian to settle a quarrel over who owned their church building.
+
 
 ## Zenobia, Queen of Palmyra {#zenobia}
 
@@ -85,6 +87,16 @@ The winner was Probus (ruled 276–282), another officer from Sirmium. He drove 
 
 The next emperor, Carus (ruled 282–283), born at Narbo in southern Gaul, made his sons Carinus and Numerian co-rulers and invaded Persia, taking Ctesiphon in 283. Then he died suddenly in his tent; the official story was that lightning had struck it. Numerian led the army home, ill with an eye disease and carried in a closed litter, until in November 284, near Nicomedia, the soldiers noticed the smell: the emperor had been dead for days. The army chose a cavalry officer named Diocles, who blamed Numerian's father-in-law, the guard commander Aper, and killed him in front of the troops. In 285 Carinus was killed by his own officers after a battle against Diocles near the river Margus, modern Morava in Serbia. Renamed Diocletian, the new emperor would end the crisis, as the next chapter tells.
 
+
+## Why Did the Empire Survive? {#why-survived}
+
+With so many murdered emperors, invasions and breakaway states, one might ask what held the empire together at all. Historians point to several things.
+
+First, nobody was trying to destroy it. The usurpers fought to rule the Roman Empire, not to leave it. Even the Gallic emperors called themselves Roman emperors, minted Roman coins and defended the Rhine against the Germanic peoples, and for years Zenobia put the Roman emperor's head on her coins beside her son's. The American historian Clifford Ando has argued that by the 3rd century the provincials themselves were loyal to the idea of Rome, its law, its peace and its emperor, whoever he happened to be; Caracalla's grant of citizenship in 212 had made them all Romans.
+
+Second, the army that made and unmade emperors still fought hard for the empire, and it changed with the danger. Gallienus kept a mobile force of cavalry at Milan that could ride quickly to any threatened frontier, and gave command of the legions to professional officers instead of senators. These officers, many from the Balkans, became the soldier emperors who saved the empire: Claudius II, Aurelian, Probus and finally Diocletian.
+
+Third, the enemies were divided. The Goths, Alamanni and Franks came to raid and plunder, not to conquer and rule, and after Shapur's great victories Persia itself was weakened by quarrels over the throne. Fourth, the crisis did not strike everywhere equally. Gaul, the Balkans and the East suffered terribly, but the German historian Christian Witschel has shown that Africa, Spain and much of Egypt went on with their lives, and their grain and taxes kept the armies paid. Above all, the empire had something no invader had: a network of cities, roads, laws, two shared languages, Latin and Greek, and centuries of habit. That is why Diocletian found an empire to rebuild, and not ruins.
 
 ## How Do We Know? The Sources of a Dark Century {#sources-and-legacy}
 
