@@ -2,7 +2,7 @@
 
 ## Diocletian: From Humble Soldier to Emperor {#diocletian-rise}
 
-Diocletian, the soldier-emperor who pulled Rome back from the brink, was born around AD 243 in Dalmatia, a Roman province on the Adriatic coast of modern Croatia. His name was then plain Diocles, and his family was humble. Ancient writers called his father a scribe, or said that Diocles himself had been a senator’s freed slave.
+Diocletian, the soldier-emperor who pulled Rome back from the brink, was born around AD 243 in Dalmatia, a Roman province on the Adriatic coast of modern Croatia. His name was then plain Diocles, and his family was humble. According to the 4th-century historian Eutropius, most people said his father was a scribe, while others claimed that Diocles himself had been a freed slave of a senator named Anullinus.
 
 He rose through the army at a desperate time. Since 235 the empire had suffered the Crisis of the Third Century, an age of invasions, revolts and short-lived emperors. By 282 Diocles commanded the cavalry that guarded the emperor's household.
 
@@ -39,11 +39,11 @@ Diocletian built the largest government Rome had ever known. He doubled the prov
 
 To pay for it, he turned the old habit of seizing supplies into a regular tax. It was assessed on people, counted in heads (*capita*), and on land, measured in units (*iuga*) that varied with soil and crop. From 296 a census every five years kept the figures current. Italy, long untaxed, now paid too.
 
-Inflation still raged. In late 301 his Edict on Maximum Prices (*Edictum de Pretiis Rerum Venalium*) blamed greedy merchants and set top prices for more than a thousand goods. It ignored supply, demand and transport costs; one modern historian calls it “an act of economic lunacy”. Goods slipped into a black market, and the edict was dropped, perhaps within a year.
+Inflation still raged. In late 301 his Edict on Maximum Prices (*Edictum de Pretiis Rerum Venalium*) blamed greedy merchants and set top prices for more than a thousand goods. It ignored supply, demand and transport costs. Lactantius, a Christian teacher of Latin oratory who lived at Nicomedia and saw the results, wrote that much blood was shed over small things, that goods vanished from the markets out of fear, and that prices rose even higher, until the law was dropped, perhaps within a year. The Russian-American historian Michael Rostovtzeff later held it up as a classic example of how price controls fail.
 
 ## The Great Persecution {#great-persecution}
 
-Diocletian was devoted to Rome's old gods. In 299 at Antioch, priests who read the future in animals' entrails said the signs had failed and blamed Christians at court. Courtiers and soldiers were ordered to sacrifice or be dismissed. According to a Christian teacher living in Nicomedia, Galerius, the junior emperor in the East, pushed for harsher measures than Diocletian wanted.
+Diocletian was devoted to Rome's old gods. In 299 at Antioch, priests who read the future in animals' entrails said the signs had failed and blamed Christians at court. Courtiers and soldiers were ordered to sacrifice or be dismissed. According to Lactantius, who lived at Nicomedia and described these years in his pamphlet *On the Deaths of the Persecutors* (*De mortibus persecutorum*), Galerius, the junior emperor in the East, pushed for harsher measures than Diocletian wanted.
 
 On 23 February 303 soldiers tore down the new church at Nicomedia and burned its scriptures. The next day an edict ordered churches and holy books destroyed across the empire and banned Christian worship. After fires broke out in the palace, Christians were blamed, tortured and executed.
 
@@ -53,7 +53,7 @@ This Great Persecution was the last, largest and bloodiest attack on Christians 
 
 In 304 Diocletian fell gravely ill and vanished for months. When he reappeared in March 305 he was barely recognisable.
 
-On 1 May 305, on the same hill outside Nicomedia where he had been proclaimed, he told his troops in tears that he needed rest. He became the first Roman emperor to step down voluntarily, and Maximian resigned the same day in Milan. A Christian writer claimed Galerius bullied him into it, but scholars doubt this. The crowd expected Constantine and Maxentius, Maximian's son, to become Caesars, but two of Galerius's allies were chosen instead, a slight that would wreck the system.
+On 1 May 305, on the same hill outside Nicomedia where he had been proclaimed, he told his troops in tears that he needed rest. He became the first Roman emperor to step down voluntarily, and Maximian resigned the same day in Milan. Lactantius claimed that Galerius bullied him into it, but modern historians doubt this: Diocletian had just celebrated twenty years in power and was gravely ill, and the retirement seems to have been planned. The crowd expected Constantine and Maxentius, Maximian's son, to become Caesars, but two of Galerius's allies were chosen instead, a slight that would wreck the system.
 
 Diocletian retired to a fortified palace on the Dalmatian coast, now the old heart of Split in Croatia. In 308, at Carnuntum, an army town on the Danube near Vienna, he was begged to return. If they could see the cabbages he had planted with his own hands, he replied, they would never ask. He died in 311 or 312 as civil war tore his system apart.
 
@@ -61,7 +61,7 @@ Diocletian retired to a fortified palace on the Dalmatian coast, now the old hea
 
 Constantine, the emperor who would make Rome Christian, was born around AD 272 at Naissus, now Niš in Serbia. His father became one of the four tetrarchs; his mother, Helena, was a woman of humble birth. As a young man he lived at Diocletian's court, half heir and half hostage for his father's loyalty.
 
-Passed over in 305, he was in danger at Galerius's court. When his father asked for him, Galerius agreed after an evening of drinking. According to Constantine's later propaganda, he fled that night, laming the post horses behind him. He joined his father, and when his father died at York on 25 July 306, the troops proclaimed Constantine Augustus. Galerius grudgingly recognised him only as Caesar.
+Passed over in 305, he was in danger at Galerius's court. When his father asked for him, Galerius agreed after an evening of drinking. According to the story later told by Lactantius and by an anonymous 4th-century life of Constantine, the *Origo Constantini*, both echoing Constantine's own propaganda, he fled that night, laming the post horses behind him. He joined his father, and when his father died at York on 25 July 306, the troops proclaimed Constantine Augustus. Galerius grudgingly recognised him only as Caesar.
 
 Three months later Maxentius, Maximian's son, seized Rome. Maximian married his daughter to Constantine in 307, but in 310 he rebelled against his son-in-law, was cornered at Marseille and hanged himself.
 
@@ -81,7 +81,7 @@ The battle became famous for a sign from God that may never have happened. Two C
 
 Lactantius, a Christian teacher writing soon afterwards, said that the night before the battle, Constantine was told in a dream to paint a heavenly sign of Christ on his soldiers' shields. Eusebius, a bishop who later wrote Constantine's biography, claiming he heard it from the emperor himself, told a grander tale. While marching, Constantine saw a cross of light above the sun with the words “In this sign, conquer”, usually given in Latin as *in hoc signo vinces*. That night Christ told him in a dream to make a battle standard, the *labarum*, bearing the Chi-Rho, the first two Greek letters of Christ's name.
 
-Historians are divided. Some suggest a halo around the sun, noting that his coins honoured the Unconquered Sun for years afterwards. Others think the vision never occurred, though Constantine probably had some deep spiritual experience. The Senate's arch to his victory shows no Christian symbols.
+Historians are divided. The German scientist and historian Peter Weiss suggested that Constantine saw a halo around the sun, a rare effect of ice crystals in the sky, noting that his coins honoured the Unconquered Sun for years afterwards. Others think the vision never occurred, though Constantine probably had some deep spiritual experience. The Senate's arch to his victory shows no Christian symbols.
 
 ## Constantine and Licinius: From Milan to Sole Rule {#constantine-sole-ruler}
 
@@ -111,7 +111,7 @@ After his victory over Licinius, Constantine chose the old Greek city of Byzanti
 
 Constantine also reshaped the state. In 312 he had disbanded the Praetorian Guard for ever, and its commanders, the praetorian prefects, became civilian governors of huge regions. He split the army into a mobile field army (*comitatenses*) that marched with the emperor and frontier troops (*limitanei*) that guarded the borders. His new gold coin, the *solidus*, struck at 72 to a Roman pound, kept its weight and purity for seven centuries and ended the chaos of the coinage, at least in gold.
 
-His family life ended in horror. In 326 he had his eldest son Crispus, a successful general, executed, and soon afterwards his wife Fausta died, according to later writers suffocated in an overheated bath. Ancient writers guessed at a love affair or a false accusation; the truth is unknown. Baptised only on his deathbed, by Eusebius, bishop of Nicomedia, Constantine died near that city on 22 May 337. He left the empire to his three sons by Fausta, Constantine II, Constantius II and Constans. Diocletian's rule by four, chosen for merit, had given way to rule by one family.
+His family life ended in horror. In 326 he had his eldest son Crispus, a successful general, executed, and soon afterwards his wife Fausta died, according to the pagan historian Zosimus suffocated in an overheated bath. Zosimus hinted at a love affair between Fausta and her stepson; the Byzantine chronicler Zonaras told of a false accusation, like the Greek myth of Phaedra. The truth is unknown. Baptised only on his deathbed, by Eusebius, bishop of Nicomedia, Constantine died near that city on 22 May 337. He left the empire to his three sons by Fausta, Constantine II, Constantius II and Constans. Diocletian's rule by four, chosen for merit, had given way to rule by one family.
 
 Constantine has always divided opinion. Eusebius of Caesarea, a bishop who knew him, wrote a *Life of Constantine* that reads more like a saint's life than a history; the pagan historian Zosimus, around 500, blamed him for the empire's decline. In 1853 the Swiss historian Jacob Burckhardt portrayed him as a cold politician who used Christianity to win power, while the Hungarian Andreas Alföldi, the British historian Timothy Barnes and the French historian Paul Veyne argued that his faith was sincere, whatever his methods. The Orthodox Church honours him as a saint, "equal to the apostles". Whatever his motives, his choice changed the world: less than fifty years after his death, the Roman Empire was a Christian empire.
 
