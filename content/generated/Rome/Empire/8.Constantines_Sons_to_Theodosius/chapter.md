@@ -4,7 +4,7 @@
 
 When Constantine, Rome's first Christian emperor, died on 22 May 337, he left three sons by his wife Fausta, with confusingly similar names: Constantine II, the eldest, then about 20; Constantius II, about 19; and Constans, the youngest, about 14. He had also given power to two nephews: Dalmatius, a Caesar governing the Balkans, and Hannibalianus, made "king of kings" over Armenia. For more than three months no new emperor was named.
 
-First, the family was thinned out. In the summer of 337 soldiers in Constantinople murdered almost all of the old emperor's other male relatives: his two half-brothers, Julius Constantius and Flavius Dalmatius, and their sons, among them the Caesar Dalmatius and Hannibalianus, together with some of his chief ministers. Ancient writers blamed the middle son, Constantius II, who was the only son near Constantinople at the time. The historian Eutropius says he allowed the killings rather than ordered them; Two later writers said plainly that he was guilty: his cousin Julian, a small boy at the time, whose father was among the dead and who would himself become emperor in 361, and Athanasius, the bishop of Alexandria in Egypt, who quarrelled bitterly with Constantius over Christian doctrine. On 9 September 337 the three brothers took the title Augustus and divided the Roman world between them:
+First, the family was thinned out. In the summer of 337 soldiers in Constantinople murdered almost all of the old emperor's other male relatives: his two half-brothers, Julius Constantius and Flavius Dalmatius, and their sons, among them the Caesar Dalmatius and Hannibalianus, together with some of his chief ministers. Ancient writers blamed the middle son, Constantius II, who was the only son near Constantinople at the time. The historian Eutropius says he allowed the killings rather than ordered them; Two later writers said plainly that he was guilty: his cousin Julian, a small boy at the time, whose father was among the dead and who would himself become emperor in 361, known to history as Julian the Apostate, and Athanasius, the bishop of Alexandria in Egypt, who quarrelled bitterly with Constantius over Christian doctrine. On 9 September 337 the three brothers took the title Augustus and divided the Roman world between them:
 
 | Brother | Ruled | Territory | How it ended |
 |---|---|---|---|
@@ -48,7 +48,7 @@ Then fate intervened. Constantius died on 3 November 361, and some sources say h
 
 ## The Last Pagan Emperor {#julian-pagan-revival}
 
-Julian, remembered by Christians as "the Apostate", was the last non-Christian to rule the Roman Empire. He believed Rome could only be saved by returning to its ancient values.
+Julian, remembered by Christians as "the Apostate", was the last non-Christian to rule the Roman Empire. The word comes from the Greek *apostatēs* (ἀποστάτης), "one who stands away", a deserter or rebel: Christian writers gave him the name because he had been raised a Christian and then turned his back on the faith. He believed Rome could only be saved by returning to its ancient values.
 
 He began with the palace. Thousands of servants, eunuchs and officials were dismissed, and a special court tried corrupt ministers of Constantius; several were executed. Julian wanted to be first among equals (*primus inter pares*), and he joined debates in the Senate (*senatus*) as an ordinary member. He handed power back to the city councils (*curiae*) and cancelled unpaid land taxes.
 
