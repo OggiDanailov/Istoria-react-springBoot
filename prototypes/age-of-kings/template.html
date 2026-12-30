@@ -4417,7 +4417,7 @@ function chronicleMap(m) {
     if (m.regions) {   // cut to the coastline, so a rough outline never spills into the sea
       const land = LAND.filter(l => l.pts.length > 6).map(l => path(l.pts.map(([lo, la]) => [la, lo])) + 'Z').join(' ')
       art += `<clipPath id="land-${m.id}"><path d="${land}"/></clipPath><g clip-path="url(#land-${m.id})">`
-      for (const [i, g] of m.regions.entries()) for (const pts of g.parts) art += `<path class="region" style="fill:${g.color};--i:${i}" d="${path(pts)}Z"/>`
+      for (const [i, g] of m.regions.entries()) art += `<path class="region" style="fill:${g.color};--i:${i}" d="${g.parts.map(pts => path(pts) + 'Z').join(' ')}"/>`   // one shape per region: overlapping rough parts don't show darker
       art += '</g>'
     }
     art += `<path class="river" d="${path(TIBER)}"/>`
