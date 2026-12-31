@@ -44,9 +44,19 @@
   ],
   "dates": [
     {
+      "when": "c. 370",
+      "text": "The Huns cross the Volga and crush the Alans and the eastern Goths.",
+      "sec": "huns-and-migration"
+    },
+    {
       "when": "395",
       "text": "The empire is split between Theodosius’s sons.",
       "sec": "a-divided-empire"
+    },
+    {
+      "when": "406",
+      "text": "Vandals, Alans and Suebi cross the Rhine.",
+      "sec": "huns-and-migration"
     },
     {
       "when": "24 August 410",
@@ -129,6 +139,11 @@
       "latin": "solidi",
       "english": "gold coins",
       "sec": "the-last-emperor"
+    },
+    {
+      "latin": "Völkerwanderung",
+      "english": "German for \"the wandering of peoples\": the Migration Period",
+      "sec": "huns-and-migration"
     }
   ]
 }

@@ -1,0 +1,1356 @@
+{
+  "migration": {
+    "title": "The great migration, 370–681",
+    "map": {
+      "id": "card-migration",
+      "sec": "card",
+      "title": "",
+      "caption": "",
+      "bounds": {
+        "latMin": 30.0,
+        "latMax": 57.0,
+        "lonMin": -10.0,
+        "lonMax": 52.0
+      },
+      "regions": [
+        {
+          "name": "Western Empire",
+          "color": "#7f9cc0",
+          "label": [
+            39.6,
+            2.5
+          ],
+          "parts": [
+            [
+              [
+                55.0,
+                -7.0
+              ],
+              [
+                55.0,
+                -1.4
+              ],
+              [
+                53.0,
+                1.0
+              ],
+              [
+                51.4,
+                2.0
+              ],
+              [
+                50.5,
+                1.0
+              ],
+              [
+                49.8,
+                -6.0
+              ]
+            ],
+            [
+              [
+                51.2,
+                2.4
+              ],
+              [
+                51.8,
+                6.2
+              ],
+              [
+                50.5,
+                6.5
+              ],
+              [
+                49.0,
+                8.3
+              ],
+              [
+                47.6,
+                7.6
+              ],
+              [
+                46.4,
+                6.4
+              ],
+              [
+                45.0,
+                7.0
+              ],
+              [
+                43.8,
+                7.6
+              ],
+              [
+                43.0,
+                6.0
+              ],
+              [
+                43.3,
+                3.5
+              ],
+              [
+                42.4,
+                3.1
+              ],
+              [
+                43.3,
+                -1.8
+              ],
+              [
+                46.0,
+                -2.0
+              ],
+              [
+                48.6,
+                -5.5
+              ],
+              [
+                49.8,
+                -1.5
+              ],
+              [
+                50.2,
+                1.5
+              ]
+            ],
+            [
+              [
+                43.9,
+                -9.6
+              ],
+              [
+                43.5,
+                -1.8
+              ],
+              [
+                42.5,
+                3.3
+              ],
+              [
+                36.0,
+                -1.0
+              ],
+              [
+                35.8,
+                -6.5
+              ],
+              [
+                37.0,
+                -9.8
+              ]
+            ],
+            [
+              [
+                46.6,
+                6.8
+              ],
+              [
+                47.6,
+                9.6
+              ],
+              [
+                47.6,
+                13.0
+              ],
+              [
+                46.5,
+                14.2
+              ],
+              [
+                45.6,
+                13.8
+              ],
+              [
+                44.0,
+                13.5
+              ],
+              [
+                37.0,
+                16.5
+              ],
+              [
+                36.5,
+                12.0
+              ],
+              [
+                38.8,
+                7.8
+              ],
+              [
+                41.5,
+                8.0
+              ],
+              [
+                43.8,
+                7.4
+              ]
+            ],
+            [
+              [
+                37.6,
+                -6.5
+              ],
+              [
+                37.6,
+                11.4
+              ],
+              [
+                33.2,
+                12.5
+              ],
+              [
+                31.0,
+                19.5
+              ],
+              [
+                30.0,
+                19.5
+              ],
+              [
+                32.6,
+                10.0
+              ],
+              [
+                34.0,
+                0.0
+              ],
+              [
+                33.8,
+                -6.5
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Eastern Empire",
+          "color": "#c77d74",
+          "label": [
+            35.4,
+            37.4
+          ],
+          "parts": [
+            [
+              [
+                48.3,
+                14.2
+              ],
+              [
+                48.3,
+                19.2
+              ],
+              [
+                46.0,
+                21.0
+              ],
+              [
+                44.8,
+                22.6
+              ],
+              [
+                44.2,
+                26.0
+              ],
+              [
+                41.0,
+                26.0
+              ],
+              [
+                36.0,
+                26.0
+              ],
+              [
+                36.0,
+                22.5
+              ],
+              [
+                38.5,
+                20.0
+              ],
+              [
+                40.5,
+                19.0
+              ],
+              [
+                42.5,
+                18.0
+              ],
+              [
+                45.3,
+                13.7
+              ],
+              [
+                46.5,
+                14.2
+              ],
+              [
+                47.6,
+                13.0
+              ]
+            ],
+            [
+              [
+                44.0,
+                26.0
+              ],
+              [
+                44.4,
+                29.2
+              ],
+              [
+                42.3,
+                33.0
+              ],
+              [
+                41.9,
+                40.5
+              ],
+              [
+                40.6,
+                42.5
+              ],
+              [
+                38.2,
+                43.6
+              ],
+              [
+                37.2,
+                42.4
+              ],
+              [
+                36.0,
+                41.0
+              ],
+              [
+                34.5,
+                40.8
+              ],
+              [
+                33.0,
+                38.8
+              ],
+              [
+                31.0,
+                37.5
+              ],
+              [
+                29.5,
+                35.3
+              ],
+              [
+                28.0,
+                34.6
+              ],
+              [
+                24.0,
+                35.6
+              ],
+              [
+                24.0,
+                29.0
+              ],
+              [
+                30.5,
+                25.0
+              ],
+              [
+                31.8,
+                20.0
+              ],
+              [
+                33.5,
+                20.0
+              ],
+              [
+                35.5,
+                26.0
+              ],
+              [
+                41.0,
+                26.0
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Vandals",
+          "color": "#c9a03a",
+          "label": [
+            32.6,
+            9.5
+          ],
+          "parts": [
+            [
+              [
+                37.4,
+                6.5
+              ],
+              [
+                37.4,
+                11.4
+              ],
+              [
+                33.2,
+                12.5
+              ],
+              [
+                32.4,
+                15.5
+              ],
+              [
+                31.2,
+                15.0
+              ],
+              [
+                33.4,
+                9.6
+              ],
+              [
+                34.6,
+                6.5
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Visigoths",
+          "color": "#8fb070",
+          "label": [
+            40.3,
+            -4.0
+          ],
+          "parts": [
+            [
+              [
+                47.2,
+                -2.5
+              ],
+              [
+                46.6,
+                2.6
+              ],
+              [
+                44.0,
+                4.6
+              ],
+              [
+                43.3,
+                3.4
+              ],
+              [
+                42.4,
+                3.3
+              ],
+              [
+                36.5,
+                -1.0
+              ],
+              [
+                35.8,
+                -6.5
+              ],
+              [
+                37.0,
+                -9.8
+              ],
+              [
+                43.9,
+                -9.6
+              ],
+              [
+                43.5,
+                -1.5
+              ],
+              [
+                45.5,
+                -1.5
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Franks",
+          "color": "#9a7fb8",
+          "label": [
+            50.6,
+            3.2
+          ],
+          "parts": [
+            [
+              [
+                51.4,
+                2.4
+              ],
+              [
+                51.8,
+                6.2
+              ],
+              [
+                50.4,
+                6.6
+              ],
+              [
+                49.0,
+                8.2
+              ],
+              [
+                48.3,
+                5.5
+              ],
+              [
+                48.6,
+                2.0
+              ],
+              [
+                49.9,
+                1.2
+              ],
+              [
+                50.9,
+                1.6
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Angles and Saxons",
+          "color": "#b98a6a",
+          "label": [
+            56.0,
+            -0.5
+          ],
+          "parts": [
+            [
+              [
+                55.5,
+                -2.0
+              ],
+              [
+                54.5,
+                0.0
+              ],
+              [
+                52.8,
+                1.9
+              ],
+              [
+                51.4,
+                1.5
+              ],
+              [
+                50.7,
+                0.4
+              ],
+              [
+                51.0,
+                -1.5
+              ],
+              [
+                53.2,
+                -2.2
+              ]
+            ]
+          ]
+        },
+        {
+          "name": "Odoacer's Italy",
+          "color": "#7f9cc0",
+          "label": [
+            43.3,
+            12.6
+          ],
+          "parts": [
+            [
+              [
+                46.6,
+                6.8
+              ],
+              [
+                47.6,
+                9.6
+              ],
+              [
+                47.6,
+                13.0
+              ],
+              [
+                46.5,
+                14.2
+              ],
+              [
+                45.6,
+                13.8
+              ],
+              [
+                44.0,
+                13.5
+              ],
+              [
+                37.0,
+                16.5
+              ],
+              [
+                36.5,
+                12.0
+              ],
+              [
+                38.8,
+                7.8
+              ],
+              [
+                41.5,
+                8.0
+              ],
+              [
+                43.8,
+                7.4
+              ]
+            ]
+          ]
+        }
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lat": 41.893,
+          "lon": 12.483,
+          "side": "l",
+          "dy": 8,
+          "kind": "rome"
+        },
+        {
+          "name": "Constantinople",
+          "lat": 41.01,
+          "lon": 28.98,
+          "side": "r",
+          "dy": 6
+        },
+        {
+          "name": "Adrianople",
+          "lat": 41.68,
+          "lon": 26.56,
+          "side": "l",
+          "dy": 12,
+          "kind": "battle"
+        },
+        {
+          "name": "Carthage",
+          "lat": 36.85,
+          "lon": 10.33,
+          "side": "r"
+        },
+        {
+          "name": "Ravenna",
+          "lat": 44.42,
+          "lon": 12.2,
+          "side": "r",
+          "dy": -4
+        },
+        {
+          "name": "Catalaunian Plains",
+          "lat": 48.95,
+          "lon": 4.37,
+          "side": "r",
+          "kind": "battle"
+        },
+        {
+          "name": "Pliska",
+          "lat": 43.37,
+          "lon": 27.12,
+          "side": "r",
+          "dy": -6
+        }
+      ],
+      "peoples": []
+    },
+    "steps": [
+      {
+        "tick": "370",
+        "when": "c. 370",
+        "title": "The Huns ride west",
+        "text": "Horsemen from the steppe cross the Volga and the Don and crush the Alans and the eastern Goths.",
+        "show": [
+          0,
+          1
+        ],
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              47.0,
+              38.0
+            ],
+            "scale": 1.8
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 16,
+            "path": [
+              [
+                48.5,
+                51.0
+              ],
+              [
+                47.8,
+                44.0
+              ],
+              [
+                47.2,
+                36.0
+              ],
+              [
+                46.8,
+                31.0
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 3.4,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          }
+        ]
+      },
+      {
+        "tick": "376",
+        "when": "AD 376",
+        "title": "The Goths at the Danube",
+        "text": "Fleeing the Huns, tens of thousands of Goths beg to be let into the empire, and Valens agrees.",
+        "show": [
+          0,
+          1
+        ],
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              44.5,
+              27.0
+            ],
+            "scale": 3.0
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "settler",
+            "n": 14,
+            "path": [
+              [
+                46.5,
+                29.5
+              ],
+              [
+                45.4,
+                28.4
+              ],
+              [
+                44.2,
+                27.6
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 3.0,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          }
+        ]
+      },
+      {
+        "tick": "378",
+        "when": "9 August 378",
+        "title": "Adrianople",
+        "text": "Cheated by Roman officials, the Goths rebel and destroy Valens and his army.",
+        "show": [
+          0,
+          1
+        ],
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              42.5,
+              26.5
+            ],
+            "scale": 4.0
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 14,
+            "path": [
+              [
+                43.6,
+                27.0
+              ],
+              [
+                42.6,
+                26.7
+              ],
+              [
+                41.8,
+                26.6
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 2.0,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          },
+          {
+            "type": "march",
+            "side": "rome",
+            "n": 10,
+            "path": [
+              [
+                41.0,
+                28.9
+              ],
+              [
+                41.4,
+                27.6
+              ],
+              [
+                41.7,
+                26.7
+              ]
+            ],
+            "t0": 1.2,
+            "t1": 2.4,
+            "spread": 0.3,
+            "keep": false,
+            "size": 0.5
+          }
+        ]
+      },
+      {
+        "tick": "410",
+        "when": "AD 395–410",
+        "title": "Alaric and the sack of Rome",
+        "text": "The Gothic king Alaric leads his people from the Balkans into Italy and in 410 sacks Rome, the first time in 800 years.",
+        "show": [
+          0,
+          1
+        ],
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              43.0,
+              17.0
+            ],
+            "scale": 2.6
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 14,
+            "path": [
+              [
+                42.6,
+                21.5
+              ],
+              [
+                45.4,
+                14.5
+              ],
+              [
+                43.5,
+                12.0
+              ],
+              [
+                41.95,
+                12.5
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 3.2,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          },
+          {
+            "type": "fire",
+            "at": [
+              41.9,
+              12.5
+            ],
+            "n": 6,
+            "spread": 0.15,
+            "t0": 3.2,
+            "stagger": 0.2,
+            "size": 0.4
+          }
+        ]
+      },
+      {
+        "tick": "406",
+        "when": "31 December 406",
+        "title": "Across the frozen Rhine",
+        "text": "Vandals, Alans and Suebi, pushed by the Huns, cross the Rhine into Gaul. The frontier is never restored.",
+        "show": [
+          0,
+          1
+        ],
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              48.5,
+              6.0
+            ],
+            "scale": 2.4
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 16,
+            "path": [
+              [
+                50.8,
+                10.5
+              ],
+              [
+                50.0,
+                8.3
+              ],
+              [
+                48.8,
+                5.0
+              ],
+              [
+                47.0,
+                2.5
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 3.4,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          }
+        ]
+      },
+      {
+        "tick": "418",
+        "when": "AD 409–418",
+        "title": "Kingdoms inside the empire",
+        "text": "The Vandals move on into Spain; the Visigoths are settled in Aquitaine, around Toulouse, as allies who keep their own king.",
+        "show": [
+          0,
+          1,
+          3
+        ],
+        "focus": 3,
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              42.0,
+              0.0
+            ],
+            "scale": 2.2
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 12,
+            "path": [
+              [
+                46.5,
+                1.5
+              ],
+              [
+                43.3,
+                -1.4
+              ],
+              [
+                40.0,
+                -4.0
+              ],
+              [
+                37.8,
+                -4.8
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 3.0,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          }
+        ]
+      },
+      {
+        "tick": "439",
+        "when": "AD 429–439",
+        "title": "The Vandals take Africa",
+        "text": "Under King Gaiseric the Vandals cross to Africa, the West's richest province, and in 439 take Carthage. Rome loses its grain.",
+        "show": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "focus": 3,
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              36.5,
+              3.0
+            ],
+            "scale": 2.2
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 14,
+            "path": [
+              [
+                36.2,
+                -5.4
+              ],
+              [
+                35.6,
+                -1.0
+              ],
+              [
+                36.6,
+                6.0
+              ],
+              [
+                36.85,
+                10.2
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 3.2,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          }
+        ]
+      },
+      {
+        "tick": "451",
+        "when": "AD 451",
+        "title": "Attila turns west",
+        "text": "From the Hungarian plain Attila invades Gaul. Aetius, with Visigoths and Franks, stops him on the Catalaunian Plains.",
+        "show": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              48.0,
+              11.0
+            ],
+            "scale": 2.0
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 16,
+            "path": [
+              [
+                47.2,
+                19.5
+              ],
+              [
+                48.2,
+                12.0
+              ],
+              [
+                48.9,
+                6.5
+              ],
+              [
+                48.95,
+                4.6
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 2.8,
+            "spread": 0.3,
+            "keep": false,
+            "size": 0.5
+          },
+          {
+            "type": "march",
+            "side": "rome",
+            "n": 14,
+            "path": [
+              [
+                46.0,
+                1.5
+              ],
+              [
+                47.6,
+                3.4
+              ],
+              [
+                48.8,
+                4.2
+              ]
+            ],
+            "t0": 1.4,
+            "t1": 2.8,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          }
+        ]
+      },
+      {
+        "tick": "455",
+        "when": "AD 455",
+        "title": "The Vandals sack Rome",
+        "text": "Gaiseric sails from Carthage and plunders Rome for two weeks. Our word \"vandalism\" comes from this.",
+        "show": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              39.5,
+              11.0
+            ],
+            "scale": 3.0
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 14,
+            "path": [
+              [
+                36.9,
+                10.3
+              ],
+              [
+                38.8,
+                11.3
+              ],
+              [
+                41.0,
+                12.2
+              ],
+              [
+                41.9,
+                12.45
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 2.6,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          },
+          {
+            "type": "fire",
+            "at": [
+              41.9,
+              12.5
+            ],
+            "n": 6,
+            "spread": 0.15,
+            "t0": 2.6,
+            "stagger": 0.2,
+            "size": 0.4
+          }
+        ]
+      },
+      {
+        "tick": "Britain",
+        "when": "c. 410–500",
+        "title": "New peoples, new names",
+        "text": "Angles and Saxons settle in Britain, which becomes England; the Franks spread through northern Gaul, which becomes France.",
+        "show": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ],
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              51.0,
+              1.5
+            ],
+            "scale": 2.4
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 12,
+            "path": [
+              [
+                55.0,
+                9.0
+              ],
+              [
+                53.8,
+                4.8
+              ],
+              [
+                52.8,
+                1.6
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 2.6,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          },
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 10,
+            "path": [
+              [
+                51.8,
+                6.5
+              ],
+              [
+                50.8,
+                4.0
+              ],
+              [
+                49.6,
+                2.6
+              ]
+            ],
+            "t0": 0.6,
+            "t1": 2.8,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          }
+        ]
+      },
+      {
+        "tick": "476",
+        "when": "AD 476",
+        "title": "The West is gone",
+        "text": "The general Odoacer deposes the boy emperor Romulus Augustulus and rules Italy as a king. The East lives on for a thousand years.",
+        "show": [
+          1,
+          3,
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "tick": "681",
+        "when": "6th–7th centuries",
+        "title": "Slavs and Bulgars",
+        "text": "Later waves bring the Slavs into the Balkans and, in 681, the Bulgars of Khan Asparuh, who with the Slavs found the Bulgarian state.",
+        "show": [
+          1
+        ],
+        "zoom": [
+          {
+            "t": 0,
+            "at": [
+              44.5,
+              26.0
+            ],
+            "scale": 2.6
+          }
+        ],
+        "anim": [
+          {
+            "type": "march",
+            "side": "settler",
+            "n": 14,
+            "path": [
+              [
+                49.0,
+                26.0
+              ],
+              [
+                46.5,
+                25.0
+              ],
+              [
+                44.4,
+                24.5
+              ],
+              [
+                42.8,
+                24.0
+              ]
+            ],
+            "t0": 0.2,
+            "t1": 2.8,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          },
+          {
+            "type": "march",
+            "side": "gaul",
+            "n": 12,
+            "path": [
+              [
+                46.8,
+                31.5
+              ],
+              [
+                45.6,
+                29.4
+              ],
+              [
+                44.2,
+                28.3
+              ],
+              [
+                43.4,
+                27.2
+              ]
+            ],
+            "t0": 1.0,
+            "t1": 3.4,
+            "spread": 0.3,
+            "keep": true,
+            "size": 0.5
+          }
+        ]
+      }
+    ]
+  }
+}

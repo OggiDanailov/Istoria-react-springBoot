@@ -44,9 +44,19 @@
   ],
   "dates": [
     {
+      "when": "ок. 370 г.",
+      "text": "Хуните преминават Волга и смазват аланите и източните готи.",
+      "sec": "huns-and-migration"
+    },
+    {
       "when": "395",
       "text": "Империята е разделена между синовете на Теодосий.",
       "sec": "a-divided-empire"
+    },
+    {
+      "when": "406",
+      "text": "Вандали, алани и свеви преминават Рейн.",
+      "sec": "huns-and-migration"
     },
     {
       "when": "24 август 410 г.",
@@ -129,6 +139,11 @@
       "latin": "solidi",
       "bulgarian": "златни монети",
       "sec": "the-last-emperor"
+    },
+    {
+      "latin": "Völkerwanderung",
+      "bulgarian": "На немски „странстването на народите“ – Великото преселение на народите",
+      "sec": "huns-and-migration"
     }
   ]
 }
