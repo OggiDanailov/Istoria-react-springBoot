@@ -119,7 +119,7 @@
       "difficulty": 3,
       "textReference": "#aetius-and-attila",
       "explanation": "Съвременните историци често посочват отбраната на Орлеан от аланите, а не прочутата битка. Те отхвърлят и древните сведения за до 300 000 убити като невъзможни.",
-      "sourceQuote": "Ancient death tolls of up to 300,000 are impossible, the main account is distorted, and many think the real turning point was the defence of Orléans.",
+      "sourceQuote": "Ancient death tolls of up to 300,000 are impossible, the main account, by Jordanes, a Goth writing a century later, is distorted in favour of the Goths, and many think the real turning point was the defence of Orléans.",
       "reviewFlags": []
     },
     {
@@ -215,6 +215,23 @@
       "textReference": "#huns-and-migration",
       "explanation": "Втората вълна изтласкала вандалите, аланите и свевите отвъд Рейн; Уолтър Гофарт и Гай Холсал оспорват идеята за цели народи на поход.",
       "sourceQuote": "The British historian Peter Heather argues that the Huns set off this chain reaction twice: first in 376, and again around 405–408, when they moved into the Hungarian plain and drove the Vandals, Alans and Suebi across the Rhine.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Как умрял Атила през 453 г. според Приск, цитиран от Йордан?",
+      "options": [
+        "В сватбената си нощ, задавен от силен кръвоизлив от носа",
+        "Убит в битка от Аеций",
+        "Отровен от папа Лъв I",
+        "Удавил се при преминаване на Дунав"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 3,
+      "textReference": "#murder-and-vandal-sack",
+      "explanation": "Легендата разказва, че бил погребан в три ковчега – златен, сребърен и железен.",
+      "sourceQuote": "In 453 Attila died suddenly on the night of his wedding to a young Germanic bride, Ildico, choking on a heavy nosebleed, according to Priscus as quoted by Jordanes.",
       "reviewFlags": []
     }
   ]

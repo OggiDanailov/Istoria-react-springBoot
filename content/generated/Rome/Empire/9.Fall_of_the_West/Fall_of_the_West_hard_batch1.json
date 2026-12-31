@@ -119,7 +119,7 @@
       "difficulty": 3,
       "textReference": "#aetius-and-attila",
       "explanation": "Modern historians often point to the Alans' defence of Orléans rather than the famous battle. They also reject ancient death tolls of up to 300,000 as impossible.",
-      "sourceQuote": "Ancient death tolls of up to 300,000 are impossible, the main account is distorted, and many think the real turning point was the defence of Orléans.",
+      "sourceQuote": "Ancient death tolls of up to 300,000 are impossible, the main account, by Jordanes, a Goth writing a century later, is distorted in favour of the Goths, and many think the real turning point was the defence of Orléans.",
       "reviewFlags": []
     },
     {
@@ -215,6 +215,23 @@
       "textReference": "#huns-and-migration",
       "explanation": "The second wave drove the Vandals, Alans and Suebi across the Rhine; Walter Goffart and Guy Halsall question the idea of whole nations on the march.",
       "sourceQuote": "The British historian Peter Heather argues that the Huns set off this chain reaction twice: first in 376, and again around 405–408, when they moved into the Hungarian plain and drove the Vandals, Alans and Suebi across the Rhine.",
+      "reviewFlags": []
+    },
+    {
+      "question": "How did Attila die in 453, according to Priscus as quoted by Jordanes?",
+      "options": [
+        "On his wedding night, choking on a heavy nosebleed",
+        "Killed in battle by Aetius",
+        "Poisoned by Pope Leo I",
+        "Drowned crossing the Danube"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 3,
+      "textReference": "#murder-and-vandal-sack",
+      "explanation": "Legend says he was buried in three coffins, of gold, silver and iron.",
+      "sourceQuote": "In 453 Attila died suddenly on the night of his wedding to a young Germanic bride, Ildico, choking on a heavy nosebleed, according to Priscus as quoted by Jordanes.",
       "reviewFlags": []
     }
   ]
