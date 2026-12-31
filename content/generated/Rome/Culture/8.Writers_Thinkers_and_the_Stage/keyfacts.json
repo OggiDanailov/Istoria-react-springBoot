@@ -85,18 +85,28 @@
   ],
   "terms": [
     {
-      "name": "Pantomime",
-      "text": "A masked dancer acting a myth to music.",
+      "latin": "pantomimus",
+      "english": "Pantomime: a masked dancer acting out a myth to music",
       "sec": "theatre"
     },
     {
-      "name": "Stoicism",
-      "text": "Philosophy of virtue and calm acceptance.",
+      "latin": "Stoa (στοά)",
+      "english": "\"The porch\" in Athens where Zeno taught, which gave Stoicism its name: a philosophy of virtue and calm acceptance",
       "sec": "philosophy"
     },
     {
-      "name": "Palimpsest",
-      "text": "A page scraped and written on again.",
+      "latin": "palimpsestus (παλίμψηστος)",
+      "english": "Palimpsest: \"scraped again\", a page wiped and written over",
+      "sec": "survival"
+    },
+    {
+      "latin": "carpe diem",
+      "english": "\"Seize the day\", from Horace",
+      "sec": "golden-age-poetry"
+    },
+    {
+      "latin": "codex",
+      "english": "A book of bound pages, which replaced the scroll",
       "sec": "survival"
     },
     {

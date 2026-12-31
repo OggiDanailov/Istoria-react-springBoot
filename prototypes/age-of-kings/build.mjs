@@ -114,6 +114,12 @@ for (const c of CONFIG.chapters) {
   if (ch.battle && !ids.has(ch.battle.sec)) links.push(ch.battle.sec)
   const broken = links.filter(l => !ids.has(l))
   if (broken.length) throw new Error(`${c.id}: links to unknown sections: ${[...new Set(broken)].join(', ')}`)
+  // Key facts must have the fields the app shows (a term written as name/text showed as "undefined")
+  for (const [kf, lang] of [[ch.keyFacts, 'english'], [ch.bg?.keyFacts, 'bulgarian']]) {
+    if (!kf) continue
+    const bad = [...kf.people.filter(p => !p.name || !p.text), ...kf.dates.filter(d => !d.when || !d.text), ...kf.terms.filter(t => !t.latin || !t[lang])]
+    if (bad.length) throw new Error(`${c.id}: ${bad.length} key fact(s) missing fields (${lang}): ${JSON.stringify(bad[0])}`)
+  }
   chapters.push(ch)
   const count = k => ch[k].reduce((n, s) => n + (s.events ?? s.pairs ?? s.cards ?? s.rounds ?? s.people ?? s.places ?? s.questions).length, 0)
   const pool = ch.quizPool, sizes = [1, 2, 3].map(l => pool[l].length)
