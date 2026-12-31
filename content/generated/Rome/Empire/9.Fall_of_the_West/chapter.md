@@ -2,9 +2,9 @@
 
 ## An Empire Split in Two (395) {#a-divided-empire}
 
-In January 395 the last emperor to rule the whole Roman world died and left it to his two young sons, Arcadius and Honorius. One took the East, governed from Constantinople (*Constantinopolis*), the great city on the Bosphorus. The other took the West, which included Italy, Spain and Gaul (*Gallia*), roughly modern France. Neither son ever showed real ability, and both became puppets of rival ministers who distrusted each other.
+In January 395 Theodosius I, the last emperor to rule the whole Roman world, died at Milan and left it to his two young sons. The elder, Arcadius (ruled 395–408), aged 17, took the East, governed from Constantinople (*Constantinopolis*), the great city on the Bosphorus. The younger, Honorius (ruled 395–423), only 10, took the West, which included Italy, Africa, Spain and Gaul (*Gallia*), roughly modern France; his court was at Milan and, from 402, at Ravenna. Neither son ever showed real ability, and both became puppets of rival ministers who distrusted each other: in the East the praetorian prefect Rufinus and then the eunuch Eutropius, in the West the general Stilicho, whom Theodosius had made guardian of his sons.
 
-The timing was terrible. Since 376, huge numbers of Goths, a Germanic people fleeing the Huns, had been living inside the empire. The Huns were nomadic horsemen from the Eurasian steppe. Corrupt officials exploited the refugees, and the Goths rebelled. At Adrianople, in modern European Turkey, on 9 August 378 they destroyed an eastern army and killed its emperor.
+The timing was terrible. Since 376, huge numbers of Goths, a Germanic people fleeing the Huns, had been living inside the empire. The Huns were nomadic horsemen from the Eurasian steppe. Corrupt officials exploited the refugees, and the Goths rebelled. At Adrianople, in modern European Turkey, on 9 August 378 they destroyed an eastern army and killed its emperor, Valens.
 
 Rome could neither crush nor expel them, as it normally would have done. Instead they were settled as allies (*foederati*), peoples who kept their own leaders and fought for Rome in return. By 395 the Goths were an armed power that could threaten either half of the empire, while the western army had been bled white by two civil wars.
 
