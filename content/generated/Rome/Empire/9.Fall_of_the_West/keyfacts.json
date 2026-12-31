@@ -45,6 +45,16 @@
       "name": "Priscus",
       "text": "Greek diplomat who visited Attila's court in 449 and described it.",
       "sec": "attila"
+    },
+    {
+      "name": "Ricimer",
+      "text": "General of Suebian and Visigothic descent who made and unmade four western emperors (456–472).",
+      "sec": "the-last-emperor"
+    },
+    {
+      "name": "Majorian",
+      "text": "The last energetic western emperor (457–461), executed by Ricimer.",
+      "sec": "the-last-emperor"
     }
   ],
   "dates": [
@@ -94,9 +104,19 @@
       "sec": "murder-and-vandal-sack"
     },
     {
+      "when": "468",
+      "text": "The great fleet against the Vandals is destroyed off Cape Bon.",
+      "sec": "the-last-emperor"
+    },
+    {
       "when": "4 September 476",
       "text": "Odoacer deposes Romulus Augustulus.",
       "sec": "the-last-emperor"
+    },
+    {
+      "when": "1453",
+      "text": "The Ottomans take Constantinople: the end of the Eastern Roman Empire.",
+      "sec": "why-the-east-survived"
     }
   ],
   "terms": [
@@ -159,6 +179,11 @@
       "latin": "flagellum Dei",
       "english": "\"The scourge of God\", the medieval name for Attila",
       "sec": "attila"
+    },
+    {
+      "latin": "Rhōmaioi (Ῥωμαῖοι)",
+      "english": "\"Romans\": what the people of the \"Byzantine\" Empire called themselves",
+      "sec": "why-the-east-survived"
     }
   ]
 }

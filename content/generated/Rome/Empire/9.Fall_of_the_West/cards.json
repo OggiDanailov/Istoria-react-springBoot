@@ -1352,5 +1352,181 @@
         ]
       }
     ]
+  },
+  "reigns": {
+    "title": "The last emperors of West and East, 395–491",
+    "from": 395,
+    "to": 491,
+    "hint": "Tap a bar or a name. Pale bars: short-lived emperors and puppets of the generals. In the West thirteen emperors came and went in 81 years; in the East six ruled in 96.",
+    "lanes": [
+      {
+        "name": "West (Ravenna, Rome)",
+        "color": "#7f9cc0",
+        "color2": "#9fb6d3",
+        "light": "#d6e0ec",
+        "reigns": [
+          {
+            "name": "Honorius",
+            "from": 395,
+            "to": 423,
+            "years": "395–423",
+            "puppet": 0,
+            "text": "Theodosius's younger son, emperor at 10. Ruled through the general Stilicho, then from safe Ravenna; under him Britain was given up and Rome was sacked in 410."
+          },
+          {
+            "name": "Constantius III",
+            "from": 421,
+            "to": 421.6,
+            "years": "421",
+            "puppet": 0,
+            "text": "The general who defeated usurpers and married Galla Placidia; co-emperor for seven months before he died."
+          },
+          {
+            "name": "Joannes",
+            "from": 423,
+            "to": 425,
+            "years": "423–425",
+            "puppet": 1,
+            "text": "A senior official proclaimed in Rome; the East refused to accept him, and he was captured and executed."
+          },
+          {
+            "name": "Valentinian III",
+            "from": 425,
+            "to": 455,
+            "years": "425–455",
+            "puppet": 0,
+            "text": "Placed on the throne at six by the East; his mother Galla Placidia and then Aetius governed. Africa was lost in 439. He killed Aetius in 454 and was murdered in 455."
+          },
+          {
+            "name": "Petronius Maximus",
+            "from": 455,
+            "to": 455.25,
+            "years": "455",
+            "puppet": 1,
+            "text": "A rich senator who seized the throne; killed by a Roman mob after 11 weeks as the Vandals arrived."
+          },
+          {
+            "name": "Avitus",
+            "from": 455,
+            "to": 456.8,
+            "years": "455–456",
+            "puppet": 1,
+            "text": "A Gallic noble raised by the Visigoths; deposed by the generals Ricimer and Majorian and made a bishop."
+          },
+          {
+            "name": "Majorian",
+            "from": 457,
+            "to": 461,
+            "years": "457–461",
+            "puppet": 0,
+            "text": "The last energetic western emperor: he passed reforms and prepared a fleet to retake Africa, but it was burned and Ricimer had him executed."
+          },
+          {
+            "name": "Libius Severus",
+            "from": 461,
+            "to": 465,
+            "years": "461–465",
+            "puppet": 1,
+            "text": "A puppet of Ricimer, never recognised by the East."
+          },
+          {
+            "name": "Anthemius",
+            "from": 467,
+            "to": 472,
+            "years": "467–472",
+            "puppet": 0,
+            "text": "A Greek nobleman sent from Constantinople; the great joint attack on the Vandals failed in 468, and he was killed in a civil war with Ricimer."
+          },
+          {
+            "name": "Olybrius",
+            "from": 472,
+            "to": 472.6,
+            "years": "472",
+            "puppet": 1,
+            "text": "Ricimer's last choice; both died within months."
+          },
+          {
+            "name": "Glycerius",
+            "from": 473,
+            "to": 474.5,
+            "years": "473–474",
+            "puppet": 1,
+            "text": "An officer raised by the Burgundian general Gundobad; deposed by Julius Nepos and made a bishop."
+          },
+          {
+            "name": "Julius Nepos",
+            "from": 474,
+            "to": 475.6,
+            "years": "474–475 (claimed till 480)",
+            "puppet": 0,
+            "text": "Sent from the East; driven out by Orestes, he kept the title in Dalmatia until he was murdered in 480."
+          },
+          {
+            "name": "Romulus Augustulus",
+            "from": 475.8,
+            "to": 476.7,
+            "years": "475–476",
+            "puppet": 1,
+            "text": "The teenage son of Orestes, never recognised outside Italy; deposed by Odoacer on 4 September 476 and pensioned off."
+          }
+        ]
+      },
+      {
+        "name": "East (Constantinople)",
+        "color": "#c77d74",
+        "color2": "#dba39b",
+        "light": "#efd9d5",
+        "reigns": [
+          {
+            "name": "Arcadius",
+            "from": 395,
+            "to": 408,
+            "years": "395–408",
+            "puppet": 0,
+            "text": "Theodosius's elder son; ruled through ministers and his wife Eudoxia, who had the bishop John Chrysostom exiled."
+          },
+          {
+            "name": "Theodosius II",
+            "from": 408,
+            "to": 450,
+            "years": "408–450",
+            "puppet": 0,
+            "text": "Emperor at seven, ruled 42 years: built the Theodosian Walls of Constantinople, issued the Theodosian Code of laws (438) and paid Attila to stay away."
+          },
+          {
+            "name": "Marcian",
+            "from": 450,
+            "to": 457,
+            "years": "450–457",
+            "puppet": 0,
+            "text": "A veteran officer who stopped paying the Huns and called the Council of Chalcedon (451)."
+          },
+          {
+            "name": "Leo I",
+            "from": 457,
+            "to": 474,
+            "years": "457–474",
+            "puppet": 0,
+            "text": "An officer from Thrace; sent the failed fleet against the Vandals in 468 and freed himself from the general Aspar by having him killed in 471."
+          },
+          {
+            "name": "Leo II",
+            "from": 474,
+            "to": 474.9,
+            "years": "474",
+            "puppet": 0,
+            "text": "Leo I's grandson, a child who died within the year."
+          },
+          {
+            "name": "Zeno",
+            "from": 474,
+            "to": 491,
+            "years": "474–491",
+            "puppet": 0,
+            "text": "An Isaurian general, briefly driven out by Basiliscus (475–476); accepted the regalia from Odoacer and in 488 sent Theodoric's Ostrogoths to Italy."
+          }
+        ]
+      }
+    ]
   }
 }

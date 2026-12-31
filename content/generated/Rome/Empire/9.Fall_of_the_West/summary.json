@@ -1,0 +1,1401 @@
+{
+  "title": "The chapter in one minute",
+  "map": {
+    "id": "summary-fall",
+    "sec": "summary",
+    "title": "",
+    "caption": "",
+    "bounds": {
+      "latMin": 30.0,
+      "latMax": 57.0,
+      "lonMin": -10.0,
+      "lonMax": 46.0
+    },
+    "regions": [
+      {
+        "name": "Western Empire",
+        "color": "#7f9cc0",
+        "label": [
+          46.4,
+          0.8
+        ],
+        "parts": [
+          [
+            [
+              55.0,
+              -7.0
+            ],
+            [
+              55.0,
+              -1.4
+            ],
+            [
+              53.0,
+              1.0
+            ],
+            [
+              51.4,
+              2.0
+            ],
+            [
+              50.5,
+              1.0
+            ],
+            [
+              49.8,
+              -6.0
+            ]
+          ],
+          [
+            [
+              51.2,
+              2.4
+            ],
+            [
+              51.8,
+              6.2
+            ],
+            [
+              50.5,
+              6.5
+            ],
+            [
+              49.0,
+              8.3
+            ],
+            [
+              47.6,
+              7.6
+            ],
+            [
+              46.4,
+              6.4
+            ],
+            [
+              45.0,
+              7.0
+            ],
+            [
+              43.8,
+              7.6
+            ],
+            [
+              43.0,
+              6.0
+            ],
+            [
+              43.3,
+              3.5
+            ],
+            [
+              42.4,
+              3.1
+            ],
+            [
+              43.3,
+              -1.8
+            ],
+            [
+              46.0,
+              -2.0
+            ],
+            [
+              48.6,
+              -5.5
+            ],
+            [
+              49.8,
+              -1.5
+            ],
+            [
+              50.2,
+              1.5
+            ]
+          ],
+          [
+            [
+              43.9,
+              -9.6
+            ],
+            [
+              43.5,
+              -1.8
+            ],
+            [
+              42.5,
+              3.3
+            ],
+            [
+              36.0,
+              -1.0
+            ],
+            [
+              35.8,
+              -6.5
+            ],
+            [
+              37.0,
+              -9.8
+            ]
+          ],
+          [
+            [
+              46.6,
+              6.8
+            ],
+            [
+              47.6,
+              9.6
+            ],
+            [
+              47.6,
+              13.0
+            ],
+            [
+              46.5,
+              14.2
+            ],
+            [
+              45.6,
+              13.8
+            ],
+            [
+              44.0,
+              13.5
+            ],
+            [
+              37.0,
+              16.5
+            ],
+            [
+              36.5,
+              12.0
+            ],
+            [
+              38.8,
+              7.8
+            ],
+            [
+              41.5,
+              8.0
+            ],
+            [
+              43.8,
+              7.4
+            ]
+          ],
+          [
+            [
+              37.6,
+              -6.5
+            ],
+            [
+              37.6,
+              11.4
+            ],
+            [
+              33.2,
+              12.5
+            ],
+            [
+              31.0,
+              19.5
+            ],
+            [
+              30.0,
+              19.5
+            ],
+            [
+              32.6,
+              10.0
+            ],
+            [
+              34.0,
+              0.0
+            ],
+            [
+              33.8,
+              -6.5
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Eastern Empire",
+        "color": "#c77d74",
+        "label": [
+          35.4,
+          37.4
+        ],
+        "parts": [
+          [
+            [
+              48.3,
+              14.2
+            ],
+            [
+              48.3,
+              19.2
+            ],
+            [
+              46.0,
+              21.0
+            ],
+            [
+              44.8,
+              22.6
+            ],
+            [
+              44.2,
+              26.0
+            ],
+            [
+              41.0,
+              26.0
+            ],
+            [
+              36.0,
+              26.0
+            ],
+            [
+              36.0,
+              22.5
+            ],
+            [
+              38.5,
+              20.0
+            ],
+            [
+              40.5,
+              19.0
+            ],
+            [
+              42.5,
+              18.0
+            ],
+            [
+              45.3,
+              13.7
+            ],
+            [
+              46.5,
+              14.2
+            ],
+            [
+              47.6,
+              13.0
+            ]
+          ],
+          [
+            [
+              44.0,
+              26.0
+            ],
+            [
+              44.4,
+              29.2
+            ],
+            [
+              42.3,
+              33.0
+            ],
+            [
+              41.9,
+              40.5
+            ],
+            [
+              40.6,
+              42.5
+            ],
+            [
+              38.2,
+              43.6
+            ],
+            [
+              37.2,
+              42.4
+            ],
+            [
+              36.0,
+              41.0
+            ],
+            [
+              34.5,
+              40.8
+            ],
+            [
+              33.0,
+              38.8
+            ],
+            [
+              31.0,
+              37.5
+            ],
+            [
+              29.5,
+              35.3
+            ],
+            [
+              28.0,
+              34.6
+            ],
+            [
+              24.0,
+              35.6
+            ],
+            [
+              24.0,
+              29.0
+            ],
+            [
+              30.5,
+              25.0
+            ],
+            [
+              31.8,
+              20.0
+            ],
+            [
+              33.5,
+              20.0
+            ],
+            [
+              35.5,
+              26.0
+            ],
+            [
+              41.0,
+              26.0
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Vandals",
+        "color": "#c9a03a",
+        "label": [
+          32.4,
+          9.5
+        ],
+        "parts": [
+          [
+            [
+              37.4,
+              6.5
+            ],
+            [
+              37.4,
+              11.4
+            ],
+            [
+              33.2,
+              12.5
+            ],
+            [
+              32.4,
+              15.5
+            ],
+            [
+              31.2,
+              15.0
+            ],
+            [
+              33.4,
+              9.6
+            ],
+            [
+              34.6,
+              6.5
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Visigoths",
+        "color": "#8fb070",
+        "label": [
+          40.3,
+          -4.0
+        ],
+        "parts": [
+          [
+            [
+              47.2,
+              -2.5
+            ],
+            [
+              46.6,
+              2.6
+            ],
+            [
+              44.0,
+              4.6
+            ],
+            [
+              43.3,
+              3.4
+            ],
+            [
+              42.4,
+              3.3
+            ],
+            [
+              36.5,
+              -1.0
+            ],
+            [
+              35.8,
+              -6.5
+            ],
+            [
+              37.0,
+              -9.8
+            ],
+            [
+              43.9,
+              -9.6
+            ],
+            [
+              43.5,
+              -1.5
+            ],
+            [
+              45.5,
+              -1.5
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Franks",
+        "color": "#9a7fb8",
+        "label": [
+          50.6,
+          3.2
+        ],
+        "parts": [
+          [
+            [
+              51.4,
+              2.4
+            ],
+            [
+              51.8,
+              6.2
+            ],
+            [
+              50.4,
+              6.6
+            ],
+            [
+              49.0,
+              8.2
+            ],
+            [
+              48.3,
+              5.5
+            ],
+            [
+              48.6,
+              2.0
+            ],
+            [
+              49.9,
+              1.2
+            ],
+            [
+              50.9,
+              1.6
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Angles and Saxons",
+        "color": "#b98a6a",
+        "label": [
+          55.4,
+          3.0
+        ],
+        "parts": [
+          [
+            [
+              55.5,
+              -2.0
+            ],
+            [
+              54.5,
+              0.0
+            ],
+            [
+              52.8,
+              1.9
+            ],
+            [
+              51.4,
+              1.5
+            ],
+            [
+              50.7,
+              0.4
+            ],
+            [
+              51.0,
+              -1.5
+            ],
+            [
+              53.2,
+              -2.2
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Odoacer's Italy",
+        "color": "#7f9cc0",
+        "label": [
+          43.3,
+          12.6
+        ],
+        "parts": [
+          [
+            [
+              46.6,
+              6.8
+            ],
+            [
+              47.6,
+              9.6
+            ],
+            [
+              47.6,
+              13.0
+            ],
+            [
+              46.5,
+              14.2
+            ],
+            [
+              45.6,
+              13.8
+            ],
+            [
+              44.0,
+              13.5
+            ],
+            [
+              37.0,
+              16.5
+            ],
+            [
+              36.5,
+              12.0
+            ],
+            [
+              38.8,
+              7.8
+            ],
+            [
+              41.5,
+              8.0
+            ],
+            [
+              43.8,
+              7.4
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Ostrogoths",
+        "color": "#d6a24e",
+        "label": [
+          43.3,
+          12.6
+        ],
+        "parts": [
+          [
+            [
+              46.6,
+              6.8
+            ],
+            [
+              47.6,
+              9.6
+            ],
+            [
+              47.6,
+              13.0
+            ],
+            [
+              46.5,
+              14.2
+            ],
+            [
+              45.6,
+              13.8
+            ],
+            [
+              44.0,
+              13.5
+            ],
+            [
+              37.0,
+              16.5
+            ],
+            [
+              36.5,
+              12.0
+            ],
+            [
+              38.8,
+              7.8
+            ],
+            [
+              41.5,
+              8.0
+            ],
+            [
+              43.8,
+              7.4
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Justinian's reconquests",
+        "color": "#c77d74",
+        "label": [
+          33.0,
+          8.0
+        ],
+        "parts": [
+          [
+            [
+              46.6,
+              6.8
+            ],
+            [
+              47.6,
+              9.6
+            ],
+            [
+              47.6,
+              13.0
+            ],
+            [
+              46.5,
+              14.2
+            ],
+            [
+              45.6,
+              13.8
+            ],
+            [
+              44.0,
+              13.5
+            ],
+            [
+              37.0,
+              16.5
+            ],
+            [
+              36.5,
+              12.0
+            ],
+            [
+              38.8,
+              7.8
+            ],
+            [
+              41.5,
+              8.0
+            ],
+            [
+              43.8,
+              7.4
+            ]
+          ],
+          [
+            [
+              37.4,
+              6.5
+            ],
+            [
+              37.4,
+              11.4
+            ],
+            [
+              33.2,
+              12.5
+            ],
+            [
+              32.4,
+              15.5
+            ],
+            [
+              31.2,
+              15.0
+            ],
+            [
+              33.4,
+              9.6
+            ],
+            [
+              34.6,
+              6.5
+            ]
+          ],
+          [
+            [
+              38.5,
+              -1.0
+            ],
+            [
+              37.0,
+              -1.5
+            ],
+            [
+              36.0,
+              -5.4
+            ],
+            [
+              36.9,
+              -7.0
+            ],
+            [
+              37.6,
+              -5.5
+            ]
+          ]
+        ]
+      }
+    ],
+    "places": [
+      {
+        "name": "Rome",
+        "lat": 41.893,
+        "lon": 12.483,
+        "side": "l",
+        "dy": 8,
+        "kind": "rome"
+      },
+      {
+        "name": "Constantinople",
+        "lat": 41.01,
+        "lon": 28.98,
+        "side": "r",
+        "dy": 6
+      },
+      {
+        "name": "Ravenna",
+        "lat": 44.42,
+        "lon": 12.2,
+        "side": "r",
+        "dy": -4
+      },
+      {
+        "name": "Carthage",
+        "lat": 36.85,
+        "lon": 10.33,
+        "side": "r"
+      },
+      {
+        "name": "Catalaunian Plains",
+        "lat": 48.95,
+        "lon": 4.37,
+        "side": "r",
+        "kind": "battle"
+      }
+    ],
+    "peoples": []
+  },
+  "steps": [
+    {
+      "tick": "395",
+      "when": "January 395",
+      "title": "Two empires, two boys",
+      "text": "Theodosius dies. Arcadius, 17, takes the East; Honorius, 10, the West. Generals and ministers rule for them.",
+      "show": [
+        0,
+        1
+      ]
+    },
+    {
+      "tick": "410",
+      "when": "AD 406–410",
+      "title": "The frontier breaks, Rome is sacked",
+      "text": "Vandals, Alans and Suebi cross the Rhine; Britain is left to defend itself; in 410 Alaric's Goths plunder Rome.",
+      "show": [
+        0,
+        1
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            46.0,
+            9.0
+          ],
+          "scale": 1.8
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 14,
+          "path": [
+            [
+              50.8,
+              10.5
+            ],
+            [
+              50.0,
+              8.3
+            ],
+            [
+              48.8,
+              5.0
+            ],
+            [
+              47.0,
+              2.5
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.2,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 12,
+          "path": [
+            [
+              45.4,
+              14.5
+            ],
+            [
+              43.5,
+              12.0
+            ],
+            [
+              41.95,
+              12.5
+            ]
+          ],
+          "t0": 1.4,
+          "t1": 3.2,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "fire",
+          "at": [
+            41.9,
+            12.5
+          ],
+          "n": 6,
+          "spread": 0.15,
+          "t0": 3.2,
+          "stagger": 0.2,
+          "size": 0.4
+        }
+      ]
+    },
+    {
+      "tick": "418",
+      "when": "AD 418",
+      "title": "A kingdom inside the empire",
+      "text": "The Visigoths are settled around Toulouse with their own king: the first barbarian kingdom on Roman soil.",
+      "show": [
+        0,
+        1,
+        3
+      ],
+      "focus": 3
+    },
+    {
+      "tick": "439",
+      "when": "AD 429–439",
+      "title": "Africa lost",
+      "text": "The Vandals of King Gaiseric take Carthage. The West loses its richest taxes and its grain.",
+      "show": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "focus": 2,
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            36.5,
+            6.0
+          ],
+          "scale": 2.4
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 14,
+          "path": [
+            [
+              36.2,
+              -5.4
+            ],
+            [
+              35.6,
+              -1.0
+            ],
+            [
+              36.6,
+              6.0
+            ],
+            [
+              36.85,
+              10.2
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 3.0,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "451",
+      "when": "AD 451",
+      "title": "Attila stopped",
+      "text": "Aetius and the Visigoths halt the Huns on the Catalaunian Plains. Two years later Attila dies and his empire vanishes.",
+      "show": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            48.0,
+            10.0
+          ],
+          "scale": 2.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 16,
+          "path": [
+            [
+              47.2,
+              19.5
+            ],
+            [
+              48.2,
+              12.0
+            ],
+            [
+              48.95,
+              4.6
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.4,
+          "spread": 0.3,
+          "keep": false,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              46.0,
+              1.5
+            ],
+            [
+              47.6,
+              3.4
+            ],
+            [
+              48.8,
+              4.2
+            ]
+          ],
+          "t0": 1.2,
+          "t1": 2.6,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "455",
+      "when": "AD 454–455",
+      "title": "Murders and the Vandal sack",
+      "text": "Valentinian III kills Aetius and is murdered himself. The Vandals sail in and plunder Rome for two weeks.",
+      "show": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            39.5,
+            11.0
+          ],
+          "scale": 3.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 14,
+          "path": [
+            [
+              36.9,
+              10.3
+            ],
+            [
+              38.8,
+              11.3
+            ],
+            [
+              41.0,
+              12.2
+            ],
+            [
+              41.9,
+              12.45
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.4,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "fire",
+          "at": [
+            41.9,
+            12.5
+          ],
+          "n": 6,
+          "spread": 0.15,
+          "t0": 2.4,
+          "stagger": 0.2,
+          "size": 0.4
+        }
+      ]
+    },
+    {
+      "tick": "468",
+      "when": "AD 457–472",
+      "title": "Puppet emperors, a lost fleet",
+      "text": "The general Ricimer makes and unmakes emperors. A huge eastern and western fleet sent against the Vandals burns off Cape Bon in 468.",
+      "show": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            36.5,
+            15.0
+          ],
+          "scale": 2.6
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 16,
+          "path": [
+            [
+              36.0,
+              22.0
+            ],
+            [
+              36.4,
+              17.0
+            ],
+            [
+              37.0,
+              11.3
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.4,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "fire",
+          "at": [
+            37.05,
+            11.1
+          ],
+          "n": 8,
+          "spread": 0.3,
+          "t0": 2.4,
+          "stagger": 0.15,
+          "size": 0.4
+        }
+      ]
+    },
+    {
+      "tick": "476",
+      "when": "4 September 476",
+      "title": "The last western emperor",
+      "text": "Odoacer deposes the boy Romulus Augustulus, rules Italy as a king and sends the imperial regalia to Constantinople.",
+      "scene": {
+        "figures": [
+          {
+            "look": "murmillo",
+            "label": "Odoacer",
+            "x": 0.3,
+            "scale": 1.1
+          },
+          {
+            "look": "emperor",
+            "label": "Romulus Augustulus",
+            "x": 0.62,
+            "scale": 0.85
+          },
+          {
+            "look": "murmillo",
+            "label": "",
+            "x": 0.88,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "tick": "493",
+      "when": "AD 488–493",
+      "title": "Kingdoms everywhere",
+      "text": "The emperor Zeno sends Theodoric's Ostrogoths to Italy, where Theodoric kills Odoacer. The West is now a patchwork of kingdoms.",
+      "show": [
+        1,
+        3,
+        2,
+        4,
+        5,
+        7
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            44.0,
+            17.0
+          ],
+          "scale": 2.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 14,
+          "path": [
+            [
+              43.6,
+              25.4
+            ],
+            [
+              44.5,
+              20.5
+            ],
+            [
+              45.6,
+              14.0
+            ],
+            [
+              44.5,
+              12.2
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 3.0,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "East",
+      "when": "5th century",
+      "title": "Why the East survived",
+      "text": "Constantinople's walls and straits, the wealth of Egypt, Syria and Asia Minor, a shorter frontier and emperors who controlled their generals.",
+      "show": [
+        1,
+        3,
+        2,
+        4,
+        5,
+        7
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            38.5,
+            30.0
+          ],
+          "scale": 1.8
+        }
+      ]
+    },
+    {
+      "tick": "554",
+      "when": "AD 527–565",
+      "title": "Justinian strikes back",
+      "text": "The eastern emperor Justinian retakes Africa from the Vandals, Italy from the Ostrogoths and the south of Spain.",
+      "show": [
+        1,
+        3,
+        4,
+        5,
+        8
+      ],
+      "focus": 8,
+      "anim": [
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              41.0,
+              28.9
+            ],
+            [
+              36.0,
+              22.0
+            ],
+            [
+              36.85,
+              10.3
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.0,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "march",
+          "side": "rome",
+          "n": 14,
+          "path": [
+            [
+              36.85,
+              10.3
+            ],
+            [
+              38.0,
+              15.5
+            ],
+            [
+              41.9,
+              12.5
+            ]
+          ],
+          "t0": 2.0,
+          "t1": 3.4,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "tick": "1453",
+      "when": "29 May 1453",
+      "title": "The end of Rome",
+      "text": "Nearly a thousand years after 476, the Ottoman sultan Mehmed II takes Constantinople. The Roman Empire, which its people never called \"Byzantine\", is over.",
+      "show": [
+        1
+      ],
+      "zoom": [
+        {
+          "t": 0,
+          "at": [
+            41.0,
+            28.9
+          ],
+          "scale": 6.0
+        }
+      ],
+      "anim": [
+        {
+          "type": "march",
+          "side": "gaul",
+          "n": 18,
+          "path": [
+            [
+              40.6,
+              27.4
+            ],
+            [
+              40.9,
+              28.3
+            ],
+            [
+              41.02,
+              28.93
+            ]
+          ],
+          "t0": 0.2,
+          "t1": 2.6,
+          "spread": 0.3,
+          "keep": true,
+          "size": 0.5
+        },
+        {
+          "type": "fire",
+          "at": [
+            41.01,
+            28.98
+          ],
+          "n": 6,
+          "spread": 0.08,
+          "t0": 2.6,
+          "stagger": 0.2,
+          "size": 0.4
+        }
+      ]
+    }
+  ]
+}

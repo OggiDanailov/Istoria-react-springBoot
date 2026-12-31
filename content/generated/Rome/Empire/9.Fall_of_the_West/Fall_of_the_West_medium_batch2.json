@@ -184,7 +184,24 @@
       "difficulty": 2,
       "textReference": "#the-last-emperor",
       "explanation": "Odoacer ruled Italy himself and sent the imperial regalia to the emperor in Constantinople.",
-      "sourceQuote": "Odoacer then ruled Italy himself and sent the imperial regalia to the emperor in Constantinople.",
+      "sourceQuote": "He ruled Italy as a king and sent the imperial regalia to the emperor Zeno in Constantinople, with the message that one emperor was enough for the whole world.",
+      "reviewFlags": []
+    },
+    {
+      "question": "Which of these helped the Eastern Empire survive when the West fell?",
+      "options": [
+        "Constantinople's sea and the Theodosian Walls, which no enemy broke for a thousand years",
+        "It had no barbarian neighbours",
+        "It had stopped collecting taxes",
+        "It moved its capital to Rome"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "difficulty": 2,
+      "textReference": "#why-the-east-survived",
+      "explanation": "The East also held the richest provinces, had a shorter frontier, and its emperors controlled their generals.",
+      "sourceQuote": "Constantinople stood on a peninsula protected by the sea on three sides and, from 413, by the Theodosian Walls on the fourth: a double line of walls and a moat that no enemy broke for a thousand years.",
       "reviewFlags": []
     }
   ]

@@ -327,6 +327,16 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 @keyframes sm-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 .pantheon { margin: 6px 0 14px; padding: 12px; border-radius: 16px; background: #fbf3e4; border: 2px solid #d9caa8; display: grid; gap: 8px; max-width: 560px; }
 .pn-head { display: flex; justify-content: space-between; align-items: baseline; }
+/* a chart of reigns: one lane per court, a bar per ruler; tap a bar or a name */
+.reigns svg { display: block; width: 100%; height: auto; margin: 8px 0 4px; }
+.reigns .bar { cursor: pointer; stroke: #fbf3e4; stroke-width: .8; }
+.reigns .bar.on { stroke: #2a211c; stroke-width: 1.6; }
+.reigns .lane-name { font: 800 9px system-ui, sans-serif; fill: #5a4d40; letter-spacing: .08em; text-transform: uppercase; }
+.reigns .bar-name { font: 700 7px system-ui, sans-serif; fill: #2a211c; pointer-events: none; }
+.reigns .tick { font: 600 7.5px system-ui, sans-serif; fill: #7a6c5d; }
+.reigns .pick { font-weight: 400; min-height: 3.2em; margin: 4px 0 8px; padding: 8px 10px; border-radius: 10px; background: #f3e7cc; line-height: 1.45; }
+.reigns ol { margin: 0 0 10px; padding-left: 1.3em; } .reigns li { margin: .3em 0; line-height: 1.4; cursor: pointer; } .reigns li.on { font-weight: 700; }
+.reigns h4 { margin: 10px 0 2px; font-size: 14px; }
 .pn-head b { font-family: var(--display); font-weight: 400; font-size: 20px; }
 .pn-count { font-size: 12px; font-weight: 800; color: #8e2b22; font-variant-numeric: tabular-nums; }
 .pn-stage { position: relative; }
@@ -988,6 +998,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-who]').forEach(mountWhoCard)
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
+  body.querySelectorAll('[data-reigns]').forEach(mountReignsCard)
   body.querySelectorAll('.ctable-wrap').forEach(w => w.classList.toggle('wide', w.scrollWidth > w.clientWidth + 1 || w.querySelectorAll('th').length >= 4 && w.clientWidth < 420))   // swipe hint where the table is wider than the screen
   body.querySelectorAll('.cmap.regions').forEach(f => {   // play the peoples' map when it scrolls into view
     f.classList.add('anim')
@@ -1062,6 +1073,7 @@ const CHRONICLE_EXTRAS = {
   'diocletian-and-constantine:constantine-rise': '<div class="pantheon ship" data-tree="tetrarchs"></div>',
   'constantines-sons-to-theodosius:sons-of-constantine': '<div class="pantheon ship" data-tree="constantinians"></div><div class="pantheon summary" data-summary="brothers"></div>',
   'fall-of-the-west:huns-and-migration': '<div class="pantheon summary" data-summary="migration"></div>',
+  'fall-of-the-west:the-last-emperor': '<div class="pantheon reigns" data-reigns="reigns"></div>',
   'severans:julia-domna': '<div class="pantheon ship" data-tree="severan"></div>',
   'five-good-emperors:five-good-emperors-debate': '<div class="pantheon ship" data-tree="antonine"></div>',
   'tiberius-and-caligula:tiberius-before-power': '<div class="pantheon ship" data-tree="julioclaudian"></div>',
@@ -4170,6 +4182,30 @@ function drawScene(cv, sc, W, H, t, T = 0) {
     c.fillStyle = 'rgba(251, 243, 228, .92)'; c.beginPath(); c.roundRect(x - w / 2, y - 11, w, 16, 6); c.fill(); c.fillStyle = '#8e2b22'; c.fillText(n.text, x, y + 1)
   }
 }
+// a chart of reigns (chapter cards.json, type 'reigns'): lanes of rulers on one time axis
+function mountReignsCard(el) {
+  const R = CH.cards?.[el.dataset.reigns]; if (!R) return
+  const t = (en, bg) => LANG === 'bg' ? bg : en, y0 = R.from, y1 = R.to, W = 340, L = 8, X = y => L + (y - y0) / (y1 - y0) * (W - 2 * L)
+  const LANE = 34, top = 14, H = top + R.lanes.length * (LANE + 16) + 14
+  const all = R.lanes.flatMap((ln, li) => ln.reigns.map(r => ({ ...r, li })))
+  let svg = ''
+  R.lanes.forEach((ln, li) => {
+    const y = top + li * (LANE + 16)
+    svg += `<text class="lane-name" x="${L}" y="${y - 3}">${esc(ln.name)}</text>`
+    ln.reigns.forEach((r, k) => {
+      const i = all.findIndex(a => a === all.filter(b => b.li === li)[k]), x = X(r.from), w = Math.max(2.5, X(r.to) - X(r.from))
+      svg += `<rect class="bar" data-i="${i}" x="${x.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="${LANE}" rx="2" fill="${r.puppet ? ln.light : (k % 2 ? ln.color : ln.color2)}"/>`
+      if (w > r.name.length * 3.7 + 4) svg += `<text class="bar-name" x="${(x + w / 2).toFixed(1)}" y="${y + LANE / 2 + 2.5}" text-anchor="middle">${esc(r.name)}</text>`
+    })
+  })
+  for (let yr = Math.ceil(y0 / 25) * 25; yr <= y1; yr += 25) svg += `<line x1="${X(yr)}" x2="${X(yr)}" y1="${top - 2}" y2="${H - 12}" stroke="#d9caa8" stroke-dasharray="2 2"/><text class="tick" x="${X(yr)}" y="${H - 3}" text-anchor="middle">${yr}</text>`
+  el.innerHTML = `<div class="pn-head"><b>${esc(R.title)}</b></div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(R.title)}">${svg}</svg>
+    <p class="pick" aria-live="polite">${esc(R.hint)}</p>
+    ${R.lanes.map((ln, li) => `<h4>${esc(ln.name)}</h4><ol>${all.map((r, i) => r.li === li ? `<li data-i="${i}"><b>${esc(r.name)}</b> (${esc(r.years)})</li>` : '').join('')}</ol>`).join('')}`
+  const pick = el.querySelector('.pick')
+  const show = i => { const r = all[i]; pick.innerHTML = `<b>${esc(r.name)}</b> (${esc(r.years)}): ${esc(r.text)}`; el.querySelectorAll('[data-i]').forEach(e => e.classList.toggle('on', +e.dataset.i === i)) }
+  el.addEventListener('click', e => { const d = e.target.closest('[data-i]'); if (d) show(+d.dataset.i) })
+}
 function mountSummary(el) {
   const S = el.dataset.summary ? CH.cards?.[el.dataset.summary] : CH.summary   // the chapter's closing card, or a step card of a section
   if (!S) return
@@ -4385,11 +4421,19 @@ function empireMap(year, since, { all = false, zoom = false } = {}) {
   // names: what is new always; on the big map everything, except Italy's small pieces (too crowded at that scale)
   const named = held.filter(r => r.id !== 'rome' && (isNew(r) || (all && (italy || !r.small))))
   for (const r of named) { const [x, y] = P(...r.at); art += `<text class="terr-name${isNew(r) ? ' new' : ''}" x="${x.toFixed(1)}" y="${(y + 2.5).toFixed(1)}" text-anchor="middle">${esc(regionName(r, !italy))}</text>` }
-  for (const r of lost) { const [x, y] = P(...r.at); art += `<text class="terr-name lost" x="${x.toFixed(1)}" y="${(y + 2.5).toFixed(1)}" text-anchor="middle">${esc(regionName(r, !italy))}</text>` }
+  for (const r of lost.length <= 6 ? lost : []) { const [x, y] = P(...r.at); art += `<text class="terr-name lost" x="${x.toFixed(1)}" y="${(y + 2.5).toFixed(1)}" text-anchor="middle">${esc(regionName(r, !italy))}</text>` }
   art += `<text x="${(rx + (italy ? 6 : -4)).toFixed(1)}" y="${(ry - (italy ? 4 : 3)).toFixed(1)}" text-anchor="${italy ? 'start' : 'end'}">${LANG === 'bg' ? 'Рим' : 'Rome'}</text>`   // on the big map to the left, clear of Illyria
   return { svg: `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${LANG === 'bg' ? 'Карта на римската територия' : 'Map of Roman territory'}">${art}</svg>`, fresh: held.filter(isNew), lost }
 }
-const lostText = lost => lost?.length ? `<br>${LANG === 'bg' ? 'Загубено' : 'Lost'}: ${lost.map(r => `<b>${esc(regionName(r))}</b> (${LANG === 'bg' ? 'ок. ' : 'c. '}${yearText(r.to)})`).join(', ')}.` : ''
+const lostText = lost => {   // many losses (the end of the West): grouped by year, a few names each
+  if (!lost?.length) return ''
+  const c = LANG === 'bg' ? 'ок. ' : 'c. ', head = `<br>${LANG === 'bg' ? 'Загубено' : 'Lost'}: `
+  if (lost.length <= 6) return head + lost.map(r => `<b>${esc(regionName(r))}</b> (${c}${yearText(r.to)})`).join(', ') + '.'
+  const years = [...new Set(lost.map(r => r.to))].sort((a, b) => a - b)
+  const area = r => Math.abs(r.pts.reduce((s, [a, b], i) => { const [c2, d] = r.pts[(i + 1) % r.pts.length]; return s + a * d - c2 * b }, 0))   // the biggest lands first
+  return head + years.map(y => { const g = lost.filter(r => r.to === y).sort((p, q) => area(q) - area(p)), more = g.length - 3
+    return `${c}${yearText(y)}: ${g.slice(0, 3).map(r => `<b>${esc(regionName(r))}</b>`).join(', ')}${more > 0 ? (LANG === 'bg' ? ` и още ${more}` : ` and ${more} more`) : ''}` }).join('; ') + '.'
+}
 const freshText = fresh => fresh.length ? `${LANG === 'bg' ? 'Спечелено в тази глава' : 'Won in this chapter'}: ${fresh.map(r => `<b>${esc(regionName(r))}</b> (${yearText(r.from)})`).join(', ')}` : (LANG === 'bg' ? 'В тази глава няма спечелени земи.' : 'No land won in this chapter.')
 const worldKey = (won = true, lost = false) => `<div class="world-key"><span><i style="background:#d58c84"></i>${LANG === 'bg' ? 'вече римска' : 'already Roman'}</span>${won ? `<span><i style="background:#e0a63a"></i>${LANG === 'bg' ? 'спечелена в тази глава' : 'won in this chapter'}</span>` : ''}${lost ? `<span><i style="background:#cfc5ba;border:1px dashed #7a6c5d"></i>${LANG === 'bg' ? 'загубена в тази глава' : 'lost in this chapter'}</span>` : ''}</div>`   // the yellow key only when something yellow is on the map
 // at the end of each chapter's chronicle: Rome after this chapter
