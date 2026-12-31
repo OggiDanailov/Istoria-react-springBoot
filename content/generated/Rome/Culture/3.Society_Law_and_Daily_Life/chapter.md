@@ -2,7 +2,7 @@
 
 ## A Pause in the Story {#a-pause}
 
-So far this book has followed kings, consuls and wars. This chapter pauses the story to ask a different question: what was it like to be a Roman? Who counted as a citizen, how did families work, what did the law say, where did people live, how did they earn a living and how did they enjoy themselves?
+So far this chronicle has followed kings, consuls and wars. This chapter pauses the story to ask a different question: what was it like to be a Roman? Who counted as a citizen, how did families work, what did the law say, where did people live, how did they earn a living and how did they enjoy themselves?
 
 The answers changed over the centuries, so this chapter looks at the whole period from the Twelve Tables, around 450 BC, to the early 3rd century AD. Most of our detailed evidence for daily life comes from the later part of that period, when Rome was a great empire. Where things were very different in the early Republic, the text says so. How Romans governed themselves, and the law they created, have a chapter of their own, Law and Government, at the start of the Late Republic.
 

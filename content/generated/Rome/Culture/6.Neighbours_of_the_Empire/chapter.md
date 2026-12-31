@@ -20,7 +20,7 @@ East of the Rhine and north of the Danube lived many Germanic peoples, among the
 
 Most of what Romans believed about them comes from a short book, the *Germania*, written in AD 98 by the historian Tacitus. He praised the Germans' simple, honest lives in order to criticise the luxury of Rome, so historians read his book as much as a moral lesson as a description. Archaeology adds farms, cemeteries and large finds of Roman goods, showing how much the Germans traded with the empire.
 
-Augustus tried to conquer Germany up to the Elbe, but in AD 9 three Roman legions were destroyed in the Teutoburg Forest by Arminius, a chief of the Cherusci who had served in the Roman army. Rome never again tried to rule Germany for long. Over the next centuries the many small tribes merged into larger confederations, such as the Franks, the Alamanni and the Goths, who would play the leading role in the last chapters of this book.
+Augustus tried to conquer Germany up to the Elbe, but in AD 9 three Roman legions were destroyed in the Teutoburg Forest by Arminius, a chief of the Cherusci who had served in the Roman army. Rome never again tried to rule Germany for long. Over the next centuries the many small tribes merged into larger confederations, such as the Franks, the Alamanni and the Goths, who would play the leading role in the last chapters of this chronicle.
 
 ## Parthia and Persia {#parthia-and-persia}
 
