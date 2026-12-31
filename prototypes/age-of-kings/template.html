@@ -395,6 +395,7 @@ html, body { overscroll-behavior-x: none; }
 .cmap .land { fill: #eadfc2; stroke: #b9a77e; stroke-width: .6; }
 .cmap .terr { fill: #d58c84; stroke: #fbf3e4; stroke-width: .4; stroke-opacity: .7; }   /* solid: where outlines overlap it doesn't show */
 .cmap .terr.new { fill: #e0a63a; }
+.clist { margin: 0 0 1em; padding-left: 1.2em; } .clist li { margin: .45em 0; line-height: 1.55; }
 .cmap .terr.lost { fill: #b9ada0; fill-opacity: .55; stroke: #7a6c5d; stroke-dasharray: 2 1.5; stroke-width: .6; }
 .cmap text.terr-name.lost { fill: #5a4d40; font-style: italic; }
 .cmap text.terr-name { font-size: 7.5px; fill: #4a1a12; }
@@ -1016,6 +1017,7 @@ const latinNote = () => CHAPTER.some(x => /\*[^*]+\*/.test(x.body)) ? (LANG === 
 const cells = line => line.trim().replace(/^\||\|$/g, '').split('|').map(c => inline(c.trim()))
 function paragraphHtml(p) {
   p = p.trim()
+  if (/^- /.test(p)) return `<ul class="clist">${p.split(/\n(?=- )/).map(li => `<li>${inline(li.replace(/^- /, '').replace(/\s*\n\s*/g, ' '))}</li>`).join('')}</ul>`   // a block of "- " lines is a list
   if (!p.startsWith('|')) return `<p>${inline(p)}</p>`
   const [head, ...rows] = p.split('\n').filter(l => !/^\|[\s|:-]+\|$/.test(l.trim()))
   const gods = /^\|\s*(Roman|Римски)\s*\|\s*(Greek|Гръцки)/.test(head.trim()) && HoldTheLine.gods   // the table of the Roman and Greek gods

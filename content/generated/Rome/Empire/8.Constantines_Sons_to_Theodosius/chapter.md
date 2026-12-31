@@ -122,6 +122,34 @@ He died at Milan in January 395, and his bishop, Ambrose, praised him at his fun
 
 Later Christian writers called him Theodosius the Great, above all for his defence of orthodox Christianity and his laws against pagans and heretics, though he was also the last man to rule the whole empire. His laws of 391 and 392 banned sacrifices, closed the temples to worshippers and, in November 392, forbade even private offerings to the household gods; pagan worship had become a crime. In 391 Christians led by Theophilus, bishop of Alexandria, destroyed the Serapeum, the city's great temple of Serapis, and by tradition the fire of Vesta in Rome was put out in 394 and the ancient Olympic Games came to an end around the same time. Yet modern historians stress that the change on the ground was slower than the laws suggest: Theodosius kept appointing pagans to high office, many temples simply fell out of use, and of 43 temple destructions reported in written sources, the British archaeologist Luke Lavan and his colleagues could confirm only four. The old gods, it seems, faded slowly rather than being overthrown.
 
+## Why Christianity Won {#why-christianity}
+
+So did Theodosius make Christianity the official religion of the empire? Yes. His Edict of Thessalonica of 380 ordered all his subjects to follow Nicene Christianity, and his laws of 391–392 made the old worship a crime. Within a lifetime of Constantine's death, a religion that had begun with a few dozen followers of a crucified Jewish preacher in Galilee had become the faith of the Roman state. How did that happen, and why this religion and not another?
+
+The growth was slow for a long time, then sudden. The American sociologist Rodney Stark estimated it as a steady rise of about 40 per cent every ten years, the kind of growth that looks tiny at first and then explodes:
+
+| Year | Christians (Stark's estimate) | Share of the empire |
+|---|---|---|
+| AD 40 | about 1,000 | almost none |
+| AD 100 | about 7,500 | 0.01 per cent |
+| AD 200 | about 220,000 | 0.4 per cent |
+| AD 250 | about 1.2 million | 2 per cent |
+| AD 300 | about 6.3 million | 10 per cent |
+| AD 350 | about 34 million | more than half |
+
+Other historians give different figures, but most agree on the shape: Christians were a small minority until the middle of the 3rd century, and the great surge came in the 4th, when emperors favoured them.
+
+Historians have offered many reasons since the English historian Edward Gibbon listed five in 1776: the Christians' zeal, their promise of life after death, their claims of miracles, their strict morals and the unity of their Church. Today they stress these:
+
+- **It was open to everyone.** Christianity asked for no circumcision, no food laws and no particular ancestry. Rich and poor, slaves and free, Greeks, Romans and barbarians could all belong; Paul wrote that in Christ "there is neither Jew nor Greek, slave nor free, male nor female".
+- **It looked after its people.** Christian communities fed widows and orphans, ransomed prisoners and buried the poor. In the great plagues of the 2nd and 3rd centuries they nursed the sick when others fled; Stark argued that this simple care saved many lives and won many converts. Even Julian admitted it: "the impious Galileans support not only their own poor but ours as well."
+- **It attracted women.** Christianity forbade killing unwanted baby girls, abortion and divorce at a husband's whim, and widows were respected and supported. Women converted in large numbers and raised their children as Christians.
+- **It offered meaning and hope.** A single loving God, forgiveness of sins, equality before God and eternal life spoke to people of every class, and the courage of the martyrs impressed even their enemies; the African writer Tertullian said that "the blood of the Christians is seed".
+- **It was organised.** Each city had its bishop, the bishops wrote to one another and met in councils, and travellers found a welcome in any church from Spain to Syria. The empire's roads, its peace and its common Greek language carried the message.
+- **Then the emperors joined it.** Constantine's favour turned a growing minority into the winning side: privileges, careers and great churches rewarded those who joined, and from Theodosius on, refusing became dangerous. The American historian Ramsay MacMullen stressed this mix of rewards and pressure, while the French historian Paul Veyne argued that Constantine's own sincere choice was the decisive accident.
+
+Why not another religion? Judaism was ancient, respected and spread across the empire, and it attracted many sympathisers, the "God-fearers". But full conversion meant circumcision and the whole Jewish law, and Judaism remained the faith of one people; after the disastrous revolts against Rome in 66–70, 115–117 and 132–135, it turned inward. The cult of Mithras admitted only men, met in small cave-like halls and had no network of bishops or charity. The goddess Isis and the other "mystery" cults asked for no exclusive loyalty: their followers worshipped other gods too, so they never formed a separate community that could replace the old religion. Manichaeism, a new universal religion from Persia in the 3rd century, was persecuted by Persian and Roman rulers alike. In 1882 the French scholar Ernest Renan wrote that if Christianity had been stopped by some deadly disease, "the world would have been Mithraist"; most historians today doubt it, because no rival combined Christianity's openness, its exclusive faith, its care for the weak and its empire-wide organisation.
+
 ---
 Based on Wikipedia:
 - [Julian (emperor)](https://en.wikipedia.org/wiki/Julian_(emperor)) (revision 1383145836), CC BY-SA 4.0
