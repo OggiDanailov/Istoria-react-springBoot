@@ -8,6 +8,27 @@ For its first five hundred years Rome had laws, songs and family records, but no
 
 Greek models shaped almost every Roman genre, from comedy to philosophy. The poet Horace put it in a famous line: "Captive Greece took her savage conqueror captive, and brought the arts to rustic Latium" (*Graecia capta ferum victorem cepit*). But the Romans did not simply copy. Over the next centuries they made Latin a language fit for poetry, law, science and prayer, and it carried Greek ideas, reshaped, to the whole of western Europe.
 
+## Rome's Love Affair with Greece {#greek-love-affair}
+
+For centuries educated Romans were in love with Greek culture. It was older, richer and more refined than their own: Homer had sung of Troy some six hundred years before Livius Andronicus, Athens had produced Plato, Aristotle and the great tragedies, and the Greek cities of southern Italy and Sicily were Rome's neighbours long before they became its subjects. As Rome conquered them, Greek things poured into the city. After his victory at Pydna in 168 BC, the general Aemilius Paullus took for himself only one prize from the Macedonian king's treasure, his library, for his sons. Ships brought Greek statues, paintings and books by the thousand, and with them came Greek slaves and freedmen who became the teachers, doctors, secretaries and architects of Rome.
+
+A Roman gentleman was expected to be bilingual. Children learned Greek from a Greek tutor, often before Latin; the teacher of oratory Quintilian advised starting with Greek. Young men finished their education in Athens or Rhodes, as Cicero and Caesar did, and Julius Caesar's last words, according to Suetonius, may have been in Greek: "You too, my child?" (*kai sy, teknon*, καὶ σύ, τέκνον). Writers took a Greek model for almost every kind of book:
+
+| Roman writers | Kind of writing | Greek model |
+|---|---|---|
+| Plautus, Terence | comedy | Menander and the New Comedy of Athens |
+| Ennius, Virgil | epic | Homer |
+| Virgil's *Eclogues* | pastoral poems | Theocritus |
+| Catullus, Horace | lyric poetry | Sappho, Alcaeus, Pindar |
+| Cicero | speeches | Demosthenes |
+| Lucretius | philosophy in verse | Epicurus |
+| Seneca | tragedy | Euripides and Sophocles |
+| Livy, Tacitus | history | Herodotus and Thucydides |
+
+Not everyone approved. Cato the Elder (234–149 BC), the stern guardian of old Roman ways, warned his son that the Greeks were "a worthless and unruly race" who would "corrupt everything", yet, as Plutarch tells, he learned Greek himself in old age. In 161 BC the Senate expelled Greek philosophers and teachers of rhetoric from Rome, and in 155 BC, when the Athenian philosopher Carneades lectured in Rome one day in praise of justice and the next day against it, Cato had the Athenian envoys sent home as fast as possible. But the tide could not be stopped. Around the general Scipio Aemilianus gathered Greek thinkers such as the historian Polybius and the Stoic philosopher Panaetius, and by the 1st century BC no Roman of rank could do without Greek.
+
+Under the emperors the love affair continued. Nero toured Greece in AD 67, competing as a singer and charioteer at the Olympic and other games and, to no one's surprise, winning every prize. Hadrian was so devoted to Greek culture that people called him *Graeculus*, "the little Greek", and he wore a Greek philosopher's beard, which every emperor copied for a century. Marcus Aurelius wrote his *Meditations* in Greek, not Latin. Some Romans grumbled: the satirist Juvenal complained, "I cannot stand a Greek Rome." The eastern half of the empire never stopped speaking Greek at all, which is why the Roman Empire that survived in Constantinople for another thousand years spoke Greek.
+
 ## Comedy and the Stage {#theatre}
 
 Rome's first great writers were comic playwrights. Plautus (c. 254–184 BC), from Umbria in central Italy, wrote some 130 comedies, of which 21 survive. He adapted Greek plays but filled them with Roman jokes, songs and slang: clever slaves who outwit their masters, foolish old men, young lovers, boastful soldiers. His play about lost twins, the *Menaechmi*, became Shakespeare's *Comedy of Errors*, and his miser in the *Pot of Gold* became Molière's *Miser*. Terence (c. 190–159 BC), a former slave from North Africa, wrote six more refined comedies. One of his characters says a line still quoted today: "I am human, and nothing human is alien to me" (*homo sum, humani nihil a me alienum puto*).
