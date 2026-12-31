@@ -28,7 +28,7 @@ More blows followed. Another Gothic horde ravaged northern Italy in 405 and 406.
 
 ## Alaric Besieges Rome (408-410) {#sieges-of-rome}
 
-Rome was no longer the capital, but it was still the Eternal City (*Urbs Aeterna*), the symbolic heart of the empire, with perhaps 800,000 inhabitants. In late 408 Alaric marched on it unopposed and blocked the grain ships coming up the Tiber. Rations fell to a third, and corpses lay unburied in the streets.
+Rome was no longer the capital, but it was still the Eternal City (*Urbs Aeterna*), the symbolic heart of the empire, with perhaps 500,000 to 800,000 inhabitants, down from about a million at its height; estimates rest on things like the number of people receiving free grain and pork, and are uncertain. After the sacks of 410 and 455 and the loss of Africa's grain, the city shrank fast, to perhaps 100,000 or fewer by the end of the century. In late 408 Alaric marched on it unopposed and blocked the grain ships coming up the Tiber. Rations fell to a third, and corpses lay unburied in the streets.
 
 Envoys from the Senate (*senatus*) boasted that the Romans were ready to fight. Alaric reportedly laughed: “The thickest grass is easier to cut than the thinnest.” Asked what he would leave the citizens, he replied: “Their lives.” The city paid him about 1,650 kg (5,000 pounds) of gold and nearly 10 tonnes (30,000 pounds) of silver. Pagan statues were melted down to make up the sum.
 
@@ -38,17 +38,19 @@ Alaric's real demands were modest: land and grain for his people. Yet the empero
 
 On 24 August 410 the Goths entered Rome through the Salarian Gate. Some said traitors had opened it, others that hunger had. For three days the Goths plundered the city. It was the first time in almost 800 years that Rome had fallen to a foreign enemy.
 
-The great tombs of earlier emperors were ransacked and their ashes scattered, and fires gutted buildings near the old Senate house. Citizens were tortured to reveal hidden valuables, and the emperor's own sister was carried off as a hostage. Yet by the standards of the age the sack was restrained. There was no general massacre, most monuments survived, and the city's two great basilicas served as sanctuaries.
+The great tombs of earlier emperors were ransacked and their ashes scattered, and fires gutted buildings near the old Senate house. Citizens were tortured to reveal hidden valuables, and the emperor's own half-sister, Galla Placidia, was carried off as a hostage; she later married Alaric's successor Athaulf. Yet by the standards of the age the sack was restrained. There was no general massacre, most monuments survived, and the city's two great basilicas served as sanctuaries.
 
-The shock echoed across the Roman world. “If Rome can perish, what can be safe?” wrote Jerome, a famous scholar-monk living in Bethlehem. A 6th-century Greek historian later told a mocking story. When the emperor in Ravenna heard that “Roma had perished”, he was horrified, then relieved to learn it was only the city. He had feared for his favourite chicken, named Roma.
+The shock echoed across the Roman world. “If Rome can perish, what can be safe?” wrote Jerome, a famous scholar-monk living in Bethlehem. The 6th-century Greek historian Procopius later told a mocking story. When the emperor in Ravenna heard that “Roma had perished”, he was horrified, then relieved to learn it was only the city. He had feared for his favourite chicken, named Roma.
 
 Alaric headed south to cross to Africa, but storms wrecked his ships and he died of fever within months.
 
 ## Who Was to Blame? Pagans, Christians and the Sack {#who-was-to-blame}
 
-In 410 the empire was still divided between Christians and worshippers of the old gods, and both sides used Alaric's sack of Rome as ammunition. Pagans argued that Rome had lost divine protection by abandoning the ancient sacrifices. One pagan historian blamed Christianity for sapping the empire's old virtues. Some Christians replied that the disaster was God's punishment of a proud city, softened only by his mercy. Others thought the end of the world was near.
+In 410 the empire was still divided between Christians and worshippers of the old gods, and both sides used Alaric's sack of Rome as ammunition. Pagans argued that Rome had lost divine protection by abandoning the ancient sacrifices. The pagan historian Zosimus, writing around 500, blamed Christianity for sapping the empire's old virtues, and in 417 the Gallic poet Rutilius Namatianus, travelling home past the ruins, wrote a farewell hymn to Rome as the eternal city that would rise again. Some Christians replied that the disaster was God's punishment of a proud city, softened only by his mercy. Others thought the end of the world was near.
 
-The most lasting answer came from Augustine, a bishop in North Africa, who wrote a vast book called The City of God. He rejected the idea, shared by pagans and Christians alike, that true religion should bring worldly success. The real home of Christians, he argued, was a heavenly city that no earthly disaster could touch. His book became one of the foundations of Christian thought.
+The most lasting answer came from Augustine, a bishop in North Africa, who wrote a vast book called The City of God. He rejected the idea, shared by pagans and Christians alike, that true religion should bring worldly success. The real home of Christians, he argued, was a heavenly city that no earthly disaster could touch. His book became one of the foundations of Christian thought. At Augustine's request his pupil, the Spanish priest Orosius, wrote a *History against the Pagans* to show that Rome had suffered worse disasters before Christ.
+
+The Vandal sack of 455 was far more thorough, yet it caused much less stir in the writings of the time. By then people were used to disaster, and the West was visibly breaking apart. The best-remembered detail is that Pope Leo I persuaded the Vandal king Gaiseric not to burn the city or massacre its people, according to the chronicler Prosper of Aquitaine. The Vandals carried off, among much else, the treasures of the Temple of Jerusalem that Titus had brought to Rome in AD 71. Their name became a word only much later: in 1794 the French bishop Henri Grégoire coined "vandalism" for the destruction of churches and monuments in the French Revolution.
 
 ## Barbarian Kingdoms Inside the Empire (410-439) {#kingdoms-inside-the-empire}
 
