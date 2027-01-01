@@ -34,6 +34,9 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html, body { height: 100%; }
+/* a phone never enlarges the text on its own, and the page never slides sideways (clip, unlike hidden, keeps the top bar sticky) */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html, body { overflow-x: clip; max-width: 100%; }
 body {
   margin: 0; background: var(--wall);
   background-image: linear-gradient(90deg, rgba(0,0,0,.08) 1px, transparent 1px), radial-gradient(120% 80% at 50% 0%, rgba(255,255,255,.06), transparent 60%);
