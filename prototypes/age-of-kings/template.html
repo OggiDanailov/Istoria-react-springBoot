@@ -245,8 +245,13 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .hud-unit svg { width: 15px; height: 20px; }
 .hud-unit.bump { animation: bump .45s ease; }
 @keyframes bump { 40% { transform: scale(1.35); } }
-.hud-men { background: transparent; border: 1.5px solid rgba(251,243,228,.35); border-radius: 999px; padding: 5px 10px; text-align: right; font: 800 12px/1.15 var(--body); white-space: nowrap; }
-.hud-men small { display: block; font-weight: 700; font-size: 10.5px; color: var(--ochre); }
+/* two short lines on the left (the chapter, then the test), a small score on the right: readable on a narrow phone */
+.hud-title { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.hud-title b { font: 800 15px/1.15 var(--body); color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hud-title span { font: 700 12px/18px var(--body); color: rgba(251,243,228,.75); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hud-title .review-pill { font-style: normal; font-size: 10px; padding: 2px 6px; margin: 0; }
+.hud-men { flex: none; min-width: 54px; background: transparent; border: 1.5px solid rgba(251,243,228,.35); border-radius: 12px; padding: 4px 8px; text-align: center; font: 800 15px/1.1 var(--body); white-space: nowrap; color: var(--ink); }
+.hud-men small { display: block; font-weight: 700; font-size: 10px; color: var(--ochre); }
 .flying-unit { position: fixed; z-index: 60; pointer-events: none; width: 20px; height: 26px; }
 /* Bottom sheet with the chapter text */
 .sheet { position: fixed; inset: 0; z-index: 50; background: rgba(20,12,10,.6); display: flex; align-items: flex-end; justify-content: center; }
@@ -1009,8 +1014,8 @@ const battleName = i => levelOf(i)?.name ?? CHAPTERS[i].battle?.name ?? 'the bat
 function renderHud() {
   const t = testOf(CH), rounds = testRounds(), done = rounds.filter(r => roundDone(r, t)).length, any = Object.keys(t.answers).length
   document.getElementById('hud').innerHTML = `<div class="hud-inner">
-    <div class="hud-units">${openAll ? '<span class="review-pill">Review</span>' : ''}<span class="hud-unit">${esc(CH.short)} · test ${done}/${rounds.length} rounds</span></div>
-    <button class="hud-men" id="hud-men">${any ? pct(t.score) + '%' : '–'}<small>${testComplete(t) ? 'test score' : any ? 'score so far' : 'test not started'}</small></button>
+    <div class="hud-title"><b>${esc(CH.short)}</b><span>${tl('Test', 'Тест')}: ${done}/${rounds.length} ${tl('rounds', 'рунда')}${openAll ? ` · <i class="review-pill">${tl('review', 'преглед')}</i>` : ''}</span></div>
+    <button class="hud-men" id="hud-men" aria-label="${tl('Your progress', 'Вашият напредък')}">${any ? pct(t.score) + '%' : '–'}<small>${testComplete(t) ? tl('test', 'тест') : any ? tl('so far', 'досега') : tl('no test', 'без тест')}</small></button>
   </div>`
   document.getElementById('hud-men').addEventListener('click', openProgress)
 }
