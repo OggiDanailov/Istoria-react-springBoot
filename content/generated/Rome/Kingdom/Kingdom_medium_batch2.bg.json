@@ -39,7 +39,21 @@
       "textReference": "#village-to-city",
       "explanation": "Император Клавдий направил това отъждествяване през I в. сл.н.е. Историкът Момилиано предупреждава, че Мастарна толкова се различава от традиционния Сервий, че е по-добре двамата да се разглеждат поотделно.",
       "sourceQuote": "The emperor Claudius, in the first century AD, identified Servius with Mastarna, an Etruscan adventurer who became king of Rome.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "Кой римски император бил и запален историк на етруските?",
+          "options": [
+            "Клавдий",
+            "Август",
+            "Нерон",
+            "Адриан"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "Какво бил *Asylum*, който според традицията отворил Ромул?",
@@ -74,7 +88,21 @@
       "textReference": "#romulus-and-remus",
       "explanation": "По-късните римляни свързвали рода на близнаците с Еней, бежанец от падналата Троя. Повечето съвременни историци смятат целия този разказ за основаването за мит.",
       "sourceQuote": "Later Romans also traced the twins' family back to Aeneas, a hero who fled the fall of Troy.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "Еней, когото по-късните римляни смятали за предшественик на Ромул, избягал при падането на кой град?",
+          "options": [
+            "Троя",
+            "Картаген",
+            "Атина",
+            "Алба Лонга"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "Кои религиозни институции се приписват на Нума Помпилий? (изберете всички верни)",

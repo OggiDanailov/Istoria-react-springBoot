@@ -39,7 +39,21 @@
       "textReference": "#village-to-city",
       "explanation": "The emperor Claudius made this identification in the first century AD. The historian Momigliano warned that Mastarna is so unlike the traditional Servius that the two are best kept apart.",
       "sourceQuote": "The emperor Claudius, in the first century AD, identified Servius with Mastarna, an Etruscan adventurer who became king of Rome.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "Which Roman emperor was also a keen historian of the Etruscans?",
+          "options": [
+            "Claudius",
+            "Augustus",
+            "Nero",
+            "Hadrian"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "What was the Asylum that Romulus opened, according to tradition?",
@@ -74,7 +88,21 @@
       "textReference": "#romulus-and-remus",
       "explanation": "Later Romans linked the twins' family to Aeneas, a refugee from fallen Troy. Most modern historians treat this whole founding story as myth.",
       "sourceQuote": "Later Romans also traced the twins' family back to Aeneas, a hero who fled the fall of Troy.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "Aeneas, whom later Romans saw as an ancestor of Romulus, fled the fall of which city?",
+          "options": [
+            "Troy",
+            "Carthage",
+            "Athens",
+            "Alba Longa"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "Which religious institutions is Numa Pompilius credited with creating? (select all that apply)",

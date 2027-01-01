@@ -56,7 +56,21 @@
       "textReference": "#romulus-and-remus",
       "explanation": "Romans later worshipped the vanished Romulus as the god Quirinus.",
       "sourceQuote": "After a long reign Romulus vanished in a storm, and Romans later worshipped him as the god Quirinus.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "Quirinus, a god Romans worshipped, was said to be which founder?",
+          "options": [
+            "Romulus, after he vanished in a storm",
+            "Aeneas, after he reached Italy",
+            "Numa, after his death",
+            "Brutus, after the revolt"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "On which hill have archaeologists found traces of Bronze Age settlement, possibly from as early as 1700 BC?",

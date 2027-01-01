@@ -54,7 +54,21 @@
       "textReference": "#village-to-city",
       "explanation": "*Cloaca Maxima* отводнила блатистата долина между хълмовете на Рим, за да може там да се построи Форумът. Тя и днес отвежда вода.",
       "sourceQuote": "A great drain, the *Cloaca Maxima*, dried the marshy valley between the hills; it still carries water today.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "Как се наричал големият канал, който отводнил блатистата долина между хълмовете на Рим?",
+          "options": [
+            "*Cloaca Maxima*",
+            "*Circus Maximus*",
+            "*Pons Sublicius*",
+            "*Lapis Niger*"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "Как според археолозите всъщност е възникнал Рим?",
@@ -173,7 +187,21 @@
       "textReference": "#village-to-city",
       "explanation": "Весталките били жрици, които пазели свещения огън на Рим.",
       "sourceQuote": "the Vestal Virgins who guarded the sacred fire",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "Кой пазел свещения огън на Рим?",
+          "options": [
+            "Весталките",
+            "Ликторите",
+            "Авгурите",
+            "Патрициите"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     }
   ]
 }

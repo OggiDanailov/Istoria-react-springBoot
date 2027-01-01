@@ -679,11 +679,12 @@ const SECTIONS = [
 // difficulty. The score sets the army for the chapter's battle. A retake draws new quiz questions and replaces the score.
 const TEST_KEY = 'ave-caesar-tests'
 const TEST_TYPES = ['chrono', 'match', 'tf', 'who', 'map', 'quiz']
-const TEST_FORMAT = 2   // 2 (Nov 9): one round per game, 6 events, 10 pairs, 10 statements, 10 questions, no Odd One Out
+const TEST_FORMAT = 3   // 2 (Nov 9): one round per game, 6 events, 10 pairs, 10 statements, 10 questions, no Odd One Out
+                        // 3 (Dec 31): Who Am I? and Map Drop drawn from pools too, and questions and statements in one of their wordings
 let tests = {}
 try { tests = JSON.parse(localStorage.getItem(TEST_KEY) || '{}') || {} } catch { tests = {} }
 // a test begun in the old format starts again; won ones keep their score, stars and battles
-for (const t of Object.values(tests)) if (t && t.fmt !== TEST_FORMAT) { if (!t.won) Object.assign(t, { seed: Math.floor(Math.random() * 2 ** 31), answers: {}, done: {}, missSecs: {}, score: 0 }); t.fmt = TEST_FORMAT }
+for (const t of Object.values(tests)) if (t && (t.fmt ?? 0) < 2) { if (!t.won) Object.assign(t, { seed: Math.floor(Math.random() * 2 ** 31), answers: {}, done: {}, missSecs: {}, score: 0 }); t.fmt = 2 }   // a format-2 test keeps its rounds until a retake
 const saveTests = () => { try { localStorage.setItem(TEST_KEY, JSON.stringify(tests)) } catch {} }
 const newSeed = () => Math.floor(Math.random() * 2 ** 31)
 const testOf = c => (tests[c.id] ??= { fmt: TEST_FORMAT, attempt: 1, seed: newSeed(), answers: {}, done: {}, missSecs: {}, score: 0, battles: [], won: false, stars: 0 })
@@ -724,10 +725,27 @@ const seededShuffle = (arr, rnd) => { const a = arr.slice(); for (let i = a.leng
 function quizSetsFor(c) {
   const rnd = seededRandom(testOf(c).seed)
   const pool = Object.fromEntries([1, 2, 3].map(l => [l, seededShuffle(c.quizPool[l] ?? [], rnd)]))
-  const mix = q => { const order = seededShuffle(q.options.map((_, i) => i), rnd); return { ...q, options: order.map(i => q.options[i]), a: order.indexOf(q.a) } }
+  const mix = q0 => { const q = wordingOf(c, q0, rnd); const order = seededShuffle(q.options.map((_, i) => i), rnd); return { ...q, options: order.map(i => q.options[i]), a: order.indexOf(q.a) } }
   return [[...pool[1].slice(0, 4), ...pool[2].slice(0, 3), ...pool[3].slice(0, 3)]]
     .filter(qs => qs.length >= 8)
     .map((qs, i) => ({ name: ['Raise a Legion', 'Reinforcements'][i], blurb: `${qs.length} questions from the whole chapter`, questions: qs.map(mix) }))
+}
+// A question or statement can be written in two or three ways (alts); each attempt uses one of them
+const drawsPools = c => (testOf(c).fmt ?? 2) >= 3
+const wordingOf = (c, x, rnd) => { if (!x.alts?.length || !drawsPools(c)) return x; const k = Math.floor(rnd() * (x.alts.length + 1)); return k ? { ...x, ...x.alts[k - 1], alts: undefined } : x }
+// Who Am I?: two rounds of three people drawn from everyone in the chapter's sets
+function whoSetFor(c) {
+  const all = c.whos.flatMap(w => w.people)
+  if (!drawsPools(c) || all.length < 6) return c.whos
+  const rnd = seededRandom(testOf(c).seed + 4), pick = seededShuffle(all, rnd).slice(0, 6)
+  return [0, 1].map(k => ({ name: (LANG === 'bg' ? 'Кой съм аз? ' : 'Who Am I? ') + ['I', 'II'][k], blurb: LANG === 'bg' ? 'Трима души от главата' : 'Three people from the chapter', people: pick.slice(k * 3, k * 3 + 3) }))
+}
+// Map Drop: six places drawn from all of the chapter's places (the map itself stays the same)
+function mapSetFor(c) {
+  const m = c.maps[0]
+  if (!m || !drawsPools(c) || m.places.length <= 6) return c.maps
+  const rnd = seededRandom(testOf(c).seed + 5)
+  return [{ ...m, places: seededShuffle(m.places, rnd).slice(0, 6) }]
 }
 // The test's other rounds, drawn for this attempt from all of the chapter's material
 // Chronology Jam: 6 events with different years, spread over the whole chapter (one from each sixth), so no two are close
@@ -749,7 +767,7 @@ function matchSetFor(c) {
 // True or False: 10 statements, half from each deck
 function tfSetFor(c) {
   const rnd = seededRandom(testOf(c).seed + 3), per = Math.ceil(10 / c.decks.length)
-  const cards = seededShuffle(c.decks.flatMap(d => seededShuffle(d.cards, rnd).slice(0, per)), rnd).slice(0, 10)
+  const cards = seededShuffle(c.decks.flatMap(d => seededShuffle(d.cards, rnd).slice(0, per)), rnd).slice(0, 10).map(x => wordingOf(c, x, rnd))
   return [{ name: LANG === 'bg' ? 'Десет твърдения' : 'Ten statements', blurb: LANG === 'bg' ? `${cards.length} твърдения от цялата глава` : `${cards.length} statements from the whole chapter`, cards }]
 }
 let CH, TIMELINES, MATCHES, DECKS, ODDS, WHOS, MAPS, QUIZZES, CHAPTER, GAMES, MAP_BOUNDS, MAP_H, CHRONO_SETS, MATCH_SETS, TF_SETS
@@ -763,6 +781,7 @@ function loadChapter(i) {
   ;({ timelines: TIMELINES, matches: MATCHES, decks: DECKS, odds: ODDS, whos: WHOS, maps: MAPS, sections: CHAPTER } = CH)
   QUIZZES = CH.quizzes = quizSetsFor(CH)   // drawn for this attempt of the test
   CHRONO_SETS = chronoSetFor(CH); MATCH_SETS = matchSetFor(CH); TF_SETS = tfSetFor(CH)
+  WHOS = whoSetFor(CH)
   GAMES = {
     tf: { title: 'True or False', sets: TF_SETS },
     chrono: { title: 'Chronology Jam', sets: CHRONO_SETS },
@@ -773,7 +792,7 @@ function loadChapter(i) {
     march: { title: 'Legion Run', sets: CH.battle ? [{ name: `The Road to ${CH.battle.name}`, blurb: 'Steer your legion through the right answers' }] : [] },
   }
   // Map area: the chapter's places plus Rome, padded, never too small or too thin
-  const pts = [ROME, ...(MAPS[0]?.places ?? [])]
+  const pts = [ROME, ...(MAPS[0]?.places ?? [])]   // all the chapter's places, so the map is the same whichever are drawn
   // padding grows with the area, so the dots stay clear of the edges on a map of the whole Mediterranean
   const spanLat = Math.max(...pts.map(p => p.lat)) - Math.min(...pts.map(p => p.lat)), spanLon = Math.max(...pts.map(p => p.lon)) - Math.min(...pts.map(p => p.lon))
   const padLat = Math.max(0.35, spanLat * 0.06), padLon = Math.max(0.5, spanLon * 0.06)
@@ -787,6 +806,8 @@ function loadChapter(i) {
   ;[latMin, latMax] = grow(latMin, latMax, (lonMax - lonMin) * kx * 0.8)
   MAP_BOUNDS = { latMin, latMax, lonMin, lonMax, kx }
   MAP_H = 300 * (latMax - latMin) / ((lonMax - lonMin) * kx)
+  MAPS = GAMES.map.sets = mapSetFor(CH)   // drawn after the map area is set
+  GAMES.who.sets = WHOS
 }
 loadChapter(chapterIndex)
 const NUMERALS = ['I', 'II', 'III', 'IV', 'V']
@@ -4647,19 +4668,20 @@ function chronicleMap(m) {
 }
 // Review mode: everything the chapter test can ask, with the answers, game by game
 const QA_TABS = [['quiz', 'Legion Quiz'], ['tf', 'True or False'], ['chrono', 'Timelines'], ['match', 'Pairs'], ['who', 'Who Am I?'], ['map', 'Places']]
+const altsHtml = (alts, f) => alts?.length ? alts.map(a => `<br><span class="qa-dim">${tl('or', 'или')}: ${f(a)}</span>`).join('') : ''
 function openAnswers(tab = 'quiz') {
   const read = sec => sec ? ` <button class="kf-read" data-read="${sec}">Read</button>` : ''
   const item = (head, body) => `<div class="qa-item">${head}${body ? `<p>${body}</p>` : ''}</div>`
   const LEVEL = ['', 'Easy', 'Medium', 'Hard']
   const html = {
     quiz: () => [1, 2, 3].map(l => `<h3>${LEVEL[l]} (${(CH.quizPool[l] ?? []).length})</h3>` + (CH.quizPool[l] ?? []).map(q =>
-      item(`<b>${esc(q.q)}</b>`, `✓ ${esc(q.options[q.a])}. ${esc(q.why)}${read(q.sec)}`)).join('')).join(''),
-    tf: () => DECKS.map(d => `<h3>${esc(d.name)}</h3>` + d.cards.map(c => item(`<b>${c.answer ? 'TRUE' : 'FALSE'}:</b> ${esc(c.claim)}`, `${esc(c.why)}${read(c.sec)}`)).join('')).join(''),
+      item(`<b>${esc(q.q)}</b>${altsHtml(q.alts, a => `${esc(a.q)}${a.options ? ` ✓ ${esc(a.options[a.a ?? q.a])}` : ''}`)}`, `✓ ${esc(q.options[q.a])}. ${esc(q.why)}${read(q.sec)}`)).join('')).join(''),
+    tf: () => DECKS.map(d => `<h3>${esc(d.name)}</h3>` + d.cards.map(c => item(`<b>${c.answer ? 'TRUE' : 'FALSE'}:</b> ${esc(c.claim)}${altsHtml(c.alts, a => `<b>${(a.answer ?? c.answer) ? 'TRUE' : 'FALSE'}:</b> ${esc(a.claim)}`)}`, `${esc(c.why)}${read(c.sec)}`)).join('')).join(''),
     chrono: () => TIMELINES.map(t => `<h3>${esc(t.name)}</h3>` + [...t.events].sort((a, b) => a.y - b.y).map(e => item(`<b>${esc(e.when)}</b> · ${esc(e.label)}`, `${esc(e.fact)}${read(e.sec)}`)).join('')).join(''),
     match: () => MATCHES.map(m => `<h3>${esc(m.name)}</h3>` + m.pairs.map(([a, b], i) => item(`<b>${esc(a)}</b> → ${esc(b)}${read(m.secs[i])}`)).join('')).join(''),
     odd: () => ODDS.flatMap(o => o.rounds).map(r => item(r.items.map((x, i) => i === r.odd ? `<b>${esc(x)}</b> (odd one out)` : esc(x)).join(' · '), `${esc(r.why)}${read(r.sec)}`)).join(''),
-    who: () => WHOS.map(w => `<h3>${esc(w.name)}</h3>` + w.people.map(p => item(`<b>${esc(p.name)}</b> <span class="qa-dim">(options: ${p.options.map(esc).join(', ')})</span>`, `${p.clues.map((c, i) => `${i + 1}. ${esc(c)}`).join(' ')}${read(p.sec)}`)).join('')).join(''),
-    map: () => MAPS.flatMap(m => m.places).map(p => item(`<b>${esc(p.name)}</b>`, `${esc(p.why)}${read(p.sec)}`)).join('') || '<p>This chapter has no Map Drop round.</p>',
+    who: () => CH.whos.map(w => `<h3>${esc(w.name)}</h3>` + w.people.map(p => item(`<b>${esc(p.name)}</b> <span class="qa-dim">(options: ${p.options.map(esc).join(', ')})</span>`, `${p.clues.map((c, i) => `${i + 1}. ${esc(c)}`).join(' ')}${read(p.sec)}`)).join('')).join(''),
+    map: () => CH.maps.flatMap(m => m.places).map(p => item(`<b>${esc(p.name)}</b>`, `${esc(p.why)}${read(p.sec)}`)).join('') || '<p>This chapter has no Map Drop round.</p>',
   }[tab]()
   openSheet('Questions & answers', `
     <div class="kf-tabs wrap" role="tablist">${QA_TABS.map(([id, label]) => `<button role="tab" aria-selected="${id === tab}" data-qa="${id}">${label}</button>`).join('')}</div>
@@ -5009,7 +5031,7 @@ function retakeTest(e) {
   const b = e.currentTarget, old = testOf(CH)
   if (!retakeStatus(old).ok) return
   if (b.dataset.confirm !== '1') { b.dataset.confirm = '1'; b.textContent = tl('Tap again: a new test with new questions', 'Натиснете пак: нов тест с нови въпроси'); return }
-  tests[CH.id] = { ...old, attempt: old.attempt + 1, seed: newSeed(), answers: {}, done: {}, missSecs: {}, score: 0, finishedAt: null }   // best score and knowledge points are kept
+  tests[CH.id] = { ...old, fmt: TEST_FORMAT, attempt: old.attempt + 1, seed: newSeed(), answers: {}, done: {}, missSecs: {}, score: 0, finishedAt: null }   // best score and knowledge points are kept
   saveTests(); loadChapter(chapterIndex); run = null; window.scrollTo(0, 0); go({ screen: 'home' })
   toast(tl('<b>A new test.</b> New questions; your army will follow your best score.', '<b>Нов тест.</b> Нови въпроси; армията ви ще следва най-добрия ви резултат.'), 4500)
 }

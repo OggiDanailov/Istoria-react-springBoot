@@ -278,6 +278,48 @@
           "reviewFlags": []
         }
       ]
+    },
+    {
+      "name": "People of the Kingdom",
+      "blurb": "Match each person to what Romans remembered.",
+      "pairs": [
+        {
+          "name": "Numa Pompilius",
+          "match": "The peaceful king who gave Rome its religion",
+          "sectionId": "village-to-city",
+          "reviewFlags": []
+        },
+        {
+          "name": "Ancus Marcius",
+          "match": "The king who reached the sea",
+          "sectionId": "village-to-city",
+          "reviewFlags": []
+        },
+        {
+          "name": "Servius Tullius",
+          "match": "The king who counted the citizens",
+          "sectionId": "village-to-city",
+          "reviewFlags": []
+        },
+        {
+          "name": "Faustulus",
+          "match": "The shepherd who raised the twins",
+          "sectionId": "romulus-and-remus",
+          "reviewFlags": []
+        },
+        {
+          "name": "Lars Porsenna",
+          "match": "The Etruscan king of Clusium who marched on Rome",
+          "sectionId": "birth-of-the-republic",
+          "reviewFlags": []
+        },
+        {
+          "name": "Varro",
+          "match": "The scholar who fixed the founding date",
+          "sectionId": "romulus-and-remus",
+          "reviewFlags": []
+        }
+      ]
     }
   ],
   "trueFalseDecks": [
@@ -297,7 +339,14 @@
           "answer": false,
           "why": "It was a she-wolf, in a cave called the Lupercal; a shepherd named Faustulus then raised them.",
           "sectionId": "romulus-and-remus",
-          "reviewFlags": []
+          "reviewFlags": [],
+          "variants": [
+            {
+              "claim": "In legend, a she-wolf suckled the twins in a cave called the Lupercal.",
+              "answer": true,
+              "why": "A shepherd named Faustulus then raised them."
+            }
+          ]
         },
         {
           "claim": "The scholar Varro set Rome's founding date at 753 BC, celebrated on 21 April.",
@@ -318,7 +367,14 @@
           "answer": false,
           "why": "He chose 100 men, the fathers; their descendants became the patricians, Rome's hereditary aristocracy.",
           "sectionId": "romulus-and-remus",
-          "reviewFlags": []
+          "reviewFlags": [],
+          "variants": [
+            {
+              "claim": "Romulus chose 100 leading men as his advisers, the \"fathers\".",
+              "answer": true,
+              "why": "They formed the Senate, and their descendants became the patricians."
+            }
+          ]
         },
         {
           "claim": "Numa Pompilius was remembered as Rome's most warlike king.",
@@ -338,6 +394,41 @@
           "claim": "Ancus Marcius founded the port of Naples.",
           "answer": false,
           "why": "Ancus founded Ostia, a port at the mouth of the Tiber.",
+          "sectionId": "village-to-city",
+          "reviewFlags": [],
+          "variants": [
+            {
+              "claim": "Ancus Marcius founded Ostia at the mouth of the Tiber.",
+              "answer": true,
+              "why": "Salt was gathered there and ships could land."
+            }
+          ]
+        },
+        {
+          "claim": "Rhea Silvia, the twins' mother, was a Vestal Virgin.",
+          "answer": true,
+          "why": "Her uncle Amulius had forced her to become a priestess of Vesta, sworn never to marry.",
+          "sectionId": "romulus-and-remus",
+          "reviewFlags": []
+        },
+        {
+          "claim": "In the legend, Remus built Rome on the Palatine after killing Romulus.",
+          "answer": false,
+          "why": "The other way round: Remus was killed, and Romulus built his city on the Palatine.",
+          "sectionId": "romulus-and-remus",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The Senate took its name from senex, the Latin for \"old man\".",
+          "answer": true,
+          "why": "Romulus's 100 advisers, the \"fathers\", formed the first Senate.",
+          "sectionId": "romulus-and-remus",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Numa Pompilius gave Rome a calendar of ten months.",
+          "answer": false,
+          "why": "Tradition credits Numa with a calendar of twelve months.",
           "sectionId": "village-to-city",
           "reviewFlags": []
         }
@@ -373,7 +464,14 @@
           "answer": false,
           "why": "He sorted them into five classes, which became the basis of a new voting assembly.",
           "sectionId": "village-to-city",
-          "reviewFlags": []
+          "reviewFlags": [],
+          "variants": [
+            {
+              "claim": "Servius Tullius sorted citizens into five classes by wealth.",
+              "answer": true,
+              "why": "The classes decided a man's place in the army and the weight of his vote."
+            }
+          ]
         },
         {
           "claim": "Tarquin the Proud finished the great temple of Jupiter on the Capitoline Hill.",
@@ -394,12 +492,54 @@
           "answer": false,
           "why": "He died in 495 BC at Cumae, a Greek city near Naples.",
           "sectionId": "birth-of-the-republic",
-          "reviewFlags": []
+          "reviewFlags": [],
+          "variants": [
+            {
+              "claim": "Tarquin the Proud died in exile at Cumae, a Greek city near Naples.",
+              "answer": true,
+              "why": "He died there in 495 BC, after failing to win back Rome."
+            }
+          ]
         },
         {
           "claim": "Livy wrote the first history of Rome around 200 BC.",
           "answer": false,
           "why": "The first history of Rome was written by Fabius Pictor around 200 BC.",
+          "sectionId": "how-reliable",
+          "reviewFlags": [],
+          "variants": [
+            {
+              "claim": "Fabius Pictor wrote the first history of Rome, around 200 BC.",
+              "answer": true,
+              "why": "Livy wrote much later, under Augustus."
+            }
+          ]
+        },
+        {
+          "claim": "Twelve attendants, the lictors, walked ahead of the king carrying the fasces.",
+          "answer": true,
+          "why": "The fasces, rods around an axe, stood for his power to punish.",
+          "sectionId": "how-kings-ruled",
+          "reviewFlags": []
+        },
+        {
+          "claim": "In the Curiate Assembly, the majority of all citizens decided.",
+          "answer": false,
+          "why": "Each curia counted as one vote; a majority of the thirty curiae decided, like the US Electoral College.",
+          "sectionId": "how-kings-ruled",
+          "reviewFlags": []
+        },
+        {
+          "claim": "Fabius Pictor, a Roman senator, wrote the first history of Rome in Greek.",
+          "answer": true,
+          "why": "He wrote around 200 BC, three centuries after the kings fell.",
+          "sectionId": "how-reliable",
+          "reviewFlags": []
+        },
+        {
+          "claim": "The inscription under the Lapis Niger dates from the time of Augustus.",
+          "answer": false,
+          "why": "It dates from the 6th century BC and includes the word for \"king\".",
           "sectionId": "how-reliable",
           "reviewFlags": []
         }
@@ -564,6 +704,23 @@
           ],
           "sectionId": "how-reliable",
           "reviewFlags": []
+        },
+        {
+          "name": "Numa Pompilius",
+          "options": [
+            "Numa Pompilius",
+            "Romulus",
+            "Ancus Marcius",
+            "Tullus Hostilius"
+          ],
+          "clues": [
+            "My successor was a warlike king who destroyed Alba Longa.",
+            "I gave Rome a calendar of twelve months.",
+            "I created the office of chief priest, a title the popes still use.",
+            "I was Rome's second king, remembered as wise and peaceful."
+          ],
+          "sectionId": "village-to-city",
+          "reviewFlags": []
         }
       ]
     },
@@ -621,6 +778,40 @@
           ],
           "sectionId": "how-reliable",
           "reviewFlags": []
+        },
+        {
+          "name": "Servius Tullius",
+          "options": [
+            "Servius Tullius",
+            "Tarquinius Priscus",
+            "Tarquin the Proud",
+            "Ancus Marcius"
+          ],
+          "clues": [
+            "The emperor Claudius believed I was the Etruscan adventurer Mastarna.",
+            "I sorted citizens into five classes by wealth.",
+            "My successor seized the throne by murdering me.",
+            "I held Rome's first census."
+          ],
+          "sectionId": "village-to-city",
+          "reviewFlags": []
+        },
+        {
+          "name": "Horatius",
+          "options": [
+            "Horatius",
+            "Lucius Junius Brutus",
+            "Publius Valerius Poplicola",
+            "Collatinus"
+          ],
+          "clues": [
+            "Lars Porsenna's army was marching on Rome when I became famous.",
+            "I fought by the Tiber.",
+            "The bridge was torn down behind me.",
+            "Legend says I held the wooden bridge, the Pons Sublicius, alone."
+          ],
+          "sectionId": "birth-of-the-republic",
+          "reviewFlags": []
         }
       ]
     }
@@ -649,14 +840,12 @@
     {
       "name": "Ardea",
       "wikipediaTitle": "Ardea, Lazio",
-      "lat": 41.61,
-      "lon": 12.54,
+      "lat": 41.6167,
+      "lon": 12.55,
       "why": "Tarquin the Proud was besieging this town south of Rome when rebels shut the city gates against him.",
       "sectionId": "birth-of-the-republic",
-      "coordinates": "model estimate",
-      "reviewFlags": [
-        "no coordinates on Wikipedia \"Ardea, Lazio\"; position is the model's estimate"
-      ]
+      "coordinates": "Wikipedia: Ardea, Lazio (41°37′N 12°33′E)",
+      "reviewFlags": []
     },
     {
       "name": "Clusium",
@@ -686,6 +875,26 @@
       "why": "Later Romans traced Romulus's family back to Aeneas, a hero who fled the fall of Troy, a legend rather than history.",
       "sectionId": "romulus-and-remus",
       "coordinates": "Wikipedia: Troy",
+      "reviewFlags": []
+    },
+    {
+      "name": "Vulci",
+      "wikipediaTitle": "Vulci",
+      "lat": 42.4197,
+      "lon": 11.6306,
+      "why": "An Etruscan city north of Rome; a tomb there shows Mastarna, whom Claudius took for Servius Tullius.",
+      "sectionId": "how-reliable",
+      "coordinates": "Wikipedia: Vulci",
+      "reviewFlags": []
+    },
+    {
+      "name": "Naples",
+      "wikipediaTitle": "Naples",
+      "lat": 40.8518,
+      "lon": 14.2681,
+      "why": "One of the wealthy cities the Greeks founded on the coasts of southern Italy.",
+      "sectionId": "why-rome-matters",
+      "coordinates": "Wikipedia: Naples",
       "reviewFlags": []
     }
   ]

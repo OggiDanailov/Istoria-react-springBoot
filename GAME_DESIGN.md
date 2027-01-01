@@ -71,6 +71,12 @@ A chapter without a battle (the Gracchi) opens the next chapter as soon as its t
   order). A player can't just replay the wrong answers. A retake needs:
   - **a rest**: 1 hour after the last attempt ended (the legion rests); and
   - **re-reading** the (up to 3) sections the most mistakes came from, after that attempt.
+- **Pools (step 2, from Dec 31 2026)**: every round is drawn for the attempt from a bigger pool: 6 timeline events,
+  10 of about 20 pairs, 10 of about 24 statements, 10 of about 60 quiz questions (4 easy, 3 medium, 3 hard), 6 of 9–10
+  people for Who Am I? (two rounds of 3) and 6 of 7–10 places for Map Drop. Some questions and statements have other
+  wordings ("variants", sometimes asked the other way round); each attempt uses one. Chapters are filled one by one with
+  `tools/pools/pool_<chapter>.py` (helpers in `tools/pools/poolkit.py`; run from the repo root, safe to run twice).
+  Tests begun before format 3 keep their rounds until the next retake.
 - **Pass mark: 50%.** Clicking at random scores about 31% on average and reaches 50% in about 0.02% of tests
   (simulated with the real weights).
 - **The army follows the best score** of all attempts, so a retake can only help the battle.

@@ -29,6 +29,8 @@ function sectionsFrom(markdown) {
 
 // Every usable single-answer quiz question, by difficulty: the page draws two rounds of ten (4 easy, 3 medium,
 // 3 hard) from it for each attempt of the chapter test, so a retake gets new questions
+// Other wordings of a question or statement ("variants"): each attempt of the test uses one of the wordings
+const alts = (vs, f) => vs?.length ? { alts: vs.map(f) } : {}
 function quizPool(dir, bg = false) {
   const byLevel = { 1: [], 2: [], 3: [] }
   for (const file of fs.readdirSync(dir).filter(f => /_batch\d+\.json$/.test(f)).sort()) {
@@ -36,11 +38,11 @@ function quizPool(dir, bg = false) {
     const en = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')).questions
     const tr = bg && fs.existsSync(bgFile) ? JSON.parse(fs.readFileSync(bgFile, 'utf8')).questions : en
     en.forEach((q, i) => {
-      if (ok(q) && q.correctAnswers.length === 1 && q.options.every(o => o.length <= 80)) byLevel[q.difficulty].push({ ...q, question: tr[i].question, options: tr[i].options, explanation: tr[i].explanation })
+      if (ok(q) && q.correctAnswers.length === 1 && q.options.every(o => o.length <= 80)) byLevel[q.difficulty].push({ ...q, question: tr[i].question, options: tr[i].options, explanation: tr[i].explanation, variants: bg ? tr[i].variants : q.variants })
     })
   }
   return Object.fromEntries(Object.entries(byLevel).map(([lvl, qs]) => [lvl,
-    qs.map(q => ({ q: q.question, options: q.options, a: q.correctAnswers[0], level: q.difficulty, why: q.explanation, sec: q.textReference.replace(/^#/, '') }))]))
+    qs.map(q => ({ q: q.question, options: q.options, a: q.correctAnswers[0], level: q.difficulty, why: q.explanation, sec: q.textReference.replace(/^#/, ''), ...alts(q.variants, v => ({ q: v.question, ...(v.options && { options: v.options, a: v.correctAnswers[0] }), ...(v.explanation && { why: v.explanation }) })) }))]))
 }
 
 const chapters = []
@@ -49,7 +51,7 @@ const gameSets = (g, c) => ({
     .filter(t => t.events.length >= 3),
   matches: g.matchSets.map(m => { const pairs = m.pairs.filter(ok); return { name: m.name, blurb: m.blurb, pairs: pairs.map(p => [p.name, p.match]), secs: pairs.map(p => p.sectionId) } })
     .filter(m => m.pairs.length >= 3),
-  decks: g.trueFalseDecks.map(d => ({ name: d.name, blurb: d.blurb, cards: d.cards.filter(ok).map(x => ({ claim: x.claim, answer: x.answer, why: x.why, sec: x.sectionId })) }))
+  decks: g.trueFalseDecks.map(d => ({ name: d.name, blurb: d.blurb, cards: d.cards.filter(ok).map(x => ({ claim: x.claim, answer: x.answer, why: x.why, sec: x.sectionId, ...alts(x.variants, v => ({ claim: v.claim, answer: v.answer ?? x.answer, why: v.why ?? x.why })) })) }))
     .filter(d => d.cards.length >= 4),
   odds: [{ name: 'Who Doesn’t Belong?', blurb: 'Spot the odd one out', rounds: g.oddOneOut.filter(ok).map(o => ({ items: o.items, odd: o.oddIndex, why: o.why, sec: o.sectionId })) }]
     .filter(o => o.rounds.length >= 3),

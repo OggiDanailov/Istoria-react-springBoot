@@ -54,7 +54,21 @@
       "textReference": "#village-to-city",
       "explanation": "The Cloaca Maxima dried the marshy valley between Rome's hills, so the Forum could be built there. It still carries water today.",
       "sourceQuote": "A great drain, the *Cloaca Maxima*, dried the marshy valley between the hills; it still carries water today.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "What was the great drain that dried the marshy valley between Rome's hills called?",
+          "options": [
+            "The Cloaca Maxima",
+            "The Circus Maximus",
+            "The Pons Sublicius",
+            "The Lapis Niger"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "How do archaeologists think Rome actually came into being?",
@@ -173,7 +187,21 @@
       "textReference": "#village-to-city",
       "explanation": "The Vestal Virgins were priestesses who guarded Rome's sacred fire.",
       "sourceQuote": "the Vestal Virgins who guarded the sacred fire",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "Who guarded Rome's sacred fire?",
+          "options": [
+            "The Vestal Virgins",
+            "The lictors",
+            "The augurs",
+            "The patricians"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     }
   ]
 }

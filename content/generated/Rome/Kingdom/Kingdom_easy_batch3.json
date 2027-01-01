@@ -20,7 +20,21 @@
       "textReference": "#village-to-city",
       "explanation": "Ostia, from the Latin ostium, \"river mouth\", gave Rome a way to the sea, salt and a place for ships to land.",
       "sourceQuote": "founded Ostia (from *ostium*, \"river mouth\") at the mouth of the Tiber, where salt was gathered and ships could land",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "What did Ancus Marcius found at the mouth of the Tiber?",
+          "options": [
+            "The port of Ostia",
+            "The town of Alba Longa",
+            "The Circus Maximus",
+            "The temple of Jupiter"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "According to the traditional story, whose crime against the noblewoman Lucretia set off the uprising against Rome's last king?",
@@ -105,7 +119,21 @@
       "textReference": "#birth-of-the-republic",
       "explanation": "The revolt was led by Lucius Junius Brutus, the king's own nephew. Tradition dates it to 509 BC.",
       "sourceQuote": "It was led by Lucius Junius Brutus, the king's nephew.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "In the traditional story, what did Lucius Junius Brutus do in 509 BC?",
+          "options": [
+            "He led the revolt that drove out the last king",
+            "He founded the port of Ostia",
+            "He held the bridge against Lars Porsenna",
+            "He held Rome's first census"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "According to legend, which god fathered Romulus and Remus?",
@@ -122,7 +150,21 @@
       "textReference": "#romulus-and-remus",
       "explanation": "The twins were said to be sons of Mars, the god of war. Their mother, Rhea Silvia, had been forced to become a Vestal Virgin, a priestess sworn to chastity.",
       "sourceQuote": "She nevertheless bore twins, Romulus and Remus, supposedly fathered by Mars, the god of war.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "In the legend, whose sons were Romulus and Remus?",
+          "options": [
+            "Rhea Silvia's and the god Mars's",
+            "Amulius's and Faustulus's",
+            "Lucretia's and Collatinus's",
+            "Numa's and the goddess Vesta's"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "Rome's last three kings were remembered as newcomers from which people?",
@@ -156,7 +198,21 @@
       "textReference": "#romulus-and-remus",
       "explanation": "A she-wolf suckled the twins in a cave called the Lupercal. A shepherd named Faustulus then raised them.",
       "sourceQuote": "Instead a she-wolf suckled them in a cave called the Lupercal, and a shepherd named Faustulus raised them.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "Where, in the legend, did a she-wolf suckle the twins?",
+          "options": [
+            "In a cave called the Lupercal",
+            "On the Capitoline Hill",
+            "In the temple of Vesta",
+            "At Alba Longa"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "Which writer's poem \"Lucrece\" was inspired by the story of Lucretia?",

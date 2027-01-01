@@ -56,7 +56,21 @@
       "textReference": "#romulus-and-remus",
       "explanation": "По-късно римляните почитали изчезналия Ромул като бог Квирин.",
       "sourceQuote": "After a long reign Romulus vanished in a storm, and Romans later worshipped him as the god Quirinus.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "variants": [
+        {
+          "question": "Квирин, бог, почитан от римляните, се смятал за кой основател?",
+          "options": [
+            "Ромул, след като изчезнал по време на буря",
+            "Еней, след като стигнал до Италия",
+            "Нума, след смъртта си",
+            "Брут, след въстанието"
+          ],
+          "correctAnswers": [
+            0
+          ]
+        }
+      ]
     },
     {
       "question": "На кой хълм археолозите са открили следи от селище от бронзовата епоха, може би още от 1700 г. пр.н.е.?",
