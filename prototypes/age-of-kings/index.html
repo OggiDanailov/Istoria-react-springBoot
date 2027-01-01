@@ -5222,7 +5222,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 31 Dec, 19:23</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 31 Dec, 19:28</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5551,7 +5551,7 @@ const setMode = m => { MODE = m; try { localStorage.setItem(MODE_KEY, m) } catch
 // A test passes at 50%. The army follows the best score; knowledge points reward knowing it early: a first attempt can
 // earn up to 100, the second 90, the third 80 ... never less than 60. A retake waits for the legion to rest and for the
 // sections where the mistakes came from to be read again.
-const RETAKE_REST_H = 3
+const RETAKE_REST_H = 1
 const capFor = attempt => Math.max(60, 100 - 10 * ((attempt ?? 1) - 1))
 const passedOf = t => !!(t && (t.passed || t.won))
 const knowledgeOf = t => !t ? 0 : t.knowledge ?? (t.won ? Math.round((t.score ?? 0) * 100) : 0)

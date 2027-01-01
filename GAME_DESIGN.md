@@ -69,7 +69,7 @@ A chapter without a battle (the Gracchi) opens the next chapter as soon as its t
   town on the map), that item is left out of the score.
 - **Retake**: "Retake the test" clears the answers and draws new rounds from the chapter's pools (answers in a new
   order). A player can't just replay the wrong answers. A retake needs:
-  - **a rest**: 3 hours after the last attempt ended (the legion rests); and
+  - **a rest**: 1 hour after the last attempt ended (the legion rests); and
   - **re-reading** the (up to 3) sections the most mistakes came from, after that attempt.
 - **Pass mark: 50%.** Clicking at random scores about 31% on average and reaches 50% in about 0.02% of tests
   (simulated with the real weights).
