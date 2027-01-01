@@ -271,9 +271,12 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .sheet-body em { color: #8e2b22; font-style: italic; }
 .sheet-body h3 .listen { margin-left: 10px; vertical-align: middle; font: 800 12px/1 var(--body); padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(27,23,21,.3); background: #fff8e8; color: var(--tile-ink); cursor: pointer; }   /* read this section aloud */
 .sheet-body .reading { background: #f3dfa9; border-radius: 8px; box-shadow: 0 0 0 6px #f3dfa9; transition: background .3s; }   /* the paragraph being read */
-.listen-bar { position: sticky; bottom: 0; display: flex; align-items: center; gap: 6px; padding: 10px 14px; background: #2a1f1a; color: #fbf3e4; }
-.listen-bar button { font: 800 14px/1 var(--body); white-space: nowrap; flex: none; min-width: 40px; padding: 9px 11px; border-radius: 999px; border: 0; background: #e0b84a; color: #1b1715; cursor: pointer; }
-.listen-bar .what { font-size: 13px; opacity: .85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.listen-bar { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding: 8px 12px 10px; background: #2a1f1a; color: #fbf3e4; }
+.listen-bar button { font: 800 12.5px/1.1 var(--body); white-space: nowrap; flex: none; min-width: 44px; height: 40px; padding: 0 10px; border-radius: 12px; border: 1.5px solid rgba(251,243,228,.45); background: transparent; color: #fbf3e4; cursor: pointer; }
+.listen-bar button[data-a="pause"] { order: 2; width: 56px; height: 56px; border-radius: 50%; border: 0; background: #e0b84a; color: #1b1715; font-size: 20px; letter-spacing: 3px; padding-left: 13px; box-shadow: 0 3px 0 rgba(0,0,0,.35); }   /* the main button: play or pause */
+.listen-bar button[data-a="back"] { order: 1; } .listen-bar button[data-a="fwd"] { order: 3; } .listen-bar button[data-a="next"] { order: 4; }
+.listen-bar button[data-a="stop"] { order: 5; border-color: rgba(230,120,110,.7); color: #f0a49b; }
+.listen-bar .what { order: 0; flex: 1 0 100%; text-align: center; font-size: 12.5px; opacity: .85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .kf-tabs { display: flex; gap: 6px; margin: 4px 0 10px; position: sticky; top: -6px; background: var(--ink); padding: 6px 0; z-index: 1; }
 .kf-tabs button { border: 1.5px solid #c9b48a; background: transparent; color: var(--tile-ink); border-radius: 999px; padding: 6px 12px; font-weight: 800; font-size: 14px; }
 .kf-tabs button[aria-selected="true"] { background: var(--tile-ink); color: var(--ink); border-color: var(--tile-ink); }
@@ -392,7 +395,12 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .ctable-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 4px 0 14px; }   /* a wide table swipes sideways inside its box; the page never does */
 .ctable-wrap .ctable { margin: 0; }
 .ctable-wrap.wide { background: linear-gradient(to left, rgba(142, 43, 34, .16), rgba(142, 43, 34, 0) 22px) right / 22px 100% no-repeat local, linear-gradient(to left, rgba(142, 43, 34, .16), rgba(142, 43, 34, 0) 22px) right / 22px 100% no-repeat scroll; }
-.ctable-wrap.wide .ctable { min-width: 460px; }
+@media (max-width: 480px) {   /* on a phone, tables fit the screen: smaller type, tighter cells, words wrap */
+  .ctable { font-size: 12.5px; }
+  .ctable th, .ctable td { padding: 5px 4px; hyphens: auto; -webkit-hyphens: auto; }
+  .ctable th { font-size: 10px; letter-spacing: .02em; hyphens: auto; }
+  .ctable td:first-child, .ctable th:first-child { padding-left: 0; }
+}
 .sheet-body { overflow-x: hidden; overflow-x: clip; overscroll-behavior-x: none; scrollbar-gutter: stable; }   /* never slides sideways (a trackpad's sideways swipe or a script scrolling an element into view), and the text doesn't shift when the scrollbar comes and goes */
 html, body { overscroll-behavior-x: none; }
 .ctable th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #8e2b22; border-bottom: 2px solid #d9caa8; }
@@ -1082,7 +1090,7 @@ function openSheet(title, html, focusId) {
   body.querySelectorAll('[data-temple]').forEach(drawTemple)
   body.querySelectorAll('[data-summary]').forEach(mountSummary)
   body.querySelectorAll('[data-reigns]').forEach(mountReignsCard)
-  body.querySelectorAll('.ctable-wrap').forEach(w => w.classList.toggle('wide', w.scrollWidth > w.clientWidth + 1 || w.querySelectorAll('th').length >= 4 && w.clientWidth < 420))   // swipe hint where the table is wider than the screen
+  body.querySelectorAll('.ctable-wrap').forEach(w => w.classList.toggle('wide', w.scrollWidth > w.clientWidth + 1))   // a swipe hint only where a table still can't fit the screen
   body.querySelectorAll('.cmap.regions').forEach(f => {   // play the peoples' map when it scrolls into view
     f.classList.add('anim')
     const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { f.classList.add('play'); io.disconnect() } }, { root: body, threshold: 0.4 })
@@ -1108,7 +1116,10 @@ function openSheet(title, html, focusId) {
 function closeSheet() { Listen.stop(); document.getElementById('sheet').hidden = true }
 const latinNote = () => CHAPTER.some(x => /\*[^*]+\*/.test(x.body)) ? (LANG === 'bg' ? '<p class="latin-note">Думите в <em>червен курсив</em> са на <b>латински</b> – езика, на който са говорели римляните. Много думи в съвременните езици идват от тях.</p>' : '<p class="latin-note">Words in <em>red italics</em> are <b>Latin</b>, the language the Romans spoke, given next to the English. Many English words come from them.</p>') : ''
 // A paragraph of the chronicle; a block of "| a | b |" lines is a table (first row: headings)
-const cells = line => line.trim().replace(/^\||\|$/g, '').split('|').map(c => inline(c.trim()))
+// Soft hyphens in long Cyrillic words of a table cell (vowel | consonant + vowel, never in the first or last 3 letters),
+// so a narrow phone column can break "председател-ствали" with a hyphen instead of spilling out of its box
+const shy = s => s.replace(/[А-Яа-яЁёЍѝ]{10,}/g, w => w.replace(/(?<=^.{2,}[аеиоуъюяѝ])(?=[^аеиоуъюяѝ][аеиоуъюяѝ].{2,}$)/gi, '­'))
+const cells = line => line.trim().replace(/^\||\|$/g, '').split('|').map(c => inline(shy(c.trim())))
 function paragraphHtml(p) {
   p = p.trim()
   if (/^- /.test(p)) return `<ul class="clist">${p.split(/\n(?=- )/).map(li => `<li>${inline(li.replace(/^- /, '').replace(/\s*\n\s*/g, ' '))}</li>`).join('')}</ul>`   // a block of "- " lines is a list
@@ -1282,9 +1293,9 @@ const Listen = {
     const bar = document.getElementById('listen-bar'); bar.hidden = false
     const [back, pause, fwd, next, stop] = bar.querySelectorAll('button')
     back.hidden = pause.hidden = fwd.hidden = next.hidden = !!onlyStop
-    back.textContent = '⏪ 15'; fwd.textContent = '15 ⏩'; pause.textContent = this.paused ? '▶' : '⏸'; next.textContent = '⏭'; stop.textContent = '■'
+    back.textContent = this.t('−15 s', '−15 с'); fwd.textContent = this.t('+15 s', '+15 с'); pause.textContent = this.paused ? '▶' : '❚❚'; next.textContent = this.t('Next ⏭', 'Следващ ⏭'); stop.textContent = this.t('✕ Stop', '✕ Спри')
     for (const [b, en, bg] of [[back, '15 seconds back', '15 секунди назад'], [fwd, '15 seconds forward', '15 секунди напред'], [pause, this.paused ? 'Resume' : 'Pause', this.paused ? 'Продължи' : 'Пауза'], [next, 'Next section', 'Следващ раздел'], [stop, 'Stop', 'Спри']]) { b.title = this.t(en, bg); b.setAttribute('aria-label', this.t(en, bg)) }
-    if (what != null) bar.querySelector('.what').textContent = what
+    if (what != null) bar.querySelector('.what').textContent = onlyStop ? what : this.t('Reading: ', 'Чете се: ') + what
   },
 }
 if (Listen.ok) speechSynthesis.getVoices()   // (some browsers load their voices only when first asked)
