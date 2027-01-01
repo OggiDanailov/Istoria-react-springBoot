@@ -327,6 +327,10 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 @keyframes sm-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 .pantheon { margin: 6px 0 14px; padding: 12px; border-radius: 16px; background: #fbf3e4; border: 2px solid #d9caa8; display: grid; gap: 8px; max-width: 560px; }
 .pn-head { display: flex; justify-content: space-between; align-items: baseline; }
+.read-tick { color: #3f7d4a; font-weight: 800; }
+.retake-why { font-size: 13.5px; color: #6b5d50; margin-top: 6px; }
+.knowledge-line { margin: 4px 0; }
+#retake:disabled { opacity: .55; cursor: default; }
 /* a chart of reigns: one lane per court, a bar per ruler; tap a bar or a name */
 .reigns svg { display: block; width: 100%; height: auto; margin: 8px 0 4px; }
 .reigns .bar { cursor: pointer; stroke: #fbf3e4; stroke-width: .8; }
@@ -456,6 +460,7 @@ html, body { overscroll-behavior-x: none; }
 .sources { font-size: 11.5px !important; color: #8a7a68; margin-top: 18px !important; line-height: 1.35; }
 .latin-note { margin: 8px 0 4px !important; padding: 10px 12px; border-radius: 12px; background: #f3e6c8; font-size: 14px; }   /* Latin words: in Roman red, easy to spot or to skip */
 .sheet-body .unit-row { display: grid; grid-template-columns: 24px 1fr auto; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid #e2d6bf; }
+.sheet-body .unit-row.progress-row { grid-template-columns: 1fr auto; }
 .sheet-body .unit-row svg { width: 20px; height: 26px; }
 .sheet-body .unit-row b { font-variant-numeric: tabular-nums; }
 .progress { height: 10px; background: #e2d6bf; border-radius: 999px; overflow: hidden; margin: 6px 0 4px; }
@@ -5217,7 +5222,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 31 Dec, 18:26</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 31 Dec, 19:22</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5536,6 +5541,33 @@ for (const t of Object.values(tests)) if (t && t.fmt !== TEST_FORMAT) { if (!t.w
 const saveTests = () => { try { localStorage.setItem(TEST_KEY, JSON.stringify(tests)) } catch {} }
 const newSeed = () => Math.floor(Math.random() * 2 ** 31)
 const testOf = c => (tests[c.id] ??= { fmt: TEST_FORMAT, attempt: 1, seed: newSeed(), answers: {}, done: {}, missSecs: {}, score: 0, battles: [], won: false, stars: 0 })
+// ---------- how a player learns (Dec 31): Reader = chronicle, games and tests; Commander = the same plus the battles ----------
+const MODE_KEY = 'ave-caesar-mode'
+let MODE = null
+try { MODE = localStorage.getItem(MODE_KEY) } catch {}
+const commander = () => MODE !== 'reader'   // until the player chooses, the battles stay on
+const setMode = m => { MODE = m; try { localStorage.setItem(MODE_KEY, m) } catch {} }
+// ---------- knowledge points: the universal measure, from tests only ----------
+// A test passes at 50%. The army follows the best score; knowledge points reward knowing it early: a first attempt can
+// earn up to 100, the second 90, the third 80 ... never less than 60. A retake waits for the legion to rest and for the
+// sections where the mistakes came from to be read again.
+const RETAKE_REST_H = 3
+const capFor = attempt => Math.max(60, 100 - 10 * ((attempt ?? 1) - 1))
+const passedOf = t => !!(t && (t.passed || t.won))
+const knowledgeOf = t => !t ? 0 : t.knowledge ?? (t.won ? Math.round((t.score ?? 0) * 100) : 0)
+const bestOf = t => Math.max(t.best ?? 0, Math.round((t.score ?? 0) * 100))
+function closeTest(t) {   // once, when the last round of an attempt is done
+  const s = Math.round(t.score * 100)
+  t.finishedAt = Date.now(); t.best = Math.max(t.best ?? 0, s)
+  if (s >= 50) { t.passed = true; t.knowledge = Math.max(knowledgeOf(t), Math.min(s, capFor(t.attempt))) }
+}
+// ---------- reading: how long each section of the chronicle was really on screen (kept on this device only) ----------
+const READ_KEY = 'ave-caesar-read'
+let reads = {}
+try { reads = JSON.parse(localStorage.getItem(READ_KEY) || '{}') || {} } catch { reads = {} }
+const saveReads = () => { try { localStorage.setItem(READ_KEY, JSON.stringify(reads)) } catch {} }
+const readAt = (c, sec) => reads[c.id]?.[sec] ?? 0
+const markRead = (c, sec) => { if (!c || !sec) return; (reads[c.id] ??= {})[sec] = Date.now(); saveReads() }
 function seededRandom(seed) {
   let a = seed >>> 0
   return () => { a = (a + 0x6D2B79F5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296 }
@@ -5747,6 +5779,12 @@ const pct = x => Math.round(x * 100)
 const testRounds = () => TEST_TYPES.flatMap(type => GAMES[type].sets.map((_, set) => ({ type, set })))
 const roundDone = (r, t = testOf(CH)) => !!t.done[`${r.type}:${r.set}`]
 const testComplete = (t = testOf(CH)) => testRounds().every(r => roundDone(r, t))
+// Tests finished before the knowledge points (Dec 31) are marked passed once, with no rest before a retake
+if (CHAPTERS.some(c => tests[c.id] && tests[c.id].finishedAt === undefined && Object.keys(tests[c.id].answers ?? {}).length)) {
+  const here = chapterIndex
+  CHAPTERS.forEach((c, i) => { const t = tests[c.id]; if (!t || t.finishedAt !== undefined || !Object.keys(t.answers ?? {}).length) return; loadChapter(i); if (testComplete(t)) { closeTest(t); t.finishedAt = 0 } else t.finishedAt = null })
+  saveTests(); loadChapter(here)
+}
 // Only the first answer to each item counts
 function record(key, ok, { forced = false, sec = null } = {}) {
   if (!TEST_TYPES.includes(key.split(':')[0])) return
@@ -5774,13 +5812,15 @@ const OPEN_ALL_KEY = 'ave-caesar-open-all'
 let openAll = false
 try { openAll = localStorage.getItem(OPEN_ALL_KEY) === '1' } catch {}
 window.__aveOpenAll = () => openAll   // review mode opens every level of Pantheon Siege too
-const isUnlocked = i => i === 0 || openAll || !!tests[CHAPTERS[i - 1].id]?.won
+// Commander: the battle opens the next chapter (a chapter without one: its test). Reader: passing the test does.
+const chapterCleared = i => { const t = tests[CHAPTERS[i].id]; return commander() && levelOf(i) ? !!t?.won : passedOf(t) }
+const isUnlocked = i => i === 0 || openAll || chapterCleared(i - 1)
 const battleOf = i => { const n = battleName(i); if (LANG === 'bg') return BG_BATTLES[n]?.[1] ?? n; return /^The /.test(n) ? 'the ' + n.slice(4) : 'the battle of ' + n }
 const Cap = t => t[0].toUpperCase() + t.slice(1)
 // a chapter's battle: named by id in chapters.json (battle.level), or else the battle in the same position
 const levelOf = i => { const b = CHAPTERS[i]?.battle; return !b ? undefined : b.level ? HoldTheLine.LEVELS.find(L => L.id === b.level) : HoldTheLine.LEVELS[i] }
 const lockedText = i => {
-  if (!levelOf(i)) return `Locked: finish ${CHAPTERS[i].short} first`
+  if (!levelOf(i) || !commander()) return tl(`Locked: pass the test of ${CHAPTERS[i].short} first`, `Заключено: първо издържете теста на „${CHAPTERS[i].short}“`)
   const n = battleName(i)
   if (LANG === 'bg') { const b = BG_BATTLES[n]?.[0] ?? n; return /^Битката/.test(b) ? `Заключено: първо спечелете ${b[0].toLowerCase() + b.slice(1)}` : `Заключено: първо спечелете битката „${b}“` }
   return /^(The )?(Battle|Clash|Siege)\b/.test(n) ? `Locked: win ${n.replace(/^The /, 'the ')} first` : `Locked: win the battle “${n.replace(/^The /, '')}” first`
@@ -5819,10 +5859,28 @@ function armyLine(score) {
 const PASS = 50   // below this, the army won't march: back to the chronicle and the test
 const verdictFor = score => score >= 90 ? 'A strong start.' : score >= 80 ? 'A fair fight if you play well.' : score >= 70 ? 'A hard fight: only careful play will win.' : score >= 60 ? 'Very hard: few equites to save you. Retaking the test is the better plan.' : 'Almost impossible: no equites and almost no grain. Re-read the chronicle and retake the test.'
 // The chronicle sections most of your mistakes came from
-function rereadHtml(t) {
-  const ids = Object.entries(t.missSecs).sort((a, b) => b[1] - a[1]).map(([id]) => id).filter(id => CHAPTER.some(s => s.id === id)).slice(0, 4)
-  return ids.length ? `<div class="review-links">${ids.map(id => `<button data-read="${id}">${esc(CHAPTER.find(s => s.id === id).title)}</button>`).join('')}</div>` : ''
+const missIds = t => Object.entries(t.missSecs ?? {}).sort((a, b) => b[1] - a[1]).map(([id]) => id).filter(id => CHAPTER.some(s => s.id === id)).slice(0, 3)
+function rereadHtml(t) {   // the sections the mistakes came from, ticked once read again after this attempt
+  const ids = missIds(t)
+  return ids.length ? `<div class="review-links">${ids.map(id => `<button data-read="${id}">${readAt(CH, id) > (t.finishedAt ?? 0) ? '✓ ' : ''}${esc(CHAPTER.find(s => s.id === id).title)}</button>`).join('')}</div>` : ''
 }
+// May this test be taken again now? After a rest, and once the sections of the mistakes have been read again
+function retakeStatus(t) {
+  if (openAll) return { ok: true }
+  const wait = (t.finishedAt ?? 0) + RETAKE_REST_H * 3600e3 - Date.now()
+  const unread = missIds(t).filter(id => readAt(CH, id) <= (t.finishedAt ?? 0))
+  return { ok: wait <= 0 && !unread.length, wait, unread }
+}
+function retakeHtml(t, primary = false) {
+  const s = retakeStatus(t), cap = capFor(t.attempt + 1)
+  const why = s.ok ? '' : [
+    s.wait > 0 ? tl(`The legion rests: the test can be taken again in ${s.wait > 3600e3 ? Math.ceil(s.wait / 3600e3) + ' h' : Math.ceil(s.wait / 60e3) + ' min'}.`, `Легионът почива: тестът може да се направи отново след ${s.wait > 3600e3 ? Math.ceil(s.wait / 3600e3) + ' ч' : Math.ceil(s.wait / 60e3) + ' мин'}.`) : '',
+    s.unread?.length ? tl(`First read again the ${s.unread.length === 1 ? 'section' : s.unread.length + ' sections'} where your mistakes came from.`, `Първо препрочетете ${s.unread.length === 1 ? 'раздела' : s.unread.length + ' раздела'}, откъдето дойдоха грешките ви.`) : ''].filter(Boolean).join(' ')
+  return `<button class="${primary ? 'primary' : 'ghost'}" id="retake" ${s.ok ? '' : 'disabled'}>${tl('Retake the test', 'Направи теста отново')}</button>` +
+    (why ? `<p class="task retake-why">${why}</p>` : passedOf(t) ? `<p class="task retake-why">${tl(`A new test has new questions. It can improve your army; your knowledge points can rise to at most ${cap}.`, `Новият тест има нови въпроси. Той може да подобри армията ви; знанието ви може да се повиши до най-много ${cap} точки.`)}</p>` : '')
+}
+const armyScoreOf = t => Math.min(100, bestOf(t) + (t.reinforced === t.attempt ? 10 : 0))   // the army follows the best score, plus the emperor's reinforcements
+const knowledgeLine = t => passedOf(t) ? `<p class="task knowledge-line">${tl('Knowledge points', 'Точки знание')}: <b>${knowledgeOf(t)}</b> / 100</p>` : ''
 
 // ---------- the chapter text ----------
 const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<em>$1</em>')
@@ -5946,7 +6004,31 @@ const CHRONICLE_EXTRAS = {
 const chronicleHtml = () => latinNote() + CHAPTER.map(s => `<section data-sec="${s.id}"><h3>${esc(s.title)}</h3>${(CH.chronicleMaps ?? []).filter(m => m.sec === s.id).map(chronicleMap).join('')}${s.body.split(/\n\s*\n/).map(paragraphHtml).join('')}${CHRONICLE_EXTRAS[CH.id + ':' + s.id] ?? ''}</section>`).join('') +
   (CH.summary ? '<div class="pantheon summary" data-summary></div>' : '') + empireEnd() +
   `<p class="sources">Sources: Wikipedia, ${CH.sources.map(t => `“${esc(t)}”`).join(', ')} · CC BY-SA 4.0</p>`
-const openChronicle = focusId => { Listen.stop(); openSheet(CH.title, chronicleHtml(), focusId); Listen.attach(document.getElementById('sheet-body')) }
+const openChronicle = focusId => { Listen.stop(); openSheet(CH.title, chronicleHtml(), focusId); const body = document.getElementById('sheet-body'); Listen.attach(body); trackReading(body) }
+// A section counts as read when it has filled the screen for 40% of the time it takes to read it (about 225 words a
+// minute), not while the page is being scrolled fast. Only a reminder: someone can leave the screen open.
+function readTick(sec) { const h = sec.querySelector(':scope > h3'); if (h && !h.querySelector('.read-tick')) h.insertAdjacentHTML('afterbegin', `<span class="read-tick" title="${tl('read', 'прочетено')}">✓ </span>`) }
+function trackReading(body) {
+  clearInterval(trackReading.timer)
+  const secs = [...body.querySelectorAll('section[data-sec]')], spent = new Map(), need = new Map()
+  for (const s of secs) {
+    const words = [...s.querySelectorAll(':scope > p, :scope table, :scope ul')].map(p => p.textContent).join(' ').split(/\s+/).filter(Boolean).length
+    need.set(s, Math.max(8, words / 225 * 60 * 0.4))
+    if (readAt(CH, s.dataset.sec)) readTick(s)
+  }
+  let lastTop = body.scrollTop
+  trackReading.timer = setInterval(() => {
+    if (!body.isConnected || document.getElementById('sheet').hidden) return clearInterval(trackReading.timer)
+    if (document.hidden) return
+    const moved = Math.abs(body.scrollTop - lastTop); lastTop = body.scrollTop
+    if (moved > body.clientHeight * 0.9) return   // skimming
+    const view = body.getBoundingClientRect(); let best = null, area = 0
+    for (const s of secs) { const r = s.getBoundingClientRect(), h = Math.min(r.bottom, view.bottom) - Math.max(r.top, view.top); if (h > area) { area = h; best = s } }
+    if (!best || area < view.height * 0.3) return
+    const n = (spent.get(best) ?? 0) + 1; spent.set(best, n)
+    if (n >= need.get(best) && !best.dataset.readNow) { best.dataset.readNow = '1'; markRead(CH, best.dataset.sec); readTick(best) }
+  }, 1000)
+}
 // ---------- listening: the chronicle read aloud by the device's own voice (free, offline; the quality depends on the device) ----------
 // Each section gets a Listen button. Reading goes paragraph by paragraph (in short pieces: some browsers cut off long
 // utterances), highlights the paragraph being read, and carries on into the next section until stopped. Latin terms in
@@ -6009,7 +6091,7 @@ const Listen = {
   },
   say() {
     const run = this.run
-    if (this.k >= this.items.length) { this.si++; return this.section() }
+    if (this.k >= this.items.length) { const s = this.secs[this.si]; if (s) { markRead(CH, s.dataset.sec); readTick(s) } this.si++; return this.section() }
     const [el, t] = this.items[this.k]; this.mark(el)
     const u = new SpeechSynthesisUtterance(t)
     if (this.voice) { u.voice = this.voice; u.lang = this.voice.lang } else u.lang = this.t('en-GB', 'bg-BG')
@@ -9553,19 +9635,23 @@ function campaignHtml(compact) {
     </div>${best ? `<p class="campaign-best">${best}</p>` : ''}</div>`
 }
 function openProgress() {
-  openSheet('Your progress', `${campaignHtml()}
+  openSheet('Your progress', `${knowledgeHtml()}
+    <p style="margin:0 0 14px;font-size:14px">${tl('How you learn', 'Как учите')}: <b>${commander() ? tl('Commander', 'Пълководец') : tl('Reader', 'Читател')}</b> <button class="ghost dark" id="switch-mode">${commander() ? tl('Switch to Reader', 'Превключи на „Читател“') : tl('Switch to Commander', 'Превключи на „Пълководец“')}</button><br><span style="font-size:13px;color:#6b5d50">${tl('Readers open each chapter by passing its test; commanders by winning its battle. Knowledge points are the same in both.', 'Читателите отварят всяка глава, като издържат теста ѝ; пълководците – като спечелят битката ѝ. Точките знание са едни и същи и при двата начина.')}</span></p>
+    ${campaignHtml()}
     <p style="margin:0 0 14px;font-size:14px"><button class="ghost dark" id="open-all">${openAll ? 'Turn review mode off' : 'Review mode: open everything'}</button><br>
       <span style="font-size:13px;color:#6b5d50">${openAll ? 'Review mode is on: every chapter is open, each chapter has its questions and answers, and every battle can be played at a score you pick. Review battles don’t change your progress.' : 'For reviewing content: opens every chapter, shows each chapter’s questions with their answers, and lets you play any battle at a score you pick. Your real progress isn’t changed.'}</span></p>
     <p style="font-size:14px">Each chapter ends with a test made of all its games; your first answer to each question counts. The test score sets your army for the chapter’s battle: around 80% gives a fair fight, 90% a comfortable one, and below 70% only an expert wins.</p>
     ${CHAPTERS.map((c, i) => {
       const t = tests[c.id], started = t && Object.keys(t.answers).length, lost = t?.battles?.filter(b => !b.won).length ?? 0
-      return `<div class="unit-row"><span><b>${esc(c.short)}</b><br><span style="font-size:13.5px">${started ? `Test score ${pct(t.score)}%${t.attempt > 1 ? ` (attempt ${t.attempt})` : ''}` : 'Test not started'} · ${esc(battleName(i))}: ${t?.won ? `won ${'★'.repeat(t.stars)}` : lost ? `lost ${lost === 1 ? 'once' : lost + ' times'}` : 'not fought yet'}</span></span></div>`
+      return `<div class="unit-row progress-row"><span><b>${esc(c.short)}</b><br><span style="font-size:13.5px">${started ? `Test score ${pct(t.score)}%${t.attempt > 1 ? ` (attempt ${t.attempt})` : ''}${passedOf(t) ? ` · ${tl('knowledge', 'знание')} ${knowledgeOf(t)}` : ''}` : 'Test not started'} · ${esc(battleName(i))}: ${t?.won ? `won ${'★'.repeat(t.stars)}` : lost ? `lost ${lost === 1 ? 'once' : lost + ' times'}` : 'not fought yet'}</span></span></div>`
     }).join('')}
     <p style="margin-top:16px"><button class="ghost dark" id="reset-progress">Reset my progress</button></p>`)
   document.getElementById('open-all').addEventListener('click', toggleReview)
+  document.getElementById('switch-mode').addEventListener('click', () => { setMode(commander() ? 'reader' : 'commander'); closeSheet(); go({ screen: state.screen ?? 'rome' }); openProgress() })
   document.getElementById('reset-progress').addEventListener('click', e => {
     if (e.target.dataset.confirm !== '1') { e.target.dataset.confirm = '1'; e.target.textContent = 'Tap again to erase all tests, stars and battles'; return }
-    try { localStorage.removeItem(TEST_KEY); localStorage.removeItem(STORE_KEY) } catch {}
+    try { localStorage.removeItem(TEST_KEY); localStorage.removeItem(STORE_KEY); localStorage.removeItem(READ_KEY) } catch {}
+    reads = {}
     tests = {}; stars = {}
     closeSheet(); loadChapter(0); run = null; go({ screen: 'rome' })
     toast('Progress reset. Start again with the Kingdom.')
@@ -9631,6 +9717,7 @@ function renderRome() {
     </div>
     <button class="era-card world-card" id="world"><span class="era-period">${LANG === 'bg' ? 'Карта' : 'Map'}</span><b>${LANG === 'bg' ? 'Римският свят' : 'The Roman World'}</b><span class="era-blurb">${LANG === 'bg' ? 'Вижте как Рим расте, глава по глава.' : 'Watch Rome grow, chapter by chapter.'}</span></button>
     <p><button class="ghost" id="review-toggle">${openAll ? 'Turn review mode off' : 'Review mode: open everything'}</button></p>
+    ${knowledgeSummary().passed ? `<p class="campaign-strip">${tl('Your knowledge', 'Вашето знание')}: <b>${knowledgeSummary().got}</b> ${tl('points', 'точки')} · ${knowledgeSummary().mastery}% ${tl('of Ancient Rome', 'от Древен Рим')}</p>` : ''}
     ${campaignHtml(true)}
     <p class="footnote">Every chapter is generated from Wikipedia and fact-checked by AI. Early Roman dates are the traditional ones; historians doubt many of them.</p>`
   app.querySelectorAll('[data-era]').forEach(b => b.addEventListener('click', () => openEra(ERAS.find(e => e.id === b.dataset.era))))
@@ -9678,6 +9765,7 @@ function renderHome() {
     <header class="top"><div class="brand"><small>${esc(ERAS.find(e => e.id === CH.era).name)} · ${esc(CH.period)}</small><h1>${esc(CH.short)}</h1></div>
       <span class="top-btns"><button class="ghost lang-mini" id="lang" aria-label="${LANG === 'bg' ? 'Switch to English' : 'Превключи на български'}">${LANG === 'bg' ? 'EN' : 'БГ'}</button><button class="ghost" id="up">${eraChapters(ERAS.find(e => e.id === CH.era)).length > 1 ? 'Chapters' : 'All eras'}</button></span></header>
     ${reviewCardHtml()}
+    ${modeCardHtml()}
     ${testCardHtml()}
     ${openAll && testComplete(t) && levelOf(chapterIndex) ? reviewBattleHtml(levelOf(chapterIndex)) : ''}
     ${SECTIONS.map(([type, label]) => GAMES[type].sets.length ? `<p class="section-label">${label}</p>${list(type)}` : '').join('')}
@@ -9688,6 +9776,8 @@ function renderHome() {
   app.querySelector('#chronicle')?.addEventListener('click', () => openChronicle())
   app.querySelectorAll('.to-battle').forEach(b => b.addEventListener('click', () => { window.scrollTo(0, 0); go({ screen: 'battle' }) }))
   app.querySelector('#retake')?.addEventListener('click', retakeTest)
+  app.querySelector('#reinforce')?.addEventListener('click', () => { const t = testOf(CH); t.reinforced = t.attempt; saveTests(); go({ screen: 'home' }) })
+  app.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => { setMode(b.dataset.mode); go({ screen: 'home' }) }))
   app.querySelector('#qa')?.addEventListener('click', () => openAnswers())
   app.querySelector('#chronicle-r')?.addEventListener('click', () => openChronicle())
   app.querySelectorAll('.review-battle').forEach(b => b.addEventListener('click', () => { window.scrollTo(0, 0); go({ screen: 'battle', reviewScore: +b.dataset.score }) }))
@@ -9695,6 +9785,25 @@ function renderHome() {
   app.querySelector('#next-chapter')?.addEventListener('click', () => { loadChapter(chapterIndex + 1); window.scrollTo(0, 0); go({ screen: 'home' }) })
   app.querySelectorAll('.level-card').forEach(b => b.addEventListener('click', () => { run = null; startGame(b.dataset.type, +b.dataset.set) }))
 }
+// The first time: how would the player like to learn? (changeable in Your progress)
+function modeCardHtml() {
+  if (MODE) return ''
+  return `<section class="run-card mode-card">
+      <span class="eyebrow">${tl('Before you begin', 'Преди да започнете')}</span>
+      <h2>${tl('How would you like to learn?', 'Как искате да учите?')}</h2>
+      <p class="task"><b>${tl('Reader', 'Читател')}</b>: ${tl('the chronicle, its games and a test in each chapter. Pass the test to open the next chapter.', 'хрониката, игрите ѝ и тест във всяка глава. Издържете теста, за да отворите следващата глава.')}</p>
+      <p class="task"><b>${tl('Commander', 'Пълководец')}</b>: ${tl('the same, and then you lead your army in the chapter’s battle. Win it to open the next chapter.', 'същото, а после водите армията си в битката на главата. Спечелете я, за да отворите следващата глава.')}</p>
+      <div class="actions"><button class="primary" data-mode="commander">${tl('Commander', 'Пълководец')}</button><button class="ghost" data-mode="reader">${tl('Reader', 'Читател')}</button></div>
+      <p class="task" style="font-size:13px">${tl('Your knowledge points come from the tests in both ways. You can change this any time in Your progress.', 'Точките ви знание идват от тестовете и при двата начина. Можете да промените избора си по всяко време от „Вашият напредък“.')}</p>
+    </section>`
+}
+// Knowledge points over all the chapters: the universal measure (the same for readers and commanders)
+function knowledgeSummary() {
+  const got = CHAPTERS.reduce((n, c) => n + knowledgeOf(tests[c.id]), 0), max = CHAPTERS.length * 100, passed = CHAPTERS.filter(c => passedOf(tests[c.id])).length
+  return { got, max, passed, mastery: Math.round(100 * got / max) }
+}
+const knowledgeHtml = () => { const k = knowledgeSummary(); return `<div class="campaign knowledge"><h3>${tl('Your knowledge', 'Вашето знание')}</h3><div class="campaign-grid">
+    <div><b>${k.got}</b><span>${tl('knowledge points', 'точки знание')}</span></div><div><b>${k.mastery}%</b><span>${tl('of Ancient Rome mastered', 'от Древен Рим усвоени')}</span></div><div><b>${k.passed}/${CHAPTERS.length}</b><span>${tl('tests passed', 'издържани теста')}</span></div></div></div>` }
 // Review mode: the chapter's questions and answers, and its battle at any score, without playing the test
 function reviewCardHtml() {
   if (!openAll) return ''
@@ -9713,13 +9822,14 @@ const reviewBattleHtml = L => `<section class="battle-card review-card">
 // The card at the top of a chapter: the test while it's under way, then the battle
 function testCardHtml() {
   const t = testOf(CH), rounds = testRounds(), done = rounds.filter(r => roundDone(r, t)).length
-  const L = levelOf(chapterIndex), score = pct(t.score), next = CHAPTERS[chapterIndex + 1]
+  const L = levelOf(chapterIndex), score = pct(t.score), best = bestOf(t), next = CHAPTERS[chapterIndex + 1]
   const lost = t.battles.filter(b => !b.won && b.attempt === t.attempt).length
   if (done < rounds.length) {
     const up = nextTestRound(t)
     return `<section class="run-card">
       <h2>The chapter test</h2>
       <p class="task">${done ? `<b>${done} of ${rounds.length} rounds done</b> · score so far <b>${score}%</b>.` : `Read the chronicle, then play the ${rounds.length} rounds of the test. Your <b>first</b> answer to each question counts.`}</p>
+      ${readHtml()}
       <ol class="test-steps">${rounds.map(r => `<li class="${roundDone(r, t) ? 'done' : r === up ? 'next' : ''}">${roundDone(r, t) ? '✓ ' : ''}${esc(roundTitle(r))}</li>`).join('')}</ol>
       ${up ? `<p class="task">Up next: <b>${esc(roundTitle(up))} · ${esc(GAMES[up.type].sets[up.set].name)}</b></p>` : ''}
       <div class="actions"><button class="primary" id="test-go">${done ? 'Play the next round' : 'Start the test'}</button><button class="ghost" id="chronicle">Read the chronicle</button>${CH.keyFacts ? '<button class="ghost key-facts">Key facts</button>' : ''}</div>
@@ -9728,18 +9838,23 @@ function testCardHtml() {
       <span class="eyebrow">${CH.battle ? 'Coming soon' : 'No battle'}</span>
       <h2>${esc(CH.battle?.name ?? 'Finish the test')}</h2>
       <p class="task">${CH.battle ? 'This battle isn’t built yet. ' : ''}Finish the test to open the next chapter.</p>
-    </section>` : openAll ? reviewBattleHtml(L) : `<section class="battle-card locked">
+    </section>` : openAll ? reviewBattleHtml(L) : !commander() ? `<section class="battle-card locked">
+      <span class="eyebrow">${tl('Reader mode', 'Режим „Читател“')}</span>
+      <h2>${tl('Pass the test to open the next chapter', 'Издържете теста, за да отворите следващата глава')}</h2>
+      <p class="task">${tl(`${PASS}% opens the next chapter. The battle of this chapter stays optional.`, `${PASS}% отваря следващата глава. Битката на тази глава остава по желание.`)}</p>
+    </section>` : `<section class="battle-card locked">
       <span class="eyebrow">${esc(yearOf(L))} · ${tl('locked', 'заключено')}</span>
       <h2>${esc(Cap(battleOf(chapterIndex)))}</h2>
       <p class="task">Unlocks when all ${rounds.length} rounds of the test are done. Your score then sets your army.</p>
     </section>`}`
   }
   // a chapter without a battle (or whose battle isn't built yet): passing the test opens the next chapter
-  if (!L && score < PASS) return `<section class="battle-card locked">
+  if (!L && best < PASS) return `<section class="battle-card locked">
       <span class="eyebrow">${tl('Test complete', 'Тестът е завършен')} · ${score}%</span>
       <h2>${tl(`Below ${PASS}%`, `Под ${PASS}%`)}</h2>
       <p class="task">${tl(`Re-read the chronicle and retake the test: ${PASS}% opens the next chapter.`, `Препрочетете хрониката и направете теста отново: ${PASS}% отваря следващата глава.`)}</p>
-      <div class="actions"><button class="primary" id="retake">${tl('Retake the test', 'Направи теста отново')}</button><button class="ghost" id="chronicle-r">${tl('Read the chronicle', 'Прочети хрониката')}</button></div>
+      ${rereadHtml(t)}
+      <div class="actions">${retakeHtml(t, true)}<button class="ghost" id="chronicle-r">${tl('Read the chronicle', 'Прочети хрониката')}</button></div>
     </section>`
   if (!L) {
     if (!t.won) { t.won = true; saveTests() }
@@ -9747,32 +9862,53 @@ function testCardHtml() {
       <span class="eyebrow">${tl('Test complete', 'Тестът е завършен')} · ${score}%</span>
       <h2>${CH.battle ? `${esc(CH.battle.name)}: ${tl('coming soon', 'очаквайте скоро')}` : tl('Chapter complete', 'Главата е завършена')}</h2>
       <p class="task">${tl(`${CH.battle ? 'The battle for this chapter isn’t built yet, so ' : 'This chapter has no battle, so '}${next ? 'the next chapter is already open' : 'you have finished every chapter so far'}.`, `${CH.battle ? 'Битката на тази глава още не е готова, затова ' : 'Тази глава няма битка, затова '}${next ? 'следващата глава вече е отворена' : 'завършихте всички глави досега'}.`)}</p>
-      <div class="actions">${next ? `<button class="primary" id="next-chapter">${tl('Next chapter', 'Следваща глава')}: ${esc(next.short)}</button>` : ''}<button class="ghost" id="retake">Retake the test</button>${CH.keyFacts ? '<button class="ghost key-facts">Key facts</button>' : ''}</div>
+      ${knowledgeLine(t)}
+      <div class="actions">${next ? `<button class="primary" id="next-chapter">${tl('Next chapter', 'Следваща глава')}: ${esc(next.short)}</button>` : ''}${retakeHtml(t)}${CH.keyFacts ? '<button class="ghost key-facts">Key facts</button>' : ''}</div>
     </section>`
   }
+  // Reader mode: passing the test completes the chapter; the battle can still be played, for honour only
+  if (!commander() && best >= PASS) return `<section class="battle-card won">
+      <span class="eyebrow">${tl('Test complete', 'Тестът е завършен')} · ${score}%</span>
+      <h2>${tl('Chapter complete', 'Главата е завършена')}</h2>
+      ${knowledgeLine(t)}
+      <div class="actions">${next ? `<button class="primary" id="next-chapter">${tl('Next chapter', 'Следваща глава')}: ${esc(next.short)}</button>` : ''}<button class="ghost to-battle">${tl('Play the battle (optional)', 'Изиграйте битката (по желание)')}</button>${CH.keyFacts ? `<button class="ghost key-facts">${tl('Key facts', 'Ключови факти')}</button>` : ''}</div>
+      ${retakeHtml(t)}
+    </section>`
   if (t.won) return `<section class="battle-card won">
       <span class="eyebrow">${esc(yearOf(L))} · ${tl('victory', 'победа')} ${'★'.repeat(t.stars)}</span>
       <h2>${L.pantheon ? tl('Rome held against the gods of Olympus', 'Рим устоя срещу боговете на Олимп') : tl(`You held the line at ${esc(L.name)}`, `Удържахте линията: ${esc(nameOf(L))}`)}</h2>
       <p class="task">${tl(`Won with a test score of ${score}%.`, `Спечелена с резултат от теста ${score}%.`)} ${esc(afterOf(L))}</p>
+      ${knowledgeLine(t)}
       <div class="actions">${next ? `<button class="primary" id="next-chapter">${tl('Next chapter', 'Следваща глава')}: ${esc(next.short)}</button>` : '<span class="task"><b>You have conquered every chapter so far.</b></span>'}<button class="ghost to-battle">Fight again</button>${CH.keyFacts ? '<button class="ghost key-facts">Key facts</button>' : ''}</div>
     </section>`
-  if (score < PASS) return `<section class="battle-card locked">
+  if (best < PASS) return `<section class="battle-card locked">
       <span class="eyebrow">${tl('Test complete', 'Тестът е завършен')} · ${esc(yearOf(L))}</span>
       <h2>${score}%: ${tl('the army refuses to march', 'армията отказва да тръгне')}</h2>
       <p class="task">${tl(`Below ${PASS}% the soldiers won’t follow you into ${esc(battleOf(chapterIndex))}. Re-read the sections your mistakes came from, then retake the test.`, `Под ${PASS}% войниците няма да ви последват в ${esc(battleOf(chapterIndex))}. Препрочетете разделите, от които дойдоха грешките ви, и направете теста отново.`)}</p>
       ${rereadHtml(t)}
-      <div class="actions"><button class="primary" id="retake">${tl('Retake the test', 'Направи теста отново')}</button><button class="ghost" id="chronicle-r">${tl('Read the chronicle', 'Прочети хрониката')}</button></div>
+      <div class="actions">${retakeHtml(t, true)}<button class="ghost" id="chronicle-r">${tl('Read the chronicle', 'Прочети хрониката')}</button></div>
     </section>`
+  const army = armyScoreOf(t), reinforced = t.reinforced === t.attempt
   return `<section class="battle-card">
       <span class="eyebrow">${tl('Test complete', 'Тестът е завършен')}${t.attempt > 1 ? ` · ${tl('attempt', 'опит')} ${t.attempt}` : ''} · ${esc(yearOf(L))}</span>
-      <h2>${score}%: ${tl(`${esc(battleOf(chapterIndex))} awaits`, `предстои ${esc(battleOf(chapterIndex))}`)}</h2>
-      <p class="task">${tl('Your army', 'Вашата армия')}: ${armyLine(score)}. ${verdictText(score)}</p>
+      <h2>${army}%: ${tl(`${esc(battleOf(chapterIndex))} awaits`, `предстои ${esc(battleOf(chapterIndex))}`)}</h2>
+      <p class="task">${tl('Your army', 'Вашата армия')}${best > score ? tl(` (your best score, ${best}%)`, ` (най-добрият ви резултат, ${best}%)`) : ''}${reinforced ? tl(', with the emperor’s reinforcements', ', с подкрепленията на императора') : ''}: ${armyLine(army)}. ${verdictText(army)}</p>
+      ${knowledgeLine(t)}
       ${lost ? `<p class="task">${tl(`You lost ${lost === 1 ? 'once' : lost + ' times'} with this army. Re-read where your mistakes came from and retake the test for a stronger army, or fight again.`, `Загубихте ${lost === 1 ? 'веднъж' : lost + ' пъти'} с тази армия. Препрочетете откъде дойдоха грешките ви и направете теста отново за по-силна армия – или опитайте пак.`)}</p>${rereadHtml(t)}` : ''}
-      <div class="actions"><button class="primary to-battle">To battle</button><button class="ghost" id="retake">Retake the test</button>${CH.keyFacts ? '<button class="ghost key-facts">Key facts</button>' : ''}</div>
+      ${lost >= 3 && !reinforced ? `<p class="task">${tl('<b>The emperor sends reinforcements.</b> Accept them and you fight as if your score were 10 points higher, but a victory earns at most one star.', '<b>Императорът изпраща подкрепления.</b> Приемете ли ги, се биете като с 10 точки по-висок резултат, но победата носи най-много една звезда.')}</p><div class="actions"><button class="ghost" id="reinforce">${tl('Accept the reinforcements', 'Приемете подкрепленията')}</button></div>` : ''}
+      <div class="actions"><button class="primary to-battle">${tl('To battle', 'Към битката')}</button>${CH.keyFacts ? `<button class="ghost key-facts">${tl('Key facts', 'Ключови факти')}</button>` : ''}</div>
+      ${retakeHtml(t)}
     </section>`
 }
+// How much of the chronicle has been read (sections on screen long enough, or listened to)
+const readCount = () => CHAPTER.filter(s => readAt(CH, s.id)).length
+const readHtml = () => CHAPTER.length ? `<p class="task read-line">${tl('Chronicle read', 'Прочетена хроника')}: <b>${Math.round(100 * readCount() / CHAPTER.length)}%</b> (${readCount()}/${CHAPTER.length} ${tl('sections', 'раздела')})</p>` : ''
 // Plays the rounds not yet done, one after another
-function continueTest() {
+function continueTest(e) {
+  const b = e?.currentTarget, unread = CHAPTER.length - readCount()
+  if (b && !openAll && !Object.keys(testOf(CH).answers).length && unread > 0 && b.dataset.confirm !== '1') {   // a gentle nudge, never a lock
+    b.dataset.confirm = '1'; b.textContent = tl(`${unread} ${unread === 1 ? 'section' : 'sections'} not read yet · tap again to start anyway`, `${unread} ${unread === 1 ? 'раздел не е прочетен' : 'раздела не са прочетени'} · натиснете пак, за да започнете`); return
+  }
   const next = nextTestRound()
   if (!next) return go({ screen: 'home' })
   run = null
@@ -9780,12 +9916,12 @@ function continueTest() {
   startGame(next.type, next.set)
 }
 function retakeTest(e) {
-  const b = e.currentTarget
-  if (b.dataset.confirm !== '1') { b.dataset.confirm = '1'; b.textContent = 'Tap again: new questions, new score'; return }
-  const old = testOf(CH)
-  tests[CH.id] = { ...old, attempt: old.attempt + 1, seed: newSeed(), answers: {}, done: {}, missSecs: {}, score: 0 }
+  const b = e.currentTarget, old = testOf(CH)
+  if (!retakeStatus(old).ok) return
+  if (b.dataset.confirm !== '1') { b.dataset.confirm = '1'; b.textContent = tl('Tap again: a new test with new questions', 'Натиснете пак: нов тест с нови въпроси'); return }
+  tests[CH.id] = { ...old, attempt: old.attempt + 1, seed: newSeed(), answers: {}, done: {}, missSecs: {}, score: 0, finishedAt: null }   // best score and knowledge points are kept
   saveTests(); loadChapter(chapterIndex); run = null; window.scrollTo(0, 0); go({ screen: 'home' })
-  toast('<b>A new test.</b> The quiz rounds have new questions, and your new score replaces the old one.', 4500)
+  toast(tl('<b>A new test.</b> New questions; your army will follow your best score.', '<b>Нов тест.</b> Нови въпроси; армията ви ще следва най-добрия ви резултат.'), 4500)
 }
 
 const START = {}
@@ -9801,6 +9937,7 @@ function finish(recapHtml, earned = starCount(state.mistakes), note) {
     t.done[`${state.type}:${state.set}`] = 1
     t.score = testScore(t); saveTests()
     completed = !before && testComplete(t)
+    if (completed) { closeTest(t); saveTests() }
   }
   const reviewSecs = [...new Set(state.roundMisses.map(m => m.sec).filter(Boolean))]
   stars[key] = Math.max(stars[key] ?? 0, earned)
@@ -10491,8 +10628,8 @@ function drawFigure(ctx, x, y, kind, { dir = 1, walk = null, attack = null, scal
 // ---------- the chapter battle: Hold the Line, with the army the test earned ----------
 function renderBattle() {
   const t = testOf(CH), i = chapterIndex, review = state.reviewScore != null && openAll
-  const score = review ? state.reviewScore : pct(t.score)
-  if (!levelOf(i) || (!review && (!testComplete(t) || score < PASS))) return go({ screen: 'home' })   // no battle built yet, the test isn't done, or it's below 50%
+  const score = review ? state.reviewScore : armyScoreOf(t)
+  if (!levelOf(i) || (!review && (!testComplete(t) || bestOf(t) < PASS))) return go({ screen: 'home' })   // no battle built yet, the test isn't done, or it's below 50%
   window.scrollTo(0, 0)
   app.innerHTML = '<div class="battle-host" id="battle-host"></div>'
   app.classList.add('in-battle')   // no padding below the battle: on a phone it would only make the page scroll
@@ -10503,7 +10640,7 @@ function renderBattle() {
         const before = campaignRecord()
         t.battles.push({ won: !!r.won, score, attempt: t.attempt, at: new Date().toISOString(), killed: r.killed ?? 0, lost: r.lost ?? 0, secs: r.secs ?? 0, stars: r.won ? r.stars ?? 1 : 0 })
         r.record = { before, after: campaignRecord() }
-        if (r.won) { t.won = true; t.stars = Math.max(t.stars ?? 0, r.stars ?? 1) }
+        if (r.won) { t.won = true; t.stars = Math.max(t.stars ?? 0, t.reinforced === t.attempt ? 1 : r.stars ?? 1) }   // with reinforcements: one star at most
         saveTests()
       }
       window.scrollTo(0, 0)

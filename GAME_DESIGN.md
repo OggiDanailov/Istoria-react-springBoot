@@ -3,7 +3,7 @@
 How the game works today: the chapter test, the point system, the battles and the content rules.
 It describes the prototype (`prototypes/age-of-kings`, battles in `prototypes/hold-the-line`); the real app will follow it.
 
-**Last updated**: October 29, 2026
+**Last updated**: December 31, 2026
 
 ---
 
@@ -15,7 +15,22 @@ It describes the prototype (`prototypes/age-of-kings`, battles in `prototypes/ho
 4. **Win** → the next chapter opens. **Lose** → go back to the chapter, re-read the sections your mistakes came from,
    and retake the whole test for a better army, or fight again with the same army.
 
-One battle per chapter. The battle is locked until every round of the test is done.
+One battle per chapter. The battle is locked until every round of the test is done, and below 50% the army won't march.
+
+**Two ways to learn** (chosen on the first chapter, changeable in Your progress; stored on the device):
+- **Reader**: the chronicle, the games and the test. **Passing the test (50%) opens the next chapter**; the battle is optional.
+- **Commander**: the same, then the battle. **Winning the battle opens the next chapter** (a chapter without a battle: passing its test).
+
+Knowledge points (§3) come from the tests only, so they are the same measure for readers and commanders, and later across
+civilizations. Battles stay a separate record (enemies down, battles won, stars).
+
+**Reading the chronicle** is measured but never rewarded: a section counts as read when it has filled most of the screen
+for 40% of the time it takes to read it (about 225 words a minute), not while scrolling fast, or when it was listened to
+the end with "Listen". Read sections get a ✓, the test card shows "Chronicle read: x%", and starting a test with unread
+sections asks once ("tap again to start anyway"). Someone can leave the screen open, so it is a reminder, not a proof.
+
+**The emperor's reinforcements**: after 3 lost battles with the same test attempt, the player may accept reinforcements:
+they fight as if their score were 10 points higher (at most 100%), but a win earns at most one star.
 
 **Review mode** (for checking content; in the progress sheet): every chapter open, a "Questions & answers" sheet per
 chapter listing everything the test can ask with the answers, and every battle playable at a chosen score (60–100%).
@@ -52,8 +67,18 @@ A chapter without a battle (the Gracchi) opens the next chapter as soon as its t
   on the player's first try. Playing a round again doesn't change the score.
 - **Forced answers don't count**: when only one option is left (the last event of a timeline, the last pair, the last
   town on the map), that item is left out of the score.
-- **Retake**: "Retake the test" clears the answers, draws two new Legion Quiz rounds from the chapter's question pool
-  (answers in a new order), and the new score replaces the old one. A player can't just replay the wrong answers.
+- **Retake**: "Retake the test" clears the answers and draws new rounds from the chapter's pools (answers in a new
+  order). A player can't just replay the wrong answers. A retake needs:
+  - **a rest**: 3 hours after the last attempt ended (the legion rests); and
+  - **re-reading** the (up to 3) sections the most mistakes came from, after that attempt.
+- **Pass mark: 50%.** Clicking at random scores about 31% on average and reaches 50% in about 0.02% of tests
+  (simulated with the real weights).
+- **The army follows the best score** of all attempts, so a retake can only help the battle.
+- **Knowledge points** (the universal score, per chapter, out of 100): a passed attempt earns its score, capped by the
+  attempt: **100** for the first, **90** for the second, **80**, **70**, and never less than **60**. The best capped score
+  is kept, so a retake never lowers it. Knowing it the first time is worth most; trying again is still worth it.
+  Your progress shows the total, "% of Ancient Rome mastered" and the tests passed.
+- Tests finished before December 31, 2026 were marked passed once, with their score as knowledge points and no rest.
 
 ## 3. The point system
 
@@ -77,7 +102,8 @@ Guessing everything scores about 35–40%, so 70% really means knowing most of t
 *Under discussion*: a difficulty factor per game, e.g. Odd One Out 1.25 and Who Am I? (first clue) 1.0, because they need
 reasoning, not just recall; and showing "+points" after each answer.
 
-The code: `weightOf()`, `testScore()` and `record()` in `prototypes/age-of-kings/template.html`.
+The code: `weightOf()`, `testScore()` and `record()` in `prototypes/age-of-kings/template.html`; modes, knowledge points
+and retakes in `commander()`, `closeTest()`, `capFor()`, `retakeStatus()` and `armyScoreOf()`; reading in `trackReading()`.
 
 ## 4. From score to army
 
