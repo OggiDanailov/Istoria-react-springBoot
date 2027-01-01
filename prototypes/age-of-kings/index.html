@@ -151,12 +151,12 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .pick.matched::after { content: " ✓"; }
 
 /* True or False */
-.deck { position: relative; display: grid; min-height: 280px; }
+.deck { position: relative; display: grid; min-height: 260px; margin: 0 26px; }   /* room at the sides to scroll with a thumb */
 .deck > .card { grid-area: 1 / 1; }
-.card { width: 100%; min-height: 250px; border-radius: 20px; padding: 22px 20px; background: var(--tile-4); color: var(--tile-ink); box-shadow: 0 14px 28px rgba(0,0,0,.35); display: flex; flex-direction: column; justify-content: space-between; gap: 18px; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; position: relative; z-index: 2; opacity: 1; }
+.card { width: 100%; min-height: 230px; border-radius: 20px; padding: 20px 18px; background: var(--tile-4); color: var(--tile-ink); box-shadow: 0 14px 28px rgba(0,0,0,.35); display: flex; flex-direction: column; justify-content: space-between; gap: 18px; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; position: relative; z-index: 2; opacity: 1; }
 .card.behind { z-index: 1; transform: translateY(12px) scale(.95); background: #d8ccb2; box-shadow: none; pointer-events: none; }
 .card.behind > * { visibility: hidden; }
-.card .claim { font-family: var(--display); font-size: 25px; line-height: 1.25; text-wrap: balance; margin: 0; }
+.card .claim { font-family: var(--display); font-size: 21px; line-height: 1.3; text-wrap: balance; margin: 0; }
 .card .count { font: 800 11px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; color: #6b5d50; }
 .card .stamp { position: absolute; top: 18px; padding: 6px 12px; border: 3px solid currentColor; border-radius: 8px; font: 800 18px/1 var(--body); letter-spacing: .1em; opacity: 0; background: var(--tile-4); }
 .card .stamp.t { right: 16px; color: #3f7c38; transform: rotate(10deg); }
@@ -5222,7 +5222,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 31 Dec, 19:33</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 1 Jan, 11:36</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5737,8 +5737,9 @@ const statusLine = (task, left) => `<div class="status"><p class="task">${task}<
 function bindBack() { app.querySelector('#back')?.addEventListener('click', () => { run = null; go({ screen: 'home' }) }) }
 
 // Drag helper: follows the pointer after a small movement; small movements stay taps
-function draggable(el, { onMove, onDrop }) {
-  el.style.touchAction = 'none'
+// axis 'x': only sideways drags (a swipe card): an up-or-down movement scrolls the page instead
+function draggable(el, { onMove, onDrop, axis }) {
+  el.style.touchAction = axis === 'x' ? 'pan-y' : 'none'
   el.addEventListener('pointerdown', down => {
     if (busy || down.button > 0) return
     const sx = down.clientX, sy = down.clientY
@@ -5746,20 +5747,23 @@ function draggable(el, { onMove, onDrop }) {
     const move = e => {
       const dx = e.clientX - sx, dy = e.clientY - sy
       if (!dragging && Math.hypot(dx, dy) < 8) return
+      if (!dragging && axis === 'x' && Math.abs(dy) > Math.abs(dx)) return stop()   // scrolling, not swiping
       dragging = true
+      if (axis === 'x') try { el.setPointerCapture(down.pointerId) } catch {}
       el.classList.add('dragging')
       el.style.transform = `translate(${dx}px, ${dy}px) rotate(${Math.max(-6, Math.min(6, dx / 20))}deg)`
       onMove?.(e, dx, dy)
     }
+    const stop = () => { el.removeEventListener('pointermove', move); el.removeEventListener('pointerup', up); el.removeEventListener('pointercancel', up); try { el.releasePointerCapture(down.pointerId) } catch {} }
     const up = e => {
-      el.removeEventListener('pointermove', move); el.removeEventListener('pointerup', up); el.removeEventListener('pointercancel', up)
+      stop()
       if (!dragging) return
       el.dataset.dragged = '1'
       setTimeout(() => delete el.dataset.dragged, 0)
       const keep = onDrop?.(e, e.type === 'pointerup')
       if (!keep) { el.classList.remove('dragging'); el.style.transform = '' }
     }
-    el.setPointerCapture(down.pointerId)
+    if (axis !== 'x') el.setPointerCapture(down.pointerId)   // a swipe card captures only once it is really dragged
     el.addEventListener('pointermove', move); el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up)
   })
 }
@@ -5827,7 +5831,7 @@ function reward(key) { record(key, true); return null }
 const recruitLine = () => ''
 // The next round of the test to play (chronology rounds open one after another)
 const nextTestRound = (t = testOf(CH)) => testRounds().find(r => !roundDone(r, t) && (r.type !== 'chrono' || r.set === 0 || (stars[starKey('chrono', r.set - 1)] ?? 0) > 0))
-const roundTitle = r => `${GAMES[r.type].title}${GAMES[r.type].sets.length > 1 ? ' ' + NUMERALS[r.set] : ''}`
+const roundTitle = r => `${LANG === 'bg' ? BG_UI[GAMES[r.type].title] ?? GAMES[r.type].title : GAMES[r.type].title}${GAMES[r.type].sets.length > 1 ? ' ' + NUMERALS[r.set] : ''}`
 // For reviewing: a switch in the progress sheet opens every chapter (the battles still need a finished test)
 const OPEN_ALL_KEY = 'ave-caesar-open-all'
 let openAll = false
@@ -9786,11 +9790,10 @@ function renderHome() {
   app.innerHTML = `
     <header class="top"><div class="brand"><small>${esc(ERAS.find(e => e.id === CH.era).name)} · ${esc(CH.period)}</small><h1>${esc(CH.short)}</h1></div>
       <span class="top-btns"><button class="ghost lang-mini" id="lang" aria-label="${LANG === 'bg' ? 'Switch to English' : 'Превключи на български'}">${LANG === 'bg' ? 'EN' : 'БГ'}</button><button class="ghost" id="up">${eraChapters(ERAS.find(e => e.id === CH.era)).length > 1 ? 'Chapters' : 'All eras'}</button></span></header>
-    ${reviewCardHtml()}
     ${modeCardHtml()}
     ${testCardHtml()}
-    ${openAll && testComplete(t) && levelOf(chapterIndex) ? reviewBattleHtml(levelOf(chapterIndex)) : ''}
     ${SECTIONS.map(([type, label]) => GAMES[type].sets.length ? `<p class="section-label">${label}</p>${list(type)}` : '').join('')}
+    ${reviewCardHtml()}
     <p class="footnote">Generated from Wikipedia and fact-checked by AI. Early Roman dates are the traditional ones; historians doubt many of them.</p>`
   app.querySelector('#up').addEventListener('click', leaveChapter)
   app.querySelector('#lang').addEventListener('click', () => setLang(LANG === 'bg' ? 'en' : 'bg'))   // switch language without leaving the chapter
@@ -9829,10 +9832,11 @@ const knowledgeHtml = () => { const k = knowledgeSummary(); return `<div class="
 // Review mode: the chapter's questions and answers, and its battle at any score, without playing the test
 function reviewCardHtml() {
   if (!openAll) return ''
+  // at the bottom of the chapter, so the chapter itself comes first: everything the test can ask, and the battle at any score
   return `<section class="run-card review-card">
       <span class="eyebrow">Review mode</span>
-      <div class="actions"><button class="primary" id="qa">Questions &amp; answers</button><button class="ghost" id="chronicle-r">Read the chronicle</button>${CH.keyFacts ? '<button class="ghost key-facts">Key facts</button>' : ''}</div>
-    </section>`
+      <div class="actions"><button class="primary" id="qa">Questions &amp; answers</button></div>
+    </section>${levelOf(chapterIndex) ? reviewBattleHtml(levelOf(chapterIndex)) : ''}`
 }
 const reviewBattleHtml = L => `<section class="battle-card review-card">
       <span class="eyebrow">${esc(yearOf(L))} · ${tl('review mode', 'режим на преглед')}</span>
@@ -9850,17 +9854,16 @@ function testCardHtml() {
     const up = nextTestRound(t)
     return `<section class="run-card">
       <h2>The chapter test</h2>
-      <p class="task">${done ? `<b>${done} of ${rounds.length} rounds done</b> · score so far <b>${score}%</b>.` : `Read the chronicle, then play the ${rounds.length} rounds of the test. Your <b>first</b> answer to each question counts.`}</p>
+      <p class="task">${done ? `<b>${done} of ${rounds.length} rounds done</b>${tl(' · score so far ', ' · резултат досега ')}<b>${score}%</b>.` : `Read the chronicle, then play the ${rounds.length} rounds of the test. Your <b>first</b> answer to each question counts.`}</p>
       ${readHtml()}
       <ol class="test-steps">${rounds.map(r => `<li class="${roundDone(r, t) ? 'done' : r === up ? 'next' : ''}">${roundDone(r, t) ? '✓ ' : ''}${esc(roundTitle(r))}</li>`).join('')}</ol>
-      ${up ? `<p class="task">Up next: <b>${esc(roundTitle(up))} · ${esc(GAMES[up.type].sets[up.set].name)}</b></p>` : ''}
       <div class="actions"><button class="primary" id="test-go">${done ? 'Play the next round' : 'Start the test'}</button><button class="ghost" id="chronicle">Read the chronicle</button>${CH.keyFacts ? '<button class="ghost key-facts">Key facts</button>' : ''}</div>
     </section>
     ${!L ? `<section class="battle-card locked">
       <span class="eyebrow">${CH.battle ? 'Coming soon' : 'No battle'}</span>
       <h2>${esc(CH.battle?.name ?? 'Finish the test')}</h2>
       <p class="task">${CH.battle ? 'This battle isn’t built yet. ' : ''}Finish the test to open the next chapter.</p>
-    </section>` : openAll ? reviewBattleHtml(L) : !commander() ? `<section class="battle-card locked">
+    </section>` : !commander() ? `<section class="battle-card locked">
       <span class="eyebrow">${tl('Reader mode', 'Режим „Читател“')}</span>
       <h2>${tl('Pass the test to open the next chapter', 'Издържете теста, за да отворите следващата глава')}</h2>
       <p class="task">${tl(`${PASS}% opens the next chapter. The battle of this chapter stays optional.`, `${PASS}% отваря следващата глава. Битката на тази глава остава по желание.`)}</p>
@@ -10134,6 +10137,7 @@ RENDER.tf = () => {
   app.querySelector('#yes').addEventListener('click', () => answerTF(true))
   const el = app.querySelector('#card'), tS = el.querySelector('.stamp.t'), fS = el.querySelector('.stamp.f')
   draggable(el, {
+    axis: 'x',
     onMove: (e, dx) => { el.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`; tS.style.opacity = Math.max(0, Math.min(1, dx / 90)); fS.style.opacity = Math.max(0, Math.min(1, -dx / 90)) },
     onDrop: (e, ok) => {
       const dx = e.clientX - el.getBoundingClientRect().left - el.offsetWidth / 2 + (parseFloat(el.style.transform.split('(')[1]) || 0) * 0
