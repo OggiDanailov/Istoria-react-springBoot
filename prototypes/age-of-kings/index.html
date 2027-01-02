@@ -342,6 +342,12 @@ html, .sheet-body, .ctable-wrap { scrollbar-color: var(--wall) transparent; }
 .pantheon { margin: 6px 0 14px; padding: 12px; border-radius: 16px; background: #fbf3e4; border: 2px solid #d9caa8; display: grid; gap: 8px; max-width: 560px; }
 .pn-head { display: flex; justify-content: space-between; align-items: baseline; }
 .read-tick { color: #3f7d4a; font-weight: 800; }
+.account-box { background: #fff8e8; border: 1px solid #e2d6bf; border-radius: 14px; padding: 12px 14px; margin: 0 0 14px; }
+.account-box h3 { margin: 0 0 6px; }
+.account-box .task { color: var(--tile-ink); font-size: 14.5px; }
+.acc-in { display: block; width: 100%; font: 600 16px/1.2 var(--body); padding: 11px 12px; margin: 8px 0; border: 1.5px solid #cdbf9f; border-radius: 10px; background: #fff; color: var(--tile-ink); }   /* 16px: a phone doesn't zoom in on the field */
+.acc-hint { font-size: 12.5px; color: #6b5d50; margin: 2px 0 8px; }
+.acc-err { font-size: 13.5px; font-weight: 700; color: #a33a2e; margin: 8px 0 0; min-height: 1em; }
 .retake-why { font-size: 13.5px; color: #6b5d50; margin-top: 6px; }
 .knowledge-line { margin: 4px 0; }
 #retake:disabled { opacity: .55; cursor: default; }
@@ -5241,7 +5247,7 @@ const MARKUP = `<main class="game">
   </div>
   <div class="msg" id="banner" aria-live="polite"></div>
   <div class="controls">
-    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 1 Jan, 22:31</span></div>
+    <div class="progress"><span class="label" id="level">Lake Regillus</span><div class="bar" id="bar"><div class="fill" id="fill"></div></div><span class="build" translate="no">build 2 Jan, 11:51</span></div>
     <button class="tool" id="pause">Pause</button>
     <button class="tool" id="speed">1×</button>
     <button class="tool" id="guide">Guide</button>
@@ -5550,6 +5556,8 @@ const SECTIONS = [
 // Every round of every game in a chapter is part of its test. Each item counts once, on the first try, weighted by how
 // hard it is to guess (true/false 0.5, one of four 0.75, putting in order or placing 0.8) and, for quiz questions, by
 // difficulty. The score sets the army for the chapter's battle. A retake draws new quiz questions and replaces the score.
+// every save of progress tells the account sync (set up further down, where the account code is) that there is something new
+const syncHook = { fn: null }, syncSoon = () => syncHook.fn?.()
 const TEST_KEY = 'ave-caesar-tests'
 const TEST_TYPES = ['chrono', 'match', 'tf', 'who', 'map', 'quiz']
 const TEST_FORMAT = 3   // 2 (Nov 9): one round per game, 6 events, 10 pairs, 10 statements, 10 questions, no Odd One Out
@@ -5558,7 +5566,7 @@ let tests = {}
 try { tests = JSON.parse(localStorage.getItem(TEST_KEY) || '{}') || {} } catch { tests = {} }
 // a test begun in the old format starts again; won ones keep their score, stars and battles
 for (const t of Object.values(tests)) if (t && (t.fmt ?? 0) < 2) { if (!t.won) Object.assign(t, { seed: Math.floor(Math.random() * 2 ** 31), answers: {}, done: {}, missSecs: {}, score: 0 }); t.fmt = 2 }   // a format-2 test keeps its rounds until a retake
-const saveTests = () => { try { localStorage.setItem(TEST_KEY, JSON.stringify(tests)) } catch {} }
+const saveTests = () => { try { localStorage.setItem(TEST_KEY, JSON.stringify(tests)) } catch {} syncSoon() }
 const newSeed = () => Math.floor(Math.random() * 2 ** 31)
 const testOf = c => (tests[c.id] ??= { fmt: TEST_FORMAT, attempt: 1, seed: newSeed(), answers: {}, done: {}, missSecs: {}, score: 0, battles: [], won: false, stars: 0 })
 // ---------- how a player learns (Dec 31): Reader = chronicle, games and tests; Commander = the same plus the battles ----------
@@ -5566,7 +5574,7 @@ const MODE_KEY = 'ave-caesar-mode'
 let MODE = null
 try { MODE = localStorage.getItem(MODE_KEY) } catch {}
 const commander = () => MODE !== 'reader'   // until the player chooses, the battles stay on
-const setMode = m => { MODE = m; try { localStorage.setItem(MODE_KEY, m) } catch {} }
+const setMode = m => { MODE = m; try { localStorage.setItem(MODE_KEY, m) } catch {} syncSoon() }
 // ---------- knowledge points: the universal measure, from tests only ----------
 // A test passes at 50%. The army follows the best score; knowledge points reward knowing it early: a first attempt can
 // earn up to 100, the second 90, the third 80 ... never less than 60. A retake waits for the legion to rest and for the
@@ -5585,7 +5593,7 @@ function closeTest(t) {   // once, when the last round of an attempt is done
 const READ_KEY = 'ave-caesar-read'
 let reads = {}
 try { reads = JSON.parse(localStorage.getItem(READ_KEY) || '{}') || {} } catch { reads = {} }
-const saveReads = () => { try { localStorage.setItem(READ_KEY, JSON.stringify(reads)) } catch {} }
+const saveReads = () => { try { localStorage.setItem(READ_KEY, JSON.stringify(reads)) } catch {} syncSoon() }
 const readAt = (c, sec) => reads[c.id]?.[sec] ?? 0
 const markRead = (c, sec) => { if (!c || !sec) return; (reads[c.id] ??= {})[sec] = Date.now(); saveReads() }
 function seededRandom(seed) {
@@ -5703,7 +5711,7 @@ const TYPE_COLOR = { chrono: 1, match: 3, tf: 5, odd: 2, who: 4, map: 3, quiz: 1
 const STORE_KEY = 'ave-caesar-games-stars'
 let stars = {}
 try { stars = JSON.parse(localStorage.getItem(STORE_KEY) || '{}') } catch { stars = {} }
-const saveStars = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(stars)) } catch {} }
+const saveStars = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(stars)) } catch {} syncSoon() }
 const starKey = (type, set) => `${CH.id}:${type}:${set}`
 
 const app = document.getElementById('app')
@@ -9695,8 +9703,146 @@ function campaignHtml(compact) {
     ${cell(c.chapters + '/' + CHAPTERS.length, tl('chapters conquered', 'покорени глави'))}${cell(c.avg != null ? c.avg + '%' : '–', tl('average test', 'среден тест'))}
     </div>${best ? `<p class="campaign-best">${best}</p>` : ''}</div>`
 }
+// ---------- player accounts: progress kept on the server, so it follows the player from phone to phone ----------
+// Only where the game's server is (avecaesar.org/play, or a local server); elsewhere (e.g. a preview) the game is
+// played as a guest, with progress on this device only. A guest's progress is added to the account on signing in;
+// signing out leaves this phone clean for the next player.
+const ACCOUNT_API = /^https?:$/.test(location.protocol) && (/^\/play(\/|$)/.test(location.pathname) || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) ? '/api' : null
+const ACCOUNT_KEY = 'ave-caesar-account'
+let account = null   // { email, token, revision }
+try { account = JSON.parse(localStorage.getItem(ACCOUNT_KEY) || 'null') } catch { account = null }
+const saveAccount = () => { try { account ? localStorage.setItem(ACCOUNT_KEY, JSON.stringify(account)) : localStorage.removeItem(ACCOUNT_KEY) } catch {} }
+const progressDoc = () => ({ v: 1, tests, stars, reads, mode: MODE })
+// Two copies of progress (this phone's and the account's) become one, keeping the best of each
+function mergeProgress(a, b) {
+  if (!b) return a
+  if (!a) return b
+  const out = { v: 1, tests: {}, stars: { ...b.stars }, reads: {}, mode: a.mode ?? b.mode ?? null }
+  for (const [k, v] of Object.entries(a.stars ?? {})) out.stars[k] = Math.max(v ?? 0, out.stars[k] ?? 0)
+  for (const id of new Set([...Object.keys(a.reads ?? {}), ...Object.keys(b.reads ?? {})])) {
+    const r = { ...(b.reads?.[id] ?? {}) }
+    for (const [s, at] of Object.entries(a.reads?.[id] ?? {})) r[s] = Math.max(at, r[s] ?? 0)
+    out.reads[id] = r
+  }
+  for (const id of new Set([...Object.keys(a.tests ?? {}), ...Object.keys(b.tests ?? {})])) {
+    const x = a.tests?.[id], y = b.tests?.[id]
+    if (!x || !y) { out.tests[id] = x ?? y; continue }
+    const size = t => Object.keys(t.answers ?? {}).length
+    const main = (y.attempt ?? 1) > (x.attempt ?? 1) || ((y.attempt ?? 1) === (x.attempt ?? 1) && size(y) > size(x)) ? y : x   // the later or further attempt
+    const seen = new Set(), battles = [...(x.battles ?? []), ...(y.battles ?? [])].filter(bt => { const k = `${bt.at}|${bt.won}`; return !seen.has(k) && seen.add(k) }).sort((p, q) => String(p.at).localeCompare(String(q.at)))
+    out.tests[id] = { ...main, battles, won: !!(x.won || y.won), stars: Math.max(x.stars ?? 0, y.stars ?? 0),
+      passed: !!(passedOf(x) || passedOf(y)), best: Math.max(bestOf(x), bestOf(y)), knowledge: Math.max(knowledgeOf(x), knowledgeOf(y)) }
+  }
+  return out
+}
+function applyProgress(doc) {   // the merged copy becomes this phone's
+  tests = doc.tests ?? {}; stars = doc.stars ?? {}; reads = doc.reads ?? {}
+  if (doc.mode) MODE = doc.mode
+  syncHook.paused = true
+  try { saveTests(); saveStars(); saveReads(); if (MODE) localStorage.setItem(MODE_KEY, MODE) } catch {} finally { syncHook.paused = false }
+}
+const Sync = {
+  timer: 0, busy: false, again: false,
+  async call(method, path, body) {
+    const r = await fetch(ACCOUNT_API + path, { method, headers: { 'Content-Type': 'application/json', ...(account?.token && { Authorization: 'Bearer ' + account.token }) }, body: body && JSON.stringify(body) })
+    if (r.status === 401 && account && path !== '/account') { account = null; saveAccount(); toast(tl('<b>Signed out.</b> Sign in again to keep saving your progress.', '<b>Излязохте от профила.</b> Влезте отново, за да се пази напредъкът ви.'), 5000) }
+    return r
+  },
+  schedule() { if (!account || !ACCOUNT_API || syncHook.paused) return; clearTimeout(this.timer); this.timer = setTimeout(() => this.push(), 2500) },
+  // load the account's copy, merge it with this phone's, and save the result on both
+  async pull() {
+    if (!account || !ACCOUNT_API) return
+    try {
+      const r = await this.call('GET', '/progress')
+      if (r.status === 204) { account.revision = 0; saveAccount(); return this.push() }
+      if (!r.ok) return
+      const remote = await r.json(), theirs = JSON.parse(remote.data)
+      const merged = mergeProgress(progressDoc(), theirs)
+      account.revision = remote.revision; saveAccount()
+      applyProgress(merged)
+      if (['home', 'rome', 'era', 'world'].includes(state?.screen)) render()
+      if (JSON.stringify(merged) !== remote.data) this.push()
+    } catch {}
+  },
+  async push({ replace = false } = {}) {
+    if (!account || !ACCOUNT_API) return
+    if (this.busy) { this.again = true; return }
+    this.busy = true
+    try {
+      for (let tries = 0; tries < 3; tries++) {
+        const r = await this.call('PUT', '/progress', { data: JSON.stringify(progressDoc()), revision: account.revision ?? 0 })
+        const body = r.status === 200 || r.status === 409 ? await r.json() : null
+        if (r.ok) { account.revision = body.revision; saveAccount(); break }
+        if (r.status !== 409) break
+        // another phone saved first: take its changes in (unless this phone's progress was just reset) and try again
+        account.revision = body.revision
+        if (!replace) applyProgress(mergeProgress(progressDoc(), JSON.parse(body.data)))
+      }
+    } catch {} finally { this.busy = false }
+    if (this.again) { this.again = false; this.push() }
+  },
+}
+syncHook.fn = () => Sync.schedule()
+async function signIn(email, password, register) {
+  if (register) {
+    const r = await Sync.call('POST', '/auth/register', { email, password })
+    if (!r.ok) { const msg = await r.text(); return /already/i.test(msg) ? tl('This email already has an account: sign in instead.', 'Този имейл вече има профил: влезте с него.') : tl('Check the email, and use a password of at least 8 characters with a symbol such as ! or ?.', 'Проверете имейла и използвайте парола от поне 8 знака със символ, например ! или ?.') }
+  }
+  const r = await Sync.call('POST', '/auth/login', { email, password })
+  if (r.status === 429) return tl('Too many tries. Wait 15 minutes and try again.', 'Твърде много опити. Изчакайте 15 минути и опитайте отново.')
+  if (!r.ok) return tl('Wrong email or password.', 'Грешен имейл или парола.')
+  const me = await r.json()
+  const guest = Object.keys(tests).length > 0
+  account = { email: me.email, token: me.token, revision: 0 }; saveAccount()
+  await Sync.pull()
+  toast(guest ? tl('<b>Signed in.</b> The progress on this phone is now in your account too.', '<b>Влязохте.</b> Напредъкът от този телефон вече е и в профила ви.') : tl('<b>Signed in.</b> Your progress is saved in your account.', '<b>Влязохте.</b> Напредъкът ви се пази в профила.'), 4500)
+  return null
+}
+function signOut() {   // the progress stays in the account; this phone starts clean for the next player
+  clearTimeout(Sync.timer)
+  account = null; saveAccount()
+  try { localStorage.removeItem(TEST_KEY); localStorage.removeItem(STORE_KEY); localStorage.removeItem(READ_KEY); localStorage.removeItem(MODE_KEY) } catch {}
+  tests = {}; stars = {}; reads = {}; MODE = null
+}
+function accountHtml() {
+  if (!ACCOUNT_API) return ''
+  if (account) return `<div class="account-box"><h3>${tl('Your account', 'Вашият профил')}</h3>
+    <p class="task">${tl('Signed in as', 'Влезли сте като')} <b>${esc(account.email)}</b>. ${tl('Your progress is saved in your account and follows you to any phone.', 'Напредъкът ви се пази в профила и ви следва на всеки телефон.')}</p>
+    <div class="actions"><button class="ghost dark" id="sign-out">${tl('Sign out', 'Изход')}</button><button class="ghost dark" id="delete-account">${tl('Delete my account', 'Изтрий профила ми')}</button></div>
+    <div id="delete-box" hidden><p class="task">${tl('This deletes your account and all the progress saved in it, for good. Enter your password to confirm.', 'Това изтрива профила ви и целия напредък в него завинаги. Въведете паролата си, за да потвърдите.')}</p>
+      <input class="acc-in" id="del-pw" type="password" autocomplete="current-password" placeholder="${tl('Password', 'Парола')}"><button class="ghost dark" id="delete-go">${tl('Delete for good', 'Изтрий завинаги')}</button><p class="acc-err" id="del-err"></p></div></div>`
+  return `<div class="account-box"><h3>${tl('Keep your progress', 'Запазете напредъка си')}</h3>
+    <p class="task">${tl('Sign in and your progress is saved in your account, so you can carry on on any phone. Without an account it stays on this phone only.', 'Влезте и напредъкът ви ще се пази в профила, за да продължите на всеки телефон. Без профил той остава само на този телефон.')}</p>
+    <form id="acc-form" novalidate><input class="acc-in" id="acc-email" type="email" autocomplete="email" inputmode="email" placeholder="${tl('Email', 'Имейл')}">
+    <input class="acc-in" id="acc-pw" type="password" autocomplete="current-password" placeholder="${tl('Password', 'Парола')}">
+    <p class="acc-hint">${tl('New here? A password needs at least 8 characters and a symbol such as ! or ?.', 'За нов профил: паролата трябва да има поне 8 знака и символ, например ! или ?.')}</p>
+    <div class="actions"><button class="primary" id="acc-in" type="submit">${tl('Sign in', 'Вход')}</button><button class="ghost dark" id="acc-new" type="button">${tl('Create an account', 'Нов профил')}</button></div>
+    <p class="acc-err" id="acc-err"></p></form></div>`
+}
+function bindAccount(reopen) {
+  const $ = id => document.getElementById(id)
+  const go2 = async register => {
+    const err = $('acc-err'), email = $('acc-email').value.trim(), pw = $('acc-pw').value
+    if (!email || !pw) { err.textContent = tl('Enter your email and a password.', 'Въведете имейл и парола.'); return }
+    err.textContent = tl('One moment…', 'Момент…')
+    let msg; try { msg = await signIn(email, pw, register) } catch { msg = tl('No connection to the server. Try again in a moment.', 'Няма връзка със сървъра. Опитайте пак след малко.') }
+    if (msg) err.textContent = msg; else reopen()
+  }
+  $('acc-form')?.addEventListener('submit', e => { e.preventDefault(); go2(false) })
+  $('acc-new')?.addEventListener('click', () => go2(true))
+  $('sign-out')?.addEventListener('click', async () => { clearTimeout(Sync.timer); await Sync.push(); signOut(); closeSheet(); loadChapter(0); run = null; go({ screen: 'rome' }); toast(tl('Signed out. Your progress is safe in your account.', 'Излязохте. Напредъкът ви е запазен в профила.')) })
+  $('delete-account')?.addEventListener('click', () => { $('delete-box').hidden = false; $('del-pw').focus() })
+  $('delete-go')?.addEventListener('click', async () => {
+    let r; try { r = await Sync.call('DELETE', '/account', { password: $('del-pw').value }) } catch {}
+    if (!r || r.status !== 204) { $('del-err').textContent = r?.status === 401 ? tl('Wrong password.', 'Грешна парола.') : tl('The account could not be deleted. Try again later.', 'Профилът не можа да бъде изтрит. Опитайте по-късно.'); return }
+    signOut(); closeSheet(); loadChapter(0); run = null; go({ screen: 'rome' }); toast(tl('Your account and its progress are deleted.', 'Профилът ви и напредъкът в него са изтрити.'), 4500)
+  })
+}
+setTimeout(() => Sync.pull(), 0)   // a signed-in player: bring in what other phones saved
+document.addEventListener('visibilitychange', () => { if (document.hidden && account) { clearTimeout(Sync.timer); Sync.push() } else if (!document.hidden) Sync.pull() })
+
 function openProgress() {
-  openSheet('Your progress', `${knowledgeHtml()}
+  openSheet('Your progress', `${accountHtml()}${knowledgeHtml()}
     <p style="margin:0 0 14px;font-size:14px">${tl('How you learn', 'Как учите')}: <b>${commander() ? tl('Commander', 'Пълководец') : tl('Reader', 'Читател')}</b> <button class="ghost dark" id="switch-mode">${commander() ? tl('Switch to Reader', 'Превключи на „Читател“') : tl('Switch to Commander', 'Превключи на „Пълководец“')}</button><br><span style="font-size:13px;color:#6b5d50">${tl('Readers open each chapter by passing its test; commanders by winning its battle. Knowledge points are the same in both.', 'Читателите отварят всяка глава, като издържат теста ѝ; пълководците – като спечелят битката ѝ. Точките знание са едни и същи и при двата начина.')}</span></p>
     ${campaignHtml()}
     <p style="margin:0 0 14px;font-size:14px"><button class="ghost dark" id="open-all">${openAll ? 'Turn review mode off' : 'Review mode: open everything'}</button><br>
@@ -9708,12 +9854,14 @@ function openProgress() {
     }).join('')}
     <p style="margin-top:16px"><button class="ghost dark" id="reset-progress">Reset my progress</button></p>`)
   document.getElementById('open-all').addEventListener('click', toggleReview)
+  bindAccount(openProgress)
   document.getElementById('switch-mode').addEventListener('click', () => { setMode(commander() ? 'reader' : 'commander'); closeSheet(); go({ screen: state.screen ?? 'rome' }); openProgress() })
   document.getElementById('reset-progress').addEventListener('click', e => {
     if (e.target.dataset.confirm !== '1') { e.target.dataset.confirm = '1'; e.target.textContent = 'Tap again to erase all tests, stars and battles'; return }
     try { localStorage.removeItem(TEST_KEY); localStorage.removeItem(STORE_KEY); localStorage.removeItem(READ_KEY) } catch {}
     reads = {}
     tests = {}; stars = {}
+    Sync.push({ replace: true })   // a signed-in player's account is reset too
     closeSheet(); loadChapter(0); run = null; go({ screen: 'rome' })
     toast('Progress reset. Start again with the Kingdom.')
   })

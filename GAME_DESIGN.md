@@ -29,6 +29,18 @@ for 40% of the time it takes to read it (about 225 words a minute), not while sc
 the end with "Listen". Read sections get a ✓, the test card shows "Chronicle read: x%", and starting a test with unread
 sections asks once ("tap again to start anyway"). Someone can leave the screen open, so it is a reminder, not a proof.
 
+**Accounts** (Jan 2027): on avecaesar.org/play a player can sign in with an email and a password (Your progress →
+"Keep your progress"). Without an account everything stays on the phone, as before. Signed in:
+- The whole progress (tests, stars, battles, sections read, Reader or Commander) is one JSON document on the server
+  (`player_progress`), saved a few seconds after each change and when the app goes to the background.
+- On signing in, the phone's guest progress and the account's are merged, keeping the best of each (higher attempt,
+  passed or won if either is, best score, most knowledge points, all battles).
+- Two phones saving at once don't lose anything: a save from an older copy is refused, merged and saved again.
+- Signing out leaves the phone clean for the next player. "Delete my account" erases it all (with the password).
+- Players stay signed in for 30 days. Still to come: forgotten passwords by email, a parent's consent for children
+  under 14, Google/Apple/Facebook sign-in. The code: the account module in `template.html`; `PlayerProgressController`
+  and `AccountController` in the backend.
+
 **The emperor's reinforcements**: after 3 lost battles with the same test attempt, the player may accept reinforcements:
 they fight as if their score were 10 points higher (at most 100%), but a win earns at most one star.
 
