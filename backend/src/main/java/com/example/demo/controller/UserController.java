@@ -48,6 +48,13 @@ public class UserController {
         this.JWT_SECRET = Keys.hmacShaKeyFor(jwtSecretString.getBytes(StandardCharsets.UTF_8));
     }
 
+    // A player stays signed in for 30 days on a phone, not one; admins and teachers keep the shorter jwt.expiration
+    private static final long PLAYER_SESSION = 30L * 24 * 3600 * 1000;
+
+    private static String normalize(String email) {
+        return email == null ? null : email.trim().toLowerCase(java.util.Locale.ROOT);
+    }
+
     public UserController(UserRepository userRepository, RateLimitService rateLimitService) {
         this.userRepository = userRepository;
         this.rateLimitService = rateLimitService;
@@ -59,6 +66,7 @@ public class UserController {
     @PostMapping("/register")
     public ResponseEntity<?> register(@Valid @RequestBody RegisterRequest request) {
 
+        request.setEmail(normalize(request.getEmail()));   // Ivan@Abv.bg and ivan@abv.bg are one account
         // Check if email already exists
         if (userRepository.findByEmail(request.getEmail()).isPresent()) {
             return ResponseEntity.badRequest().body("Email already registered");
@@ -88,6 +96,7 @@ public class UserController {
     // Login endpoint
     @PostMapping("/login")
     public ResponseEntity<?> login(@Valid @RequestBody LoginRequest request) {
+        request.setEmail(normalize(request.getEmail()));
         if (rateLimitService.isRateLimited(request.getEmail())) {
             return ResponseEntity.status(429).body("Too many login attempts. Try again in 15 minutes.");
         }
@@ -112,7 +121,7 @@ public class UserController {
             .claim("accountType", foundUser.getAccountType())
             .claim("role", foundUser.getRole().toString())
             .setIssuedAt(new Date())
-            .setExpiration(new Date(System.currentTimeMillis() + JWT_EXPIRATION))
+            .setExpiration(new Date(System.currentTimeMillis() + (foundUser.getRole() == UserRole.PLAYER ? PLAYER_SESSION : JWT_EXPIRATION)))
             .signWith(JWT_SECRET)
             .compact();
 

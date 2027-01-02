@@ -48,4 +48,6 @@ dependencies {
 
 tasks.named('test') {
 	useJUnitPlatform()
+	// tests use their own in-memory database, never the dev file (which is locked while the local server runs)
+	systemProperty 'spring.datasource.url', 'jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1'
 }
